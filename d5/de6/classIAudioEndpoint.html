@@ -1,0 +1,453 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IAudioEndpoint类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="../../df/d29/classIAudioEndpoint-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IAudioEndpoint类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Class that allows audio to be sent to an arbitrary locale.  
+ <a href="../../d5/de6/classIAudioEndpoint.html#details">更多...</a></p>
+
+<p><code>#include &lt;IAudioEndpoint.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:adce1786553b36c8a6f9a056f8d684e74"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/d55/classAudio_1_1FPatchInput.html">Audio::FPatchInput</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/de6/classIAudioEndpoint.html#adce1786553b36c8a6f9a056f8d684e74">PatchNewInput</a> (float ExpectedDurationPerRender, float &amp;OutSampleRate, int32 &amp;OutNumChannels)</td></tr>
+<tr class="memdesc:adce1786553b36c8a6f9a056f8d684e74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a new patch point for this endpoint.  <a href="../../d5/de6/classIAudioEndpoint.html#adce1786553b36c8a6f9a056f8d684e74">更多...</a><br /></td></tr>
+<tr class="separator:adce1786553b36c8a6f9a056f8d684e74"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b928f3601504b96c5e9e1359ee9b847"><td class="memItemLeft" align="right" valign="top"><a id="a1b928f3601504b96c5e9e1359ee9b847" name="a1b928f3601504b96c5e9e1359ee9b847"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ProcessAudioIfNeccessary</b> ()</td></tr>
+<tr class="memdesc:a1b928f3601504b96c5e9e1359ee9b847"><td class="mdescLeft">&#160;</td><td class="mdescRight">If this audio endpoint hasn't spawned a seperate callback thread but requires a callback, this should be executed somewhere. <br /></td></tr>
+<tr class="separator:a1b928f3601504b96c5e9e1359ee9b847"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abcb4962eff581ecfc3c4ee0ec26922e3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/de6/classIAudioEndpoint.html#abcb4962eff581ecfc3c4ee0ec26922e3">SetNewSettings</a> (TUniquePtr&lt; <a class="el" href="../../d3/d2f/classIAudioEndpointSettingsProxy.html">IAudioEndpointSettingsProxy</a> &gt; &amp;&amp;InNewSettings)</td></tr>
+<tr class="memdesc:abcb4962eff581ecfc3c4ee0ec26922e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Post new settings for this endpoint.  <a href="../../d5/de6/classIAudioEndpoint.html#abcb4962eff581ecfc3c4ee0ec26922e3">更多...</a><br /></td></tr>
+<tr class="separator:abcb4962eff581ecfc3c4ee0ec26922e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:ab8e30716f8134bcabe27c62233203086"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/de6/classIAudioEndpoint.html#ab8e30716f8134bcabe27c62233203086">DisconnectAllInputs</a> ()</td></tr>
+<tr class="memdesc:ab8e30716f8134bcabe27c62233203086"><td class="mdescLeft">&#160;</td><td class="mdescRight">Thread safe function to disconnect everything from this endpoint.  <a href="../../d5/de6/classIAudioEndpoint.html#ab8e30716f8134bcabe27c62233203086">更多...</a><br /></td></tr>
+<tr class="separator:ab8e30716f8134bcabe27c62233203086"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae80b83b8c3f3fdaad19c33afea6e6a68"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/de6/classIAudioEndpoint.html#ae80b83b8c3f3fdaad19c33afea6e6a68">EndpointRequiresCallback</a> () const</td></tr>
+<tr class="memdesc:ae80b83b8c3f3fdaad19c33afea6e6a68"><td class="mdescLeft">&#160;</td><td class="mdescRight">OPTIONAL OVERRIDES:  <a href="../../d5/de6/classIAudioEndpoint.html#ae80b83b8c3f3fdaad19c33afea6e6a68">更多...</a><br /></td></tr>
+<tr class="separator:ae80b83b8c3f3fdaad19c33afea6e6a68"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a296a183b072e1cb64268b5ba022ed9a7"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/de6/classIAudioEndpoint.html#a296a183b072e1cb64268b5ba022ed9a7">GetNumChannels</a> () const =0</td></tr>
+<tr class="memdesc:a296a183b072e1cb64268b5ba022ed9a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">This should return the number of channels we should be sending to this endpoint.  <a href="../../d5/de6/classIAudioEndpoint.html#a296a183b072e1cb64268b5ba022ed9a7">更多...</a><br /></td></tr>
+<tr class="separator:a296a183b072e1cb64268b5ba022ed9a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab9a2e54d72ecc5c3a5f4a69ee2257827"><td class="memItemLeft" align="right" valign="top">virtual float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/de6/classIAudioEndpoint.html#ab9a2e54d72ecc5c3a5f4a69ee2257827">GetSampleRate</a> () const =0</td></tr>
+<tr class="memdesc:ab9a2e54d72ecc5c3a5f4a69ee2257827"><td class="mdescLeft">&#160;</td><td class="mdescRight">REQUIRED OVERRIDES:  <a href="../../d5/de6/classIAudioEndpoint.html#ab9a2e54d72ecc5c3a5f4a69ee2257827">更多...</a><br /></td></tr>
+<tr class="separator:ab9a2e54d72ecc5c3a5f4a69ee2257827"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acd69ab8333b019de50ebf10beb281fea"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/de6/classIAudioEndpoint.html#acd69ab8333b019de50ebf10beb281fea">OnAudioCallback</a> (const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const float &gt; &amp;InAudio, const int32 &amp;NumChannels, const <a class="el" href="../../d3/d2f/classIAudioEndpointSettingsProxy.html">IAudioEndpointSettingsProxy</a> *InSettings)</td></tr>
+<tr class="memdesc:acd69ab8333b019de50ebf10beb281fea"><td class="mdescLeft">&#160;</td><td class="mdescRight">For endpoints that override EndpointRequiresCallback to return true, this callback will be called every (GetDesiredNumFrames() / <a class="el" href="../../d5/de6/classIAudioEndpoint.html#ab9a2e54d72ecc5c3a5f4a69ee2257827" title="REQUIRED OVERRIDES:">GetSampleRate()</a>) seconds.  <a href="../../d5/de6/classIAudioEndpoint.html#acd69ab8333b019de50ebf10beb281fea">更多...</a><br /></td></tr>
+<tr class="separator:acd69ab8333b019de50ebf10beb281fea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e3da1b8e83be9c2c33b13c5c037196e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/de6/classIAudioEndpoint.html#a5e3da1b8e83be9c2c33b13c5c037196e">PollSettings</a> (<a class="el" href="../../de/d23/classTFunctionRef.html">TFunctionRef</a>&lt; void(const <a class="el" href="../../d3/d2f/classIAudioEndpointSettingsProxy.html">IAudioEndpointSettingsProxy</a> *)&gt; NewSettingsRetrieved)</td></tr>
+<tr class="memdesc:a5e3da1b8e83be9c2c33b13c5c037196e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use this as a thread safe way to use the current settings posted to this <a class="el" href="../../d5/de6/classIAudioEndpoint.html" title="Class that allows audio to be sent to an arbitrary locale.">IAudioEndpoint</a>.  <a href="../../d5/de6/classIAudioEndpoint.html#a5e3da1b8e83be9c2c33b13c5c037196e">更多...</a><br /></td></tr>
+<tr class="separator:a5e3da1b8e83be9c2c33b13c5c037196e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac01a58d5eb38e02437bd83ae4fdb54ad"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/de6/classIAudioEndpoint.html#ac01a58d5eb38e02437bd83ae4fdb54ad">PopAudio</a> (float *OutAudio, int32 NumSamples)</td></tr>
+<tr class="memdesc:ac01a58d5eb38e02437bd83ae4fdb54ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">METHODS USED BY IMPLEMENTATIONS OF <a class="el" href="../../d5/de6/classIAudioEndpoint.html" title="Class that allows audio to be sent to an arbitrary locale.">IAudioEndpoint</a>:  <a href="../../d5/de6/classIAudioEndpoint.html#ac01a58d5eb38e02437bd83ae4fdb54ad">更多...</a><br /></td></tr>
+<tr class="separator:ac01a58d5eb38e02437bd83ae4fdb54ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09e424b266e30d9082d704a9fd792a63"><td class="memItemLeft" align="right" valign="top"><a id="a09e424b266e30d9082d704a9fd792a63" name="a09e424b266e30d9082d704a9fd792a63"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RunCallbackSynchronously</b> ()</td></tr>
+<tr class="memdesc:a09e424b266e30d9082d704a9fd792a63"><td class="mdescLeft">&#160;</td><td class="mdescRight">If <a class="el" href="../../d5/de6/classIAudioEndpoint.html#ae80b83b8c3f3fdaad19c33afea6e6a68" title="OPTIONAL OVERRIDES:">EndpointRequiresCallback()</a> returns true, this can be used to manually run the callback. <br /></td></tr>
+<tr class="separator:a09e424b266e30d9082d704a9fd792a63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcba8f7cd1e8ffd462df90631fefedf2"><td class="memItemLeft" align="right" valign="top"><a id="adcba8f7cd1e8ffd462df90631fefedf2" name="adcba8f7cd1e8ffd462df90631fefedf2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StartRunningAsyncCallback</b> ()</td></tr>
+<tr class="memdesc:adcba8f7cd1e8ffd462df90631fefedf2"><td class="mdescLeft">&#160;</td><td class="mdescRight">If <a class="el" href="../../d5/de6/classIAudioEndpoint.html#ae80b83b8c3f3fdaad19c33afea6e6a68" title="OPTIONAL OVERRIDES:">EndpointRequiresCallback()</a> returns true, this can be used to spawn an async thread and begin calling OnAudioCallback. <br /></td></tr>
+<tr class="separator:adcba8f7cd1e8ffd462df90631fefedf2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Class that allows audio to be sent to an arbitrary locale. </p>
+<p >This can be used for multi-device rendering, haptics systems, etc. Note that this only for interleaved audio buffers with no metadata for object-based or soundfield-based rendering. For those, see </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ab8e30716f8134bcabe27c62233203086" name="ab8e30716f8134bcabe27c62233203086"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8e30716f8134bcabe27c62233203086">&#9670;&#160;</a></span>DisconnectAllInputs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IAudioEndpoint::DisconnectAllInputs </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Thread safe function to disconnect everything from this endpoint. </p>
+<p >Anything that owns an <a class="el" href="../../d4/d55/classAudio_1_1FPatchInput.html" title="Handle to a patch.">Audio::FPatchInput</a> will be notified and will have to call <a class="el" href="../../d5/de6/classIAudioEndpoint.html#adce1786553b36c8a6f9a056f8d684e74" title="Create a new patch point for this endpoint.">PatchNewInput()</a> again to reconnect. </p>
+
+</div>
+</div>
+<a id="ae80b83b8c3f3fdaad19c33afea6e6a68" name="ae80b83b8c3f3fdaad19c33afea6e6a68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae80b83b8c3f3fdaad19c33afea6e6a68">&#9670;&#160;</a></span>EndpointRequiresCallback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IAudioEndpoint::EndpointRequiresCallback </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>OPTIONAL OVERRIDES: </p>
+<p >For endpoints that do not explicitly fire a timed callback to poll audio data, this should be overridden to return true, and OnAudioCallback and GetDesiredNumFrames should be overridden. </p>
+
+</div>
+</div>
+<a id="a296a183b072e1cb64268b5ba022ed9a7" name="a296a183b072e1cb64268b5ba022ed9a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a296a183b072e1cb64268b5ba022ed9a7">&#9670;&#160;</a></span>GetNumChannels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 IAudioEndpoint::GetNumChannels </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>This should return the number of channels we should be sending to this endpoint. </p>
+<p >If the number of channels changes, please call DisconnectAllInputs. </p>
+
+</div>
+</div>
+<a id="ab9a2e54d72ecc5c3a5f4a69ee2257827" name="ab9a2e54d72ecc5c3a5f4a69ee2257827"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9a2e54d72ecc5c3a5f4a69ee2257827">&#9670;&#160;</a></span>GetSampleRate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual float IAudioEndpoint::GetSampleRate </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>REQUIRED OVERRIDES: </p>
+<p >This should return the sample rate we should be sending to this endpoint. If the sample rate changes, please call <a class="el" href="../../d5/de6/classIAudioEndpoint.html#ab8e30716f8134bcabe27c62233203086" title="Thread safe function to disconnect everything from this endpoint.">DisconnectAllInputs()</a>. </p>
+
+</div>
+</div>
+<a id="acd69ab8333b019de50ebf10beb281fea" name="acd69ab8333b019de50ebf10beb281fea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd69ab8333b019de50ebf10beb281fea">&#9670;&#160;</a></span>OnAudioCallback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IAudioEndpoint::OnAudioCallback </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const float &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InAudio</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int32 &amp;&#160;</td>
+          <td class="paramname"><em>NumChannels</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d3/d2f/classIAudioEndpointSettingsProxy.html">IAudioEndpointSettingsProxy</a> *&#160;</td>
+          <td class="paramname"><em>InSettings</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>For endpoints that override EndpointRequiresCallback to return true, this callback will be called every (GetDesiredNumFrames() / <a class="el" href="../../d5/de6/classIAudioEndpoint.html#ab9a2e54d72ecc5c3a5f4a69ee2257827" title="REQUIRED OVERRIDES:">GetSampleRate()</a>) seconds. </p>
+<dl class="section return"><dt>返回</dt><dd>whether the endpoint is still valid. If this returns false, DisconnectAllInputs will be called automatically. </dd></dl>
+
+</div>
+</div>
+<a id="adce1786553b36c8a6f9a056f8d684e74" name="adce1786553b36c8a6f9a056f8d684e74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adce1786553b36c8a6f9a056f8d684e74">&#9670;&#160;</a></span>PatchNewInput()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d55/classAudio_1_1FPatchInput.html">Audio::FPatchInput</a> IAudioEndpoint::PatchNewInput </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>ExpectedDurationPerRender</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;&#160;</td>
+          <td class="paramname"><em>OutSampleRate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>OutNumChannels</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Create a new patch point for this endpoint. </p>
+<p >Please see MultithreadedPatching.h to see how to use the FPatchInput class. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ExpectedDurationPerRender</td><td>The worst-case amount of time expected between render callbacks. This is used to determined how much to allocate for this input. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">OutSampleRate.</td><td>The sample rate expected to be pushed to the returned FPatchInput. If you need to resample your input, please see Audio::FResampler. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">OutNumChannels.</td><td>The number of channels expected to be pushed to the returned FPatchInput. If you need to downmix or upmix your input, try using the following: <a class="el" href="../../d4/d52/classTArray.html">TArray&lt;float&gt;</a> MixdownGainsMap; Audio::FMixerDevice::Get2DChannelMap(false, NumInputChannels, NumOutputChannels, false, MixdownGainsMap); <a class="el" href="../../de/d24/namespaceAudio.html#aaacd2cbc043a2151c81a0ca74f69b927" title="This is a generalized operation that uses the channel gain matrix provided in Gains to mix an interle...">Audio::DownmixBuffer</a>(NumInputChannels, NumOutputChannels, InputAudio, OutputAudio, MixdownGainsMap.GetData()); </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>a new <a class="el" href="../../d4/d55/classAudio_1_1FPatchInput.html" title="Handle to a patch.">Audio::FPatchInput</a>. The FPatchInput may be disconnected if this endpoint's sample rate or channel count changes, in which case you will need to reconnect by calling this again. </dd></dl>
+
+</div>
+</div>
+<a id="a5e3da1b8e83be9c2c33b13c5c037196e" name="a5e3da1b8e83be9c2c33b13c5c037196e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e3da1b8e83be9c2c33b13c5c037196e">&#9670;&#160;</a></span>PollSettings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IAudioEndpoint::PollSettings </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/d23/classTFunctionRef.html">TFunctionRef</a>&lt; void(const <a class="el" href="../../d3/d2f/classIAudioEndpointSettingsProxy.html">IAudioEndpointSettingsProxy</a> *)&gt;&#160;</td>
+          <td class="paramname"><em>NewSettingsRetrieved</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Use this as a thread safe way to use the current settings posted to this <a class="el" href="../../d5/de6/classIAudioEndpoint.html" title="Class that allows audio to be sent to an arbitrary locale.">IAudioEndpoint</a>. </p>
+<p >Locks with IAudioEndpoint::SetSettings. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">NewSettingsRetrieved</td><td>lambda used to work with the retrieved settings. This lambda is called immediately and synchronously, but is used to safely scope usage of the <a class="el" href="../../d3/d2f/classIAudioEndpointSettingsProxy.html" title="Interfaces for Endpoints">IAudioEndpointSettingsProxy</a> pointer. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ac01a58d5eb38e02437bd83ae4fdb54ad" name="ac01a58d5eb38e02437bd83ae4fdb54ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac01a58d5eb38e02437bd83ae4fdb54ad">&#9670;&#160;</a></span>PopAudio()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 IAudioEndpoint::PopAudio </td>
+          <td>(</td>
+          <td class="paramtype">float *&#160;</td>
+          <td class="paramname"><em>OutAudio</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>NumSamples</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>METHODS USED BY IMPLEMENTATIONS OF <a class="el" href="../../d5/de6/classIAudioEndpoint.html" title="Class that allows audio to be sent to an arbitrary locale.">IAudioEndpoint</a>: </p>
+<p >This is used by the <a class="el" href="../../d5/de6/classIAudioEndpoint.html" title="Class that allows audio to be sent to an arbitrary locale.">IAudioEndpoint</a> implementation to poll buffered audio to process or send to the endpoint. Note that this is NOT thread safe if <a class="el" href="../../d5/de6/classIAudioEndpoint.html#ae80b83b8c3f3fdaad19c33afea6e6a68" title="OPTIONAL OVERRIDES:">EndpointRequiresCallback()</a> is overridden to return true. If that is the case, use an override of OnAudioCallback instead.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">OutAudio</td><td>Pointer to already allocated buffer of floats, at least NumSamples long. This will be filled with interleaved audio based on <a class="el" href="../../d5/de6/classIAudioEndpoint.html#a296a183b072e1cb64268b5ba022ed9a7" title="This should return the number of channels we should be sending to this endpoint.">GetNumChannels()</a>. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">NumSamples</td><td>The number of samples to fill OutAudio with. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>[out] the number of samples polled from this thing. </dd></dl>
+
+</div>
+</div>
+<a id="abcb4962eff581ecfc3c4ee0ec26922e3" name="abcb4962eff581ecfc3c4ee0ec26922e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abcb4962eff581ecfc3c4ee0ec26922e3">&#9670;&#160;</a></span>SetNewSettings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IAudioEndpoint::SetNewSettings </td>
+          <td>(</td>
+          <td class="paramtype">TUniquePtr&lt; <a class="el" href="../../d3/d2f/classIAudioEndpointSettingsProxy.html">IAudioEndpointSettingsProxy</a> &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"><em>InNewSettings</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Post new settings for this endpoint. </p>
+<p >There is no type safety on this call, so make sure that you are using the correct implementation of <a class="el" href="../../d3/d2f/classIAudioEndpointSettingsProxy.html" title="Interfaces for Endpoints">IAudioEndpointSettingsProxy</a> for this implementation of <a class="el" href="../../d5/de6/classIAudioEndpoint.html" title="Class that allows audio to be sent to an arbitrary locale.">IAudioEndpoint</a>. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IAudioEndpoint.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

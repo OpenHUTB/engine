@@ -1,0 +1,221 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FNetworkObjectInfo结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../dc/dd5/structFNetworkObjectInfo-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FNetworkObjectInfo结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Struct to store an actor pointer and any internal metadata for that actor used internally by a UNetDriver.  
+ <a href="../../d5/db8/structFNetworkObjectInfo.html#details">更多...</a></p>
+
+<p><code>#include &lt;NetworkObjectList.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:af5da10ed8567e9da2279ffdce161c3db"><td class="memItemLeft" align="right" valign="top"><a id="af5da10ed8567e9da2279ffdce161c3db" name="af5da10ed8567e9da2279ffdce161c3db"></a>
+<a class="el" href="../../d1/da4/classAActor.html">AActor</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>Actor</b></td></tr>
+<tr class="memdesc:af5da10ed8567e9da2279ffdce161c3db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to the replicated actor. <br /></td></tr>
+<tr class="separator:af5da10ed8567e9da2279ffdce161c3db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1495dd08298297ba7976d33b1d423fd2"><td class="memItemLeft" align="right" valign="top"><a id="a1495dd08298297ba7976d33b1d423fd2" name="a1495dd08298297ba7976d33b1d423fd2"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bDirtyForReplay</b>: 1</td></tr>
+<tr class="memdesc:a1495dd08298297ba7976d33b1d423fd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Should this object be considered for replay checkpoint writes <br /></td></tr>
+<tr class="separator:a1495dd08298297ba7976d33b1d423fd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae08c187a05a6a7b3864c562bfba6f84e"><td class="memItemLeft" align="right" valign="top"><a id="ae08c187a05a6a7b3864c562bfba6f84e" name="ae08c187a05a6a7b3864c562bfba6f84e"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bForceRelevantNextUpdate</b>: 1</td></tr>
+<tr class="memdesc:ae08c187a05a6a7b3864c562bfba6f84e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force this object to be considered relevant for at least one update <br /></td></tr>
+<tr class="separator:ae08c187a05a6a7b3864c562bfba6f84e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7f6235449ba99926c4ef713e30322f9b"><td class="memItemLeft" align="right" valign="top"><a id="a7f6235449ba99926c4ef713e30322f9b" name="a7f6235449ba99926c4ef713e30322f9b"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bPendingNetUpdate</b>: 1</td></tr>
+<tr class="memdesc:a7f6235449ba99926c4ef713e30322f9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this object still pending a full net update due to clients that weren't able to replicate the actor at the time of LastNetUpdateTime <br /></td></tr>
+<tr class="separator:a7f6235449ba99926c4ef713e30322f9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d48ddcbb298756fb1aec5c6a6f61974"><td class="memItemLeft" align="right" valign="top"><a id="a6d48ddcbb298756fb1aec5c6a6f61974" name="a6d48ddcbb298756fb1aec5c6a6f61974"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bSwapRolesOnReplicate</b>: 1</td></tr>
+<tr class="memdesc:a6d48ddcbb298756fb1aec5c6a6f61974"><td class="mdescLeft">&#160;</td><td class="mdescRight">Should channel swap roles while calling ReplicateActor <br /></td></tr>
+<tr class="separator:a6d48ddcbb298756fb1aec5c6a6f61974"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46b5d7a2df8a6814b8fb9efd851b8611"><td class="memItemLeft" align="right" valign="top"><a id="a46b5d7a2df8a6814b8fb9efd851b8611" name="a46b5d7a2df8a6814b8fb9efd851b8611"></a>
+<a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../d3/daa/structTWeakObjectPtr.html">TWeakObjectPtr</a>&lt; UNetConnection &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>DormantConnections</b></td></tr>
+<tr class="memdesc:a46b5d7a2df8a6814b8fb9efd851b8611"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of connections that this actor is dormant on <br /></td></tr>
+<tr class="separator:a46b5d7a2df8a6814b8fb9efd851b8611"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1bd72cd1be625e54aed59716460abbcc"><td class="memItemLeft" align="right" valign="top"><a id="a1bd72cd1be625e54aed59716460abbcc" name="a1bd72cd1be625e54aed59716460abbcc"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>ForceRelevantFrame</b> = 0</td></tr>
+<tr class="memdesc:a1bd72cd1be625e54aed59716460abbcc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force this object to be considered relevant for at least one update <br /></td></tr>
+<tr class="separator:a1bd72cd1be625e54aed59716460abbcc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa049a4d4e584833d5464a92f434b682"><td class="memItemLeft" align="right" valign="top"><a id="afa049a4d4e584833d5464a92f434b682" name="afa049a4d4e584833d5464a92f434b682"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>LastNetReplicateTime</b></td></tr>
+<tr class="memdesc:afa049a4d4e584833d5464a92f434b682"><td class="mdescLeft">&#160;</td><td class="mdescRight">Last absolute time in seconds since actor actually sent something during replication <br /></td></tr>
+<tr class="separator:afa049a4d4e584833d5464a92f434b682"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac540df488f279f6e85008a7f1bed8493"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/db8/structFNetworkObjectInfo.html#ac540df488f279f6e85008a7f1bed8493">LastNetUpdateTime</a></td></tr>
+<tr class="memdesc:ac540df488f279f6e85008a7f1bed8493"><td class="mdescLeft">&#160;</td><td class="mdescRight">Last time this actor was updated for replication via NextUpdateTime  <a href="../../d5/db8/structFNetworkObjectInfo.html#ac540df488f279f6e85008a7f1bed8493">更多...</a><br /></td></tr>
+<tr class="separator:ac540df488f279f6e85008a7f1bed8493"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a474ff2ea5f25d6efa30b59dd3f503749"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/db8/structFNetworkObjectInfo.html#a474ff2ea5f25d6efa30b59dd3f503749">NextUpdateTime</a></td></tr>
+<tr class="memdesc:a474ff2ea5f25d6efa30b59dd3f503749"><td class="mdescLeft">&#160;</td><td class="mdescRight">Next time to consider replicating the actor.  <a href="../../d5/db8/structFNetworkObjectInfo.html#a474ff2ea5f25d6efa30b59dd3f503749">更多...</a><br /></td></tr>
+<tr class="separator:a474ff2ea5f25d6efa30b59dd3f503749"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8856a348a62b35c7178dcfb376f77c2c"><td class="memItemLeft" align="right" valign="top"><a id="a8856a348a62b35c7178dcfb376f77c2c" name="a8856a348a62b35c7178dcfb376f77c2c"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>OptimalNetUpdateDelta</b></td></tr>
+<tr class="memdesc:a8856a348a62b35c7178dcfb376f77c2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optimal delta between replication updates based on how frequently actor properties are actually changing <br /></td></tr>
+<tr class="separator:a8856a348a62b35c7178dcfb376f77c2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae63b57a7521026e214ccc05bbf493946"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../d3/daa/structTWeakObjectPtr.html">TWeakObjectPtr</a>&lt; UNetConnection &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/db8/structFNetworkObjectInfo.html#ae63b57a7521026e214ccc05bbf493946">RecentlyDormantConnections</a></td></tr>
+<tr class="memdesc:ae63b57a7521026e214ccc05bbf493946"><td class="mdescLeft">&#160;</td><td class="mdescRight">A list of connections that this actor has recently been dormant on, but the actor doesn't have a channel open yet.  <a href="../../d5/db8/structFNetworkObjectInfo.html#ae63b57a7521026e214ccc05bbf493946">更多...</a><br /></td></tr>
+<tr class="separator:ae63b57a7521026e214ccc05bbf493946"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1eeae28e7633b46a4584e28aedf7ccac"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/daa/structTWeakObjectPtr.html">TWeakObjectPtr</a>&lt; <a class="el" href="../../d1/da4/classAActor.html">AActor</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/db8/structFNetworkObjectInfo.html#a1eeae28e7633b46a4584e28aedf7ccac">WeakActor</a></td></tr>
+<tr class="memdesc:a1eeae28e7633b46a4584e28aedf7ccac"><td class="mdescLeft">&#160;</td><td class="mdescRight">WeakPtr to actor.  <a href="../../d5/db8/structFNetworkObjectInfo.html#a1eeae28e7633b46a4584e28aedf7ccac">更多...</a><br /></td></tr>
+<tr class="separator:a1eeae28e7633b46a4584e28aedf7ccac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Struct to store an actor pointer and any internal metadata for that actor used internally by a UNetDriver. </p>
+</div><h2 class="groupheader">类成员变量说明</h2>
+<a id="ac540df488f279f6e85008a7f1bed8493" name="ac540df488f279f6e85008a7f1bed8493"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac540df488f279f6e85008a7f1bed8493">&#9670;&#160;</a></span>LastNetUpdateTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float FNetworkObjectInfo::LastNetUpdateTime</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Last time this actor was updated for replication via NextUpdateTime </p>
+<dl class="section warning"><dt>警告</dt><dd>: internal net driver time, not related to WorldSettings.TimeSeconds </dd></dl>
+
+</div>
+</div>
+<a id="a474ff2ea5f25d6efa30b59dd3f503749" name="a474ff2ea5f25d6efa30b59dd3f503749"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a474ff2ea5f25d6efa30b59dd3f503749">&#9670;&#160;</a></span>NextUpdateTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double FNetworkObjectInfo::NextUpdateTime</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Next time to consider replicating the actor. </p>
+<p >Based on FPlatformTime::Seconds(). </p>
+
+</div>
+</div>
+<a id="ae63b57a7521026e214ccc05bbf493946" name="ae63b57a7521026e214ccc05bbf493946"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae63b57a7521026e214ccc05bbf493946">&#9670;&#160;</a></span>RecentlyDormantConnections</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt;<a class="el" href="../../d3/daa/structTWeakObjectPtr.html">TWeakObjectPtr</a>&lt;UNetConnection&gt; &gt; FNetworkObjectInfo::RecentlyDormantConnections</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>A list of connections that this actor has recently been dormant on, but the actor doesn't have a channel open yet. </p>
+<p >These need to be differentiated from actors that the client doesn't know about, but there's no explicit list for just those actors. (this list will be very transient, with connections being moved off the DormantConnections list, onto this list, and then off once the actor has a channel again) </p>
+
+</div>
+</div>
+<a id="a1eeae28e7633b46a4584e28aedf7ccac" name="a1eeae28e7633b46a4584e28aedf7ccac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1eeae28e7633b46a4584e28aedf7ccac">&#9670;&#160;</a></span>WeakActor</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d3/daa/structTWeakObjectPtr.html">TWeakObjectPtr</a>&lt;<a class="el" href="../../d1/da4/classAActor.html">AActor</a>&gt; FNetworkObjectInfo::WeakActor</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>WeakPtr to actor. </p>
+<p >This is cached here to prevent constantly constructing one when needed for (things like) keys in TMaps/TSets </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>NetworkObjectList.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FForkProcessHelper类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d3/dad/classFForkProcessHelper-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FForkProcessHelper类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Helper functions for processes that fork in order to share memory pages.  
+ <a href="../../da/d99/classFForkProcessHelper.html#details">更多...</a></p>
+
+<p><code>#include &lt;Fork.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:af97acb1d0bd6c0aa6600e28192f73bb4"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d99/classFForkProcessHelper.html#af97acb1d0bd6c0aa6600e28192f73bb4">CreateForkableThread</a> (class <a class="el" href="../../dc/d9f/classFRunnable.html">FRunnable</a> *InRunnable, const TCHAR *InThreadName, uint32 InStackSize=0, EThreadPriority InThreadPri=TPri_Normal, uint64 InThreadAffinityMask=FPlatformAffinity::GetNoAffinityMask(), EThreadCreateFlags InCreateFlags=EThreadCreateFlags::None)</td></tr>
+<tr class="memdesc:af97acb1d0bd6c0aa6600e28192f73bb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a thread according to the environment it's in: In environments with SupportsMultithreading: create a real thread that will tick the runnable object itself In environments without multithreading: create a fake thread that is ticked by the main thread.  <a href="../../da/d99/classFForkProcessHelper.html#af97acb1d0bd6c0aa6600e28192f73bb4">更多...</a><br /></td></tr>
+<tr class="separator:af97acb1d0bd6c0aa6600e28192f73bb4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6df4146fb20e95b0ff178bf5db24449c"><td class="memItemLeft" align="right" valign="top"><a id="a6df4146fb20e95b0ff178bf5db24449c" name="a6df4146fb20e95b0ff178bf5db24449c"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsAForkingProcess</b> ()</td></tr>
+<tr class="memdesc:a6df4146fb20e95b0ff178bf5db24449c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indicates that this is a process that will be forked <br /></td></tr>
+<tr class="separator:a6df4146fb20e95b0ff178bf5db24449c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4548ba4ebfe2ac4d3e81e10451b43330"><td class="memItemLeft" align="right" valign="top"><a id="a4548ba4ebfe2ac4d3e81e10451b43330" name="a4548ba4ebfe2ac4d3e81e10451b43330"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsForkedChildProcess</b> ()</td></tr>
+<tr class="memdesc:a4548ba4ebfe2ac4d3e81e10451b43330"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this a process that was forked <br /></td></tr>
+<tr class="separator:a4548ba4ebfe2ac4d3e81e10451b43330"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abeb108b4fc5c308c957b6a98317396de"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d99/classFForkProcessHelper.html#abeb108b4fc5c308c957b6a98317396de">IsForkedMultithreadInstance</a> ()</td></tr>
+<tr class="memdesc:abeb108b4fc5c308c957b6a98317396de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we a forked process that supports multithreading This only becomes true after its safe to be multithread.  <a href="../../da/d99/classFForkProcessHelper.html#abeb108b4fc5c308c957b6a98317396de">更多...</a><br /></td></tr>
+<tr class="separator:abeb108b4fc5c308c957b6a98317396de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0dd154713f113031b1db908742257143"><td class="memItemLeft" align="right" valign="top"><a id="a0dd154713f113031b1db908742257143" name="a0dd154713f113031b1db908742257143"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>OnForkingOccured</b> ()</td></tr>
+<tr class="memdesc:a0dd154713f113031b1db908742257143"><td class="mdescLeft">&#160;</td><td class="mdescRight">Event triggered when a fork occurred on the child process and its safe to create real threads <br /></td></tr>
+<tr class="separator:a0dd154713f113031b1db908742257143"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae58c81a9a3a2b6b5a269f304869380ac"><td class="memItemLeft" align="right" valign="top"><a id="ae58c81a9a3a2b6b5a269f304869380ac" name="ae58c81a9a3a2b6b5a269f304869380ac"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>SetIsForkedChildProcess</b> ()</td></tr>
+<tr class="memdesc:ae58c81a9a3a2b6b5a269f304869380ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the forked child process flag <br /></td></tr>
+<tr class="separator:ae58c81a9a3a2b6b5a269f304869380ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7fbf1a3fcce1367ff78ecc602b4193bc"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d99/classFForkProcessHelper.html#a7fbf1a3fcce1367ff78ecc602b4193bc">SupportsMultithreadingPostFork</a> ()</td></tr>
+<tr class="memdesc:a7fbf1a3fcce1367ff78ecc602b4193bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells if we allow multithreading on forked processes.  <a href="../../da/d99/classFForkProcessHelper.html#a7fbf1a3fcce1367ff78ecc602b4193bc">更多...</a><br /></td></tr>
+<tr class="separator:a7fbf1a3fcce1367ff78ecc602b4193bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Helper functions for processes that fork in order to share memory pages. </p>
+<p >About multithreading: When a process gets forked, any existing threads will not exist on the new forked process. To solve this we use forkable threads that are notified when the fork occurs and will automatically convert themselves into real runnable threads. On the master process, these forkable threads will be fake threads that are executed on the main thread and will block the critical path.</p>
+<p >Currently the game code is responsible for calling Fork on itself than calling <a class="el" href="../../da/d99/classFForkProcessHelper.html#a0dd154713f113031b1db908742257143" title="Event triggered when a fork occurred on the child process and its safe to create real threads">FForkProcessHelper::OnForkingOccured</a> to transform the forkable threads. Ideally the fork point is done right after the game has loaded all the assets it wants to share so it can maximize the shared memory pool. From the fork point any memory page that gets written into by a forked process will be transferred into a unique page for this process. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="af97acb1d0bd6c0aa6600e28192f73bb4" name="af97acb1d0bd6c0aa6600e28192f73bb4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af97acb1d0bd6c0aa6600e28192f73bb4">&#9670;&#160;</a></span>CreateForkableThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> * FForkProcessHelper::CreateForkableThread </td>
+          <td>(</td>
+          <td class="paramtype">class <a class="el" href="../../dc/d9f/classFRunnable.html">FRunnable</a> *&#160;</td>
+          <td class="paramname"><em>InRunnable</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>InThreadName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InStackSize</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EThreadPriority&#160;</td>
+          <td class="paramname"><em>InThreadPri</em> = <code>TPri_Normal</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64&#160;</td>
+          <td class="paramname"><em>InThreadAffinityMask</em> = <code>FPlatformAffinity::GetNoAffinityMask()</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EThreadCreateFlags&#160;</td>
+          <td class="paramname"><em>InCreateFlags</em> = <code>EThreadCreateFlags::None</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a thread according to the environment it's in: In environments with SupportsMultithreading: create a real thread that will tick the runnable object itself In environments without multithreading: create a fake thread that is ticked by the main thread. </p>
+<p >In environments without multithreading but that allows multithreading post-fork: If called on the original master process: will create a forkable thread that is ticked in the main thread pre-fork but becomes a real thread post-fork If called on a forked child process: will create a real thread immediately </p>
+
+</div>
+</div>
+<a id="abeb108b4fc5c308c957b6a98317396de" name="abeb108b4fc5c308c957b6a98317396de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abeb108b4fc5c308c957b6a98317396de">&#9670;&#160;</a></span>IsForkedMultithreadInstance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FForkProcessHelper::IsForkedMultithreadInstance </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Are we a forked process that supports multithreading This only becomes true after its safe to be multithread. </p>
+<p >Since a process can be forked mid-tick, there is a period of time where IsForkedChildProcess is true but IsForkedMultithreadInstance will be false </p>
+
+</div>
+</div>
+<a id="a7fbf1a3fcce1367ff78ecc602b4193bc" name="a7fbf1a3fcce1367ff78ecc602b4193bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fbf1a3fcce1367ff78ecc602b4193bc">&#9670;&#160;</a></span>SupportsMultithreadingPostFork()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FForkProcessHelper::SupportsMultithreadingPostFork </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tells if we allow multithreading on forked processes. </p>
+<p >Enabled via the commandline option: -PostForkThreading </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>Fork.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FNetPacketNotify类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../db/d9a/classFNetPacketNotify-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FNetPacketNotify类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><a class="el" href="../../de/d7a/classFNetPacketNotify.html" title="FNetPacketNotify - Drives delivery of sequence numbers, acknowledgments and notifications of delivery...">FNetPacketNotify</a> - Drives delivery of sequence numbers, acknowledgments and notifications of delivery sequence numbers  
+ <a href="../../de/d7a/classFNetPacketNotify.html#details">更多...</a></p>
+
+<p><code>#include &lt;NetPacketNotify.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aa0d44bca375463052395d7cb02637b2e"><td class="memItemLeft" align="right" valign="top"><a id="aa0d44bca375463052395d7cb02637b2e" name="aa0d44bca375463052395d7cb02637b2e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AckSeq</b> (<a class="el" href="../../d3/d0e/classTSequenceNumber.html">SequenceNumberT</a> Seq)</td></tr>
+<tr class="memdesc:aa0d44bca375463052395d7cb02637b2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mark Seq as received and update current InSeq, missing sequence numbers will be marked as lost <br /></td></tr>
+<tr class="separator:aa0d44bca375463052395d7cb02637b2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9839e3fa9fb0f54d975990dd91ee6b2"><td class="memItemLeft" align="right" valign="top"><a id="aa9839e3fa9fb0f54d975990dd91ee6b2" name="aa9839e3fa9fb0f54d975990dd91ee6b2"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanSend</b> () const</td></tr>
+<tr class="memdesc:aa9839e3fa9fb0f54d975990dd91ee6b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">If we do have more unacknowledged sequence numbers in-flight than our maximum sendwindow we should not send more as the receiving end will not be able to detect if the sequence number has wrapped around <br /></td></tr>
+<tr class="separator:aa9839e3fa9fb0f54d975990dd91ee6b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af358b1e1663724ea9e15eb6ba11b24de"><td class="memItemLeft" align="right" valign="top"><a id="af358b1e1663724ea9e15eb6ba11b24de" name="af358b1e1663724ea9e15eb6ba11b24de"></a>
+<a class="el" href="../../d3/d0e/classTSequenceNumber.html">SequenceNumberT</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CommitAndIncrementOutSeq</b> ()</td></tr>
+<tr class="memdesc:af358b1e1663724ea9e15eb6ba11b24de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Increment outgoing seq number and commit data <br /></td></tr>
+<tr class="separator:af358b1e1663724ea9e15eb6ba11b24de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adac75d0dfea7f8fee768f355e1066054"><td class="memItemLeft" align="right" valign="top"><a id="adac75d0dfea7f8fee768f355e1066054" name="adac75d0dfea7f8fee768f355e1066054"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FNetPacketNotify</b> ()</td></tr>
+<tr class="memdesc:adac75d0dfea7f8fee768f355e1066054"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor <br /></td></tr>
+<tr class="separator:adac75d0dfea7f8fee768f355e1066054"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab19069e3460230c10caacebbb4f29f84"><td class="memItemLeft" align="right" valign="top"><a id="ab19069e3460230c10caacebbb4f29f84" name="ab19069e3460230c10caacebbb4f29f84"></a>
+SIZE_T&#160;</td><td class="memItemRight" valign="bottom"><b>GetCurrentSequenceHistoryLength</b> () const</td></tr>
+<tr class="memdesc:ab19069e3460230c10caacebbb4f29f84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the current sequenceHistory length in bits <br /></td></tr>
+<tr class="separator:ab19069e3460230c10caacebbb4f29f84"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa870042dff2248eef1c406608a9f40c"><td class="memItemLeft" align="right" valign="top"><a id="afa870042dff2248eef1c406608a9f40c" name="afa870042dff2248eef1c406608a9f40c"></a>
+<a class="el" href="../../d3/d0e/classTSequenceNumber.html">SequenceNumberT</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetInAckSeq</b> () const</td></tr>
+<tr class="memdesc:afa870042dff2248eef1c406608a9f40c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the last received sequence number that we have accepted, InAckSeq cannot be larger than InSeq <br /></td></tr>
+<tr class="separator:afa870042dff2248eef1c406608a9f40c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a61589a69042ffa01349b2dfa474ed2"><td class="memItemLeft" align="right" valign="top"><a id="a0a61589a69042ffa01349b2dfa474ed2" name="a0a61589a69042ffa01349b2dfa474ed2"></a>
+<a class="el" href="../../d3/d0e/classTSequenceNumber.html">SequenceNumberT</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetInSeq</b> () const</td></tr>
+<tr class="memdesc:a0a61589a69042ffa01349b2dfa474ed2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the last received in sequence number <br /></td></tr>
+<tr class="separator:a0a61589a69042ffa01349b2dfa474ed2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c9e9d191066704541b1f1b3914f0bdb"><td class="memItemLeft" align="right" valign="top"><a id="a7c9e9d191066704541b1f1b3914f0bdb" name="a7c9e9d191066704541b1f1b3914f0bdb"></a>
+const <a class="el" href="../../d1/d42/classTSequenceHistory.html">SequenceHistoryT</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetInSeqHistory</b> () const</td></tr>
+<tr class="memdesc:a7c9e9d191066704541b1f1b3914f0bdb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the current SequenceHistory <br /></td></tr>
+<tr class="separator:a7c9e9d191066704541b1f1b3914f0bdb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c38ce37222edf659031a5bf20bdf791"><td class="memItemLeft" align="right" valign="top"><a id="a9c38ce37222edf659031a5bf20bdf791" name="a9c38ce37222edf659031a5bf20bdf791"></a>
+<a class="el" href="../../d3/d0e/classTSequenceNumber.html">SequenceNumberT</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetOutAckSeq</b> () const</td></tr>
+<tr class="memdesc:a9c38ce37222edf659031a5bf20bdf791"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the last outgoing sequence number acknowledged by remote <br /></td></tr>
+<tr class="separator:a9c38ce37222edf659031a5bf20bdf791"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a606aba88a58c069b5a9bb2289ef08ee0"><td class="memItemLeft" align="right" valign="top"><a id="a606aba88a58c069b5a9bb2289ef08ee0" name="a606aba88a58c069b5a9bb2289ef08ee0"></a>
+<a class="el" href="../../d3/d0e/classTSequenceNumber.html">SequenceNumberT</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetOutSeq</b> () const</td></tr>
+<tr class="memdesc:a606aba88a58c069b5a9bb2289ef08ee0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the current outgoing sequence number <br /></td></tr>
+<tr class="separator:a606aba88a58c069b5a9bb2289ef08ee0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a8bdafb5edf14485ac09fcd0561fd85"><td class="memItemLeft" align="right" valign="top"><a id="a9a8bdafb5edf14485ac09fcd0561fd85" name="a9a8bdafb5edf14485ac09fcd0561fd85"></a>
+SequenceNumberT::DifferenceT&#160;</td><td class="memItemRight" valign="bottom"><b>GetSequenceDelta</b> (const FNotificationHeader &amp;NotificationData)</td></tr>
+<tr class="memdesc:a9a8bdafb5edf14485ac09fcd0561fd85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the delta between the present sequence, and the sequence inside the specified header - if the delta is positive <br /></td></tr>
+<tr class="separator:a9a8bdafb5edf14485ac09fcd0561fd85"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40aec5928704313f1241ed21e52a2d49"><td class="memItemLeft" align="right" valign="top"><a id="a40aec5928704313f1241ed21e52a2d49" name="a40aec5928704313f1241ed21e52a2d49"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Init</b> (<a class="el" href="../../d3/d0e/classTSequenceNumber.html">SequenceNumberT</a> InitialInSeq, <a class="el" href="../../d3/d0e/classTSequenceNumber.html">SequenceNumberT</a> InitialOutSeq)</td></tr>
+<tr class="memdesc:a40aec5928704313f1241ed21e52a2d49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Init notification with expected initial sequence numbers <br /></td></tr>
+<tr class="separator:a40aec5928704313f1241ed21e52a2d49"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abdc7610708f9e28bd31ccab2cede3e38"><td class="memItemLeft" align="right" valign="top"><a id="abdc7610708f9e28bd31ccab2cede3e38" name="abdc7610708f9e28bd31ccab2cede3e38"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>NakSeq</b> (<a class="el" href="../../d3/d0e/classTSequenceNumber.html">SequenceNumberT</a> Seq)</td></tr>
+<tr class="memdesc:abdc7610708f9e28bd31ccab2cede3e38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Explicitly mark Seq as not received and update current InSeq, additional missing sequence numbers will be marked as lost <br /></td></tr>
+<tr class="separator:abdc7610708f9e28bd31ccab2cede3e38"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa2475f664393bcc7bc168248a99f3024"><td class="memItemLeft" align="right" valign="top"><a id="aa2475f664393bcc7bc168248a99f3024" name="aa2475f664393bcc7bc168248a99f3024"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ReadHeader</b> (FNotificationHeader &amp;Data, FBitReader &amp;Reader) const</td></tr>
+<tr class="memdesc:aa2475f664393bcc7bc168248a99f3024"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read header from stream <br /></td></tr>
+<tr class="separator:aa2475f664393bcc7bc168248a99f3024"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6bb053f1c896b901b41b9f7704703ab4"><td class="memTemplParams" colspan="2">template&lt;class Functor &gt; </td></tr>
+<tr class="memitem:a6bb053f1c896b901b41b9f7704703ab4"><td class="memTemplItemLeft" align="right" valign="top">SequenceNumberT::DifferenceT&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../de/d7a/classFNetPacketNotify.html#a6bb053f1c896b901b41b9f7704703ab4">Update</a> (const FNotificationHeader &amp;NotificationData, Functor &amp;&amp;InFunc)</td></tr>
+<tr class="memdesc:a6bb053f1c896b901b41b9f7704703ab4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update state of PacketNotification based on received header and invoke packet notifications for received acks.  <a href="../../de/d7a/classFNetPacketNotify.html#a6bb053f1c896b901b41b9f7704703ab4">更多...</a><br /></td></tr>
+<tr class="separator:a6bb053f1c896b901b41b9f7704703ab4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71939062e4b3e9b8fc111cddf1563a39"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d7a/classFNetPacketNotify.html#a71939062e4b3e9b8fc111cddf1563a39">WriteHeader</a> (FBitWriter &amp;Writer, bool bRefresh=false)</td></tr>
+<tr class="memdesc:a71939062e4b3e9b8fc111cddf1563a39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write NotificationHeader, and update outgoing ack record if bRefresh is true we will attempt to refresh a previously written header if the resulting size will be the same as the already written header.  <a href="../../de/d7a/classFNetPacketNotify.html#a71939062e4b3e9b8fc111cddf1563a39">更多...</a><br /></td></tr>
+<tr class="separator:a71939062e4b3e9b8fc111cddf1563a39"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p ><a class="el" href="../../de/d7a/classFNetPacketNotify.html" title="FNetPacketNotify - Drives delivery of sequence numbers, acknowledgments and notifications of delivery...">FNetPacketNotify</a> - Drives delivery of sequence numbers, acknowledgments and notifications of delivery sequence numbers </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a6bb053f1c896b901b41b9f7704703ab4" name="a6bb053f1c896b901b41b9f7704703ab4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bb053f1c896b901b41b9f7704703ab4">&#9670;&#160;</a></span>Update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Functor &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">FNetPacketNotify::SequenceNumberT::DifferenceT FNetPacketNotify::Update </td>
+          <td>(</td>
+          <td class="paramtype">const FNotificationHeader &amp;&#160;</td>
+          <td class="paramname"><em>NotificationData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Functor &amp;&amp;&#160;</td>
+          <td class="paramname"><em>InFunc</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Update state of PacketNotification based on received header and invoke packet notifications for received acks. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NotificationData</td><td>The header to update from </td></tr>
+    <tr><td class="paramname">InFunc</td><td>A function in the format (void)(FNetPacketNotify::SequenceNumberT AckedSequence, bool bDelivered) to handle packet notifications. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The &gt; 0 delta of the incoming seq if within half the seq number space. 0 if the received seq is outside current window ,or the ack seq received is invalid. </dd></dl>
+
+</div>
+</div>
+<a id="a71939062e4b3e9b8fc111cddf1563a39" name="a71939062e4b3e9b8fc111cddf1563a39"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71939062e4b3e9b8fc111cddf1563a39">&#9670;&#160;</a></span>WriteHeader()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FNetPacketNotify::WriteHeader </td>
+          <td>(</td>
+          <td class="paramtype">FBitWriter &amp;&#160;</td>
+          <td class="paramname"><em>Writer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bRefresh</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Write NotificationHeader, and update outgoing ack record if bRefresh is true we will attempt to refresh a previously written header if the resulting size will be the same as the already written header. </p>
+<p >returns true if data was written, and false if no data was written which might be the case if we try to rewrite an existing header but the required size differs. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>NetPacketNotify.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

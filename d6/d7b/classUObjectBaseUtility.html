@@ -1,0 +1,1935 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: UObjectBaseUtility类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-static-methods">静态 Protected 成员函数</a> &#124;
+<a href="../../dc/da0/classUObjectBaseUtility-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">UObjectBaseUtility类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Provides utility functions for <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a>, this class should not be used directly  
+ <a href="../../d6/d7b/classUObjectBaseUtility.html#details">更多...</a></p>
+
+<p><code>#include &lt;UObjectBaseUtility.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 UObjectBaseUtility 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d6/d7b/classUObjectBaseUtility.png" usemap="#UObjectBaseUtility_map" alt=""/>
+  <map id="UObjectBaseUtility_map" name="UObjectBaseUtility_map">
+<area href="../../d9/dc4/classUObjectBase.html" title="Low level implementation of UObject, should not be used directly in game code" alt="UObjectBase" shape="rect" coords="0,0,281,24"/>
+<area href="../../df/def/classUObject.html" title="The base class of all UE4 objects." alt="UObject" shape="rect" coords="0,112,281,136"/>
+<area href="../../d1/da4/classAActor.html" title="Actor is the base class for an Object that can be placed or spawned in a level." alt="AActor" shape="rect" coords="291,168,572,192"/>
+<area href="../../da/d71/classUAISubsystem.html" title="A class representing a common interface and behavior for AI subsystems" alt="UAISubsystem" shape="rect" coords="291,224,572,248"/>
+<area href="../../da/dbc/classUARDependencyHandler.html" title="Helper class that allows the user to explicitly request AR service installation and permission granti..." alt="UARDependencyHandler" shape="rect" coords="291,280,572,304"/>
+<area href="../../d0/d50/classUARGeoTrackingSupport.html" title="Interface class for Geo tracking related features." alt="UARGeoTrackingSupport" shape="rect" coords="291,336,572,360"/>
+<area href="../../df/db5/classUActorComponent.html" title="ActorComponent is the base class for components that define reusable behavior that can be added to di..." alt="UActorComponent" shape="rect" coords="291,392,572,416"/>
+<area href="../../dc/dee/classUActorComponentInstanceDataTransientOuter.html" title="Dummy class to use as an outer as we can instantiate a UObject since it is abstract class." alt="UActorComponentInstanceDataTransientOuter" shape="rect" coords="291,448,572,472"/>
+<area href="../../d1/dd6/classUAndroidRuntimeSettings.html" title="Implements the settings for the Android runtime platform." alt="UAndroidRuntimeSettings" shape="rect" coords="291,504,572,528"/>
+<area href="../../d3/da6/classUAssetExportTask.html" title="Contains data for a group of assets to import" alt="UAssetExportTask" shape="rect" coords="291,560,572,584"/>
+<area href="../../d4/dfc/classUAssetManager.html" title="A singleton UObject that is responsible for loading and unloading PrimaryAssets, and maintaining game..." alt="UAssetManager" shape="rect" coords="291,616,572,640"/>
+<area href="../../de/d92/classUAssetMappingTable.html" title="UAssetMappingTable : that has AssetMappingTableging data" alt="UAssetMappingTable" shape="rect" coords="291,672,572,696"/>
+<area href="../../db/d1d/classUAssetUserData.html" title="Object that can be subclassed to store custom data on Unreal asset objects." alt="UAssetUserData" shape="rect" coords="291,728,572,752"/>
+<area href="../../df/d48/classUAudioAnalyzerAsset.html" title="Interface for Audio Analyzer Assets." alt="UAudioAnalyzerAsset" shape="rect" coords="291,784,572,808"/>
+<area href="../../da/d73/classUAudioEndpointSettingsBase.html" title="This opaque class should be used for specifying settings for how audio should be send to an external ..." alt="UAudioEndpointSettingsBase" shape="rect" coords="291,840,572,864"/>
+<area href="../../d3/d8c/classUAutomationTestSettings.html" title="Implements the Editor&#39;s user settings." alt="UAutomationTestSettings" shape="rect" coords="291,896,572,920"/>
+<area href="../../db/d30/classUBlendProfile.html" title="A blend profile is a set of per-bone scales that can be used in transitions and blend lists to tweak ..." alt="UBlendProfile" shape="rect" coords="291,952,572,976"/>
+<area href="../../d5/dfe/classUBlueprintExtension.html" title="Per-instance extension object that can be added to UBlueprint::Extensions in order to augment built-i..." alt="UBlueprintExtension" shape="rect" coords="291,1008,572,1032"/>
+<area href="../../dd/da8/classUBlueprintRuntimeSettings.html" title="Implements the settings for the BlueprintRuntime module" alt="UBlueprintRuntimeSettings" shape="rect" coords="291,1064,572,1088"/>
+<area href="../../da/d27/classUBookmarkBase.html" title="Bookmarks are objects that can keep track of specific locations within a level or scene,..." alt="UBookmarkBase" shape="rect" coords="291,1120,572,1144"/>
+<area href="../../d3/dfe/classUBrushBuilder.html" title="Base class of UnrealEd brush builders." alt="UBrushBuilder" shape="rect" coords="291,1176,572,1200"/>
+<area href="../../da/daf/classUButtonStyleAsset.html" title="An asset describing a button&#39;s appearance." alt="UButtonStyleAsset" shape="rect" coords="291,1232,572,1256"/>
+<area href="../../d9/d4f/classUCameraAnim.html" title="A predefined animation to be played on a camera" alt="UCameraAnim" shape="rect" coords="291,1288,572,1312"/>
+<area href="../../d9/df7/classUCameraAnimInst.html" title="A CameraAnimInst is an active instance of a CameraAnim." alt="UCameraAnimInst" shape="rect" coords="291,1344,572,1368"/>
+<area href="../../dd/dbe/classUCameraModifier.html" title="A CameraModifier is a base class for objects that may adjust the final camera properties after being ..." alt="UCameraModifier" shape="rect" coords="291,1400,572,1424"/>
+<area href="../../d4/dd2/classUCameraShakeBase.html" title="A CameraShake is an asset that defines how to shake the camera in a particular way." alt="UCameraShakeBase" shape="rect" coords="291,1456,572,1480"/>
+<area href="../../d4/dac/classUCanvas.html" title="A drawing canvas." alt="UCanvas" shape="rect" coords="291,1512,572,1536"/>
+<area href="../../dd/dd2/classUChannel.html" title="Base class of communication channels." alt="UChannel" shape="rect" coords="291,1568,572,1592"/>
+<area href="../../d8/dbb/classUChaosPhysicalMaterial.html" title="Physical materials are used to define the response of a physical object when interacting dynamically ..." alt="UChaosPhysicalMaterial" shape="rect" coords="291,1624,572,1648"/>
+<area href="../../d4/d6d/classUChaosSolver.html" title="UChaosSolver (UObject)" alt="UChaosSolver" shape="rect" coords="291,1680,572,1704"/>
+<area href="../../d2/dda/classUChaosVehicles.html" title="UChaosVehicles (UObject)" alt="UChaosVehicles" shape="rect" coords="291,1736,572,1760"/>
+<area href="../../d4/d54/classUCheatManager.html" title="Cheat Manager is a central blueprint to implement test and debug code and actions that are not to shi..." alt="UCheatManager" shape="rect" coords="291,1792,572,1816"/>
+<area href="../../d1/db3/classUCheckBoxStyleAsset.html" title="An asset describing a CheckBox&#39;s appearance." alt="UCheckBoxStyleAsset" shape="rect" coords="291,1848,572,1872"/>
+<area href="../../de/d64/classUClothConfigBase.html" title="Base class for simulator specific simulation controls." alt="UClothConfigBase" shape="rect" coords="291,1904,572,1928"/>
+<area href="../../de/d9a/classUClothLODDataCommon__Legacy.html" title="Deprecated, legacy definition kept for backward compatibility only." alt="UClothLODDataCommon_Legacy" shape="rect" coords="291,1960,572,1984"/>
+<area href="../../d5/d2b/classUClothPhysicalMeshDataBase__Legacy.html" title="Deprecated, use FClothPhysicalMeshData instead." alt="UClothPhysicalMeshDataBase_Legacy" shape="rect" coords="291,2016,572,2040"/>
+<area href="../../df/dac/classUClothingAssetCustomData.html" title="Custom data wrapper for clothing assets." alt="UClothingAssetCustomData" shape="rect" coords="291,2072,572,2096"/>
+<area href="../../dc/d3d/classUClothingSimulationInteractor.html" title="If a clothing simulation is able to be interacted with at runtime then a derived interactor should be..." alt="UClothingSimulationInteractor" shape="rect" coords="291,2128,572,2152"/>
+<area href="../../d1/d83/classUCommandlet.html" title="Commandlet (command-line applet) class." alt="UCommandlet" shape="rect" coords="291,2184,572,2208"/>
+<area href="../../dc/d9d/classUConsole.html" title="A basic command line console that accepts most commands." alt="UConsole" shape="rect" coords="291,2240,572,2264"/>
+<area href="../../d7/da5/classUConsoleSettings.html" title="Implements the settings for the UConsole class." alt="UConsoleSettings" shape="rect" coords="291,2296,572,2320"/>
+<area href="../../d7/d3d/classUCrowdManagerBase.html" title="Base class for Crowd Managers." alt="UCrowdManagerBase" shape="rect" coords="291,2352,572,2376"/>
+<area href="../../da/de2/classUCurveBase.html" title="Defines a curve of interpolated points to evaluate over a given range" alt="UCurveBase" shape="rect" coords="291,2408,572,2432"/>
+<area href="../../d9/d52/classUCurveTable.html" title="Imported spreadsheet table as curves." alt="UCurveTable" shape="rect" coords="291,2464,572,2488"/>
+<area href="../../d0/dc1/classUDEPRECATED__ClothSharedSimConfigBase.html" title="These settings are shared between all instances on a skeletal mesh Deprecated, use UClothConfigBase i..." alt="UDEPRECATED_ClothSharedSimConfigBase" shape="rect" coords="291,2520,572,2544"/>
+<area href="../../dd/d03/classUDEPRECATED__PhysicalMaterialPropertyBase.html" title="This is the PhysicalMaterialPropertyBase which the PhysicalMaterial has." alt="UDEPRECATED_PhysicalMaterialPropertyBase" shape="rect" coords="291,2576,572,2600"/>
+<area href="../../d8/d11/classUDPICustomScalingRule.html" title="Custom Scaling Rules for Slate and UMG Widgets can be implemented by sub-classing from this class and..." alt="UDPICustomScalingRule" shape="rect" coords="291,2632,572,2656"/>
+<area href="../../d9/d9d/classUDamageType.html" title="A DamageType is intended to define and describe a particular form of damage and to provide an avenue ..." alt="UDamageType" shape="rect" coords="291,2688,572,2712"/>
+<area href="../../d3/dea/classUDataAsset.html" title="Base class for a simple asset containing data." alt="UDataAsset" shape="rect" coords="291,2744,572,2768"/>
+<area href="../../dc/d77/classUDataTable.html" title="Imported spreadsheet table." alt="UDataTable" shape="rect" coords="291,2800,572,2824"/>
+<area href="../../d3/db7/classUDefaultLevelSequenceInstanceData.html" title="Default instance data class that level sequences understand." alt="UDefaultLevelSequenceInstanceData" shape="rect" coords="291,2856,572,2880"/>
+<area href="../../d0/df9/classUDeveloperSettings.html" title="The base class of any auto discovered settings object." alt="UDeveloperSettings" shape="rect" coords="291,2912,572,2936"/>
+<area href="../../d1/d97/classUDeviceProfileManager.html" title="Implements a helper class that manages all profiles in the Device" alt="UDeviceProfileManager" shape="rect" coords="291,2968,572,2992"/>
+<area href="../../dc/df9/classUDialogueVoice.html" title="Playable sound object for spoken dialogue" alt="UDialogueVoice" shape="rect" coords="291,3024,572,3048"/>
+<area href="../../d3/db0/classUDragDropOperation.html" title="This class is the base drag drop operation for UMG, extend it to add additional data and add new func..." alt="UDragDropOperation" shape="rect" coords="291,3080,572,3104"/>
+<area href="../../dc/d76/classUEditableGameplayTagQuery.html" title="This is an editor-only representation of a query, designed to be editable with a typical property win..." alt="UEditableGameplayTagQuery" shape="rect" coords="291,3136,572,3160"/>
+<area href="../../d4/d34/classUEngine.html" title="Abstract base class of all Engine classes, responsible for management of systems critical to editor o..." alt="UEngine" shape="rect" coords="291,3192,572,3216"/>
+<area href="../../d9/d48/classUEngineCustomTimeStep.html" title="A CustomTimeStep control the Engine Framerate/Timestep." alt="UEngineCustomTimeStep" shape="rect" coords="291,3248,572,3272"/>
+<area href="../../df/d4c/classUEngineTypes.html" title="Utility class for engine types" alt="UEngineTypes" shape="rect" coords="291,3304,572,3328"/>
+<area href="../../d2/d86/classUExternalRpcRegistry.html" title="This class is designed to be a singleton that handles registry, maintenance, and cleanup of any REST ..." alt="UExternalRpcRegistry" shape="rect" coords="291,3360,572,3384"/>
+<area href="../../d7/d8a/classUFont.html" title="A font object, for use by Slate, UMG, and Canvas." alt="UFont" shape="rect" coords="291,3416,572,3440"/>
+<area href="../../db/d28/classUFontFace.html" title="A font face asset contains the raw payload data for a source TTF/OTF file as used by FreeType." alt="UFontFace" shape="rect" coords="291,3472,572,3496"/>
+<area href="../../d0/d27/classUFontImportOptions.html" title="Holds options for importing fonts." alt="UFontImportOptions" shape="rect" coords="291,3528,572,3552"/>
+<area href="../../df/d4c/classUForceFeedbackAttenuation.html" title="Wrapper class that can be created as an asset for force feedback attenuation properties which allows ..." alt="UForceFeedbackAttenuation" shape="rect" coords="291,3584,572,3608"/>
+<area href="../../dd/d56/classUForceFeedbackEffect.html" title="A predefined force-feedback effect to be played on a controller" alt="UForceFeedbackEffect" shape="rect" coords="291,3640,572,3664"/>
+<area href="../../de/d83/classUGCObjectReferencer.html" title="This nested class is used to provide a UObject interface between non UObject classes and the UObject ..." alt="UGCObjectReferencer" shape="rect" coords="291,3696,572,3720"/>
+<area href="../../d8/dc1/classUGameInstance.html" title="GameInstance: high-level manager object for an instance of the running game." alt="UGameInstance" shape="rect" coords="291,3752,572,3776"/>
+<area href="../../d6/d5b/classUGameNetworkManagerSettings.html" title="Holds the settings for the AGameNetworkManager class." alt="UGameNetworkManagerSettings" shape="rect" coords="291,3808,572,3832"/>
+<area href="../../d1/d67/classUGameUserSettings.html" title="Stores user settings for a game (for example graphics and sound settings), with the ability to save a..." alt="UGameUserSettings" shape="rect" coords="291,3864,572,3888"/>
+<area href="../../d8/da5/classUGameplayTagsList.html" title="Base class for storing a list of gameplay tags as an ini list." alt="UGameplayTagsList" shape="rect" coords="291,3920,572,3944"/>
+<area href="../../d2/dc3/classUGameplayTagsManager.html" title="Holds data about the tag dictionary, is in a singleton UObject" alt="UGameplayTagsManager" shape="rect" coords="291,3976,572,4000"/>
+<area href="../../d2/dbc/classUGeometryCollection.html" title="UGeometryCollectionObject (UObject)" alt="UGeometryCollection" shape="rect" coords="291,4032,572,4056"/>
+<area href="../../da/d6c/classUGizmoBaseFloatParameterSource.html" title="UGizmoBaseFloatParameterSource is a base implementation of IGizmoFloatParameterSource,..." alt="UGizmoBaseFloatParameterSource" shape="rect" coords="291,4088,572,4112"/>
+<area href="../../d6/d71/classUGizmoBaseTransformSource.html" title="UGizmoBaseTransformSource is a base implementation of IGizmoTransformSource that adds an OnTransformC..." alt="UGizmoBaseTransformSource" shape="rect" coords="291,4144,572,4168"/>
+<area href="../../d7/d2b/classUGizmoBaseVec2ParameterSource.html" title="UGizmoBaseVec2ParameterSource is a base implementation of IGizmoVec2ParameterSource,..." alt="UGizmoBaseVec2ParameterSource" shape="rect" coords="291,4200,572,4224"/>
+<area href="../../dc/d5c/classUGizmoComponentAxisSource.html" title="UGizmoComponentAxisSource is an IGizmoAxisSource implementation that provides one of the X/Y/Z axes o..." alt="UGizmoComponentAxisSource" shape="rect" coords="291,4256,572,4280"/>
+<area href="../../db/d4e/classUGizmoComponentHitTarget.html" title="UGizmoComponentHitTarget is an IGizmoClickTarget implementation that hit-tests a UPrimitiveComponent" alt="UGizmoComponentHitTarget" shape="rect" coords="291,4312,572,4336"/>
+<area href="../../d5/d95/classUGizmoConstantAxisSource.html" title="UGizmoConstantAxisSource is an IGizmoAxisSource implementation that internally stores the Origin and ..." alt="UGizmoConstantAxisSource" shape="rect" coords="291,4368,572,4392"/>
+<area href="../../db/da3/classUGizmoConstantFrameAxisSource.html" title="UGizmoConstantFrameAxisSource is an IGizmoAxisSource implementation that internally stores the Origin..." alt="UGizmoConstantFrameAxisSource" shape="rect" coords="291,4424,572,4448"/>
+<area href="../../df/d5a/classUGizmoLambdaHitTarget.html" title="UGizmoLambdaHitTarget is an IGizmoClickTarget implementation that forwards the hit-test function to a..." alt="UGizmoLambdaHitTarget" shape="rect" coords="291,4480,572,4504"/>
+<area href="../../dd/d19/classUGizmoLambdaStateTarget.html" title="UGizmoLambdaStateTarget is an implementation of IGizmoStateTarget that forwards calls to its interfac..." alt="UGizmoLambdaStateTarget" shape="rect" coords="291,4536,572,4560"/>
+<area href="../../d4/de0/classUGizmoNilStateTarget.html" title="UGizmoNilStateTarget is an implementation of IGizmoStateTarget that does nothing" alt="UGizmoNilStateTarget" shape="rect" coords="291,4592,572,4616"/>
+<area href="../../da/d3e/classUGizmoObjectModifyStateTarget.html" title="UGizmoObjectModifyStateTarget is an implementation of IGizmoStateTarget that opens and closes change ..." alt="UGizmoObjectModifyStateTarget" shape="rect" coords="291,4648,572,4672"/>
+<area href="../../d1/db3/classUGizmoTransformChangeStateTarget.html" title="UGizmoTransformChangeStateTarget is an implementation of IGizmoStateTarget that emits an FComponentWo..." alt="UGizmoTransformChangeStateTarget" shape="rect" coords="291,4704,572,4728"/>
+<area href="../../d8/d4b/classUGizmoWorldAxisSource.html" title="UGizmoWorldAxisSource is an IGizmoAxisSource that provides one of the World axes (ie X/Y/Z axes) base..." alt="UGizmoWorldAxisSource" shape="rect" coords="291,4760,572,4784"/>
+<area href="../../d0/df2/classUGraphNodeContextMenuContext.html" title="This is the context for GetContextMenuActions and GetNodeContextMenuActions calls." alt="UGraphNodeContextMenuContext" shape="rect" coords="291,4816,572,4840"/>
+<area href="../../da/d38/classUHLODProxy.html" title="This asset acts as a proxy to a static mesh for ALODActors to display" alt="UHLODProxy" shape="rect" coords="291,4872,572,4896"/>
+<area href="../../de/d30/classUHLODProxyDesc.html" title="Describe a LODActor" alt="UHLODProxyDesc" shape="rect" coords="291,4928,572,4952"/>
+<area href="../../dc/d1f/classUHandlerComponentFactory.html" title="A UObject alternative for loading HandlerComponents without strict module dependency" alt="UHandlerComponentFactory" shape="rect" coords="291,4984,572,5008"/>
+<area href="../../d3/de9/classUIOSRuntimeSettings.html" title="Implements the settings for the iOS target platform." alt="UIOSRuntimeSettings" shape="rect" coords="291,5040,572,5064"/>
+<area href="../../d2/dc1/classUInputBehavior.html" title="An InputBehavior implements a state machine for a user interaction." alt="UInputBehavior" shape="rect" coords="291,5096,572,5120"/>
+<area href="../../d6/df1/classUInputBehaviorSet.html" title="UInputBehaviorSet manages a set of UInputBehaviors, and provides various functions to query and forwa..." alt="UInputBehaviorSet" shape="rect" coords="291,5152,572,5176"/>
+<area href="../../d6/d3c/classUInputRouter.html" title="UInputRouter mediates between a higher-level input event source (eg like an FEdMode) and a set of Inp..." alt="UInputRouter" shape="rect" coords="291,5208,572,5232"/>
+<area href="../../dc/d22/classUInputSettings.html" title="Project wide settings for input handling" alt="UInputSettings" shape="rect" coords="291,5264,572,5288"/>
+<area href="../../d3/ddf/classUInteractionMechanic.html" title="A UInteractionMechanic implements a &quot;user interaction&quot;." alt="UInteractionMechanic" shape="rect" coords="291,5320,572,5344"/>
+<area href="../../d3/de5/classUInteractiveGizmo.html" title="UInteractiveGizmo is the base class for all Gizmos in the InteractiveToolsFramework." alt="UInteractiveGizmo" shape="rect" coords="291,5376,572,5400"/>
+<area href="../../de/dd7/classUInteractiveGizmoBuilder.html" title="A UInteractiveGizmoBuilder creates a new instance of an InteractiveGizmo (basically this is a Factory..." alt="UInteractiveGizmoBuilder" shape="rect" coords="291,5432,572,5456"/>
+<area href="../../d6/dfc/classUInteractiveGizmoManager.html" title="UInteractiveGizmoManager allows users of the Tools framework to create and operate Gizmo instances." alt="UInteractiveGizmoManager" shape="rect" coords="291,5488,572,5512"/>
+<area href="../../d4/d23/classUInteractiveTool.html" title="UInteractiveTool is the base class for all Tools in the InteractiveToolsFramework." alt="UInteractiveTool" shape="rect" coords="291,5544,572,5568"/>
+<area href="../../d8/d81/classUInteractiveToolBuilder.html" title="A UInteractiveToolBuilder creates a new instance of an InteractiveTool (basically this is a Factory)." alt="UInteractiveToolBuilder" shape="rect" coords="291,5600,572,5624"/>
+<area href="../../d6/d2c/classUInteractiveToolManager.html" title="UInteractiveToolManager allows users of the tools framework to create and operate Tool instances." alt="UInteractiveToolManager" shape="rect" coords="291,5656,572,5680"/>
+<area href="../../dd/da4/classUInteractiveToolPropertySet.html" title="A UInteractiveTool contains a set of UObjects that contain &quot;properties&quot; of the Tool,..." alt="UInteractiveToolPropertySet" shape="rect" coords="291,5712,572,5736"/>
+<area href="../../d9/d5b/classUInteractiveToolsContext.html" title="InteractiveToolsContext owns a ToolManager and an InputRouter." alt="UInteractiveToolsContext" shape="rect" coords="291,5768,572,5792"/>
+<area href="../../db/d24/classUInterface.html" title="Base class for all interfaces" alt="UInterface" shape="rect" coords="291,5824,572,5848"/>
+<area href="../../d6/df8/classUInterpData.html" title="Interpolation data, containing keyframe tracks, event tracks etc." alt="UInterpData" shape="rect" coords="291,5880,572,5904"/>
+<area href="../../d6/d5a/classUInterpFilter.html" title="InterpFilter: Filter class for filtering matinee groups." alt="UInterpFilter" shape="rect" coords="291,5936,572,5960"/>
+<area href="../../da/d88/classULevel.html" title="A Level is a collection of Actors (lights, volumes, mesh instances etc.)." alt="ULevel" shape="rect" coords="291,5992,572,6016"/>
+<area href="../../d3/d8e/classULevelActorContainer.html" title="Root object for all level actors" alt="ULevelActorContainer" shape="rect" coords="291,6048,572,6072"/>
+<area href="../../d5/dc9/classULevelStreaming.html" title="Abstract base class of container object encapsulating data required for streaming and providing inter..." alt="ULevelStreaming" shape="rect" coords="291,6104,572,6128"/>
+<area href="../../dc/d8b/classULightmappedSurfaceCollection.html" title="Collection of surfaces in a single static lighting mapping." alt="ULightmappedSurfaceCollection" shape="rect" coords="291,6160,572,6184"/>
+<area href="../../d5/d0f/classULightmassPrimitiveSettingsObject.html" title="Primitive settings for Lightmass" alt="ULightmassPrimitiveSettingsObject" shape="rect" coords="291,6216,572,6240"/>
+<area href="../../d5/db3/classULiveLinkController.html" title="Basic object to control a UObject live link frames" alt="ULiveLinkController" shape="rect" coords="291,6272,572,6296"/>
+<area href="../../d2/de0/classULiveLinkFrameInterpolationProcessor.html" title="Basic object to interpolate live link frames Inherit from it to do custom blending for your data type" alt="ULiveLinkFrameInterpolationProcessor" shape="rect" coords="291,6328,572,6352"/>
+<area href="../../d6/da7/classULiveLinkFramePreProcessor.html" title="Basic object to apply preprocessing to a live link frame." alt="ULiveLinkFramePreProcessor" shape="rect" coords="291,6384,572,6408"/>
+<area href="../../de/de6/classULiveLinkFrameTranslator.html" title="Basic object to translate data from one role to another" alt="ULiveLinkFrameTranslator" shape="rect" coords="291,6440,572,6464"/>
+<area href="../../dc/df8/classULiveLinkRole.html" title="Basic object to extend the meaning of incoming live link frames." alt="ULiveLinkRole" shape="rect" coords="291,6496,572,6520"/>
+<area href="../../d2/d0d/classULiveLinkSourceFactory.html" title="Base class of factory that creates Source." alt="ULiveLinkSourceFactory" shape="rect" coords="291,6552,572,6576"/>
+<area href="../../de/d53/classULiveLinkSourceSettings.html" title="Base class for live link source settings (can be replaced by sources themselves)" alt="ULiveLinkSourceSettings" shape="rect" coords="291,6608,572,6632"/>
+<area href="../../d4/d43/classULuminRuntimeSettings.html" title="IMPORTANT!! Add a default value for every new UPROPERTY in the ULuminRuntimeSettings class in &lt;Unreal..." alt="ULuminRuntimeSettings" shape="rect" coords="291,6664,572,6688"/>
+<area href="../../da/d25/classUMaterialFunctionInterface.html" title="A Material Function is a collection of material expressions that can be reused in different materials" alt="UMaterialFunctionInterface" shape="rect" coords="291,6720,572,6744"/>
+<area href="../../d6/ddb/classUMaterialParameterCollection.html" title="Asset class that contains a list of parameter names and their default values." alt="UMaterialParameterCollection" shape="rect" coords="291,6776,572,6800"/>
+<area href="../../d5/dc2/classUMaterialParameterCollectionInstance.html" title="Class that stores per-world instance parameter data for a given UMaterialParameterCollection resource..." alt="UMaterialParameterCollectionInstance" shape="rect" coords="291,6832,572,6856"/>
+<area href="../../d5/de9/classUMediaPlayer.html" title="Implements a media player asset that can play movies and other media sources." alt="UMediaPlayer" shape="rect" coords="291,6888,572,6912"/>
+<area href="../../dd/d33/classUMediaPlaylist.html" title="Implements a media play list." alt="UMediaPlaylist" shape="rect" coords="291,6944,572,6968"/>
+<area href="../../de/df2/classUMediaSource.html" title="Abstract base class for media sources." alt="UMediaSource" shape="rect" coords="291,7000,572,7024"/>
+<area href="../../da/d96/classUMetaData.html" title="An object that holds a map of key/value pairs." alt="UMetaData" shape="rect" coords="291,7056,572,7080"/>
+<area href="../../d1/d4c/classUMoviePlayerSettings.html" title="Implements the settings for the Windows target platform." alt="UMoviePlayerSettings" shape="rect" coords="291,7112,572,7136"/>
+<area href="../../dd/daf/classUMovieSceneBindingOverrides.html" title="A one-to-many definition of movie scene object binding IDs to overridden objects that should be bound..." alt="UMovieSceneBindingOverrides" shape="rect" coords="291,7168,572,7192"/>
+<area href="../../d4/d4f/classUMovieSceneCapture.html" title="Class responsible for capturing scene data" alt="UMovieSceneCapture" shape="rect" coords="291,7224,572,7248"/>
+<area href="../../d1/d43/classUMovieSceneCaptureProtocolBase.html" title="A capture protocol responsible for dealing with captured frames using some custom method (writing out..." alt="UMovieSceneCaptureProtocolBase" shape="rect" coords="291,7280,572,7304"/>
+<area href="../../da/d1e/classUMovieSceneCompiledData.html" title="Used for serialization only" alt="UMovieSceneCompiledData" shape="rect" coords="291,7336,572,7360"/>
+<area href="../../df/d30/classUMovieSceneFolder.html" title="Represents a folder used for organizing objects in tracks in a movie scene." alt="UMovieSceneFolder" shape="rect" coords="291,7392,572,7416"/>
+<area href="../../d6/de8/classUMovieSceneNodeGroup.html" title="Structure that represents a group of nodes" alt="UMovieSceneNodeGroup" shape="rect" coords="291,7448,572,7472"/>
+<area href="../../d1/d65/classUMovieSceneNodeGroupCollection.html" title="Structure that represents a collection of NodeGroups" alt="UMovieSceneNodeGroupCollection" shape="rect" coords="291,7504,572,7528"/>
+<area href="../../df/dbe/classUMovieSceneSequencePlayer.html" title="Abstract class that provides consistent player behaviour for various animation players" alt="UMovieSceneSequencePlayer" shape="rect" coords="291,7560,572,7584"/>
+<area href="../../d1/da7/classUMovieSceneSequenceTickManager.html" title="An automatically created global object that will manage all level sequence actors&#39; updates." alt="UMovieSceneSequenceTickManager" shape="rect" coords="291,7616,572,7640"/>
+<area href="../../d6/d0b/classUMovieSceneTrackInstance.html" title="Base class for all track instances." alt="UMovieSceneTrackInstance" shape="rect" coords="291,7672,572,7696"/>
+<area href="../../dc/dd4/classUNavLinkDefinition.html" title="Class containing definition of a navigation area" alt="UNavLinkDefinition" shape="rect" coords="291,7728,572,7752"/>
+<area href="../../d3/d42/classUNavLocalGridManager.html" title="Manager for local navigation grids" alt="UNavLocalGridManager" shape="rect" coords="291,7784,572,7808"/>
+<area href="../../d9/d67/classUNavigationPath.html" title="UObject wrapper for FNavigationPath" alt="UNavigationPath" shape="rect" coords="291,7840,572,7864"/>
+<area href="../../d7/de2/classUNavigationQueryFilter.html" title="Class containing definition of a navigation query filter" alt="UNavigationQueryFilter" shape="rect" coords="291,7896,572,7920"/>
+<area href="../../db/d9e/classUNetAnalyticsAggregatorConfig.html" title="Configuration for FNetAnalyticsAggregator - loaded PerObjectConfig, for each NetDriverName" alt="UNetAnalyticsAggregatorConfig" shape="rect" coords="291,7952,572,7976"/>
+<area href="../../dc/d98/classUObjectLibrary.html" title="Class that holds a library of Objects" alt="UObjectLibrary" shape="rect" coords="291,8008,572,8032"/>
+<area href="../../d6/d5d/classUObjectRedirector.html" title="This class will redirect an object load to another object, so if an object is renamed to a different ..." alt="UObjectRedirector" shape="rect" coords="291,8064,572,8088"/>
+<area href="../../d0/d57/classUObjectReferencer.html" title="Helper class to force object references for various reasons." alt="UObjectReferencer" shape="rect" coords="291,8120,572,8144"/>
+<area href="../../d2/d66/classUOcclusionPluginSourceSettingsBase.html" title="This is a class which should be overridden to provide users with settings to use for individual sound..." alt="UOcclusionPluginSourceSettingsBase" shape="rect" coords="291,8176,572,8200"/>
+<area href="../../de/d3c/classUOnlineEngineInterface.html" title="Interface class between engine and OnlineSubsystem to remove dependencies between the two The real wo..." alt="UOnlineEngineInterface" shape="rect" coords="291,8232,572,8256"/>
+<area href="../../d9/d8b/classUOverlays.html" title="An interface class for creating overlay data assets" alt="UOverlays" shape="rect" coords="291,8288,572,8312"/>
+<area href="../../da/d4a/classUPackage.html" title="A package." alt="UPackage" shape="rect" coords="291,8344,572,8368"/>
+<area href="../../d3/d1e/classUPacketHandlerProfileConfig.html" title="PacketHandler Configuration Profiles based on each NetDriver" alt="UPacketHandlerProfileConfig" shape="rect" coords="291,8400,572,8424"/>
+<area href="../../d5/dc6/classUPawnAction.html" title="Things to remember:" alt="UPawnAction" shape="rect" coords="291,8456,572,8480"/>
+<area href="../../d4/dec/classUPhysicalMaterial.html" title="Physical materials are used to define the response of a physical object when interacting dynamically ..." alt="UPhysicalMaterial" shape="rect" coords="291,8512,572,8536"/>
+<area href="../../df/deb/classUPhysicalMaterialMask.html" title="Physical material masks are used to map multiple physical materials to a single rendering material" alt="UPhysicalMaterialMask" shape="rect" coords="291,8568,572,8592"/>
+<area href="../../d0/d8e/classUPhysicsAsset.html" title="PhysicsAsset contains a set of rigid bodies and constraints that make up a single ragdoll." alt="UPhysicsAsset" shape="rect" coords="291,8624,572,8648"/>
+<area href="../../d9/da8/classUPlatformInterfaceWebResponse.html" title="This is the a generic web response object that holds the entirety of the web response made from Platf..." alt="UPlatformInterfaceWebResponse" shape="rect" coords="291,8680,572,8704"/>
+<area href="../../d6/d7b/classUPlayerInput.html" title="Object within PlayerController that processes player input." alt="UPlayerInput" shape="rect" coords="291,8736,572,8760"/>
+<area href="../../dd/d2c/classUProceduralFoliageTile.html" title="Procedurally determines where to spawn foliage meshes within a discrete area." alt="UProceduralFoliageTile" shape="rect" coords="291,8792,572,8816"/>
+<area href="../../d9/dbd/classUPropertyWrapper.html" title="FProperty wrapper object." alt="UPropertyWrapper" shape="rect" coords="291,8848,572,8872"/>
+<area href="../../d8/da8/classUReplicationConnectionDriver.html" title="Class/interface for replication extension that is per connection." alt="UReplicationConnectionDriver" shape="rect" coords="291,8904,572,8928"/>
+<area href="../../d3/d83/classURestrictedGameplayTagsList.html" title="Base class for storing a list of restricted gameplay tags as an ini list." alt="URestrictedGameplayTagsList" shape="rect" coords="291,8960,572,8984"/>
+<area href="../../d4/d6c/classUReverbPluginSourceSettingsBase.html" title="This is a class which should be overridden to provide users with settings to use for individual sound..." alt="UReverbPluginSourceSettingsBase" shape="rect" coords="291,9016,572,9040"/>
+<area href="../../da/d05/classURig.html" title="URig : that has rigging data for skeleton" alt="URig" shape="rect" coords="291,9072,572,9096"/>
+<area href="../../db/d54/classURigVM.html" title="The RigVM is the main object for evaluating FRigVMByteCode instructions." alt="URigVM" shape="rect" coords="291,9128,572,9152"/>
+<area href="../../d9/d8b/classURuntimeOptionsBase.html" title="URuntimeOptionsBase: Base class designed to be subclassed in your game." alt="URuntimeOptionsBase" shape="rect" coords="291,9184,572,9208"/>
+<area href="../../d7/db7/classURuntimeVirtualTexture.html" title="Runtime virtual texture UObject" alt="URuntimeVirtualTexture" shape="rect" coords="291,9240,572,9264"/>
+<area href="../../de/d6b/classUSaveGame.html" title="This class acts as a base class for a save game object that can be used to save state about the game." alt="USaveGame" shape="rect" coords="291,9296,572,9320"/>
+<area href="../../da/d84/classUScriptViewportClient.html" title="Base class for FViewportClients that are also UObjects" alt="UScriptViewportClient" shape="rect" coords="291,9352,572,9376"/>
+<area href="../../dc/d72/classUSelection.html" title="Manages selections of objects." alt="USelection" shape="rect" coords="291,9408,572,9432"/>
+<area href="../../d3/d2a/classUSelectionSet.html" title="USelectionSet is a base class for Selection objects." alt="USelectionSet" shape="rect" coords="291,9464,572,9488"/>
+<area href="../../d3/daf/classUSkeletalMeshEditorData.html" title="Contains the shared data that is used by all SkeletalMeshComponents (instances)." alt="USkeletalMeshEditorData" shape="rect" coords="291,9520,572,9544"/>
+<area href="../../d2/df8/classUSkeleton.html" title="USkeleton : that links between mesh and animation" alt="USkeleton" shape="rect" coords="291,9576,572,9600"/>
+<area href="../../d3/dd1/classUSlateAccessibleWidgetData.html" title="A container for all accessible properties for a UWidget that will be passed to the underlying SWidget..." alt="USlateAccessibleWidgetData" shape="rect" coords="291,9632,572,9656"/>
+<area href="../../dc/dbd/classUSlateBrushAsset.html" title="An asset describing how a texture can exist in slate&#39;s DPI-aware environment and how this texture res..." alt="USlateBrushAsset" shape="rect" coords="291,9688,572,9712"/>
+<area href="../../dc/d6c/classUSlateSettings.html" title="Settings that control Slate functionality" alt="USlateSettings" shape="rect" coords="291,9744,572,9768"/>
+<area href="../../da/d66/classUSlateTypes.html" title="HACK: We need a UClass here or UHT will complain." alt="USlateTypes" shape="rect" coords="291,9800,572,9824"/>
+<area href="../../d3/d84/classUSlateVectorArtData.html" title="Turn static mesh data into Slate&#39;s simple vector art format." alt="USlateVectorArtData" shape="rect" coords="291,9856,572,9880"/>
+<area href="../../da/d9f/classUSlateWidgetStyleAsset.html" title="Just a wrapper for the struct with real data in it." alt="USlateWidgetStyleAsset" shape="rect" coords="291,9912,572,9936"/>
+<area href="../../d4/d56/classUSlateWidgetStyleContainerBase.html" title="Just a wrapper for the struct with real data in it." alt="USlateWidgetStyleContainerBase" shape="rect" coords="291,9968,572,9992"/>
+<area href="../../d0/d5d/classUSoundAttenuation.html" title="Defines how a sound changes volume with distance to the listener" alt="USoundAttenuation" shape="rect" coords="291,10024,572,10048"/>
+<area href="../../db/d88/classUSoundEffectSourcePresetChain.html" title="Chain of source effect presets that can be shared between referencing sounds." alt="USoundEffectSourcePresetChain" shape="rect" coords="291,10080,572,10104"/>
+<area href="../../db/d66/classUSoundModulatorBase.html" title="Base class for all modulators" alt="USoundModulatorBase" shape="rect" coords="291,10136,572,10160"/>
+<area href="../../de/d9b/classUSoundfieldEffectBase.html" title="This opaque class should be used for specifying settings for how audio should be encoded to your soun..." alt="USoundfieldEffectBase" shape="rect" coords="291,10192,572,10216"/>
+<area href="../../d3/d9f/classUSoundfieldEncodingSettingsBase.html" title="This opaque class should be used for specifying settings for how audio should be encoded to your soun..." alt="USoundfieldEncodingSettingsBase" shape="rect" coords="291,10248,572,10272"/>
+<area href="../../d2/d00/classUSoundfieldEndpointSettingsBase.html" title="This opaque class should be used for specifying settings for how audio should be send to an external ..." alt="USoundfieldEndpointSettingsBase" shape="rect" coords="291,10304,572,10328"/>
+<area href="../../d8/d72/classUSpatializationPluginSourceSettingsBase.html" title="This is a class which should be overridden to provide users with settings to use for individual sound..." alt="USpatializationPluginSourceSettingsBase" shape="rect" coords="291,10360,572,10384"/>
+<area href="../../df/d1c/classUStringTable.html" title="String table wrapper asset" alt="UStringTable" shape="rect" coords="291,10416,572,10440"/>
+<area href="../../dd/d43/classUSubUVAnimation.html" title="SubUV animation asset, which caches bounding geometry for regions in the SubUVTexture with non-zero o..." alt="USubUVAnimation" shape="rect" coords="291,10472,572,10496"/>
+<area href="../../db/d49/classUSubsurfaceProfile.html" title="Subsurface Scattering profile asset, can be specified at the material." alt="USubsurfaceProfile" shape="rect" coords="291,10528,572,10552"/>
+<area href="../../d6/df8/classUSubsystem.html" title="Subsystems are auto instanced classes that share the lifetime of certain engine constructs" alt="USubsystem" shape="rect" coords="291,10584,572,10608"/>
+<area href="../../db/d08/classUTextBuffer.html" title="Implements an object that buffers text." alt="UTextBuffer" shape="rect" coords="291,10640,572,10664"/>
+<area href="../../d5/de1/classUTextureLODSettings.html" title="Structure containing all information related to an LOD group and providing helper functions to calcul..." alt="UTextureLODSettings" shape="rect" coords="291,10696,572,10720"/>
+<area href="../../de/da0/classUThumbnailInfo.html" title="A base class for the helper object that holds thumbnail information an asset." alt="UThumbnailInfo" shape="rect" coords="291,10752,572,10776"/>
+<area href="../../da/d52/classUTimeSynchronizationSource.html" title="Base class for sources to be used for time synchronization." alt="UTimeSynchronizationSource" shape="rect" coords="291,10808,572,10832"/>
+<area href="../../d3/d8a/classUTimecodeProvider.html" title="A class responsible of fetching a timecode from a source." alt="UTimecodeProvider" shape="rect" coords="291,10864,572,10888"/>
+<area href="../../d5/de5/classUTouchInterface.html" title="Defines an interface by which touch input can be controlled using any number of buttons and virtual j..." alt="UTouchInterface" shape="rect" coords="291,10920,572,10944"/>
+<area href="../../d1/dfe/classUTransformProxy.html" title="UTransformProxy is used to transform a set of sub-ojects." alt="UTransformProxy" shape="rect" coords="291,10976,572,11000"/>
+<area href="../../db/d6e/classUUMGSequenceTickManager.html" title="An automatically created global object that will manage all widget animations." alt="UUMGSequenceTickManager" shape="rect" coords="291,11032,572,11056"/>
+<area href="../../d7/d44/classUViewModeUtils.html" title="Class containing a static util function to help with EViewModeIndex" alt="UViewModeUtils" shape="rect" coords="291,11088,572,11112"/>
+<area href="../../d9/d9b/classUVirtualTexture.html" title="Deprecated class" alt="UVirtualTexture" shape="rect" coords="291,11144,572,11168"/>
+<area href="../../d8/da6/classUVirtualTextureBuilder.html" title="Container for a UVirtualTexture2D that can be built from a FVirtualTextureBuildDesc description." alt="UVirtualTextureBuilder" shape="rect" coords="291,11200,572,11224"/>
+<area href="../../d8/d50/classUVisual.html" title="The base class for elements in UMG: slots and widgets." alt="UVisual" shape="rect" coords="291,11256,572,11280"/>
+<area href="../../d9/deb/classUWidgetTree.html" title="The widget tree manages the collection of widgets in a blueprint widget." alt="UWidgetTree" shape="rect" coords="291,11312,572,11336"/>
+<area href="../../dc/db2/classUWorld.html" title="The World is the top level object representing a map or a sandbox in which Actors and Components will..." alt="UWorld" shape="rect" coords="291,11368,572,11392"/>
+<area href="../../d2/d1f/classUWorldComposition.html" title="WorldComposition represents world structure:" alt="UWorldComposition" shape="rect" coords="291,11424,572,11448"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a7db8dbe9d150deb6596c80bc0398af1d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a7db8dbe9d150deb6596c80bc0398af1d">AddToCluster</a> (<a class="el" href="../../d6/d7b/classUObjectBaseUtility.html">UObjectBaseUtility</a> *ClusterRootOrObjectFromCluster, bool bAddAsMutableObject=false)</td></tr>
+<tr class="memdesc:a7db8dbe9d150deb6596c80bc0398af1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds this objects to a GC cluster that already exists  <a href="../../d6/d7b/classUObjectBaseUtility.html#a7db8dbe9d150deb6596c80bc0398af1d">更多...</a><br /></td></tr>
+<tr class="separator:a7db8dbe9d150deb6596c80bc0398af1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09de1d07c5fcaa78b4634ae2fc3812f9"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a09de1d07c5fcaa78b4634ae2fc3812f9">AddToRoot</a> ()</td></tr>
+<tr class="memdesc:a09de1d07c5fcaa78b4634ae2fc3812f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add an object to the root set.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a09de1d07c5fcaa78b4634ae2fc3812f9">更多...</a><br /></td></tr>
+<tr class="separator:a09de1d07c5fcaa78b4634ae2fc3812f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0792fe679ece1b52c74270c8efc6365d"><td class="memItemLeft" align="right" valign="top"><a id="a0792fe679ece1b52c74270c8efc6365d" name="a0792fe679ece1b52c74270c8efc6365d"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>AppendName</b> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ResultString) const</td></tr>
+<tr class="memdesc:a0792fe679ece1b52c74270c8efc6365d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optimized version of GetName that appends to an existing string <br /></td></tr>
+<tr class="separator:a0792fe679ece1b52c74270c8efc6365d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c2b1d3d1b77d95070e458a58df64491"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a7c2b1d3d1b77d95070e458a58df64491">AtomicallyClearInternalFlags</a> (EInternalObjectFlags FlagsToClear) const</td></tr>
+<tr class="memdesc:a7c2b1d3d1b77d95070e458a58df64491"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atomically clears passed in internal flags.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a7c2b1d3d1b77d95070e458a58df64491">更多...</a><br /></td></tr>
+<tr class="separator:a7c2b1d3d1b77d95070e458a58df64491"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0f9a505b0ef9cfc773cd394dfdd9b2f1"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a0f9a505b0ef9cfc773cd394dfdd9b2f1">CanBeClusterRoot</a> () const</td></tr>
+<tr class="memdesc:a0f9a505b0ef9cfc773cd394dfdd9b2f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called after load to determine if the object can be a cluster root  <a href="../../d6/d7b/classUObjectBaseUtility.html#a0f9a505b0ef9cfc773cd394dfdd9b2f1">更多...</a><br /></td></tr>
+<tr class="separator:a0f9a505b0ef9cfc773cd394dfdd9b2f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a75ffb811064f9da98d5ce6b1466720"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a6a75ffb811064f9da98d5ce6b1466720">CanBeInCluster</a> () const</td></tr>
+<tr class="memdesc:a6a75ffb811064f9da98d5ce6b1466720"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called during cluster construction if the object can be added to a cluster  <a href="../../d6/d7b/classUObjectBaseUtility.html#a6a75ffb811064f9da98d5ce6b1466720">更多...</a><br /></td></tr>
+<tr class="separator:a6a75ffb811064f9da98d5ce6b1466720"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a566835cb8d6ceec4a888f08e9243fe55"><td class="memItemLeft" align="right" valign="top"><a id="a566835cb8d6ceec4a888f08e9243fe55" name="a566835cb8d6ceec4a888f08e9243fe55"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearFlags</b> (EObjectFlags NewFlags)</td></tr>
+<tr class="memdesc:a566835cb8d6ceec4a888f08e9243fe55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears subset of flags for a specific object <br /></td></tr>
+<tr class="separator:a566835cb8d6ceec4a888f08e9243fe55"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac43ab0f4e31ae35f176fa9a3e19e1c07"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#ac43ab0f4e31ae35f176fa9a3e19e1c07">ClearInternalFlags</a> (EInternalObjectFlags FlagsToClear) const</td></tr>
+<tr class="memdesc:ac43ab0f4e31ae35f176fa9a3e19e1c07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears passed in internal flags.  <a href="../../d6/d7b/classUObjectBaseUtility.html#ac43ab0f4e31ae35f176fa9a3e19e1c07">更多...</a><br /></td></tr>
+<tr class="separator:ac43ab0f4e31ae35f176fa9a3e19e1c07"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad4224a54a4894e14d6152417c7935a3"><td class="memItemLeft" align="right" valign="top"><a id="aad4224a54a4894e14d6152417c7935a3" name="aad4224a54a4894e14d6152417c7935a3"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearPendingKill</b> ()</td></tr>
+<tr class="memdesc:aad4224a54a4894e14d6152417c7935a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmarks this object as PendingKill. <br /></td></tr>
+<tr class="separator:aad4224a54a4894e14d6152417c7935a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab0db6c4835cacde0e780a528fb02181b"><td class="memItemLeft" align="right" valign="top"><a id="ab0db6c4835cacde0e780a528fb02181b" name="ab0db6c4835cacde0e780a528fb02181b"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>CreateCluster</b> ()</td></tr>
+<tr class="memdesc:ab0db6c4835cacde0e780a528fb02181b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called after PostLoad to create <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> cluster <br /></td></tr>
+<tr class="separator:ab0db6c4835cacde0e780a528fb02181b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5a4c90fd78602be2b6a13896ac73008e"><td class="memItemLeft" align="right" valign="top"><a id="a5a4c90fd78602be2b6a13896ac73008e" name="a5a4c90fd78602be2b6a13896ac73008e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>DetachExternalPackage</b> ()</td></tr>
+<tr class="memdesc:a5a4c90fd78602be2b6a13896ac73008e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Utility function to temporarily detach the object external package, if any GetPackage will report the outer's package once detached <br /></td></tr>
+<tr class="separator:a5a4c90fd78602be2b6a13896ac73008e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab0b2837d4af4338b5897e24e815887cf"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#ab0b2837d4af4338b5897e24e815887cf">FindNearestCommonBaseClass</a> (const <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *TestClass) const</td></tr>
+<tr class="memdesc:ab0b2837d4af4338b5897e24e815887cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the most-derived class which is a parent of both TestClass and this object's class.  <a href="../../d6/d7b/classUObjectBaseUtility.html#ab0b2837d4af4338b5897e24e815887cf">更多...</a><br /></td></tr>
+<tr class="separator:ab0b2837d4af4338b5897e24e815887cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a131b5cd055719cceb00010e183a0732c"><td class="memItemLeft" align="right" valign="top">FORCEINLINE EObjectMark&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a131b5cd055719cceb00010e183a0732c">GetAllMarks</a> () const</td></tr>
+<tr class="memdesc:a131b5cd055719cceb00010e183a0732c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns all of the object marks on a specific object  <a href="../../d6/d7b/classUObjectBaseUtility.html#a131b5cd055719cceb00010e183a0732c">更多...</a><br /></td></tr>
+<tr class="separator:a131b5cd055719cceb00010e183a0732c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca4e59babcabc7ba8b86580f9a0e8c6d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#aca4e59babcabc7ba8b86580f9a0e8c6d">GetFullGroupName</a> (bool bStartWithOuter) const</td></tr>
+<tr class="memdesc:aca4e59babcabc7ba8b86580f9a0e8c6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Walks up the chain of packages until it reaches the top level, which it ignores.  <a href="../../d6/d7b/classUObjectBaseUtility.html#aca4e59babcabc7ba8b86580f9a0e8c6d">更多...</a><br /></td></tr>
+<tr class="separator:aca4e59babcabc7ba8b86580f9a0e8c6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1164fe8e2bac9540f03f8313fc394cbd"><td class="memItemLeft" align="right" valign="top"><a id="a1164fe8e2bac9540f03f8313fc394cbd" name="a1164fe8e2bac9540f03f8313fc394cbd"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>GetFullName</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *StopOuter, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ResultString, EObjectFullNameFlags Flags=EObjectFullNameFlags::None) const</td></tr>
+<tr class="memdesc:a1164fe8e2bac9540f03f8313fc394cbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version of <a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a794ac0e3e86254f0c9f6a8821becdfba" title="Returns the fully qualified pathname for this object as well as the name of the class,...">GetFullName()</a> that eliminates unnecessary copies. <br /></td></tr>
+<tr class="separator:a1164fe8e2bac9540f03f8313fc394cbd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a794ac0e3e86254f0c9f6a8821becdfba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a794ac0e3e86254f0c9f6a8821becdfba">GetFullName</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *StopOuter=NULL, EObjectFullNameFlags Flags=EObjectFullNameFlags::None) const</td></tr>
+<tr class="memdesc:a794ac0e3e86254f0c9f6a8821becdfba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the fully qualified pathname for this object as well as the name of the class, in the format: 'ClassName Outermost[.Outer].Name'.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a794ac0e3e86254f0c9f6a8821becdfba">更多...</a><br /></td></tr>
+<tr class="separator:a794ac0e3e86254f0c9f6a8821becdfba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e8391e9eb082502a5b2b60c2974cfb2"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a0e8391e9eb082502a5b2b60c2974cfb2">GetInterfaceAddress</a> (<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *InterfaceClass)</td></tr>
+<tr class="memdesc:a0e8391e9eb082502a5b2b60c2974cfb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a pointer to this object safely converted to a pointer of the specified interface class.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a0e8391e9eb082502a5b2b60c2974cfb2">更多...</a><br /></td></tr>
+<tr class="separator:a0e8391e9eb082502a5b2b60c2974cfb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a986e89aed50dc5863dd2eea484db7767"><td class="memItemLeft" align="right" valign="top">FORCEINLINE EInternalObjectFlags&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a986e89aed50dc5863dd2eea484db7767">GetInternalFlags</a> () const</td></tr>
+<tr class="memdesc:a986e89aed50dc5863dd2eea484db7767"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets internal flags.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a986e89aed50dc5863dd2eea484db7767">更多...</a><br /></td></tr>
+<tr class="separator:a986e89aed50dc5863dd2eea484db7767"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0827b1fc7f0c61038828c4beaf31a374"><td class="memItemLeft" align="right" valign="top">class FLinkerLoad *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a0827b1fc7f0c61038828c4beaf31a374">GetLinker</a> () const</td></tr>
+<tr class="memdesc:a0827b1fc7f0c61038828c4beaf31a374"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the linker for this object.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a0827b1fc7f0c61038828c4beaf31a374">更多...</a><br /></td></tr>
+<tr class="separator:a0827b1fc7f0c61038828c4beaf31a374"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ddd3f95e130fa78729ce9c611b5e6c5"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a3ddd3f95e130fa78729ce9c611b5e6c5">GetLinkerCustomVersion</a> (<a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> CustomVersionKey) const</td></tr>
+<tr class="memdesc:a3ddd3f95e130fa78729ce9c611b5e6c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the custom version of the linker for this object corresponding to the given custom version key.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a3ddd3f95e130fa78729ce9c611b5e6c5">更多...</a><br /></td></tr>
+<tr class="separator:a3ddd3f95e130fa78729ce9c611b5e6c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a82f6ca19370a2616e63d9ae6dbc5805c"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a82f6ca19370a2616e63d9ae6dbc5805c">GetLinkerIndex</a> () const</td></tr>
+<tr class="memdesc:a82f6ca19370a2616e63d9ae6dbc5805c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns this object's LinkerIndex.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a82f6ca19370a2616e63d9ae6dbc5805c">更多...</a><br /></td></tr>
+<tr class="separator:a82f6ca19370a2616e63d9ae6dbc5805c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b7f4172a4661299f7e8b7438477a9d9"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a9b7f4172a4661299f7e8b7438477a9d9">GetLinkerLicenseeUE4Version</a> () const</td></tr>
+<tr class="memdesc:a9b7f4172a4661299f7e8b7438477a9d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the licensee version of the linker for this object.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a9b7f4172a4661299f7e8b7438477a9d9">更多...</a><br /></td></tr>
+<tr class="separator:a9b7f4172a4661299f7e8b7438477a9d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a765698393ec077900f343d7b645131bd"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a765698393ec077900f343d7b645131bd">GetLinkerUE4Version</a> () const</td></tr>
+<tr class="memdesc:a765698393ec077900f343d7b645131bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the UE4 version of the linker for this object.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a765698393ec077900f343d7b645131bd">更多...</a><br /></td></tr>
+<tr class="separator:a765698393ec077900f343d7b645131bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd1247d429c22f33e7cc88e1f56317c6"><td class="memItemLeft" align="right" valign="top">FORCEINLINE EObjectFlags&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#abd1247d429c22f33e7cc88e1f56317c6">GetMaskedFlags</a> (EObjectFlags Mask=RF_AllFlags) const</td></tr>
+<tr class="memdesc:abd1247d429c22f33e7cc88e1f56317c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns object flags that are both in the mask and set on the object.  <a href="../../d6/d7b/classUObjectBaseUtility.html#abd1247d429c22f33e7cc88e1f56317c6">更多...</a><br /></td></tr>
+<tr class="separator:abd1247d429c22f33e7cc88e1f56317c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9cbbee0c3614fa6de5d125a2d28bf609"><td class="memItemLeft" align="right" valign="top">FORCEINLINE <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a9cbbee0c3614fa6de5d125a2d28bf609">GetName</a> () const</td></tr>
+<tr class="memdesc:a9cbbee0c3614fa6de5d125a2d28bf609"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the name of this object (with no path information)  <a href="../../d6/d7b/classUObjectBaseUtility.html#a9cbbee0c3614fa6de5d125a2d28bf609">更多...</a><br /></td></tr>
+<tr class="separator:a9cbbee0c3614fa6de5d125a2d28bf609"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d7bc0f7a77e3c421291e4fe8e02fcfa"><td class="memItemLeft" align="right" valign="top"><a id="a3d7bc0f7a77e3c421291e4fe8e02fcfa" name="a3d7bc0f7a77e3c421291e4fe8e02fcfa"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>GetName</b> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ResultString) const</td></tr>
+<tr class="memdesc:a3d7bc0f7a77e3c421291e4fe8e02fcfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optimized version of GetName that overwrites an existing string <br /></td></tr>
+<tr class="separator:a3d7bc0f7a77e3c421291e4fe8e02fcfa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad436e7d4e6aa757edb48c133f3872fe4"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#ad436e7d4e6aa757edb48c133f3872fe4">GetNativeInterfaceAddress</a> (<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *InterfaceClass)</td></tr>
+<tr class="memdesc:ad436e7d4e6aa757edb48c133f3872fe4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a pointer to the I* native interface object that this object implements.  <a href="../../d6/d7b/classUObjectBaseUtility.html#ad436e7d4e6aa757edb48c133f3872fe4">更多...</a><br /></td></tr>
+<tr class="separator:ad436e7d4e6aa757edb48c133f3872fe4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a18c70e5c3d97b19f578fb8abf381c901"><td class="memItemLeft" align="right" valign="top">const void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a18c70e5c3d97b19f578fb8abf381c901">GetNativeInterfaceAddress</a> (<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *InterfaceClass) const</td></tr>
+<tr class="memdesc:a18c70e5c3d97b19f578fb8abf381c901"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a pointer to the const I* native interface object that this object implements.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a18c70e5c3d97b19f578fb8abf381c901">更多...</a><br /></td></tr>
+<tr class="separator:a18c70e5c3d97b19f578fb8abf381c901"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6196ce1631ab4c71c843d0c811887687"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a6196ce1631ab4c71c843d0c811887687">GetOutermost</a> () const</td></tr>
+<tr class="memdesc:a6196ce1631ab4c71c843d0c811887687"><td class="mdescLeft">&#160;</td><td class="mdescRight">Legacy function, has the same behavior as GetPackage use GetPackage instead.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a6196ce1631ab4c71c843d0c811887687">更多...</a><br /></td></tr>
+<tr class="separator:a6196ce1631ab4c71c843d0c811887687"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a780390d8d23ec045861658dc3525ac82"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a780390d8d23ec045861658dc3525ac82">GetOutermostObject</a> () const</td></tr>
+<tr class="memdesc:a780390d8d23ec045861658dc3525ac82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Walks up the list of outers until it finds the top-level one that isn't a package.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a780390d8d23ec045861658dc3525ac82">更多...</a><br /></td></tr>
+<tr class="separator:a780390d8d23ec045861658dc3525ac82"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a991ba65929c13d0301f23bae90dd845a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a991ba65929c13d0301f23bae90dd845a">GetPackage</a> () const</td></tr>
+<tr class="memdesc:a991ba65929c13d0301f23bae90dd845a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Walks up the list of outers until it finds a package directly associated with the object.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a991ba65929c13d0301f23bae90dd845a">更多...</a><br /></td></tr>
+<tr class="separator:a991ba65929c13d0301f23bae90dd845a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb71b6451f1cc188e35db9a74271ba3f"><td class="memItemLeft" align="right" valign="top"><a id="aeb71b6451f1cc188e35db9a74271ba3f" name="aeb71b6451f1cc188e35db9a74271ba3f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>GetPathName</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *StopOuter, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ResultString) const</td></tr>
+<tr class="memdesc:aeb71b6451f1cc188e35db9a74271ba3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Versions of <a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a394f49e6f05c84407cf3de7e00a0ba91" title="Returns the fully qualified pathname for this object, in the format: &#39;Outermost[.Outer]....">GetPathName()</a> that eliminates unnecessary copies and allocations. <br /></td></tr>
+<tr class="separator:aeb71b6451f1cc188e35db9a74271ba3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a394f49e6f05c84407cf3de7e00a0ba91"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a394f49e6f05c84407cf3de7e00a0ba91">GetPathName</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *StopOuter=NULL) const</td></tr>
+<tr class="memdesc:a394f49e6f05c84407cf3de7e00a0ba91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the fully qualified pathname for this object, in the format: 'Outermost[.Outer].Name'  <a href="../../d6/d7b/classUObjectBaseUtility.html#a394f49e6f05c84407cf3de7e00a0ba91">更多...</a><br /></td></tr>
+<tr class="separator:a394f49e6f05c84407cf3de7e00a0ba91"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afbfb1d4b4e8b3ade6d9c705da37887a7"><td class="memItemLeft" align="right" valign="top">FORCEINLINE TStatId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#afbfb1d4b4e8b3ade6d9c705da37887a7">GetStatID</a> (bool bForDeferredUse=false) const</td></tr>
+<tr class="memdesc:afbfb1d4b4e8b3ade6d9c705da37887a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the stat ID of the object, used for profiling.  <a href="../../d6/d7b/classUObjectBaseUtility.html#afbfb1d4b4e8b3ade6d9c705da37887a7">更多...</a><br /></td></tr>
+<tr class="separator:afbfb1d4b4e8b3ade6d9c705da37887a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9fe319724d5e69fe79ac81a8ea0981ea"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:a9fe319724d5e69fe79ac81a8ea0981ea"><td class="memTemplItemLeft" align="right" valign="top">T *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a9fe319724d5e69fe79ac81a8ea0981ea">GetTypedOuter</a> () const</td></tr>
+<tr class="memdesc:a9fe319724d5e69fe79ac81a8ea0981ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Traverses the outer chain searching for the next object of a certain type.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a9fe319724d5e69fe79ac81a8ea0981ea">更多...</a><br /></td></tr>
+<tr class="separator:a9fe319724d5e69fe79ac81a8ea0981ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8cc896f53043775b1ec7820d5fa887c9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a8cc896f53043775b1ec7820d5fa887c9">GetTypedOuter</a> (<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *Target) const</td></tr>
+<tr class="memdesc:a8cc896f53043775b1ec7820d5fa887c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Traverses the outer chain searching for the next object of a certain type.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a8cc896f53043775b1ec7820d5fa887c9">更多...</a><br /></td></tr>
+<tr class="separator:a8cc896f53043775b1ec7820d5fa887c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a828af20eb0a5b9d4cd69ac4881a03ab1"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a828af20eb0a5b9d4cd69ac4881a03ab1">HasAllFlags</a> (EObjectFlags FlagsToCheck) const</td></tr>
+<tr class="memdesc:a828af20eb0a5b9d4cd69ac4881a03ab1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to safely check whether all of the passed in flags are set.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a828af20eb0a5b9d4cd69ac4881a03ab1">更多...</a><br /></td></tr>
+<tr class="separator:a828af20eb0a5b9d4cd69ac4881a03ab1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29556ab10afc56719a6887afdb9074ad"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a29556ab10afc56719a6887afdb9074ad">HasAllMarks</a> (EObjectMark Marks) const</td></tr>
+<tr class="memdesc:a29556ab10afc56719a6887afdb9074ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests an object for having ALL of a set of marks  <a href="../../d6/d7b/classUObjectBaseUtility.html#a29556ab10afc56719a6887afdb9074ad">更多...</a><br /></td></tr>
+<tr class="separator:a29556ab10afc56719a6887afdb9074ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab706178398cf266aa9c1c9d84b8aee5f"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#ab706178398cf266aa9c1c9d84b8aee5f">HasAnyFlags</a> (EObjectFlags FlagsToCheck) const</td></tr>
+<tr class="memdesc:ab706178398cf266aa9c1c9d84b8aee5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to safely check whether any of the passed in flags are set.  <a href="../../d6/d7b/classUObjectBaseUtility.html#ab706178398cf266aa9c1c9d84b8aee5f">更多...</a><br /></td></tr>
+<tr class="separator:ab706178398cf266aa9c1c9d84b8aee5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ed72081369ce54636fd4449a8cfa8d0"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a5ed72081369ce54636fd4449a8cfa8d0">HasAnyInternalFlags</a> (EInternalObjectFlags FlagsToCheck) const</td></tr>
+<tr class="memdesc:a5ed72081369ce54636fd4449a8cfa8d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to safely check whether any of the passed in internal flags are set.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a5ed72081369ce54636fd4449a8cfa8d0">更多...</a><br /></td></tr>
+<tr class="separator:a5ed72081369ce54636fd4449a8cfa8d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a1ea616a7a27f505dae290c5e6324c6"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a6a1ea616a7a27f505dae290c5e6324c6">HasAnyMarks</a> (EObjectMark Marks) const</td></tr>
+<tr class="memdesc:a6a1ea616a7a27f505dae290c5e6324c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests an object for having ANY of a set of marks  <a href="../../d6/d7b/classUObjectBaseUtility.html#a6a1ea616a7a27f505dae290c5e6324c6">更多...</a><br /></td></tr>
+<tr class="separator:a6a1ea616a7a27f505dae290c5e6324c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2163b9a90e1684022756110ae769a399"><td class="memTemplParams" colspan="2"><a id="a2163b9a90e1684022756110ae769a399" name="a2163b9a90e1684022756110ae769a399"></a>
+template&lt;class T &gt; </td></tr>
+<tr class="memitem:a2163b9a90e1684022756110ae769a399"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><b>IsA</b> () const</td></tr>
+<tr class="memdesc:a2163b9a90e1684022756110ae769a399"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this object is of the template type. <br /></td></tr>
+<tr class="separator:a2163b9a90e1684022756110ae769a399"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa62d57adfe87e68a41b29db663767d0a"><td class="memTemplParams" colspan="2"><a id="aa62d57adfe87e68a41b29db663767d0a" name="aa62d57adfe87e68a41b29db663767d0a"></a>
+template&lt;typename OtherClassType &gt; </td></tr>
+<tr class="memitem:aa62d57adfe87e68a41b29db663767d0a"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memTemplItemRight" valign="bottom"><b>IsA</b> (OtherClassType SomeBase) const</td></tr>
+<tr class="memdesc:aa62d57adfe87e68a41b29db663767d0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this object is of the specified type. <br /></td></tr>
+<tr class="separator:aa62d57adfe87e68a41b29db663767d0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4001ae62ac5d439d77d3e9d88c745f62"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a4001ae62ac5d439d77d3e9d88c745f62">IsDefaultSubobject</a> () const</td></tr>
+<tr class="memdesc:a4001ae62ac5d439d77d3e9d88c745f62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether this component was instanced from a component/subobject template, or if it is a component/subobject template.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a4001ae62ac5d439d77d3e9d88c745f62">更多...</a><br /></td></tr>
+<tr class="separator:a4001ae62ac5d439d77d3e9d88c745f62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a311da3557bb28d74428fc245fdedae39"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a311da3557bb28d74428fc245fdedae39">IsIn</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *SomeOuter) const</td></tr>
+<tr class="memdesc:a311da3557bb28d74428fc245fdedae39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the dispatch to <code>IsInOuter</code> or <code>IsInPackage</code> depending on SomeOuter's class.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a311da3557bb28d74428fc245fdedae39">更多...</a><br /></td></tr>
+<tr class="separator:a311da3557bb28d74428fc245fdedae39"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09ee1734be154a0db3adfdb9aff27fc0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a09ee1734be154a0db3adfdb9aff27fc0">IsIn</a> (const <a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> *SomePackage) const</td></tr>
+<tr class="memdesc:a09ee1734be154a0db3adfdb9aff27fc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Overload to determine if an object is in the specified package which can now be different than its outer chain.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a09ee1734be154a0db3adfdb9aff27fc0">更多...</a><br /></td></tr>
+<tr class="separator:a09ee1734be154a0db3adfdb9aff27fc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7251c5d4e08431f8476c7f417f03b846"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a7251c5d4e08431f8476c7f417f03b846">IsInA</a> (const <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *SomeBaseClass) const</td></tr>
+<tr class="memdesc:a7251c5d4e08431f8476c7f417f03b846"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find out if this object is inside (has an outer) that is of the specified class  <a href="../../d6/d7b/classUObjectBaseUtility.html#a7251c5d4e08431f8476c7f417f03b846">更多...</a><br /></td></tr>
+<tr class="separator:a7251c5d4e08431f8476c7f417f03b846"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b715694a2f7f996939384f0d524169b"><td class="memItemLeft" align="right" valign="top"><a id="a8b715694a2f7f996939384f0d524169b" name="a8b715694a2f7f996939384f0d524169b"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsInOuter</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *SomeOuter) const</td></tr>
+<tr class="memdesc:a8b715694a2f7f996939384f0d524169b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the object is contained in the specified outer. <br /></td></tr>
+<tr class="separator:a8b715694a2f7f996939384f0d524169b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3bccab8713c1d90fff00fc10a996ecd0"><td class="memItemLeft" align="right" valign="top"><a id="a3bccab8713c1d90fff00fc10a996ecd0" name="a3bccab8713c1d90fff00fc10a996ecd0"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsInPackage</b> (const <a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> *SomePackage) const</td></tr>
+<tr class="memdesc:a3bccab8713c1d90fff00fc10a996ecd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the object is contained in the specified package. <br /></td></tr>
+<tr class="separator:a3bccab8713c1d90fff00fc10a996ecd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af9a86f960df9170ba0a906e13084c5d5"><td class="memItemLeft" align="right" valign="top"><a id="af9a86f960df9170ba0a906e13084c5d5" name="af9a86f960df9170ba0a906e13084c5d5"></a>
+FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsNative</b> () const</td></tr>
+<tr class="memdesc:af9a86f960df9170ba0a906e13084c5d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the object is native. <br /></td></tr>
+<tr class="separator:af9a86f960df9170ba0a906e13084c5d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97f794f514ac827adc967b818667a6ee"><td class="memItemLeft" align="right" valign="top"><a id="a97f794f514ac827adc967b818667a6ee" name="a97f794f514ac827adc967b818667a6ee"></a>
+FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsPendingKill</b> () const</td></tr>
+<tr class="memdesc:a97f794f514ac827adc967b818667a6ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks the PendingKill flag to see if it is dead but memory still valid <br /></td></tr>
+<tr class="separator:a97f794f514ac827adc967b818667a6ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7df3402178ea060ca1d58dc0ab694025"><td class="memItemLeft" align="right" valign="top"><a id="a7df3402178ea060ca1d58dc0ab694025" name="a7df3402178ea060ca1d58dc0ab694025"></a>
+FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsPendingKillOrUnreachable</b> () const</td></tr>
+<tr class="memdesc:a7df3402178ea060ca1d58dc0ab694025"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the object is pending kill or unreachable. <br /></td></tr>
+<tr class="separator:a7df3402178ea060ca1d58dc0ab694025"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd540e29a2b25ac05ae00f031aa427ec"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#afd540e29a2b25ac05ae00f031aa427ec">IsRooted</a> () const</td></tr>
+<tr class="memdesc:afd540e29a2b25ac05ae00f031aa427ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this object is explicitly rooted  <a href="../../d6/d7b/classUObjectBaseUtility.html#afd540e29a2b25ac05ae00f031aa427ec">更多...</a><br /></td></tr>
+<tr class="separator:afd540e29a2b25ac05ae00f031aa427ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a108e26ac9be4c85987dbbf8af23cc8fc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a108e26ac9be4c85987dbbf8af23cc8fc">IsTemplate</a> (EObjectFlags TemplateTypes=RF_ArchetypeObject|RF_ClassDefaultObject) const</td></tr>
+<tr class="memdesc:a108e26ac9be4c85987dbbf8af23cc8fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines whether this object is a template object  <a href="../../d6/d7b/classUObjectBaseUtility.html#a108e26ac9be4c85987dbbf8af23cc8fc">更多...</a><br /></td></tr>
+<tr class="separator:a108e26ac9be4c85987dbbf8af23cc8fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a82a31cbf10327b74d6ba6ff96904a7bf"><td class="memItemLeft" align="right" valign="top"><a id="a82a31cbf10327b74d6ba6ff96904a7bf" name="a82a31cbf10327b74d6ba6ff96904a7bf"></a>
+FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsUnreachable</b> () const</td></tr>
+<tr class="memdesc:a82a31cbf10327b74d6ba6ff96904a7bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the object is unreachable. <br /></td></tr>
+<tr class="separator:a82a31cbf10327b74d6ba6ff96904a7bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a376ad9d574c553a45e178b7e7dbf12d1"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a376ad9d574c553a45e178b7e7dbf12d1">Mark</a> (EObjectMark Marks) const</td></tr>
+<tr class="memdesc:a376ad9d574c553a45e178b7e7dbf12d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds marks to an object  <a href="../../d6/d7b/classUObjectBaseUtility.html#a376ad9d574c553a45e178b7e7dbf12d1">更多...</a><br /></td></tr>
+<tr class="separator:a376ad9d574c553a45e178b7e7dbf12d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f1c7734b9de8c8138c4a70bbb428f87"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a9f1c7734b9de8c8138c4a70bbb428f87">MarkPackageDirty</a> () const</td></tr>
+<tr class="memdesc:a9f1c7734b9de8c8138c4a70bbb428f87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the outermost package and marks it dirty.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a9f1c7734b9de8c8138c4a70bbb428f87">更多...</a><br /></td></tr>
+<tr class="separator:a9f1c7734b9de8c8138c4a70bbb428f87"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61b646cf16e397e04ccfb3ec12652539"><td class="memItemLeft" align="right" valign="top"><a id="a61b646cf16e397e04ccfb3ec12652539" name="a61b646cf16e397e04ccfb3ec12652539"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>MarkPendingKill</b> ()</td></tr>
+<tr class="memdesc:a61b646cf16e397e04ccfb3ec12652539"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks this object as RF_PendingKill. <br /></td></tr>
+<tr class="separator:a61b646cf16e397e04ccfb3ec12652539"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f4f4d93781b22d7fda22d649983727d"><td class="memItemLeft" align="right" valign="top"><a id="a3f4f4d93781b22d7fda22d649983727d" name="a3f4f4d93781b22d7fda22d649983727d"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>OnClusterMarkedAsPendingKill</b> ()</td></tr>
+<tr class="memdesc:a3f4f4d93781b22d7fda22d649983727d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called during Garbage Collection to perform additional cleanup when the cluster is about to be destroyed due to PendingKill flag being set on it. <br /></td></tr>
+<tr class="separator:a3f4f4d93781b22d7fda22d649983727d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a884f1004996683da4fbeec552751f960"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a884f1004996683da4fbeec552751f960">operator&lt;</a> (const <a class="el" href="../../d6/d7b/classUObjectBaseUtility.html">UObjectBaseUtility</a> &amp;Other) const</td></tr>
+<tr class="memdesc:a884f1004996683da4fbeec552751f960"><td class="mdescLeft">&#160;</td><td class="mdescRight">Overloaded &lt; operator.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a884f1004996683da4fbeec552751f960">更多...</a><br /></td></tr>
+<tr class="separator:a884f1004996683da4fbeec552751f960"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa29d94a0a4f6a90d47868e7b450e69d"><td class="memItemLeft" align="right" valign="top"><a id="afa29d94a0a4f6a90d47868e7b450e69d" name="afa29d94a0a4f6a90d47868e7b450e69d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReattachExternalPackage</b> ()</td></tr>
+<tr class="memdesc:afa29d94a0a4f6a90d47868e7b450e69d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Utility function to reattach the object external package, if any GetPackage will report the object external package if set after this call <br /></td></tr>
+<tr class="separator:afa29d94a0a4f6a90d47868e7b450e69d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd0e63eb13f502226d65b40aa4385dae"><td class="memItemLeft" align="right" valign="top"><a id="abd0e63eb13f502226d65b40aa4385dae" name="abd0e63eb13f502226d65b40aa4385dae"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveFromRoot</b> ()</td></tr>
+<tr class="memdesc:abd0e63eb13f502226d65b40aa4385dae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove an object from the root set. <br /></td></tr>
+<tr class="separator:abd0e63eb13f502226d65b40aa4385dae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad6294f8d5b7726d6277e009ff9896883"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#ad6294f8d5b7726d6277e009ff9896883">RootPackageHasAnyFlags</a> (uint32 CheckFlagMask) const</td></tr>
+<tr class="memdesc:ad6294f8d5b7726d6277e009ff9896883"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether this object's top-most package has any of the specified flags  <a href="../../d6/d7b/classUObjectBaseUtility.html#ad6294f8d5b7726d6277e009ff9896883">更多...</a><br /></td></tr>
+<tr class="separator:ad6294f8d5b7726d6277e009ff9896883"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab307af28cd10510349450d00035fc21d"><td class="memItemLeft" align="right" valign="top"><a id="ab307af28cd10510349450d00035fc21d" name="ab307af28cd10510349450d00035fc21d"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>SetFlags</b> (EObjectFlags NewFlags)</td></tr>
+<tr class="memdesc:ab307af28cd10510349450d00035fc21d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Modifies object flags for a specific object <br /></td></tr>
+<tr class="separator:ab307af28cd10510349450d00035fc21d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75b4e5a3121bf2249fc1f9226814ba7c"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a75b4e5a3121bf2249fc1f9226814ba7c">SetInternalFlags</a> (EInternalObjectFlags FlagsToSet) const</td></tr>
+<tr class="memdesc:a75b4e5a3121bf2249fc1f9226814ba7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears passed in internal flags.  <a href="../../d6/d7b/classUObjectBaseUtility.html#a75b4e5a3121bf2249fc1f9226814ba7c">更多...</a><br /></td></tr>
+<tr class="separator:a75b4e5a3121bf2249fc1f9226814ba7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a288e37956b0efb3cc5ca6053c8d394bc"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a288e37956b0efb3cc5ca6053c8d394bc">ThisThreadAtomicallyClearedRFUnreachable</a> ()</td></tr>
+<tr class="memdesc:a288e37956b0efb3cc5ca6053c8d394bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atomically clear the unreachable flag  <a href="../../d6/d7b/classUObjectBaseUtility.html#a288e37956b0efb3cc5ca6053c8d394bc">更多...</a><br /></td></tr>
+<tr class="separator:a288e37956b0efb3cc5ca6053c8d394bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a1cd98d89a706d78e5e4772e9d927b7"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a2a1cd98d89a706d78e5e4772e9d927b7">UnMark</a> (EObjectMark Marks) const</td></tr>
+<tr class="memdesc:a2a1cd98d89a706d78e5e4772e9d927b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes marks from and object  <a href="../../d6/d7b/classUObjectBaseUtility.html#a2a1cd98d89a706d78e5e4772e9d927b7">更多...</a><br /></td></tr>
+<tr class="separator:a2a1cd98d89a706d78e5e4772e9d927b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classUObjectBase"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classUObjectBase')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d9/dc4/classUObjectBase.html">UObjectBase</a></td></tr>
+<tr class="memitem:ae574151bfecc2847afccceece420036e inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top">FORCENOINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#ae574151bfecc2847afccceece420036e">AtomicallyClearFlags</a> (EObjectFlags FlagsToClear)</td></tr>
+<tr class="memdesc:ae574151bfecc2847afccceece420036e inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atomically clears the specified flags.  <a href="../../d9/dc4/classUObjectBase.html#ae574151bfecc2847afccceece420036e">更多...</a><br /></td></tr>
+<tr class="separator:ae574151bfecc2847afccceece420036e inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad28330dcfa75cd9a8db30d068960f5dc inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top">FORCENOINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#ad28330dcfa75cd9a8db30d068960f5dc">AtomicallySetFlags</a> (EObjectFlags FlagsToAdd)</td></tr>
+<tr class="memdesc:ad28330dcfa75cd9a8db30d068960f5dc inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atomically adds the specified flags.  <a href="../../d9/dc4/classUObjectBase.html#ad28330dcfa75cd9a8db30d068960f5dc">更多...</a><br /></td></tr>
+<tr class="separator:ad28330dcfa75cd9a8db30d068960f5dc inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec8a35623318f252d20c7ea59a771687 inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top"><a id="aec8a35623318f252d20c7ea59a771687" name="aec8a35623318f252d20c7ea59a771687"></a>
+FORCEINLINE <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetClass</b> () const</td></tr>
+<tr class="memdesc:aec8a35623318f252d20c7ea59a771687 inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the <a class="el" href="../../d4/d77/classUClass.html" title="An object class.">UClass</a> that defines the fields of this object <br /></td></tr>
+<tr class="separator:aec8a35623318f252d20c7ea59a771687 inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0f9bddfb64b2dc4699672e971c882f86 inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top"><a id="a0f9bddfb64b2dc4699672e971c882f86" name="a0f9bddfb64b2dc4699672e971c882f86"></a>
+<a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetExternalPackage</b> () const</td></tr>
+<tr class="memdesc:a0f9bddfb64b2dc4699672e971c882f86 inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the external <a class="el" href="../../da/d4a/classUPackage.html" title="A package.">UPackage</a> associated with this object, if any <br /></td></tr>
+<tr class="separator:a0f9bddfb64b2dc4699672e971c882f86 inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c832068bce012c2dc5944c45986d6f9 inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top"><a id="a5c832068bce012c2dc5944c45986d6f9" name="a5c832068bce012c2dc5944c45986d6f9"></a>
+<a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetExternalPackageInternal</b> () const</td></tr>
+<tr class="memdesc:a5c832068bce012c2dc5944c45986d6f9 inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the external <a class="el" href="../../da/d4a/classUPackage.html" title="A package.">UPackage</a> for this object, if any, NOT THREAD SAFE, used by internal gc reference collecting. <br /></td></tr>
+<tr class="separator:a5c832068bce012c2dc5944c45986d6f9 inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f170e3cd6631fa4a6d48cdf5c38cc26 inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE EObjectFlags&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#a9f170e3cd6631fa4a6d48cdf5c38cc26">GetFlags</a> () const</td></tr>
+<tr class="memdesc:a9f170e3cd6631fa4a6d48cdf5c38cc26 inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve the object flags directly  <a href="../../d9/dc4/classUObjectBase.html#a9f170e3cd6631fa4a6d48cdf5c38cc26">更多...</a><br /></td></tr>
+<tr class="separator:a9f170e3cd6631fa4a6d48cdf5c38cc26 inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52d48dbf4c1cb6f4959b4c9ef374de2d inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top"><a id="a52d48dbf4c1cb6f4959b4c9ef374de2d" name="a52d48dbf4c1cb6f4959b4c9ef374de2d"></a>
+FORCEINLINE <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetFName</b> () const</td></tr>
+<tr class="memdesc:a52d48dbf4c1cb6f4959b4c9ef374de2d inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the logical name of this object <br /></td></tr>
+<tr class="separator:a52d48dbf4c1cb6f4959b4c9ef374de2d inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a43cfabc65d9005aafa51ce34d4cf71c5 inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top"><a id="a43cfabc65d9005aafa51ce34d4cf71c5" name="a43cfabc65d9005aafa51ce34d4cf71c5"></a>
+FORCEINLINE <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetOuter</b> () const</td></tr>
+<tr class="memdesc:a43cfabc65d9005aafa51ce34d4cf71c5 inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> this object resides in <br /></td></tr>
+<tr class="separator:a43cfabc65d9005aafa51ce34d4cf71c5 inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64854369bb876a57ebb52d59a9774424 inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#a64854369bb876a57ebb52d59a9774424">GetUniqueID</a> () const</td></tr>
+<tr class="memdesc:a64854369bb876a57ebb52d59a9774424 inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the unique ID of the object...these are reused so it is only unique while the object is alive.  <a href="../../d9/dc4/classUObjectBase.html#a64854369bb876a57ebb52d59a9774424">更多...</a><br /></td></tr>
+<tr class="separator:a64854369bb876a57ebb52d59a9774424 inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee4929cbb9580001d93c0c107e00c89e inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#aee4929cbb9580001d93c0c107e00c89e">IsValidLowLevel</a> () const</td></tr>
+<tr class="memdesc:aee4929cbb9580001d93c0c107e00c89e inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks to see if the object appears to be valid  <a href="../../d9/dc4/classUObjectBase.html#aee4929cbb9580001d93c0c107e00c89e">更多...</a><br /></td></tr>
+<tr class="separator:aee4929cbb9580001d93c0c107e00c89e inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab3f46c2c94d1fb9c28b0852542f72439 inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#ab3f46c2c94d1fb9c28b0852542f72439">IsValidLowLevelFast</a> (bool bRecursive=true) const</td></tr>
+<tr class="memdesc:ab3f46c2c94d1fb9c28b0852542f72439 inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Faster version of IsValidLowLevel.  <a href="../../d9/dc4/classUObjectBase.html#ab3f46c2c94d1fb9c28b0852542f72439">更多...</a><br /></td></tr>
+<tr class="separator:ab3f46c2c94d1fb9c28b0852542f72439 inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a371412b9739e5ddc8f883782f2e940cf inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top"><a id="a371412b9739e5ddc8f883782f2e940cf" name="a371412b9739e5ddc8f883782f2e940cf"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetExternalPackage</b> (<a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> *InPackage)</td></tr>
+<tr class="memdesc:a371412b9739e5ddc8f883782f2e940cf inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Associate an external package directly to this object. <br /></td></tr>
+<tr class="separator:a371412b9739e5ddc8f883782f2e940cf inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af2d2299b6f168266dba30708ad19f7c3 inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#af2d2299b6f168266dba30708ad19f7c3">UObjectBase</a> (<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *InClass, EObjectFlags InFlags, EInternalObjectFlags InInternalFlags, <a class="el" href="../../df/def/classUObject.html">UObject</a> *InOuter, <a class="el" href="../../d0/d53/classFName.html">FName</a> InName)</td></tr>
+<tr class="memdesc:af2d2299b6f168266dba30708ad19f7c3 inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor used by StaticAllocateObject  <a href="../../d9/dc4/classUObjectBase.html#af2d2299b6f168266dba30708ad19f7c3">更多...</a><br /></td></tr>
+<tr class="separator:af2d2299b6f168266dba30708ad19f7c3 inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0cfe1fc6d9ffb8b1d7b8d55418ea272 inherit pub_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top"><a id="af0cfe1fc6d9ffb8b1d7b8d55418ea272" name="af0cfe1fc6d9ffb8b1d7b8d55418ea272"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~UObjectBase</b> ()</td></tr>
+<tr class="memdesc:af0cfe1fc6d9ffb8b1d7b8d55418ea272 inherit pub_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Final destructor, removes the object from the object array, and indirectly, from any annotations <br /></td></tr>
+<tr class="separator:af0cfe1fc6d9ffb8b1d7b8d55418ea272 inherit pub_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-static-methods" name="pro-static-methods"></a>
+静态 Protected 成员函数</h2></td></tr>
+<tr class="memitem:a26cde39729f648e4285b09b0d3cb907a"><td class="memItemLeft" align="right" valign="top"><a id="a26cde39729f648e4285b09b0d3cb907a" name="a26cde39729f648e4285b09b0d3cb907a"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>CreateClusterFromObject</b> (<a class="el" href="../../d6/d7b/classUObjectBaseUtility.html">UObjectBaseUtility</a> *ClusterRootObject, <a class="el" href="../../d6/d7b/classUObjectBaseUtility.html">UObjectBaseUtility</a> *ReferencingObject)</td></tr>
+<tr class="memdesc:a26cde39729f648e4285b09b0d3cb907a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper function to create a cluster from <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> <br /></td></tr>
+<tr class="separator:a26cde39729f648e4285b09b0d3cb907a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+额外继承的成员函数</h2></td></tr>
+<tr class="inherit_header pub_static_methods_classUObjectBase"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classUObjectBase')"><img src="../../closed.png" alt="-"/>&#160;静态 Public 成员函数 继承自 <a class="el" href="../../d9/dc4/classUObjectBase.html">UObjectBase</a></td></tr>
+<tr class="memitem:ab4448251a1bdfe02342858476e9677da inherit pub_static_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top"><a id="ab4448251a1bdfe02342858476e9677da" name="ab4448251a1bdfe02342858476e9677da"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>EmitBaseReferences</b> (<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *RootClass)</td></tr>
+<tr class="memdesc:ab4448251a1bdfe02342858476e9677da inherit pub_static_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emit GC tokens for <a class="el" href="../../d9/dc4/classUObjectBase.html" title="Low level implementation of UObject, should not be used directly in game code">UObjectBase</a>, this might be UObject::StaticClass or Default__Class <br /></td></tr>
+<tr class="separator:ab4448251a1bdfe02342858476e9677da inherit pub_static_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abab487afa5756c518e500012f0a3602d inherit pub_static_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top"><a id="abab487afa5756c518e500012f0a3602d" name="abab487afa5756c518e500012f0a3602d"></a>
+static <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveClassPrefix</b> (const TCHAR *ClassName)</td></tr>
+<tr class="memdesc:abab487afa5756c518e500012f0a3602d inherit pub_static_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the class prefix from the given string <br /></td></tr>
+<tr class="separator:abab487afa5756c518e500012f0a3602d inherit pub_static_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_methods_classUObjectBase"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classUObjectBase')"><img src="../../closed.png" alt="-"/>&#160;Protected 成员函数 继承自 <a class="el" href="../../d9/dc4/classUObjectBase.html">UObjectBase</a></td></tr>
+<tr class="memitem:a02803f617ceb641d0dbcf48ddb83157f inherit pro_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#a02803f617ceb641d0dbcf48ddb83157f">DeferredRegister</a> (<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *UClassStaticClass, const TCHAR *PackageName, const TCHAR *Name)</td></tr>
+<tr class="memdesc:a02803f617ceb641d0dbcf48ddb83157f inherit pro_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a boot-strap registered class into a real one, add to uobject array, etc  <a href="../../d9/dc4/classUObjectBase.html#a02803f617ceb641d0dbcf48ddb83157f">更多...</a><br /></td></tr>
+<tr class="separator:a02803f617ceb641d0dbcf48ddb83157f inherit pro_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf65796ca3095d36f404022ddbf31e85 inherit pro_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#acf65796ca3095d36f404022ddbf31e85">LowLevelRename</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> NewName, <a class="el" href="../../df/def/classUObject.html">UObject</a> *NewOuter=NULL)</td></tr>
+<tr class="memdesc:acf65796ca3095d36f404022ddbf31e85 inherit pro_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Just change the <a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> and Outer and rehash into name hash tables.  <a href="../../d9/dc4/classUObjectBase.html#acf65796ca3095d36f404022ddbf31e85">更多...</a><br /></td></tr>
+<tr class="separator:acf65796ca3095d36f404022ddbf31e85 inherit pro_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa22d05d2ead2ad910ce97a06257877d5 inherit pro_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top"><a id="aa22d05d2ead2ad910ce97a06257877d5" name="aa22d05d2ead2ad910ce97a06257877d5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Register</b> (const TCHAR *PackageName, const TCHAR *Name)</td></tr>
+<tr class="memdesc:aa22d05d2ead2ad910ce97a06257877d5 inherit pro_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enqueue the registration for this object. <br /></td></tr>
+<tr class="separator:aa22d05d2ead2ad910ce97a06257877d5 inherit pro_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa52c5988be57369fd9d0a0568bbb9ea9 inherit pro_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top"><a id="aa52c5988be57369fd9d0a0568bbb9ea9" name="aa52c5988be57369fd9d0a0568bbb9ea9"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RegisterDependencies</b> ()</td></tr>
+<tr class="memdesc:aa52c5988be57369fd9d0a0568bbb9ea9 inherit pro_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force any base classes to be registered first <br /></td></tr>
+<tr class="separator:aa52c5988be57369fd9d0a0568bbb9ea9 inherit pro_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1bd9e7b20cb909ec45a210f0f74cd28f inherit pro_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#a1bd9e7b20cb909ec45a210f0f74cd28f">SetFlagsTo</a> (EObjectFlags NewFlags)</td></tr>
+<tr class="memdesc:a1bd9e7b20cb909ec45a210f0f74cd28f inherit pro_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the object flags directly  <a href="../../d9/dc4/classUObjectBase.html#a1bd9e7b20cb909ec45a210f0f74cd28f">更多...</a><br /></td></tr>
+<tr class="separator:a1bd9e7b20cb909ec45a210f0f74cd28f inherit pro_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab659fc37b8702ec1ca550d350a34e323 inherit pro_methods_classUObjectBase"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#ab659fc37b8702ec1ca550d350a34e323">UObjectBase</a> (EObjectFlags InFlags)</td></tr>
+<tr class="memdesc:ab659fc37b8702ec1ca550d350a34e323 inherit pro_methods_classUObjectBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor used for bootstrapping  <a href="../../d9/dc4/classUObjectBase.html#ab659fc37b8702ec1ca550d350a34e323">更多...</a><br /></td></tr>
+<tr class="separator:ab659fc37b8702ec1ca550d350a34e323 inherit pro_methods_classUObjectBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Provides utility functions for <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a>, this class should not be used directly </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a7db8dbe9d150deb6596c80bc0398af1d" name="a7db8dbe9d150deb6596c80bc0398af1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7db8dbe9d150deb6596c80bc0398af1d">&#9670;&#160;</a></span>AddToCluster()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UObjectBaseUtility::AddToCluster </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html">UObjectBaseUtility</a> *&#160;</td>
+          <td class="paramname"><em>ClusterRootOrObjectFromCluster</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bAddAsMutableObject</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds this objects to a GC cluster that already exists </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ClusterRootOrObjectFromCluster</td><td>Object that belongs to the cluster we want to add this object to. </td></tr>
+    <tr><td class="paramname">Add</td><td>this object to the target cluster as a mutable object without adding this object's references. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a09de1d07c5fcaa78b4634ae2fc3812f9" name="a09de1d07c5fcaa78b4634ae2fc3812f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09de1d07c5fcaa78b4634ae2fc3812f9">&#9670;&#160;</a></span>AddToRoot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void UObjectBaseUtility::AddToRoot </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add an object to the root set. </p>
+<p >This prevents the object and all its descendants from being deleted during garbage collection. </p>
+
+</div>
+</div>
+<a id="a7c2b1d3d1b77d95070e458a58df64491" name="a7c2b1d3d1b77d95070e458a58df64491"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c2b1d3d1b77d95070e458a58df64491">&#9670;&#160;</a></span>AtomicallyClearInternalFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool UObjectBaseUtility::AtomicallyClearInternalFlags </td>
+          <td>(</td>
+          <td class="paramtype">EInternalObjectFlags&#160;</td>
+          <td class="paramname"><em>FlagsToClear</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Atomically clears passed in internal flags. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FlagsToClear</td><td>Object flags to clear. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if any of the passed in flags are set, false otherwise (including no flags passed in). </dd></dl>
+
+</div>
+</div>
+<a id="a0f9a505b0ef9cfc773cd394dfdd9b2f1" name="a0f9a505b0ef9cfc773cd394dfdd9b2f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f9a505b0ef9cfc773cd394dfdd9b2f1">&#9670;&#160;</a></span>CanBeClusterRoot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool UObjectBaseUtility::CanBeClusterRoot </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called after load to determine if the object can be a cluster root </p>
+<dl class="section return"><dt>返回</dt><dd>true if this object can be a cluster root </dd></dl>
+
+<p>被 <a class="el" href="../../da/d88/classULevel.html#ae20e1e760a37e2863d76bbedaa01414e">ULevel</a>, <a class="el" href="../../d3/d42/classUStaticMesh.html#a7b7f4eff05e196263668b66d2d1ddfc8">UStaticMesh</a>, <a class="el" href="../../d8/d19/classUMaterial.html#ac6cc5e1736b6e22788941ac7a8c324b0">UMaterial</a>, <a class="el" href="../../db/dd8/classUParticleSystem.html#af0d1d6472e478f400d6386c760c413bc">UParticleSystem</a> , 以及 <a class="el" href="../../d6/d80/classUSoundCue.html#a5817e9c5791ba57984262e2780df505c">USoundCue</a> 重载.</p>
+
+</div>
+</div>
+<a id="a6a75ffb811064f9da98d5ce6b1466720" name="a6a75ffb811064f9da98d5ce6b1466720"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a75ffb811064f9da98d5ce6b1466720">&#9670;&#160;</a></span>CanBeInCluster()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool UObjectBaseUtility::CanBeInCluster </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called during cluster construction if the object can be added to a cluster </p>
+<dl class="section return"><dt>返回</dt><dd>true if this object can be inside of a cluster </dd></dl>
+
+<p>被 <a class="el" href="../../d1/da4/classAActor.html#a9443ebbd26f380eebfb58c2195737187">AActor</a>, <a class="el" href="../../d6/d80/classUSoundCue.html#ac8f27468f23b716368458eeca826a24f">USoundCue</a> , 以及 <a class="el" href="../../dd/d33/classUMediaPlaylist.html#a39a061e2b777a81b09e5a3e503a2cdc8">UMediaPlaylist</a> 重载.</p>
+
+</div>
+</div>
+<a id="ac43ab0f4e31ae35f176fa9a3e19e1c07" name="ac43ab0f4e31ae35f176fa9a3e19e1c07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac43ab0f4e31ae35f176fa9a3e19e1c07">&#9670;&#160;</a></span>ClearInternalFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void UObjectBaseUtility::ClearInternalFlags </td>
+          <td>(</td>
+          <td class="paramtype">EInternalObjectFlags&#160;</td>
+          <td class="paramname"><em>FlagsToClear</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Clears passed in internal flags. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FlagsToClear</td><td>Object flags to clear. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if any of the passed in flags are set, false otherwise (including no flags passed in). </dd></dl>
+
+</div>
+</div>
+<a id="ab0b2837d4af4338b5897e24e815887cf" name="ab0b2837d4af4338b5897e24e815887cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0b2837d4af4338b5897e24e815887cf">&#9670;&#160;</a></span>FindNearestCommonBaseClass()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d4/d77/classUClass.html">UClass</a> * UObjectBaseUtility::FindNearestCommonBaseClass </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>TestClass</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Finds the most-derived class which is a parent of both TestClass and this object's class. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TestClass</td><td>the class to find the common base for </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a131b5cd055719cceb00010e183a0732c" name="a131b5cd055719cceb00010e183a0732c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a131b5cd055719cceb00010e183a0732c">&#9670;&#160;</a></span>GetAllMarks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE EObjectMark UObjectBaseUtility::GetAllMarks </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns all of the object marks on a specific object </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Object</td><td>Object to get marks for </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>all Marks for an object </dd></dl>
+
+</div>
+</div>
+<a id="aca4e59babcabc7ba8b86580f9a0e8c6d" name="aca4e59babcabc7ba8b86580f9a0e8c6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca4e59babcabc7ba8b86580f9a0e8c6d">&#9670;&#160;</a></span>GetFullGroupName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/dc0/classFString.html">FString</a> UObjectBaseUtility::GetFullGroupName </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bStartWithOuter</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Walks up the chain of packages until it reaches the top level, which it ignores. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bStartWithOuter</td><td>whether to include this object's name in the returned string </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>string containing the path name for this object, minus the outermost-package's name </dd></dl>
+
+</div>
+</div>
+<a id="a794ac0e3e86254f0c9f6a8821becdfba" name="a794ac0e3e86254f0c9f6a8821becdfba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a794ac0e3e86254f0c9f6a8821becdfba">&#9670;&#160;</a></span>GetFullName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/dc0/classFString.html">FString</a> UObjectBaseUtility::GetFullName </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>StopOuter</em> = <code>NULL</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EObjectFullNameFlags&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>EObjectFullNameFlags::None</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the fully qualified pathname for this object as well as the name of the class, in the format: 'ClassName Outermost[.Outer].Name'. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">StopOuter</td><td>if specified, indicates that the output string should be relative to this object. if StopOuter does not exist in this object's Outer chain, the result would be the same as passing NULL. </td></tr>
+    <tr><td class="paramname">Flags</td><td>flags that control the behavior of full name generation</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>注解</dt><dd>safe to call on NULL object pointers! </dd></dl>
+
+</div>
+</div>
+<a id="a0e8391e9eb082502a5b2b60c2974cfb2" name="a0e8391e9eb082502a5b2b60c2974cfb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e8391e9eb082502a5b2b60c2974cfb2">&#9670;&#160;</a></span>GetInterfaceAddress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * UObjectBaseUtility::GetInterfaceAddress </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>InterfaceClass</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a pointer to this object safely converted to a pointer of the specified interface class. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InterfaceClass</td><td>the interface class to use for the returned type</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>a pointer that can be assigned to a variable of the interface type specified, or NULL if this object's class doesn't implement the interface indicated. Will be the same value as 'this' if the interface class isn't native. </dd></dl>
+
+</div>
+</div>
+<a id="a986e89aed50dc5863dd2eea484db7767" name="a986e89aed50dc5863dd2eea484db7767"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a986e89aed50dc5863dd2eea484db7767">&#9670;&#160;</a></span>GetInternalFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE EInternalObjectFlags UObjectBaseUtility::GetInternalFlags </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets internal flags. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FlagsToClear</td><td>Object flags to clear. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if any of the passed in flags are set, false otherwise (including no flags passed in). </dd></dl>
+
+</div>
+</div>
+<a id="a0827b1fc7f0c61038828c4beaf31a374" name="a0827b1fc7f0c61038828c4beaf31a374"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0827b1fc7f0c61038828c4beaf31a374">&#9670;&#160;</a></span>GetLinker()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">class FLinkerLoad * UObjectBaseUtility::GetLinker </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the linker for this object. </p>
+<dl class="section return"><dt>返回</dt><dd>a pointer to the linker for this object, or NULL if this object has no linker </dd></dl>
+
+</div>
+</div>
+<a id="a3ddd3f95e130fa78729ce9c611b5e6c5" name="a3ddd3f95e130fa78729ce9c611b5e6c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ddd3f95e130fa78729ce9c611b5e6c5">&#9670;&#160;</a></span>GetLinkerCustomVersion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 UObjectBaseUtility::GetLinkerCustomVersion </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/d29/structFGuid.html">FGuid</a>&#160;</td>
+          <td class="paramname"><em>CustomVersionKey</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the custom version of the linker for this object corresponding to the given custom version key. </p>
+<dl class="section return"><dt>返回</dt><dd>the custom version of the engine's package file when this object was last saved, or the current version if this object does not have a linker, which indicates that a) this object is a native only class, or b) this object's linker has been detached, in which case it is already fully loaded </dd></dl>
+
+</div>
+</div>
+<a id="a82f6ca19370a2616e63d9ae6dbc5805c" name="a82f6ca19370a2616e63d9ae6dbc5805c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82f6ca19370a2616e63d9ae6dbc5805c">&#9670;&#160;</a></span>GetLinkerIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 UObjectBaseUtility::GetLinkerIndex </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns this object's LinkerIndex. </p>
+<dl class="section return"><dt>返回</dt><dd>the index into my linker's ExportMap for the <a class="el" href="../../d7/dbc/structFObjectExport.html" title="UObject resource type for objects that are contained within this package and can be referenced by oth...">FObjectExport</a> corresponding to this object. </dd></dl>
+
+</div>
+</div>
+<a id="a9b7f4172a4661299f7e8b7438477a9d9" name="a9b7f4172a4661299f7e8b7438477a9d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b7f4172a4661299f7e8b7438477a9d9">&#9670;&#160;</a></span>GetLinkerLicenseeUE4Version()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 UObjectBaseUtility::GetLinkerLicenseeUE4Version </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the licensee version of the linker for this object. </p>
+<dl class="section return"><dt>返回</dt><dd>the licensee version of the engine's package file when this object was last saved, or GPackageFileLicenseeVersion (current version) if this object does not have a linker, which indicates that a) this object is a native only class, or b) this object's linker has been detached, in which case it is already fully loaded </dd></dl>
+
+</div>
+</div>
+<a id="a765698393ec077900f343d7b645131bd" name="a765698393ec077900f343d7b645131bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a765698393ec077900f343d7b645131bd">&#9670;&#160;</a></span>GetLinkerUE4Version()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 UObjectBaseUtility::GetLinkerUE4Version </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the UE4 version of the linker for this object. </p>
+<dl class="section return"><dt>返回</dt><dd>the UE4 version of the engine's package file when this object was last saved, or GPackageFileUE4Version (current version) if this object does not have a linker, which indicates that a) this object is a native only class, or b) this object's linker has been detached, in which case it is already fully loaded </dd></dl>
+
+</div>
+</div>
+<a id="abd1247d429c22f33e7cc88e1f56317c6" name="abd1247d429c22f33e7cc88e1f56317c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd1247d429c22f33e7cc88e1f56317c6">&#9670;&#160;</a></span>GetMaskedFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE EObjectFlags UObjectBaseUtility::GetMaskedFlags </td>
+          <td>(</td>
+          <td class="paramtype">EObjectFlags&#160;</td>
+          <td class="paramname"><em>Mask</em> = <code>RF_AllFlags</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns object flags that are both in the mask and set on the object. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Mask</td><td>Mask to mask object flags with </td></tr>
+    <tr><td class="paramname">Objects</td><td>flags that are set in both the object and the mask </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9cbbee0c3614fa6de5d125a2d28bf609" name="a9cbbee0c3614fa6de5d125a2d28bf609"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cbbee0c3614fa6de5d125a2d28bf609">&#9670;&#160;</a></span>GetName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE <a class="el" href="../../df/dc0/classFString.html">FString</a> UObjectBaseUtility::GetName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the name of this object (with no path information) </p>
+<dl class="section return"><dt>返回</dt><dd>Name of the object. </dd></dl>
+
+</div>
+</div>
+<a id="ad436e7d4e6aa757edb48c133f3872fe4" name="ad436e7d4e6aa757edb48c133f3872fe4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad436e7d4e6aa757edb48c133f3872fe4">&#9670;&#160;</a></span>GetNativeInterfaceAddress() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * UObjectBaseUtility::GetNativeInterfaceAddress </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>InterfaceClass</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a pointer to the I* native interface object that this object implements. </p>
+<p >Returns NULL if this object does not implement InterfaceClass, or does not do so natively. </p>
+
+</div>
+</div>
+<a id="a18c70e5c3d97b19f578fb8abf381c901" name="a18c70e5c3d97b19f578fb8abf381c901"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18c70e5c3d97b19f578fb8abf381c901">&#9670;&#160;</a></span>GetNativeInterfaceAddress() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const void * UObjectBaseUtility::GetNativeInterfaceAddress </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>InterfaceClass</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a pointer to the const I* native interface object that this object implements. </p>
+<p >Returns NULL if this object does not implement InterfaceClass, or does not do so natively. </p>
+
+</div>
+</div>
+<a id="a6196ce1631ab4c71c843d0c811887687" name="a6196ce1631ab4c71c843d0c811887687"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6196ce1631ab4c71c843d0c811887687">&#9670;&#160;</a></span>GetOutermost()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> * UObjectBaseUtility::GetOutermost </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Legacy function, has the same behavior as GetPackage use GetPackage instead. </p>
+<dl class="section return"><dt>返回</dt><dd>the package the object is in. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/d7b/classUObjectBaseUtility.html#a991ba65929c13d0301f23bae90dd845a" title="Walks up the list of outers until it finds a package directly associated with the object.">GetPackage</a> </dd></dl>
+
+</div>
+</div>
+<a id="a780390d8d23ec045861658dc3525ac82" name="a780390d8d23ec045861658dc3525ac82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a780390d8d23ec045861658dc3525ac82">&#9670;&#160;</a></span>GetOutermostObject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/def/classUObject.html">UObject</a> * UObjectBaseUtility::GetOutermostObject </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Walks up the list of outers until it finds the top-level one that isn't a package. </p>
+<p >Will return null if called on a package </p><dl class="section return"><dt>返回</dt><dd>outermost non package Outer. </dd></dl>
+
+</div>
+</div>
+<a id="a991ba65929c13d0301f23bae90dd845a" name="a991ba65929c13d0301f23bae90dd845a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a991ba65929c13d0301f23bae90dd845a">&#9670;&#160;</a></span>GetPackage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> * UObjectBaseUtility::GetPackage </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Walks up the list of outers until it finds a package directly associated with the object. </p>
+<dl class="section return"><dt>返回</dt><dd>the package the object is in. </dd></dl>
+
+</div>
+</div>
+<a id="a394f49e6f05c84407cf3de7e00a0ba91" name="a394f49e6f05c84407cf3de7e00a0ba91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a394f49e6f05c84407cf3de7e00a0ba91">&#9670;&#160;</a></span>GetPathName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/dc0/classFString.html">FString</a> UObjectBaseUtility::GetPathName </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>StopOuter</em> = <code>NULL</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the fully qualified pathname for this object, in the format: 'Outermost[.Outer].Name' </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">StopOuter</td><td>if specified, indicates that the output string should be relative to this object. if StopOuter does not exist in this object's Outer chain, the result would be the same as passing NULL.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>注解</dt><dd>safe to call on NULL object pointers! </dd></dl>
+
+</div>
+</div>
+<a id="afbfb1d4b4e8b3ade6d9c705da37887a7" name="afbfb1d4b4e8b3ade6d9c705da37887a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbfb1d4b4e8b3ade6d9c705da37887a7">&#9670;&#160;</a></span>GetStatID()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE TStatId UObjectBaseUtility::GetStatID </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bForDeferredUse</em> = <code>false</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the stat ID of the object, used for profiling. </p>
+<p >This will create a stat ID if needed.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bForDeferred</td><td>If true, a stat ID will be created even if a group is disabled </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9fe319724d5e69fe79ac81a8ea0981ea" name="a9fe319724d5e69fe79ac81a8ea0981ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fe319724d5e69fe79ac81a8ea0981ea">&#9670;&#160;</a></span>GetTypedOuter() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T * UObjectBaseUtility::GetTypedOuter </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Traverses the outer chain searching for the next object of a certain type. </p>
+<p >(T must be derived from <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a>)</p>
+<dl class="section return"><dt>返回</dt><dd>a pointer to the first object in this object's Outer chain which is of the correct type. </dd></dl>
+
+</div>
+</div>
+<a id="a8cc896f53043775b1ec7820d5fa887c9" name="a8cc896f53043775b1ec7820d5fa887c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8cc896f53043775b1ec7820d5fa887c9">&#9670;&#160;</a></span>GetTypedOuter() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/def/classUObject.html">UObject</a> * UObjectBaseUtility::GetTypedOuter </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>Target</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Traverses the outer chain searching for the next object of a certain type. </p>
+<p >(T must be derived from <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a>)</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Target</td><td>class to search for </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>a pointer to the first object in this object's Outer chain which is of the correct type. </dd></dl>
+
+</div>
+</div>
+<a id="a828af20eb0a5b9d4cd69ac4881a03ab1" name="a828af20eb0a5b9d4cd69ac4881a03ab1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a828af20eb0a5b9d4cd69ac4881a03ab1">&#9670;&#160;</a></span>HasAllFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool UObjectBaseUtility::HasAllFlags </td>
+          <td>(</td>
+          <td class="paramtype">EObjectFlags&#160;</td>
+          <td class="paramname"><em>FlagsToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Used to safely check whether all of the passed in flags are set. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FlagsToCheck</td><td>Object flags to check for </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if all of the passed in flags are set (including no flags passed in), false otherwise </dd></dl>
+
+</div>
+</div>
+<a id="a29556ab10afc56719a6887afdb9074ad" name="a29556ab10afc56719a6887afdb9074ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29556ab10afc56719a6887afdb9074ad">&#9670;&#160;</a></span>HasAllMarks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool UObjectBaseUtility::HasAllMarks </td>
+          <td>(</td>
+          <td class="paramtype">EObjectMark&#160;</td>
+          <td class="paramname"><em>Marks</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tests an object for having ALL of a set of marks </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Marks</td><td>Logical OR of OBJECTMARK_'s to test </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the object has any of the given marks. </dd></dl>
+
+</div>
+</div>
+<a id="ab706178398cf266aa9c1c9d84b8aee5f" name="ab706178398cf266aa9c1c9d84b8aee5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab706178398cf266aa9c1c9d84b8aee5f">&#9670;&#160;</a></span>HasAnyFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool UObjectBaseUtility::HasAnyFlags </td>
+          <td>(</td>
+          <td class="paramtype">EObjectFlags&#160;</td>
+          <td class="paramname"><em>FlagsToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Used to safely check whether any of the passed in flags are set. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FlagsToCheck</td><td>Object flags to check for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if any of the passed in flags are set, false otherwise (including no flags passed in). </dd></dl>
+
+</div>
+</div>
+<a id="a5ed72081369ce54636fd4449a8cfa8d0" name="a5ed72081369ce54636fd4449a8cfa8d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ed72081369ce54636fd4449a8cfa8d0">&#9670;&#160;</a></span>HasAnyInternalFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool UObjectBaseUtility::HasAnyInternalFlags </td>
+          <td>(</td>
+          <td class="paramtype">EInternalObjectFlags&#160;</td>
+          <td class="paramname"><em>FlagsToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Used to safely check whether any of the passed in internal flags are set. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FlagsToCheck</td><td>Object flags to check for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if any of the passed in flags are set, false otherwise (including no flags passed in). </dd></dl>
+
+</div>
+</div>
+<a id="a6a1ea616a7a27f505dae290c5e6324c6" name="a6a1ea616a7a27f505dae290c5e6324c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a1ea616a7a27f505dae290c5e6324c6">&#9670;&#160;</a></span>HasAnyMarks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool UObjectBaseUtility::HasAnyMarks </td>
+          <td>(</td>
+          <td class="paramtype">EObjectMark&#160;</td>
+          <td class="paramname"><em>Marks</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tests an object for having ANY of a set of marks </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Marks</td><td>Logical OR of OBJECTMARK_'s to test </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the object has any of the given marks. </dd></dl>
+
+</div>
+</div>
+<a id="a4001ae62ac5d439d77d3e9d88c745f62" name="a4001ae62ac5d439d77d3e9d88c745f62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4001ae62ac5d439d77d3e9d88c745f62">&#9670;&#160;</a></span>IsDefaultSubobject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UObjectBaseUtility::IsDefaultSubobject </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns whether this component was instanced from a component/subobject template, or if it is a component/subobject template. </p>
+<p >This is based on a name comparison with the outer class instance lookup table</p>
+<dl class="section return"><dt>返回</dt><dd>true if this component was instanced from a template. false if this component was created manually at runtime. </dd></dl>
+
+</div>
+</div>
+<a id="a311da3557bb28d74428fc245fdedae39" name="a311da3557bb28d74428fc245fdedae39"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a311da3557bb28d74428fc245fdedae39">&#9670;&#160;</a></span>IsIn() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UObjectBaseUtility::IsIn </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>SomeOuter</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Return the dispatch to <code>IsInOuter</code> or <code>IsInPackage</code> depending on SomeOuter's class. </p>
+<p >Legacy function, preferably use IsInOuter or IsInPackage depending on use case. </p>
+
+</div>
+</div>
+<a id="a09ee1734be154a0db3adfdb9aff27fc0" name="a09ee1734be154a0db3adfdb9aff27fc0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09ee1734be154a0db3adfdb9aff27fc0">&#9670;&#160;</a></span>IsIn() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UObjectBaseUtility::IsIn </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> *&#160;</td>
+          <td class="paramname"><em>SomePackage</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Overload to determine if an object is in the specified package which can now be different than its outer chain. </p>
+<p >Calls IsInPackage. </p>
+
+</div>
+</div>
+<a id="a7251c5d4e08431f8476c7f417f03b846" name="a7251c5d4e08431f8476c7f417f03b846"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7251c5d4e08431f8476c7f417f03b846">&#9670;&#160;</a></span>IsInA()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UObjectBaseUtility::IsInA </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>SomeBaseClass</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Find out if this object is inside (has an outer) that is of the specified class </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SomeBaseClass</td><td>The base class to compare against </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if this object is in an object of the given type. </dd></dl>
+
+</div>
+</div>
+<a id="afd540e29a2b25ac05ae00f031aa427ec" name="afd540e29a2b25ac05ae00f031aa427ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd540e29a2b25ac05ae00f031aa427ec">&#9670;&#160;</a></span>IsRooted()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool UObjectBaseUtility::IsRooted </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns true if this object is explicitly rooted </p>
+<dl class="section return"><dt>返回</dt><dd>true if the object was explicitly added as part of the root set. </dd></dl>
+
+</div>
+</div>
+<a id="a108e26ac9be4c85987dbbf8af23cc8fc" name="a108e26ac9be4c85987dbbf8af23cc8fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a108e26ac9be4c85987dbbf8af23cc8fc">&#9670;&#160;</a></span>IsTemplate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UObjectBaseUtility::IsTemplate </td>
+          <td>(</td>
+          <td class="paramtype">EObjectFlags&#160;</td>
+          <td class="paramname"><em>TemplateTypes</em> = <code>RF_ArchetypeObject|RF_ClassDefaultObject</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Determines whether this object is a template object </p>
+<dl class="section return"><dt>返回</dt><dd>true if this object is a template object (owned by a <a class="el" href="../../d4/d77/classUClass.html" title="An object class.">UClass</a>) </dd></dl>
+
+</div>
+</div>
+<a id="a376ad9d574c553a45e178b7e7dbf12d1" name="a376ad9d574c553a45e178b7e7dbf12d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a376ad9d574c553a45e178b7e7dbf12d1">&#9670;&#160;</a></span>Mark()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void UObjectBaseUtility::Mark </td>
+          <td>(</td>
+          <td class="paramtype">EObjectMark&#160;</td>
+          <td class="paramname"><em>Marks</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adds marks to an object </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Marks</td><td>Logical OR of OBJECTMARK_'s to apply </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9f1c7734b9de8c8138c4a70bbb428f87" name="a9f1c7734b9de8c8138c4a70bbb428f87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f1c7734b9de8c8138c4a70bbb428f87">&#9670;&#160;</a></span>MarkPackageDirty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UObjectBaseUtility::MarkPackageDirty </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Finds the outermost package and marks it dirty. </p>
+<p >The editor suppresses this behavior during load as it is against policy to dirty packages simply by loading them.</p>
+<dl class="section return"><dt>返回</dt><dd>false if the request to mark the package dirty was suppressed by the editor and true otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a884f1004996683da4fbeec552751f960" name="a884f1004996683da4fbeec552751f960"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a884f1004996683da4fbeec552751f960">&#9670;&#160;</a></span>operator&lt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool UObjectBaseUtility::operator&lt; </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/d7b/classUObjectBaseUtility.html">UObjectBaseUtility</a> &amp;&#160;</td>
+          <td class="paramname"><em>Other</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Overloaded &lt; operator. </p>
+<p >Compares objects by name.</p>
+<dl class="section return"><dt>返回</dt><dd>true if this object's name is lexicographically smaller than the other object's name </dd></dl>
+
+</div>
+</div>
+<a id="ad6294f8d5b7726d6277e009ff9896883" name="ad6294f8d5b7726d6277e009ff9896883"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6294f8d5b7726d6277e009ff9896883">&#9670;&#160;</a></span>RootPackageHasAnyFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UObjectBaseUtility::RootPackageHasAnyFlags </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>CheckFlagMask</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks whether this object's top-most package has any of the specified flags </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">CheckFlagMask</td><td>a bitmask of EPackageFlags values to check for</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the PackageFlags member of this object's top-package has any bits from the mask set. </dd></dl>
+
+</div>
+</div>
+<a id="a75b4e5a3121bf2249fc1f9226814ba7c" name="a75b4e5a3121bf2249fc1f9226814ba7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75b4e5a3121bf2249fc1f9226814ba7c">&#9670;&#160;</a></span>SetInternalFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void UObjectBaseUtility::SetInternalFlags </td>
+          <td>(</td>
+          <td class="paramtype">EInternalObjectFlags&#160;</td>
+          <td class="paramname"><em>FlagsToSet</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Clears passed in internal flags. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FlagsToClear</td><td>Object flags to clear. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if any of the passed in flags are set, false otherwise (including no flags passed in). </dd></dl>
+
+</div>
+</div>
+<a id="a288e37956b0efb3cc5ca6053c8d394bc" name="a288e37956b0efb3cc5ca6053c8d394bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a288e37956b0efb3cc5ca6053c8d394bc">&#9670;&#160;</a></span>ThisThreadAtomicallyClearedRFUnreachable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool UObjectBaseUtility::ThisThreadAtomicallyClearedRFUnreachable </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Atomically clear the unreachable flag </p>
+<dl class="section return"><dt>返回</dt><dd>true if we are the thread that cleared RF_Unreachable </dd></dl>
+
+</div>
+</div>
+<a id="a2a1cd98d89a706d78e5e4772e9d927b7" name="a2a1cd98d89a706d78e5e4772e9d927b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a1cd98d89a706d78e5e4772e9d927b7">&#9670;&#160;</a></span>UnMark()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void UObjectBaseUtility::UnMark </td>
+          <td>(</td>
+          <td class="paramtype">EObjectMark&#160;</td>
+          <td class="paramname"><em>Marks</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes marks from and object </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Marks</td><td>Logical OR of OBJECTMARK_'s to remove </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>UObjectBaseUtility.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

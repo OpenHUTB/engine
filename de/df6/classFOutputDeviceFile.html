@@ -1,0 +1,284 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FOutputDeviceFile类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../dd/d06/classFOutputDeviceFile-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FOutputDeviceFile类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>File output device (Note: Only works if ALLOW_LOG_FILE &amp;&amp; !NO_LOGGING is true, otherwise Serialize does nothing).  
+ <a href="../../de/df6/classFOutputDeviceFile.html#details">更多...</a></p>
+
+<p><code>#include &lt;OutputDeviceFile.h&gt;</code></p>
+
+<p>继承自 FOutputDevice .</p>
+
+<p>被 FIOSOutputDeviceFile 继承.</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ac9c192eb66bac939166d56103e2a2d09"><td class="memItemLeft" align="right" valign="top"><a id="ac9c192eb66bac939166d56103e2a2d09" name="ac9c192eb66bac939166d56103e2a2d09"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Flush</b> () override</td></tr>
+<tr class="memdesc:ac9c192eb66bac939166d56103e2a2d09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flush the write cache so the file isn't truncated in case we crash right after calling this function. <br /></td></tr>
+<tr class="separator:ac9c192eb66bac939166d56103e2a2d09"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a789747f57c58135d4c0754735f8fee3a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df6/classFOutputDeviceFile.html#a789747f57c58135d4c0754735f8fee3a">FOutputDeviceFile</a> (const TCHAR *InFilename=nullptr, bool bDisableBackup=false, bool bAppendIfExists=false, bool bCreateWriterLazily=true)</td></tr>
+<tr class="memdesc:a789747f57c58135d4c0754735f8fee3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor, initializing member variables.  <a href="../../de/df6/classFOutputDeviceFile.html#a789747f57c58135d4c0754735f8fee3a">更多...</a><br /></td></tr>
+<tr class="separator:a789747f57c58135d4c0754735f8fee3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a79f98ca22ae292a5fc4dda5d224be802"><td class="memItemLeft" align="right" valign="top"><a id="a79f98ca22ae292a5fc4dda5d224be802" name="a79f98ca22ae292a5fc4dda5d224be802"></a>
+const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><b>GetFilename</b> () const</td></tr>
+<tr class="memdesc:a79f98ca22ae292a5fc4dda5d224be802"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the filename associated with this output device <br /></td></tr>
+<tr class="separator:a79f98ca22ae292a5fc4dda5d224be802"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab915127bc65a42585727b2b00dc86d31"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df6/classFOutputDeviceFile.html#ab915127bc65a42585727b2b00dc86d31">IncludeCategory</a> (const class <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;InCategoryName)</td></tr>
+<tr class="memdesc:ab915127bc65a42585727b2b00dc86d31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a category name to our inclusion filter.  <a href="../../de/df6/classFOutputDeviceFile.html#ab915127bc65a42585727b2b00dc86d31">更多...</a><br /></td></tr>
+<tr class="separator:ab915127bc65a42585727b2b00dc86d31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab92e4cabd3b04a734f15f9472b916080"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df6/classFOutputDeviceFile.html#ab92e4cabd3b04a734f15f9472b916080">SetFilename</a> (const TCHAR *InFilename)</td></tr>
+<tr class="memdesc:ab92e4cabd3b04a734f15f9472b916080"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the filename that the output device writes to.  <a href="../../de/df6/classFOutputDeviceFile.html#ab92e4cabd3b04a734f15f9472b916080">更多...</a><br /></td></tr>
+<tr class="separator:ab92e4cabd3b04a734f15f9472b916080"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad31b46927f9fcd447cdceb24975ed3d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df6/classFOutputDeviceFile.html#aad31b46927f9fcd447cdceb24975ed3d">TearDown</a> () override</td></tr>
+<tr class="memdesc:aad31b46927f9fcd447cdceb24975ed3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes output device and cleans up.  <a href="../../de/df6/classFOutputDeviceFile.html#aad31b46927f9fcd447cdceb24975ed3d">更多...</a><br /></td></tr>
+<tr class="separator:aad31b46927f9fcd447cdceb24975ed3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acac1e93fb8f47ec16ea9ce6796b9d084"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df6/classFOutputDeviceFile.html#acac1e93fb8f47ec16ea9ce6796b9d084">~FOutputDeviceFile</a> ()</td></tr>
+<tr class="memdesc:acac1e93fb8f47ec16ea9ce6796b9d084"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor to perform teardown  <a href="../../de/df6/classFOutputDeviceFile.html#acac1e93fb8f47ec16ea9ce6796b9d084">更多...</a><br /></td></tr>
+<tr class="separator:acac1e93fb8f47ec16ea9ce6796b9d084"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:ad21442bb6a48d455c807db6e3c0b9e44"><td class="memItemLeft" align="right" valign="top"><a id="ad21442bb6a48d455c807db6e3c0b9e44" name="ad21442bb6a48d455c807db6e3c0b9e44"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>CreateBackupCopy</b> (const TCHAR *Filename)</td></tr>
+<tr class="memdesc:ad21442bb6a48d455c807db6e3c0b9e44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a backup copy of a log file if it already exists <br /></td></tr>
+<tr class="separator:ad21442bb6a48d455c807db6e3c0b9e44"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e7623f884ad179bf777bc03b4102069"><td class="memItemLeft" align="right" valign="top"><a id="a7e7623f884ad179bf777bc03b4102069" name="a7e7623f884ad179bf777bc03b4102069"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsBackupCopy</b> (const TCHAR *Filename)</td></tr>
+<tr class="memdesc:a7e7623f884ad179bf777bc03b4102069"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the filename represents a backup copy of a log file <br /></td></tr>
+<tr class="separator:a7e7623f884ad179bf777bc03b4102069"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >File output device (Note: Only works if ALLOW_LOG_FILE &amp;&amp; !NO_LOGGING is true, otherwise Serialize does nothing). </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a789747f57c58135d4c0754735f8fee3a" name="a789747f57c58135d4c0754735f8fee3a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a789747f57c58135d4c0754735f8fee3a">&#9670;&#160;</a></span>FOutputDeviceFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FOutputDeviceFile::FOutputDeviceFile </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>InFilename</em> = <code>nullptr</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bDisableBackup</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bAppendIfExists</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bCreateWriterLazily</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Constructor, initializing member variables. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFilename</td><td>Filename to use, can be nullptr. If null, a file name will be automatically generated. If a filename is specified but cannot be opened because it is already open/used by another process, the implementation will try to generate a new name automatically, until the a file is created or the number of trials exhausted (32). </td></tr>
+    <tr><td class="paramname">bDisableBackup</td><td>If true, existing files will not be backed up </td></tr>
+    <tr><td class="paramname">bCreateWriterLazily</td><td>If true, delay the creation of the file until something needs to be written, otherwise, open it immediatedly. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="acac1e93fb8f47ec16ea9ce6796b9d084" name="acac1e93fb8f47ec16ea9ce6796b9d084"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acac1e93fb8f47ec16ea9ce6796b9d084">&#9670;&#160;</a></span>~FOutputDeviceFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FOutputDeviceFile::~FOutputDeviceFile </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destructor to perform teardown </p>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="ab915127bc65a42585727b2b00dc86d31" name="ab915127bc65a42585727b2b00dc86d31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab915127bc65a42585727b2b00dc86d31">&#9670;&#160;</a></span>IncludeCategory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FOutputDeviceFile::IncludeCategory </td>
+          <td>(</td>
+          <td class="paramtype">const class <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>InCategoryName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Add a category name to our inclusion filter. </p>
+<p >As soon as one inclusion exists, all others will be ignored </p>
+
+</div>
+</div>
+<a id="ab92e4cabd3b04a734f15f9472b916080" name="ab92e4cabd3b04a734f15f9472b916080"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab92e4cabd3b04a734f15f9472b916080">&#9670;&#160;</a></span>SetFilename()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FOutputDeviceFile::SetFilename </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>InFilename</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets the filename that the output device writes to. </p>
+<p >If the output device was already writing to a file, closes that file. </p>
+
+</div>
+</div>
+<a id="aad31b46927f9fcd447cdceb24975ed3d" name="aad31b46927f9fcd447cdceb24975ed3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad31b46927f9fcd447cdceb24975ed3d">&#9670;&#160;</a></span>TearDown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FOutputDeviceFile::TearDown </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Closes output device and cleans up. </p>
+<p >This can't happen in the destructor as we have to call "delete" which cannot be done for static/ global objects. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>OutputDeviceFile.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

@@ -1,0 +1,833 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: UMovieSceneTrack类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="../../d4/dd4/classUMovieSceneTrack-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">UMovieSceneTrack类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Base class for a track in a Movie Scene  
+ <a href="../../db/d68/classUMovieSceneTrack.html#details">更多...</a></p>
+
+<p><code>#include &lt;MovieSceneTrack.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 UMovieSceneTrack 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../db/d68/classUMovieSceneTrack.png" usemap="#UMovieSceneTrack_map" alt=""/>
+  <map id="UMovieSceneTrack_map" name="UMovieSceneTrack_map">
+<area href="../../dd/dab/classUMovieScene3DConstraintTrack.html" title="Base class for constraint tracks (tracks that are dependent upon other objects)." alt="UMovieScene3DConstraintTrack" shape="rect" coords="0,56,224,80"/>
+<area href="../../d9/d32/classUMovieSceneNameableTrack.html" title="Base class for movie scene tracks that can be renamed by the user." alt="UMovieSceneNameableTrack" shape="rect" coords="468,56,692,80"/>
+<area href="../../d8/dc4/classUMovieSceneSpawnTrack.html" title="Handles when a spawnable should be spawned and destroyed" alt="UMovieSceneSpawnTrack" shape="rect" coords="702,56,926,80"/>
+<area href="../../d9/dc1/classUMovieScene3DAttachTrack.html" title="Handles manipulation of path tracks in a movie scene." alt="UMovieScene3DAttachTrack" shape="rect" coords="234,112,458,136"/>
+<area href="../../de/de0/classUMovieScene3DPathTrack.html" title="Handles manipulation of path tracks in a movie scene" alt="UMovieScene3DPathTrack" shape="rect" coords="234,168,458,192"/>
+<area href="../../dc/dec/classUMovieSceneAudioTrack.html" title="Handles manipulation of audio." alt="UMovieSceneAudioTrack" shape="rect" coords="702,112,926,136"/>
+<area href="../../db/d02/classUMovieSceneCameraCutTrack.html" title="Handles manipulation of CameraCut properties in a movie scene." alt="UMovieSceneCameraCutTrack" shape="rect" coords="702,168,926,192"/>
+<area href="../../d2/d91/classUMovieSceneEventTrack.html" title="Implements a movie scene track that triggers discrete events during playback." alt="UMovieSceneEventTrack" shape="rect" coords="702,224,926,248"/>
+<area href="../../db/d95/classUMovieSceneLevelVisibilityTrack.html" title="A track for controlling the visibility of streamed levels." alt="UMovieSceneLevelVisibilityTrack" shape="rect" coords="702,280,926,304"/>
+<area href="../../db/dcc/classUMovieSceneMaterialTrack.html" title="Handles manipulation of material parameters in a movie scene." alt="UMovieSceneMaterialTrack" shape="rect" coords="702,336,926,360"/>
+<area href="../../d5/dc2/classUMovieSceneParticleParameterTrack.html" title="Handles manipulation of material parameters in a movie scene." alt="UMovieSceneParticleParameterTrack" shape="rect" coords="702,392,926,416"/>
+<area href="../../d2/df1/classUMovieSceneParticleTrack.html" title="Handles triggering of particle emitters" alt="UMovieSceneParticleTrack" shape="rect" coords="702,448,926,472"/>
+<area href="../../df/dae/classUMovieScenePropertyTrack.html" title="Base class for tracks that animate an object property" alt="UMovieScenePropertyTrack" shape="rect" coords="702,504,926,528"/>
+<area href="../../d2/de8/classUMovieSceneSkeletalAnimationTrack.html" title="Handles animation of skeletal mesh actors" alt="UMovieSceneSkeletalAnimationTrack" shape="rect" coords="702,560,926,584"/>
+<area href="../../d5/d19/classUMovieSceneSubTrack.html" title="A track that holds sub-sequences within a larger sequence." alt="UMovieSceneSubTrack" shape="rect" coords="702,616,926,640"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a53e9e329a92d60e9ae1412ad50393aed"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a53e9e329a92d60e9ae1412ad50393aed">AddSection</a> (<a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> &amp;Section)</td></tr>
+<tr class="memdesc:a53e9e329a92d60e9ae1412ad50393aed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a section to this track.  <a href="../../db/d68/classUMovieSceneTrack.html#a53e9e329a92d60e9ae1412ad50393aed">更多...</a><br /></td></tr>
+<tr class="separator:a53e9e329a92d60e9ae1412ad50393aed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf879ce7d52e074a5756639de8405ec4"><td class="memItemLeft" align="right" valign="top">virtual class <a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#aaf879ce7d52e074a5756639de8405ec4">CreateNewSection</a> ()</td></tr>
+<tr class="memdesc:aaf879ce7d52e074a5756639de8405ec4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generates a new section suitable for use with this track.  <a href="../../db/d68/classUMovieSceneTrack.html#aaf879ce7d52e074a5756639de8405ec4">更多...</a><br /></td></tr>
+<tr class="separator:aaf879ce7d52e074a5756639de8405ec4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad375ae0b3c79183e723b0d38027f748b"><td class="memItemLeft" align="right" valign="top">MOVIESCENE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#ad375ae0b3c79183e723b0d38027f748b">FixRowIndices</a> ()</td></tr>
+<tr class="memdesc:ad375ae0b3c79183e723b0d38027f748b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the row indices of sections owned by this track so that all row indices which are used are consecutive with no gaps.  <a href="../../db/d68/classUMovieSceneTrack.html#ad375ae0b3c79183e723b0d38027f748b">更多...</a><br /></td></tr>
+<tr class="separator:ad375ae0b3c79183e723b0d38027f748b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aadd6d58b33519092f0b4717d1a0cd488"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#aadd6d58b33519092f0b4717d1a0cd488">GetAllSections</a> () const</td></tr>
+<tr class="memdesc:aadd6d58b33519092f0b4717d1a0cd488"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when all the sections of the track need to be retrieved.  <a href="../../db/d68/classUMovieSceneTrack.html#aadd6d58b33519092f0b4717d1a0cd488">更多...</a><br /></td></tr>
+<tr class="separator:aadd6d58b33519092f0b4717d1a0cd488"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a529a7f831862e91edff60f76b70d2b75"><td class="memItemLeft" align="right" valign="top"><a id="a529a7f831862e91edff60f76b70d2b75" name="a529a7f831862e91edff60f76b70d2b75"></a>
+MOVIESCENE_API const FMovieSceneTrackEvaluationField &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetEvaluationField</b> ()</td></tr>
+<tr class="memdesc:a529a7f831862e91edff60f76b70d2b75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve a fully up-to-date evaluation field for this track. <br /></td></tr>
+<tr class="separator:a529a7f831862e91edff60f76b70d2b75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a72c36cf9937bacc8c2f6657710e75b"><td class="memItemLeft" align="right" valign="top">virtual int8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a3a72c36cf9937bacc8c2f6657710e75b">GetEvaluationFieldVersion</a> () const</td></tr>
+<tr class="memdesc:a3a72c36cf9937bacc8c2f6657710e75b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve a version number for the logic implemented in PopulateEvaluationTree.  <a href="../../db/d68/classUMovieSceneTrack.html#a3a72c36cf9937bacc8c2f6657710e75b">更多...</a><br /></td></tr>
+<tr class="separator:a3a72c36cf9937bacc8c2f6657710e75b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeeec1cdebf83a47d9f7e70c75ff7eaaf"><td class="memItemLeft" align="right" valign="top"><a id="aeeec1cdebf83a47d9f7e70c75ff7eaaf" name="aeeec1cdebf83a47d9f7e70c75ff7eaaf"></a>
+MOVIESCENE_API int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetMaxRowIndex</b> () const</td></tr>
+<tr class="memdesc:aeeec1cdebf83a47d9f7e70c75ff7eaaf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the greatest row index of all the sections owned by this track. <br /></td></tr>
+<tr class="separator:aeeec1cdebf83a47d9f7e70c75ff7eaaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66a2ac02126d76efaa511e08c83db140"><td class="memItemLeft" align="right" valign="top">virtual MOVIESCENE_API <a class="el" href="../../db/d30/classTInlineValue.html">FMovieSceneTrackRowSegmentBlenderPtr</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a66a2ac02126d76efaa511e08c83db140">GetRowSegmentBlender</a> () const</td></tr>
+<tr class="memdesc:a66a2ac02126d76efaa511e08c83db140"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get compiler rules to use when compiling sections that overlap on the same row.  <a href="../../db/d68/classUMovieSceneTrack.html#a66a2ac02126d76efaa511e08c83db140">更多...</a><br /></td></tr>
+<tr class="separator:a66a2ac02126d76efaa511e08c83db140"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ff8852c6239645e62391ff649b7cd69"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a5ff8852c6239645e62391ff649b7cd69">GetSectionToKey</a> () const</td></tr>
+<tr class="memdesc:a5ff8852c6239645e62391ff649b7cd69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the section we want to key.  <a href="../../db/d68/classUMovieSceneTrack.html#a5ff8852c6239645e62391ff649b7cd69">更多...</a><br /></td></tr>
+<tr class="separator:a5ff8852c6239645e62391ff649b7cd69"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a56b3dee4ef9cfef69e325c9a85178791"><td class="memItemLeft" align="right" valign="top"><a id="a56b3dee4ef9cfef69e325c9a85178791" name="a56b3dee4ef9cfef69e325c9a85178791"></a>
+<a class="el" href="../../d2/d49/structFMovieSceneBlendTypeField.html">FMovieSceneBlendTypeField</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetSupportedBlendTypes</b> () const</td></tr>
+<tr class="memdesc:a56b3dee4ef9cfef69e325c9a85178791"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets what kind of blending is supported by this section <br /></td></tr>
+<tr class="separator:a56b3dee4ef9cfef69e325c9a85178791"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37bd475acf809947c0c84c399a53541d"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a37bd475acf809947c0c84c399a53541d">GetTrackName</a> () const</td></tr>
+<tr class="separator:a37bd475acf809947c0c84c399a53541d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a941ad8151faedc4e46fc546776776967"><td class="memItemLeft" align="right" valign="top">virtual MOVIESCENE_API <a class="el" href="../../db/d30/classTInlineValue.html">FMovieSceneTrackSegmentBlenderPtr</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a941ad8151faedc4e46fc546776776967">GetTrackSegmentBlender</a> () const</td></tr>
+<tr class="memdesc:a941ad8151faedc4e46fc546776776967"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get compiler rules to use when compiling sections that overlap on different rows.  <a href="../../db/d68/classUMovieSceneTrack.html#a941ad8151faedc4e46fc546776776967">更多...</a><br /></td></tr>
+<tr class="separator:a941ad8151faedc4e46fc546776776967"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae50fa014c184f1ca3321b7d0cda3aadd"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#ae50fa014c184f1ca3321b7d0cda3aadd">HasSection</a> (const <a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> &amp;Section) const</td></tr>
+<tr class="memdesc:ae50fa014c184f1ca3321b7d0cda3aadd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks to see if the section is in this track.  <a href="../../db/d68/classUMovieSceneTrack.html#ae50fa014c184f1ca3321b7d0cda3aadd">更多...</a><br /></td></tr>
+<tr class="separator:ae50fa014c184f1ca3321b7d0cda3aadd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a244737970628e75c38c06f1aa9babf67"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a244737970628e75c38c06f1aa9babf67">IsEmpty</a> () const</td></tr>
+<tr class="separator:a244737970628e75c38c06f1aa9babf67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d91a9eb6c18de903b2ec0575054562f"><td class="memItemLeft" align="right" valign="top">MOVIESCENE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a6d91a9eb6c18de903b2ec0575054562f">IsEvalDisabled</a> () const</td></tr>
+<tr class="separator:a6d91a9eb6c18de903b2ec0575054562f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d5f552e89436a40ea67a5610432ec49"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a7d5f552e89436a40ea67a5610432ec49">PreCompile</a> ()</td></tr>
+<tr class="memdesc:a7d5f552e89436a40ea67a5610432ec49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run the pre-compilation step for this track.  <a href="../../db/d68/classUMovieSceneTrack.html#a7d5f552e89436a40ea67a5610432ec49">更多...</a><br /></td></tr>
+<tr class="separator:a7d5f552e89436a40ea67a5610432ec49"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcc7e9d24b4f89f2e3ac4af4a31ed1cb"><td class="memItemLeft" align="right" valign="top"><a id="adcc7e9d24b4f89f2e3ac4af4a31ed1cb" name="adcc7e9d24b4f89f2e3ac4af4a31ed1cb"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveAllAnimationData</b> ()</td></tr>
+<tr class="memdesc:adcc7e9d24b4f89f2e3ac4af4a31ed1cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes animation data. <br /></td></tr>
+<tr class="separator:adcc7e9d24b4f89f2e3ac4af4a31ed1cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a59ce18b6dc5a4ea5cee4bbbadabfc6de"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a59ce18b6dc5a4ea5cee4bbbadabfc6de">RemoveSection</a> (<a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> &amp;Section)</td></tr>
+<tr class="memdesc:a59ce18b6dc5a4ea5cee4bbbadabfc6de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a section from this track.  <a href="../../db/d68/classUMovieSceneTrack.html#a59ce18b6dc5a4ea5cee4bbbadabfc6de">更多...</a><br /></td></tr>
+<tr class="separator:a59ce18b6dc5a4ea5cee4bbbadabfc6de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4f00bda7fdfdd13921e7190d10d86d0e"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a4f00bda7fdfdd13921e7190d10d86d0e">RemoveSectionAt</a> (int32 SectionIndex)</td></tr>
+<tr class="memdesc:a4f00bda7fdfdd13921e7190d10d86d0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a section from this track at a particular index  <a href="../../db/d68/classUMovieSceneTrack.html#a4f00bda7fdfdd13921e7190d10d86d0e">更多...</a><br /></td></tr>
+<tr class="separator:a4f00bda7fdfdd13921e7190d10d86d0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97536d229b3a02b9e10d51e4e1758915"><td class="memItemLeft" align="right" valign="top"><a id="a97536d229b3a02b9e10d51e4e1758915" name="a97536d229b3a02b9e10d51e4e1758915"></a>
+MOVIESCENE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>SetEvalDisabled</b> (bool bEvalDisabled)</td></tr>
+<tr class="memdesc:a97536d229b3a02b9e10d51e4e1758915"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by Sequencer to set whether evaluation of this track should be disabled due to mute/solo settings <br /></td></tr>
+<tr class="separator:a97536d229b3a02b9e10d51e4e1758915"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af58b3eb066ca1628fd9e2c7f6c9ac665"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#af58b3eb066ca1628fd9e2c7f6c9ac665">SetSectionToKey</a> (<a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> *InSection)</td></tr>
+<tr class="memdesc:af58b3eb066ca1628fd9e2c7f6c9ac665"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set This Section as the one to key.  <a href="../../db/d68/classUMovieSceneTrack.html#af58b3eb066ca1628fd9e2c7f6c9ac665">更多...</a><br /></td></tr>
+<tr class="separator:af58b3eb066ca1628fd9e2c7f6c9ac665"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2fbe610d6f0b715292560d3c3750e6e8"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a2fbe610d6f0b715292560d3c3750e6e8">SupportsMultipleRows</a> () const</td></tr>
+<tr class="separator:a2fbe610d6f0b715292560d3c3750e6e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14371ad3fc5abbfd098657cb7c120e04"><td class="memItemLeft" align="right" valign="top"><a id="a14371ad3fc5abbfd098657cb7c120e04" name="a14371ad3fc5abbfd098657cb7c120e04"></a>
+virtual MOVIESCENE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateEasing</b> ()</td></tr>
+<tr class="memdesc:a14371ad3fc5abbfd098657cb7c120e04"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update all auto-generated easing curves for all sections in this track <br /></td></tr>
+<tr class="separator:a14371ad3fc5abbfd098657cb7c120e04"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:aac1328e48283c84d4b0d3436d65ecdca"><td class="memItemLeft" align="right" valign="top"><a id="aac1328e48283c84d4b0d3436d65ecdca" name="aac1328e48283c84d4b0d3436d65ecdca"></a>
+<a class="el" href="../../d1/d3c/structFMovieSceneTrackEvalOptions.html">FMovieSceneTrackEvalOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><b>EvalOptions</b></td></tr>
+<tr class="memdesc:aac1328e48283c84d4b0d3436d65ecdca"><td class="mdescLeft">&#160;</td><td class="mdescRight">General evaluation options for a given track <br /></td></tr>
+<tr class="separator:aac1328e48283c84d4b0d3436d65ecdca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a6bbc68080b18b56fce53399fc62d8bd9"><td class="memItemLeft" align="right" valign="top">virtual MOVIESCENE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a6bbc68080b18b56fce53399fc62d8bd9">IsPostLoadThreadSafe</a> () const override</td></tr>
+<tr class="memdesc:a6bbc68080b18b56fce53399fc62d8bd9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called during async load to determine if PostLoad can be called on the loading thread.  <a href="../../db/d68/classUMovieSceneTrack.html#a6bbc68080b18b56fce53399fc62d8bd9">更多...</a><br /></td></tr>
+<tr class="separator:a6bbc68080b18b56fce53399fc62d8bd9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14e6540a4c33adad49c0d40540389960"><td class="memItemLeft" align="right" valign="top">virtual MOVIESCENE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#a14e6540a4c33adad49c0d40540389960">PostInitProperties</a> () override</td></tr>
+<tr class="memdesc:a14e6540a4c33adad49c0d40540389960"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called after the C++ constructor and after the properties have been initialized, including those loaded from config.  <a href="../../db/d68/classUMovieSceneTrack.html#a14e6540a4c33adad49c0d40540389960">更多...</a><br /></td></tr>
+<tr class="separator:a14e6540a4c33adad49c0d40540389960"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abfb765f766831fd6f55dbe0f938a2618"><td class="memItemLeft" align="right" valign="top">virtual MOVIESCENE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d68/classUMovieSceneTrack.html#abfb765f766831fd6f55dbe0f938a2618">PostLoad</a> () override</td></tr>
+<tr class="memdesc:abfb765f766831fd6f55dbe0f938a2618"><td class="mdescLeft">&#160;</td><td class="mdescRight">Do any object-specific cleanup required immediately after loading an object.  <a href="../../db/d68/classUMovieSceneTrack.html#abfb765f766831fd6f55dbe0f938a2618">更多...</a><br /></td></tr>
+<tr class="separator:abfb765f766831fd6f55dbe0f938a2618"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:abcb7ac4219754300f8cd28241f3361e4"><td class="memItemLeft" align="right" valign="top"><a id="abcb7ac4219754300f8cd28241f3361e4" name="abcb7ac4219754300f8cd28241f3361e4"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>bIsEvalDisabled</b></td></tr>
+<tr class="memdesc:abcb7ac4219754300f8cd28241f3361e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether evaluation of this track has been disabled via mute/solo <br /></td></tr>
+<tr class="separator:abcb7ac4219754300f8cd28241f3361e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94aed0dc45987956c3cf0adb801087d3"><td class="memItemLeft" align="right" valign="top"><a id="a94aed0dc45987956c3cf0adb801087d3" name="a94aed0dc45987956c3cf0adb801087d3"></a>
+<a class="el" href="../../d2/d49/structFMovieSceneBlendTypeField.html">FMovieSceneBlendTypeField</a>&#160;</td><td class="memItemRight" valign="bottom"><b>SupportedBlendTypes</b></td></tr>
+<tr class="memdesc:a94aed0dc45987956c3cf0adb801087d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Intentionally not a UPROPERTY so this isn't serialized <br /></td></tr>
+<tr class="separator:a94aed0dc45987956c3cf0adb801087d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Base class for a track in a Movie Scene </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a53e9e329a92d60e9ae1412ad50393aed" name="a53e9e329a92d60e9ae1412ad50393aed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53e9e329a92d60e9ae1412ad50393aed">&#9670;&#160;</a></span>AddSection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UMovieSceneTrack::AddSection </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> &amp;&#160;</td>
+          <td class="paramname"><em>Section</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a section to this track. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Section</td><td>The section to add. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d8/dc4/classUMovieSceneSpawnTrack.html#ac09b585562c9ce9da19f1a7c37bf9c57">UMovieSceneSpawnTrack</a>, <a class="el" href="../../d5/d19/classUMovieSceneSubTrack.html#a40ec7a8e7bbca31c6983e87875f3291d">UMovieSceneSubTrack</a>, <a class="el" href="../../dd/dab/classUMovieScene3DConstraintTrack.html#a8c137f81d6824cad3f8dc4ec2cc3e87f">UMovieScene3DConstraintTrack</a>, <a class="el" href="../../dc/dec/classUMovieSceneAudioTrack.html#aac9c4ad9b5d5fa87d0bebd272ea25a51">UMovieSceneAudioTrack</a>, <a class="el" href="../../db/d02/classUMovieSceneCameraCutTrack.html#a04ad047a5a0cbb43bc9ab11970237175">UMovieSceneCameraCutTrack</a>, <a class="el" href="../../d8/de7/classUMovieSceneCinematicShotTrack.html#ad41ace3e1fad5f668f712ee62fc6636d">UMovieSceneCinematicShotTrack</a>, <a class="el" href="../../d2/d91/classUMovieSceneEventTrack.html#a0ecec87fe6610c68bd11cf7f6a358cd3">UMovieSceneEventTrack</a>, <a class="el" href="../../db/d95/classUMovieSceneLevelVisibilityTrack.html#a34105b121b3959006a7536633c3a9cd4">UMovieSceneLevelVisibilityTrack</a>, <a class="el" href="../../db/dcc/classUMovieSceneMaterialTrack.html#ae30d3b9a3d38c840cf3dc08becbb29a6">UMovieSceneMaterialTrack</a>, <a class="el" href="../../d5/dc2/classUMovieSceneParticleParameterTrack.html#a5a7d963ed751fe1de84b4bb09859795c">UMovieSceneParticleParameterTrack</a>, <a class="el" href="../../d2/df1/classUMovieSceneParticleTrack.html#a77a4990eabc5f356ad202a3b6e184fd6">UMovieSceneParticleTrack</a>, <a class="el" href="../../df/dae/classUMovieScenePropertyTrack.html#af29261621bd7f83a64cc02acc3333c5c">UMovieScenePropertyTrack</a>, <a class="el" href="../../d2/de8/classUMovieSceneSkeletalAnimationTrack.html#a5b1f3cd5d2e3c9acac86ee53b69f6ce6">UMovieSceneSkeletalAnimationTrack</a> , 以及 <a class="el" href="../../d4/d51/classUMovieSceneStringTrack.html#a2649b03468556b499fcbe0650d014160">UMovieSceneStringTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="aaf879ce7d52e074a5756639de8405ec4" name="aaf879ce7d52e074a5756639de8405ec4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf879ce7d52e074a5756639de8405ec4">&#9670;&#160;</a></span>CreateNewSection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual class <a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> * UMovieSceneTrack::CreateNewSection </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generates a new section suitable for use with this track. </p>
+<dl class="section return"><dt>返回</dt><dd>a new section suitable for use with this track. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/dc4/classUMovieSceneSpawnTrack.html#ac5aa5feac08030a56a2b209dc671b1b2">UMovieSceneSpawnTrack</a>, <a class="el" href="../../d5/d19/classUMovieSceneSubTrack.html#a33bd9945e5297ef58b11c8043d4acc94">UMovieSceneSubTrack</a>, <a class="el" href="../../d9/dc1/classUMovieScene3DAttachTrack.html#abfe5b7d7ce30a0c825e38677668c9832">UMovieScene3DAttachTrack</a>, <a class="el" href="../../d5/d03/classUMovieScene3DTransformTrack.html#a961e5b3f808a49cd1fe56f13dbe58d2c">UMovieScene3DTransformTrack</a>, <a class="el" href="../../d6/d8c/classUMovieSceneActorReferenceTrack.html#a25f86d2374e454d940bf884d143c0c22">UMovieSceneActorReferenceTrack</a>, <a class="el" href="../../dc/dec/classUMovieSceneAudioTrack.html#a5015b9c7100e679ff58622a0b0ca5b55">UMovieSceneAudioTrack</a>, <a class="el" href="../../d3/dc0/classUMovieSceneBoolTrack.html#ac0e9facbed3ecb2be91276fc1000b600">UMovieSceneBoolTrack</a>, <a class="el" href="../../d8/d6c/classUMovieSceneByteTrack.html#ad984d4ca4913a8710370f514f283ffc5">UMovieSceneByteTrack</a>, <a class="el" href="../../db/d02/classUMovieSceneCameraCutTrack.html#a6fa14cc2ea13dce1b7d78af609d92d9f">UMovieSceneCameraCutTrack</a>, <a class="el" href="../../d8/de7/classUMovieSceneCinematicShotTrack.html#a1f74afc886d8cfddb34977fe50005be5">UMovieSceneCinematicShotTrack</a>, <a class="el" href="../../d1/d97/classUMovieSceneColorTrack.html#aada43289dacd918da20aba23b4c92f9e">UMovieSceneColorTrack</a>, <a class="el" href="../../da/d9e/classUMovieSceneEnumTrack.html#a48e781e1004c505a3dc984dfb3b5194d">UMovieSceneEnumTrack</a>, <a class="el" href="../../d2/db7/classUMovieSceneEulerTransformTrack.html#acd907d19ce522529f6d30b488e7b2d99">UMovieSceneEulerTransformTrack</a>, <a class="el" href="../../d2/d91/classUMovieSceneEventTrack.html#ac9d30cdc6dcd7d85bb616fcf0c9a0687">UMovieSceneEventTrack</a>, <a class="el" href="../../d3/da1/classUMovieSceneFadeTrack.html#a96b174f9e471f8d70b199a8b5f158845">UMovieSceneFadeTrack</a>, <a class="el" href="../../df/dcb/classUMovieSceneFloatTrack.html#a963a468bd72b12fe601f6c777b1d1db3">UMovieSceneFloatTrack</a>, <a class="el" href="../../dc/db1/classUMovieSceneIntegerTrack.html#a01d70949529b89d531da9b271bd29929">UMovieSceneIntegerTrack</a>, <a class="el" href="../../db/d95/classUMovieSceneLevelVisibilityTrack.html#a70e3397da04f50fb2db5dac1c934f17b">UMovieSceneLevelVisibilityTrack</a>, <a class="el" href="../../d2/d47/classUMovieSceneMaterialParameterCollectionTrack.html#a4680c3a87b52b8945e583c801618c792">UMovieSceneMaterialParameterCollectionTrack</a>, <a class="el" href="../../db/dcc/classUMovieSceneMaterialTrack.html#a253861ad10d57938406f5ff362c90c8f">UMovieSceneMaterialTrack</a>, <a class="el" href="../../d5/dc2/classUMovieSceneParticleParameterTrack.html#af40cb0aa1a6fb720062a04eecbadd74c">UMovieSceneParticleParameterTrack</a>, <a class="el" href="../../d2/df1/classUMovieSceneParticleTrack.html#afc2bf28214379affbe89063f9c28b206">UMovieSceneParticleTrack</a>, <a class="el" href="../../d2/de8/classUMovieSceneSkeletalAnimationTrack.html#a045382ad7fe323bd527abb0dddf3229c">UMovieSceneSkeletalAnimationTrack</a>, <a class="el" href="../../d7/d8d/classUMovieSceneSlomoTrack.html#a025d232320b79d6e62d581ddc3f624f6">UMovieSceneSlomoTrack</a>, <a class="el" href="../../d4/d51/classUMovieSceneStringTrack.html#a91c19568470f51214092907de323680f">UMovieSceneStringTrack</a>, <a class="el" href="../../d5/d69/classUMovieSceneTransformTrack.html#ae423bea21ff534da88e840b6a964fb45">UMovieSceneTransformTrack</a>, <a class="el" href="../../d4/d6a/classUMovieSceneVectorTrack.html#a722f746abd0157c6eeca6343e8073aa7">UMovieSceneVectorTrack</a>, <a class="el" href="../../df/dfa/classUMovieSceneVisibilityTrack.html#aae7155435eb37cce4031dd13713ddf70">UMovieSceneVisibilityTrack</a>, <a class="el" href="../../d1/d84/classUMovieScene2DTransformTrack.html#a45eb021ed7d2be5436e074f1f0ea8e30">UMovieScene2DTransformTrack</a> , 以及 <a class="el" href="../../d7/dec/classUMovieSceneMarginTrack.html#a1d1b8d98584822a1b58303c49d8a30b7">UMovieSceneMarginTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="ad375ae0b3c79183e723b0d38027f748b" name="ad375ae0b3c79183e723b0d38027f748b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad375ae0b3c79183e723b0d38027f748b">&#9670;&#160;</a></span>FixRowIndices()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MOVIESCENE_API bool UMovieSceneTrack::FixRowIndices </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Updates the row indices of sections owned by this track so that all row indices which are used are consecutive with no gaps. </p>
+<dl class="section return"><dt>返回</dt><dd>Whether or not fixes were made. </dd></dl>
+
+</div>
+</div>
+<a id="aadd6d58b33519092f0b4717d1a0cd488" name="aadd6d58b33519092f0b4717d1a0cd488"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aadd6d58b33519092f0b4717d1a0cd488">&#9670;&#160;</a></span>GetAllSections()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> * &gt; &amp; UMovieSceneTrack::GetAllSections </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when all the sections of the track need to be retrieved. </p>
+<dl class="section return"><dt>返回</dt><dd>List of all the sections in the track. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/dc4/classUMovieSceneSpawnTrack.html#adbe2071e28576b03aa1bac29d5b12802">UMovieSceneSpawnTrack</a>, <a class="el" href="../../d5/d19/classUMovieSceneSubTrack.html#a137dfe2bcce2a1a688a204ea219fd798">UMovieSceneSubTrack</a>, <a class="el" href="../../dd/dab/classUMovieScene3DConstraintTrack.html#a0c1189b2da7985c9f0af0a07f21a2319">UMovieScene3DConstraintTrack</a>, <a class="el" href="../../dc/dec/classUMovieSceneAudioTrack.html#a9738a2e8d3408a626010b6edd01c85c9">UMovieSceneAudioTrack</a>, <a class="el" href="../../db/d02/classUMovieSceneCameraCutTrack.html#a2b418088592d60c04320ca83f6803fc5">UMovieSceneCameraCutTrack</a>, <a class="el" href="../../d2/d91/classUMovieSceneEventTrack.html#a774c837543620ce646d1ce46e9241c32">UMovieSceneEventTrack</a>, <a class="el" href="../../db/d95/classUMovieSceneLevelVisibilityTrack.html#aa1fa8de37464449d7647db277df5adbc">UMovieSceneLevelVisibilityTrack</a>, <a class="el" href="../../db/dcc/classUMovieSceneMaterialTrack.html#a7d21bb52d6228d3d46a18770dadc942a">UMovieSceneMaterialTrack</a>, <a class="el" href="../../d5/dc2/classUMovieSceneParticleParameterTrack.html#a57fe83393dc62126e594ff4363b75924">UMovieSceneParticleParameterTrack</a>, <a class="el" href="../../d2/df1/classUMovieSceneParticleTrack.html#ada531896730cee7c8a46a7ada29d6e30">UMovieSceneParticleTrack</a>, <a class="el" href="../../df/dae/classUMovieScenePropertyTrack.html#aeccfd6fd385e801cef1ff85d060f5013">UMovieScenePropertyTrack</a>, <a class="el" href="../../d2/de8/classUMovieSceneSkeletalAnimationTrack.html#a617ef663a7f0d2d538dde966526d24e1">UMovieSceneSkeletalAnimationTrack</a> , 以及 <a class="el" href="../../d4/d51/classUMovieSceneStringTrack.html#a6ecf9db86065541c70d737d0acd60bec">UMovieSceneStringTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="a3a72c36cf9937bacc8c2f6657710e75b" name="a3a72c36cf9937bacc8c2f6657710e75b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a72c36cf9937bacc8c2f6657710e75b">&#9670;&#160;</a></span>GetEvaluationFieldVersion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int8 UMovieSceneTrack::GetEvaluationFieldVersion </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Retrieve a version number for the logic implemented in PopulateEvaluationTree. </p>
+<p >The evaluation field is cached with the data and is invalidated if the data signature changes, or if this version number changes. You should bump this version number if you start/stop overriding, or otherwise change the logic, of PopulateEvaluationTree. </p>
+
+<p>被 <a class="el" href="../../d8/de7/classUMovieSceneCinematicShotTrack.html#acddd915bb95dbe2d5367a6d32b105cde">UMovieSceneCinematicShotTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="a66a2ac02126d76efaa511e08c83db140" name="a66a2ac02126d76efaa511e08c83db140"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66a2ac02126d76efaa511e08c83db140">&#9670;&#160;</a></span>GetRowSegmentBlender()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual MOVIESCENE_API <a class="el" href="../../db/d30/classTInlineValue.html">FMovieSceneTrackRowSegmentBlenderPtr</a> UMovieSceneTrack::GetRowSegmentBlender </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get compiler rules to use when compiling sections that overlap on the same row. </p>
+<p >These define how to deal with overlapping sections and empty space on a row </p>
+
+</div>
+</div>
+<a id="a5ff8852c6239645e62391ff649b7cd69" name="a5ff8852c6239645e62391ff649b7cd69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ff8852c6239645e62391ff649b7cd69">&#9670;&#160;</a></span>GetSectionToKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> * UMovieSceneTrack::GetSectionToKey </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the section we want to key. </p>
+<p >If track doesn't support layered blends it will return nulltpr. </p><dl class="section return"><dt>返回</dt><dd>The section to key if one exists </dd></dl>
+
+<p>被 <a class="el" href="../../df/dae/classUMovieScenePropertyTrack.html#a11c2dcb30170a35ad9ac0d57edd1d2c4">UMovieScenePropertyTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="a37bd475acf809947c0c84c399a53541d" name="a37bd475acf809947c0c84c399a53541d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37bd475acf809947c0c84c399a53541d">&#9670;&#160;</a></span>GetTrackName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/d53/classFName.html">FName</a> UMovieSceneTrack::GetTrackName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>The name that makes this track unique from other track of the same class. </dd></dl>
+
+<p>被 <a class="el" href="../../de/dd0/classUMovieSceneComponentMaterialTrack.html#add1bce22c0cbfa55275a8973a246cafe">UMovieSceneComponentMaterialTrack</a> , 以及 <a class="el" href="../../d2/da5/classUMovieSceneWidgetMaterialTrack.html#a08713298e82619a9673e9bd7fe8af063">UMovieSceneWidgetMaterialTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="a941ad8151faedc4e46fc546776776967" name="a941ad8151faedc4e46fc546776776967"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a941ad8151faedc4e46fc546776776967">&#9670;&#160;</a></span>GetTrackSegmentBlender()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual MOVIESCENE_API <a class="el" href="../../db/d30/classTInlineValue.html">FMovieSceneTrackSegmentBlenderPtr</a> UMovieSceneTrack::GetTrackSegmentBlender </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get compiler rules to use when compiling sections that overlap on different rows. </p>
+<p >These define how to deal with overlapping sections and empty space at the track level </p>
+
+</div>
+</div>
+<a id="ae50fa014c184f1ca3321b7d0cda3aadd" name="ae50fa014c184f1ca3321b7d0cda3aadd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae50fa014c184f1ca3321b7d0cda3aadd">&#9670;&#160;</a></span>HasSection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool UMovieSceneTrack::HasSection </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> &amp;&#160;</td>
+          <td class="paramname"><em>Section</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks to see if the section is in this track. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Section</td><td>The section to query for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the section is in this track. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/dc4/classUMovieSceneSpawnTrack.html#af0560832308d9e1c95e7c04396010a94">UMovieSceneSpawnTrack</a>, <a class="el" href="../../d5/d19/classUMovieSceneSubTrack.html#a4b4e7deb2a64afd38889dfe7213a27c4">UMovieSceneSubTrack</a>, <a class="el" href="../../dd/dab/classUMovieScene3DConstraintTrack.html#ac4c81e4690c2152cbd2decfb3e589636">UMovieScene3DConstraintTrack</a>, <a class="el" href="../../dc/dec/classUMovieSceneAudioTrack.html#a62939fa14103146c91987f270953bcfc">UMovieSceneAudioTrack</a>, <a class="el" href="../../d2/d91/classUMovieSceneEventTrack.html#a82d7aed0101b882cb8b25bf41c4d3184">UMovieSceneEventTrack</a>, <a class="el" href="../../db/d95/classUMovieSceneLevelVisibilityTrack.html#a08a7f3167a3c7a0c9fc8f4d9f3770165">UMovieSceneLevelVisibilityTrack</a>, <a class="el" href="../../db/dcc/classUMovieSceneMaterialTrack.html#a0851ed5644aac15112b7bcf71cc33d02">UMovieSceneMaterialTrack</a>, <a class="el" href="../../d5/dc2/classUMovieSceneParticleParameterTrack.html#a475ed0ee6888df5af08304992a6eee87">UMovieSceneParticleParameterTrack</a>, <a class="el" href="../../d2/df1/classUMovieSceneParticleTrack.html#ac7e4369f69f028f53beb42ade953aaf9">UMovieSceneParticleTrack</a>, <a class="el" href="../../df/dae/classUMovieScenePropertyTrack.html#ad78d97768cda8f5e56feea07938e693e">UMovieScenePropertyTrack</a>, <a class="el" href="../../d2/de8/classUMovieSceneSkeletalAnimationTrack.html#a857ac37dc0d063078224309e2c7bbadd">UMovieSceneSkeletalAnimationTrack</a> , 以及 <a class="el" href="../../d4/d51/classUMovieSceneStringTrack.html#a21d363705652f9e0c3799eb7cd0b389d">UMovieSceneStringTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="a244737970628e75c38c06f1aa9babf67" name="a244737970628e75c38c06f1aa9babf67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a244737970628e75c38c06f1aa9babf67">&#9670;&#160;</a></span>IsEmpty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool UMovieSceneTrack::IsEmpty </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>Whether or not this track has any data in it. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/dc4/classUMovieSceneSpawnTrack.html#a65f6ffd68c31ccb8b60bc108fa90bd86">UMovieSceneSpawnTrack</a>, <a class="el" href="../../d5/d19/classUMovieSceneSubTrack.html#ae0f1e4f51a9b789823a07e697d4f53c0">UMovieSceneSubTrack</a>, <a class="el" href="../../dd/dab/classUMovieScene3DConstraintTrack.html#a01f8e6e669b9acb84512dbacf987f077">UMovieScene3DConstraintTrack</a>, <a class="el" href="../../dc/dec/classUMovieSceneAudioTrack.html#a14436c7622115c1b20b3fe0707d65c34">UMovieSceneAudioTrack</a>, <a class="el" href="../../d2/d91/classUMovieSceneEventTrack.html#ab6135e0a207dcac0a43edf9e2497f69d">UMovieSceneEventTrack</a>, <a class="el" href="../../db/d95/classUMovieSceneLevelVisibilityTrack.html#a521a37d3ef22aee0dcd51f55c6d63cec">UMovieSceneLevelVisibilityTrack</a>, <a class="el" href="../../db/dcc/classUMovieSceneMaterialTrack.html#afc26b747cb7e0549662b6875285044be">UMovieSceneMaterialTrack</a>, <a class="el" href="../../d5/dc2/classUMovieSceneParticleParameterTrack.html#ac46d1a244dfdc8112ec79795df56606f">UMovieSceneParticleParameterTrack</a>, <a class="el" href="../../d2/df1/classUMovieSceneParticleTrack.html#a8ddb294ed7dfce9fa8fac732f1ab075c">UMovieSceneParticleTrack</a>, <a class="el" href="../../df/dae/classUMovieScenePropertyTrack.html#a7bb0ce28bb135c794dbf474eeb111078">UMovieScenePropertyTrack</a>, <a class="el" href="../../d2/de8/classUMovieSceneSkeletalAnimationTrack.html#a477aa2c6a2180e4073fba8a776aabc00">UMovieSceneSkeletalAnimationTrack</a> , 以及 <a class="el" href="../../d4/d51/classUMovieSceneStringTrack.html#a023b9ceded696e2743617a853bcdef7c">UMovieSceneStringTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="a6d91a9eb6c18de903b2ec0575054562f" name="a6d91a9eb6c18de903b2ec0575054562f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d91a9eb6c18de903b2ec0575054562f">&#9670;&#160;</a></span>IsEvalDisabled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">MOVIESCENE_API bool UMovieSceneTrack::IsEvalDisabled </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>Whether evaluation of this track should be disabled due to mute/solo settings </dd></dl>
+
+</div>
+</div>
+<a id="a6bbc68080b18b56fce53399fc62d8bd9" name="a6bbc68080b18b56fce53399fc62d8bd9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bbc68080b18b56fce53399fc62d8bd9">&#9670;&#160;</a></span>IsPostLoadThreadSafe()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual MOVIESCENE_API bool UMovieSceneTrack::IsPostLoadThreadSafe </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called during async load to determine if PostLoad can be called on the loading thread. </p>
+<dl class="section return"><dt>返回</dt><dd>true if this object's PostLoad is thread safe </dd></dl>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a1011f99898b5b8613c0f2d45a7673e3f">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a14e6540a4c33adad49c0d40540389960" name="a14e6540a4c33adad49c0d40540389960"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14e6540a4c33adad49c0d40540389960">&#9670;&#160;</a></span>PostInitProperties()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual MOVIESCENE_API void UMovieSceneTrack::PostInitProperties </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called after the C++ constructor and after the properties have been initialized, including those loaded from config. </p>
+<p >This is called before any serialization or other setup has happened. </p>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a599b07310870ea60eeb57d4edbeca668">UObject</a> .</p>
+
+</div>
+</div>
+<a id="abfb765f766831fd6f55dbe0f938a2618" name="abfb765f766831fd6f55dbe0f938a2618"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfb765f766831fd6f55dbe0f938a2618">&#9670;&#160;</a></span>PostLoad()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual MOVIESCENE_API void UMovieSceneTrack::PostLoad </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Do any object-specific cleanup required immediately after loading an object. </p>
+<p >This is not called for newly-created objects, and by default will always execute on the game thread. </p>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a77e580f9f109594d45d96986957aaced">UObject</a> .</p>
+
+<p>被 <a class="el" href="../../d8/dc4/classUMovieSceneSpawnTrack.html#acd578e3c7250e25fececc52e4925873b">UMovieSceneSpawnTrack</a>, <a class="el" href="../../d8/d6c/classUMovieSceneByteTrack.html#a090ea1243e6e76911e1b07ef5145cf76">UMovieSceneByteTrack</a>, <a class="el" href="../../da/d9e/classUMovieSceneEnumTrack.html#a1e266c7d05245132d5f4d1ce22d7a180">UMovieSceneEnumTrack</a>, <a class="el" href="../../df/dae/classUMovieScenePropertyTrack.html#af44c273dd3499e88258ffc69afef8001">UMovieScenePropertyTrack</a>, <a class="el" href="../../d2/de8/classUMovieSceneSkeletalAnimationTrack.html#adf9c1ad40925fa08963ec093828efec6">UMovieSceneSkeletalAnimationTrack</a> , 以及 <a class="el" href="../../df/dfa/classUMovieSceneVisibilityTrack.html#a6e22c00b23bb9551b5d439a907ba56f5">UMovieSceneVisibilityTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="a7d5f552e89436a40ea67a5610432ec49" name="a7d5f552e89436a40ea67a5610432ec49"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d5f552e89436a40ea67a5610432ec49">&#9670;&#160;</a></span>PreCompile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UMovieSceneTrack::PreCompile </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Run the pre-compilation step for this track. </p>
+<p >This method is called by the sequence compiler and is not meant to be called by 3rd party code. </p>
+
+</div>
+</div>
+<a id="a59ce18b6dc5a4ea5cee4bbbadabfc6de" name="a59ce18b6dc5a4ea5cee4bbbadabfc6de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59ce18b6dc5a4ea5cee4bbbadabfc6de">&#9670;&#160;</a></span>RemoveSection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UMovieSceneTrack::RemoveSection </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> &amp;&#160;</td>
+          <td class="paramname"><em>Section</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes a section from this track. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Section</td><td>The section to remove. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d8/dc4/classUMovieSceneSpawnTrack.html#a462c9d6b9995dfde049638dda4499a3c">UMovieSceneSpawnTrack</a>, <a class="el" href="../../d5/d19/classUMovieSceneSubTrack.html#a9cded7e23dea5afa0181efa5ca0badef">UMovieSceneSubTrack</a>, <a class="el" href="../../dd/dab/classUMovieScene3DConstraintTrack.html#ab592ea1cedaa22ffe049d12ea5c14398">UMovieScene3DConstraintTrack</a>, <a class="el" href="../../dc/dec/classUMovieSceneAudioTrack.html#a7e2d3b32ba2d0f23fa64821b72fa9b6c">UMovieSceneAudioTrack</a>, <a class="el" href="../../db/d02/classUMovieSceneCameraCutTrack.html#a1469d96fd14c07851315ee7f9d0e9c46">UMovieSceneCameraCutTrack</a>, <a class="el" href="../../d8/de7/classUMovieSceneCinematicShotTrack.html#a38d4cd569e423bed753662d3305c26cd">UMovieSceneCinematicShotTrack</a>, <a class="el" href="../../d2/d91/classUMovieSceneEventTrack.html#a70064703f3de5522188b932b463ee30e">UMovieSceneEventTrack</a>, <a class="el" href="../../db/d95/classUMovieSceneLevelVisibilityTrack.html#af5d37dfb3a8295511033d19c2d4b1d3d">UMovieSceneLevelVisibilityTrack</a>, <a class="el" href="../../db/dcc/classUMovieSceneMaterialTrack.html#a8eb43cc74999305f49d96c1b116a5cb8">UMovieSceneMaterialTrack</a>, <a class="el" href="../../d5/dc2/classUMovieSceneParticleParameterTrack.html#affe6c55c2c1df690e05d9cb0c4a8f571">UMovieSceneParticleParameterTrack</a>, <a class="el" href="../../d2/df1/classUMovieSceneParticleTrack.html#a473cdb40b625564435e4f7d649dc8ebb">UMovieSceneParticleTrack</a>, <a class="el" href="../../df/dae/classUMovieScenePropertyTrack.html#a940a0ba7271bb995e0e53a5a33b6b2ec">UMovieScenePropertyTrack</a>, <a class="el" href="../../d2/de8/classUMovieSceneSkeletalAnimationTrack.html#a741fa6dbb760bc43bbb7826dca8edae3">UMovieSceneSkeletalAnimationTrack</a> , 以及 <a class="el" href="../../d4/d51/classUMovieSceneStringTrack.html#a71d9fbc7a1e08c4b4cf8d8479f4d4d08">UMovieSceneStringTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="a4f00bda7fdfdd13921e7190d10d86d0e" name="a4f00bda7fdfdd13921e7190d10d86d0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f00bda7fdfdd13921e7190d10d86d0e">&#9670;&#160;</a></span>RemoveSectionAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UMovieSceneTrack::RemoveSectionAt </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SectionIndex</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes a section from this track at a particular index </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SectionIndex</td><td>The section index to remove. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d8/dc4/classUMovieSceneSpawnTrack.html#aa6bb3d783f618a20bf85c48c27e1fc7c">UMovieSceneSpawnTrack</a>, <a class="el" href="../../d5/d19/classUMovieSceneSubTrack.html#aa4c001056376d8b1885334d51d347e15">UMovieSceneSubTrack</a>, <a class="el" href="../../dd/dab/classUMovieScene3DConstraintTrack.html#a4031cc6c20395107d1f50a8517b2db8e">UMovieScene3DConstraintTrack</a>, <a class="el" href="../../dc/dec/classUMovieSceneAudioTrack.html#aba02f3e02806c255d9c83578ce435941">UMovieSceneAudioTrack</a>, <a class="el" href="../../db/d02/classUMovieSceneCameraCutTrack.html#a502b72a0245bb7f64873f216a13a7f8b">UMovieSceneCameraCutTrack</a>, <a class="el" href="../../d8/de7/classUMovieSceneCinematicShotTrack.html#a346e0ffdda30b4c3a69f48456f2f3ed9">UMovieSceneCinematicShotTrack</a>, <a class="el" href="../../d2/d91/classUMovieSceneEventTrack.html#a684c27db2616685adeacc3752ae36fbb">UMovieSceneEventTrack</a>, <a class="el" href="../../db/d95/classUMovieSceneLevelVisibilityTrack.html#aa1cdd44a396fbf94c1e2449c1261c8c3">UMovieSceneLevelVisibilityTrack</a>, <a class="el" href="../../db/dcc/classUMovieSceneMaterialTrack.html#a53bb8a49ebf999b4223e368475f71152">UMovieSceneMaterialTrack</a>, <a class="el" href="../../d5/dc2/classUMovieSceneParticleParameterTrack.html#a1074b3169f07762141cb5f5d618e5f86">UMovieSceneParticleParameterTrack</a>, <a class="el" href="../../d2/df1/classUMovieSceneParticleTrack.html#a20591d0d503a9648b844b59270dee8d4">UMovieSceneParticleTrack</a>, <a class="el" href="../../df/dae/classUMovieScenePropertyTrack.html#a609a58913f131d7915b092781cacb66e">UMovieScenePropertyTrack</a>, <a class="el" href="../../d2/de8/classUMovieSceneSkeletalAnimationTrack.html#a9a98dc8faae0ab3cd54be68c32bd2a10">UMovieSceneSkeletalAnimationTrack</a> , 以及 <a class="el" href="../../d4/d51/classUMovieSceneStringTrack.html#afd85db1e272e35ccdfae3a74d44b0435">UMovieSceneStringTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="af58b3eb066ca1628fd9e2c7f6c9ac665" name="af58b3eb066ca1628fd9e2c7f6c9ac665"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af58b3eb066ca1628fd9e2c7f6c9ac665">&#9670;&#160;</a></span>SetSectionToKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UMovieSceneTrack::SetSectionToKey </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/da5/classUMovieSceneSection.html">UMovieSceneSection</a> *&#160;</td>
+          <td class="paramname"><em>InSection</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set This Section as the one to key. </p>
+<p >If track doesn't support layered blends then don't implement </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InSection</td><td>Section that we want to key </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../df/dae/classUMovieScenePropertyTrack.html#a16a0b86af29bdf0c99142c19f9ca66b0">UMovieScenePropertyTrack</a> 重载.</p>
+
+</div>
+</div>
+<a id="a2fbe610d6f0b715292560d3c3750e6e8" name="a2fbe610d6f0b715292560d3c3750e6e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fbe610d6f0b715292560d3c3750e6e8">&#9670;&#160;</a></span>SupportsMultipleRows()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool UMovieSceneTrack::SupportsMultipleRows </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>Whether or not this track supports multiple row indices. </dd></dl>
+
+<p>被 <a class="el" href="../../d5/d19/classUMovieSceneSubTrack.html#ace3ae485622ca5928be160080f812506">UMovieSceneSubTrack</a>, <a class="el" href="../../dc/dec/classUMovieSceneAudioTrack.html#a2225f36cc0aa8aa25450a304bfd1e6f4">UMovieSceneAudioTrack</a>, <a class="el" href="../../db/d02/classUMovieSceneCameraCutTrack.html#a9befc06d9937cb4f54993027b998451d">UMovieSceneCameraCutTrack</a>, <a class="el" href="../../d8/de7/classUMovieSceneCinematicShotTrack.html#ab303cd0d8f3e778d8a590a6fe54ada5b">UMovieSceneCinematicShotTrack</a>, <a class="el" href="../../d2/d91/classUMovieSceneEventTrack.html#a17d35f73797b6e29e7ceea7f2739d2ba">UMovieSceneEventTrack</a>, <a class="el" href="../../db/d95/classUMovieSceneLevelVisibilityTrack.html#ad849727eeeb6b06a040436fca16291db">UMovieSceneLevelVisibilityTrack</a> , 以及 <a class="el" href="../../d2/de8/classUMovieSceneSkeletalAnimationTrack.html#a8826c63029b2c7d2390d1edfab4aebec">UMovieSceneSkeletalAnimationTrack</a> 重载.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>MovieSceneTrack.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FPakInfo结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../d0/dd4/structFPakInfo-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FPakInfo结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Struct which holds pak file info (version, index offset, hash value).  
+ <a href="../../d6/d0b/structFPakInfo.html#details">更多...</a></p>
+
+<p><code>#include &lt;IPlatformFilePak.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:af1f560e2ba2fc0d48d09123aacbcd317"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom">{ <a class="el" href="../../d6/d0b/structFPakInfo.html#af1f560e2ba2fc0d48d09123aacbcd317a3a4586ede972980d6465744ebc6009d9">PakFile_Magic</a> = 0x5A6F12E1
+, <a class="el" href="../../d6/d0b/structFPakInfo.html#af1f560e2ba2fc0d48d09123aacbcd317acff98a2e62a3c861c074ccaafc6a7ffd">MaxChunkDataSize</a> = 64*1024
+, <a class="el" href="../../d6/d0b/structFPakInfo.html#af1f560e2ba2fc0d48d09123aacbcd317a0242febd3cdc20aab49d52bf3a41531a">CompressionMethodNameLen</a> = 32
+, <a class="el" href="../../d6/d0b/structFPakInfo.html#af1f560e2ba2fc0d48d09123aacbcd317a3d14722c7998e40ecc2fabce22dc0105">MaxNumCompressionMethods</a> =5
+ }</td></tr>
+<tr class="separator:af1f560e2ba2fc0d48d09123aacbcd317"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3d393656c39c4cdea072f24a4017566"><td class="memItemLeft" align="right" valign="top"><a id="ae3d393656c39c4cdea072f24a4017566" name="ae3d393656c39c4cdea072f24a4017566"></a>enum &#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="memdesc:ae3d393656c39c4cdea072f24a4017566"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version numbers. <br /></td></tr>
+<tr class="separator:ae3d393656c39c4cdea072f24a4017566"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a88030a90c1dfd5715e95dbbf23f32e79"><td class="memItemLeft" align="right" valign="top"><a id="a88030a90c1dfd5715e95dbbf23f32e79" name="a88030a90c1dfd5715e95dbbf23f32e79"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FPakInfo</b> ()</td></tr>
+<tr class="memdesc:a88030a90c1dfd5715e95dbbf23f32e79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor. <br /></td></tr>
+<tr class="separator:a88030a90c1dfd5715e95dbbf23f32e79"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3bbcb01dda0ea3476d56078d40c68b4d"><td class="memItemLeft" align="right" valign="top">int64&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d0b/structFPakInfo.html#a3bbcb01dda0ea3476d56078d40c68b4d">GetSerializedSize</a> (int32 InVersion=PakFile_Version_Latest) const</td></tr>
+<tr class="memdesc:a3bbcb01dda0ea3476d56078d40c68b4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the size of data serialized by this struct.  <a href="../../d6/d0b/structFPakInfo.html#a3bbcb01dda0ea3476d56078d40c68b4d">更多...</a><br /></td></tr>
+<tr class="separator:a3bbcb01dda0ea3476d56078d40c68b4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a172553c006fa77cd369098ec053f3518"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d0b/structFPakInfo.html#a172553c006fa77cd369098ec053f3518">Serialize</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar, int32 InVersion)</td></tr>
+<tr class="memdesc:a172553c006fa77cd369098ec053f3518"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes this struct.  <a href="../../d6/d0b/structFPakInfo.html#a172553c006fa77cd369098ec053f3518">更多...</a><br /></td></tr>
+<tr class="separator:a172553c006fa77cd369098ec053f3518"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:a385d8857ad9ebf575b0f6667e5c51894"><td class="memItemLeft" align="right" valign="top"><a id="a385d8857ad9ebf575b0f6667e5c51894" name="a385d8857ad9ebf575b0f6667e5c51894"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bEncryptedIndex</b></td></tr>
+<tr class="memdesc:a385d8857ad9ebf575b0f6667e5c51894"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flag indicating if the pak index has been encrypted. <br /></td></tr>
+<tr class="separator:a385d8857ad9ebf575b0f6667e5c51894"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac80196286f8392db2368d70b35cb0e85"><td class="memItemLeft" align="right" valign="top"><a id="ac80196286f8392db2368d70b35cb0e85" name="ac80196286f8392db2368d70b35cb0e85"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d0/d53/classFName.html">FName</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CompressionMethods</b></td></tr>
+<tr class="memdesc:ac80196286f8392db2368d70b35cb0e85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compression methods used in this pak file (FNames, saved as FStrings) <br /></td></tr>
+<tr class="separator:ac80196286f8392db2368d70b35cb0e85"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1604edae6b7278cacb9993995d4e5442"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/d29/structFGuid.html">FGuid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d0b/structFPakInfo.html#a1604edae6b7278cacb9993995d4e5442">EncryptionKeyGuid</a></td></tr>
+<tr class="memdesc:a1604edae6b7278cacb9993995d4e5442"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encryption key guid.  <a href="../../d6/d0b/structFPakInfo.html#a1604edae6b7278cacb9993995d4e5442">更多...</a><br /></td></tr>
+<tr class="separator:a1604edae6b7278cacb9993995d4e5442"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a925b47144528c60f31799364b2557721"><td class="memItemLeft" align="right" valign="top"><a id="a925b47144528c60f31799364b2557721" name="a925b47144528c60f31799364b2557721"></a>
+<a class="el" href="../../df/d38/classFSHAHash.html">FSHAHash</a>&#160;</td><td class="memItemRight" valign="bottom"><b>IndexHash</b></td></tr>
+<tr class="memdesc:a925b47144528c60f31799364b2557721"><td class="mdescLeft">&#160;</td><td class="mdescRight">SHA1 of the bytes in the index, used to check for data corruption when loading the index. <br /></td></tr>
+<tr class="separator:a925b47144528c60f31799364b2557721"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a537bfec8d1b78ce14685da9e07fce724"><td class="memItemLeft" align="right" valign="top"><a id="a537bfec8d1b78ce14685da9e07fce724" name="a537bfec8d1b78ce14685da9e07fce724"></a>
+int64&#160;</td><td class="memItemRight" valign="bottom"><b>IndexOffset</b></td></tr>
+<tr class="memdesc:a537bfec8d1b78ce14685da9e07fce724"><td class="mdescLeft">&#160;</td><td class="mdescRight">Offset to pak file index. <br /></td></tr>
+<tr class="separator:a537bfec8d1b78ce14685da9e07fce724"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab5cdfaa667e0dd6e615cfde4faeb3f2e"><td class="memItemLeft" align="right" valign="top"><a id="ab5cdfaa667e0dd6e615cfde4faeb3f2e" name="ab5cdfaa667e0dd6e615cfde4faeb3f2e"></a>
+int64&#160;</td><td class="memItemRight" valign="bottom"><b>IndexSize</b></td></tr>
+<tr class="memdesc:ab5cdfaa667e0dd6e615cfde4faeb3f2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Size (in bytes) of pak file index. <br /></td></tr>
+<tr class="separator:ab5cdfaa667e0dd6e615cfde4faeb3f2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aef22604e39f973641285436b4d965144"><td class="memItemLeft" align="right" valign="top"><a id="aef22604e39f973641285436b4d965144" name="aef22604e39f973641285436b4d965144"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>Magic</b></td></tr>
+<tr class="memdesc:aef22604e39f973641285436b4d965144"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pak file magic value. <br /></td></tr>
+<tr class="separator:aef22604e39f973641285436b4d965144"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae83243513867dfc6029a2b9d58760008"><td class="memItemLeft" align="right" valign="top"><a id="ae83243513867dfc6029a2b9d58760008" name="ae83243513867dfc6029a2b9d58760008"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>Version</b></td></tr>
+<tr class="memdesc:ae83243513867dfc6029a2b9d58760008"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pak file version. <br /></td></tr>
+<tr class="separator:ae83243513867dfc6029a2b9d58760008"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Struct which holds pak file info (version, index offset, hash value). </p>
+</div><h2 class="groupheader">成员枚举类型说明</h2>
+<a id="af1f560e2ba2fc0d48d09123aacbcd317" name="af1f560e2ba2fc0d48d09123aacbcd317"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1f560e2ba2fc0d48d09123aacbcd317">&#9670;&#160;</a></span>anonymous enum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">anonymous enum</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="af1f560e2ba2fc0d48d09123aacbcd317a3a4586ede972980d6465744ebc6009d9" name="af1f560e2ba2fc0d48d09123aacbcd317a3a4586ede972980d6465744ebc6009d9"></a>PakFile_Magic&#160;</td><td class="fielddoc"><p >Magic number to use in header </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af1f560e2ba2fc0d48d09123aacbcd317acff98a2e62a3c861c074ccaafc6a7ffd" name="af1f560e2ba2fc0d48d09123aacbcd317acff98a2e62a3c861c074ccaafc6a7ffd"></a>MaxChunkDataSize&#160;</td><td class="fielddoc"><p >Size of cached data. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af1f560e2ba2fc0d48d09123aacbcd317a0242febd3cdc20aab49d52bf3a41531a" name="af1f560e2ba2fc0d48d09123aacbcd317a0242febd3cdc20aab49d52bf3a41531a"></a>CompressionMethodNameLen&#160;</td><td class="fielddoc"><p >Length of a compression format name </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af1f560e2ba2fc0d48d09123aacbcd317a3d14722c7998e40ecc2fabce22dc0105" name="af1f560e2ba2fc0d48d09123aacbcd317a3d14722c7998e40ecc2fabce22dc0105"></a>MaxNumCompressionMethods&#160;</td><td class="fielddoc"><p >Number of allowed different methods </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a3bbcb01dda0ea3476d56078d40c68b4d" name="a3bbcb01dda0ea3476d56078d40c68b4d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3bbcb01dda0ea3476d56078d40c68b4d">&#9670;&#160;</a></span>GetSerializedSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int64 FPakInfo::GetSerializedSize </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InVersion</em> = <code>PakFile_Version_Latest</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the size of data serialized by this struct. </p>
+<dl class="section return"><dt>返回</dt><dd>Serialized data size. </dd></dl>
+
+</div>
+</div>
+<a id="a172553c006fa77cd369098ec053f3518" name="a172553c006fa77cd369098ec053f3518"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a172553c006fa77cd369098ec053f3518">&#9670;&#160;</a></span>Serialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FPakInfo::Serialize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InVersion</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes this struct. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Ar</td><td>Archive to serialize data with. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a1604edae6b7278cacb9993995d4e5442" name="a1604edae6b7278cacb9993995d4e5442"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1604edae6b7278cacb9993995d4e5442">&#9670;&#160;</a></span>EncryptionKeyGuid</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> FPakInfo::EncryptionKeyGuid</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Encryption key guid. </p>
+<p >Empty if we should use the embedded key. </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>IPlatformFilePak.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

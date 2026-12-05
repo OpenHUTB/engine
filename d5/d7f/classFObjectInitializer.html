@@ -1,0 +1,736 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FObjectInitializer类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../d3/d01/classFObjectInitializer-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FObjectInitializer类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Internal class to finalize <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> creation (initialize properties) after the real C++ constructor is called.  
+ <a href="../../d5/d7f/classFObjectInitializer.html#details">更多...</a></p>
+
+<p><code>#include &lt;UObjectGlobals.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a34dba974837dace1d420266569596ebd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#a34dba974837dace1d420266569596ebd">CreateDefaultSubobject</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Outer, <a class="el" href="../../d0/d53/classFName.html">FName</a> SubobjectFName, <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *ReturnType, <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *ClassToCreateByDefault, bool bIsRequired, bool bIsTransient) const</td></tr>
+<tr class="memdesc:a34dba974837dace1d420266569596ebd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a component or subobject  <a href="../../d5/d7f/classFObjectInitializer.html#a34dba974837dace1d420266569596ebd">更多...</a><br /></td></tr>
+<tr class="separator:a34dba974837dace1d420266569596ebd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9af26d248b690207fb2272a39639ed5c"><td class="memTemplParams" colspan="2">template&lt;class TReturnType &gt; </td></tr>
+<tr class="memitem:a9af26d248b690207fb2272a39639ed5c"><td class="memTemplItemLeft" align="right" valign="top">TReturnType *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#a9af26d248b690207fb2272a39639ed5c">CreateDefaultSubobject</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Outer, <a class="el" href="../../d0/d53/classFName.html">FName</a> SubobjectName, bool bTransient=false) const</td></tr>
+<tr class="memdesc:a9af26d248b690207fb2272a39639ed5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a component or subobject  <a href="../../d5/d7f/classFObjectInitializer.html#a9af26d248b690207fb2272a39639ed5c">更多...</a><br /></td></tr>
+<tr class="separator:a9af26d248b690207fb2272a39639ed5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ff3dd031cb36aef2100452e3ccd7b9f"><td class="memTemplParams" colspan="2">template&lt;class TReturnType , class TClassToConstructByDefault &gt; </td></tr>
+<tr class="memitem:a4ff3dd031cb36aef2100452e3ccd7b9f"><td class="memTemplItemLeft" align="right" valign="top">TReturnType *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#a4ff3dd031cb36aef2100452e3ccd7b9f">CreateDefaultSubobject</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Outer, <a class="el" href="../../d0/d53/classFName.html">FName</a> SubobjectName, bool bTransient=false) const</td></tr>
+<tr class="memdesc:a4ff3dd031cb36aef2100452e3ccd7b9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a component or subobject  <a href="../../d5/d7f/classFObjectInitializer.html#a4ff3dd031cb36aef2100452e3ccd7b9f">更多...</a><br /></td></tr>
+<tr class="separator:a4ff3dd031cb36aef2100452e3ccd7b9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa270d1d3cdb42d23ed09924e2e055fa"><td class="memTemplParams" colspan="2">template&lt;class TReturnType &gt; </td></tr>
+<tr class="memitem:aaa270d1d3cdb42d23ed09924e2e055fa"><td class="memTemplItemLeft" align="right" valign="top">TReturnType *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#aaa270d1d3cdb42d23ed09924e2e055fa">CreateEditorOnlyDefaultSubobject</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Outer, <a class="el" href="../../d0/d53/classFName.html">FName</a> SubobjectName, bool bTransient=false) const</td></tr>
+<tr class="memdesc:aaa270d1d3cdb42d23ed09924e2e055fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a component or subobject only to be used with the editor.  <a href="../../d5/d7f/classFObjectInitializer.html#aaa270d1d3cdb42d23ed09924e2e055fa">更多...</a><br /></td></tr>
+<tr class="separator:aaa270d1d3cdb42d23ed09924e2e055fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71205fdca2213399d914b6b63c1a66e3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#a71205fdca2213399d914b6b63c1a66e3">CreateEditorOnlyDefaultSubobject</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Outer, <a class="el" href="../../d0/d53/classFName.html">FName</a> SubobjectName, <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *ReturnType, bool bTransient=false) const</td></tr>
+<tr class="memdesc:a71205fdca2213399d914b6b63c1a66e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a component or subobject only to be used with the editor.  <a href="../../d5/d7f/classFObjectInitializer.html#a71205fdca2213399d914b6b63c1a66e3">更多...</a><br /></td></tr>
+<tr class="separator:a71205fdca2213399d914b6b63c1a66e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a593d312e95e84fa768e178e82ade641f"><td class="memTemplParams" colspan="2">template&lt;class TReturnType &gt; </td></tr>
+<tr class="memitem:a593d312e95e84fa768e178e82ade641f"><td class="memTemplItemLeft" align="right" valign="top">TReturnType *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#a593d312e95e84fa768e178e82ade641f">CreateOptionalDefaultSubobject</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Outer, <a class="el" href="../../d0/d53/classFName.html">FName</a> SubobjectName, bool bTransient=false) const</td></tr>
+<tr class="memdesc:a593d312e95e84fa768e178e82ade641f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create optional component or subobject.  <a href="../../d5/d7f/classFObjectInitializer.html#a593d312e95e84fa768e178e82ade641f">更多...</a><br /></td></tr>
+<tr class="separator:a593d312e95e84fa768e178e82ade641f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d1ff318e3661e6705a42045fd0dd36c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> const &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#a5d1ff318e3661e6705a42045fd0dd36c">DoNotCreateDefaultSubobject</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> SubobjectName) const</td></tr>
+<tr class="memdesc:a5d1ff318e3661e6705a42045fd0dd36c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indicates that a base class should not create a component  <a href="../../d5/d7f/classFObjectInitializer.html#a5d1ff318e3661e6705a42045fd0dd36c">更多...</a><br /></td></tr>
+<tr class="separator:a5d1ff318e3661e6705a42045fd0dd36c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac956e895bb18d4becb2cbfdf1218233b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#ac956e895bb18d4becb2cbfdf1218233b">FObjectInitializer</a> ()</td></tr>
+<tr class="memdesc:ac956e895bb18d4becb2cbfdf1218233b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default Constructor, used when you are using the C++ "new" syntax.  <a href="../../d5/d7f/classFObjectInitializer.html#ac956e895bb18d4becb2cbfdf1218233b">更多...</a><br /></td></tr>
+<tr class="separator:ac956e895bb18d4becb2cbfdf1218233b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa64aad8dd9eca52b783c4d0f0b12e358"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#aa64aad8dd9eca52b783c4d0f0b12e358">FObjectInitializer</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *InObj, <a class="el" href="../../df/def/classUObject.html">UObject</a> *InObjectArchetype, bool bInCopyTransientsFromClassDefaults, bool bInShouldInitializeProps, struct FObjectInstancingGraph *InInstanceGraph=nullptr)</td></tr>
+<tr class="memdesc:aa64aad8dd9eca52b783c4d0f0b12e358"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor  <a href="../../d5/d7f/classFObjectInitializer.html#aa64aad8dd9eca52b783c4d0f0b12e358">更多...</a><br /></td></tr>
+<tr class="separator:aa64aad8dd9eca52b783c4d0f0b12e358"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a788f4771e143c35350f48eec45ccdb5c"><td class="memItemLeft" align="right" valign="top"><a id="a788f4771e143c35350f48eec45ccdb5c" name="a788f4771e143c35350f48eec45ccdb5c"></a>
+FORCEINLINE <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetArchetype</b> () const</td></tr>
+<tr class="memdesc:a788f4771e143c35350f48eec45ccdb5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the archetype that this object will copy properties from later <br /></td></tr>
+<tr class="separator:a788f4771e143c35350f48eec45ccdb5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a673d30e637f548e07bde42dbebe55daa"><td class="memItemLeft" align="right" valign="top"><a id="a673d30e637f548e07bde42dbebe55daa" name="a673d30e637f548e07bde42dbebe55daa"></a>
+<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetClass</b> () const</td></tr>
+<tr class="memdesc:a673d30e637f548e07bde42dbebe55daa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the class of the object that is being constructed <br /></td></tr>
+<tr class="separator:a673d30e637f548e07bde42dbebe55daa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72a74a6f57394ab1854e84ffea74a178"><td class="memItemLeft" align="right" valign="top"><a id="a72a74a6f57394ab1854e84ffea74a178" name="a72a74a6f57394ab1854e84ffea74a178"></a>
+FORCEINLINE <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetObj</b> () const</td></tr>
+<tr class="memdesc:a72a74a6f57394ab1854e84ffea74a178"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the object that is being constructed <br /></td></tr>
+<tr class="separator:a72a74a6f57394ab1854e84ffea74a178"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac3cdae2f13832fe6287b69e30f5b1404"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
+<tr class="memitem:ac3cdae2f13832fe6287b69e30f5b1404"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> const &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#ac3cdae2f13832fe6287b69e30f5b1404">SetDefaultSubobjectClass</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> SubobjectName) const</td></tr>
+<tr class="memdesc:ac3cdae2f13832fe6287b69e30f5b1404"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the class to use for a subobject defined in a base class, the class must be a subclass of the class used by the base class.  <a href="../../d5/d7f/classFObjectInitializer.html#ac3cdae2f13832fe6287b69e30f5b1404">更多...</a><br /></td></tr>
+<tr class="separator:ac3cdae2f13832fe6287b69e30f5b1404"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6752f9781b341217e3a8b71371b7305d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> const &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#a6752f9781b341217e3a8b71371b7305d">SetDefaultSubobjectClass</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> SubobjectName, <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *Class) const</td></tr>
+<tr class="memdesc:a6752f9781b341217e3a8b71371b7305d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the class to use for a subobject defined in a base class, the class must be a subclass of the class used by the base class.  <a href="../../d5/d7f/classFObjectInitializer.html#a6752f9781b341217e3a8b71371b7305d">更多...</a><br /></td></tr>
+<tr class="separator:a6752f9781b341217e3a8b71371b7305d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:af430b0539029f9bf4a6436bd5b5ee31b"><td class="memItemLeft" align="right" valign="top"><a id="af430b0539029f9bf4a6436bd5b5ee31b" name="af430b0539029f9bf4a6436bd5b5ee31b"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>AssertIfInConstructor</b> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Outer, const TCHAR *ErrorMessage)</td></tr>
+<tr class="memdesc:af430b0539029f9bf4a6436bd5b5ee31b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asserts with the specified message if code is executed inside <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> constructor <br /></td></tr>
+<tr class="separator:af430b0539029f9bf4a6436bd5b5ee31b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ab3a5eb9bb94e7fabd8f722288da7c7"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d7f/classFObjectInitializer.html#a3ab3a5eb9bb94e7fabd8f722288da7c7">Get</a> ()</td></tr>
+<tr class="memdesc:a3ab3a5eb9bb94e7fabd8f722288da7c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets ObjectInitializer for the currently constructed object.  <a href="../../d5/d7f/classFObjectInitializer.html#a3ab3a5eb9bb94e7fabd8f722288da7c7">更多...</a><br /></td></tr>
+<tr class="separator:a3ab3a5eb9bb94e7fabd8f722288da7c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:ab87100b7e465d222dd94458d40c304ed"><td class="memItemLeft" align="right" valign="top"><a id="ab87100b7e465d222dd94458d40c304ed" name="ab87100b7e465d222dd94458d40c304ed"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>FScriptIntegrationObjectHelper</b></td></tr>
+<tr class="separator:ab87100b7e465d222dd94458d40c304ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a883e79be52bfec451a0e77abbe93eaa5"><td class="memItemLeft" align="right" valign="top"><a id="a883e79be52bfec451a0e77abbe93eaa5" name="a883e79be52bfec451a0e77abbe93eaa5"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>UObject</b></td></tr>
+<tr class="separator:a883e79be52bfec451a0e77abbe93eaa5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Internal class to finalize <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> creation (initialize properties) after the real C++ constructor is called. </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="ac956e895bb18d4becb2cbfdf1218233b" name="ac956e895bb18d4becb2cbfdf1218233b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac956e895bb18d4becb2cbfdf1218233b">&#9670;&#160;</a></span>FObjectInitializer() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FObjectInitializer::FObjectInitializer </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Default Constructor, used when you are using the C++ "new" syntax. </p>
+<p >UObject::UObject will set the object pointer </p>
+
+</div>
+</div>
+<a id="aa64aad8dd9eca52b783c4d0f0b12e358" name="aa64aad8dd9eca52b783c4d0f0b12e358"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa64aad8dd9eca52b783c4d0f0b12e358">&#9670;&#160;</a></span>FObjectInitializer() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FObjectInitializer::FObjectInitializer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>InObj</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>InObjectArchetype</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bInCopyTransientsFromClassDefaults</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bInShouldInitializeProps</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">struct FObjectInstancingGraph *&#160;</td>
+          <td class="paramname"><em>InInstanceGraph</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Constructor </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InObj</td><td>object to initialize, from static allocate object, after construction </td></tr>
+    <tr><td class="paramname">InObjectArchetype</td><td>object to initialize properties from </td></tr>
+    <tr><td class="paramname">bInCopyTransientsFromClassDefaults</td><td>- if true, copy transient from the class defaults instead of the pass in archetype ptr (often these are the same) </td></tr>
+    <tr><td class="paramname">bInShouldInitializeProps</td><td>false is a special case for changing base classes in UCCMake </td></tr>
+    <tr><td class="paramname">InInstanceGraph</td><td>passed instance graph </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a34dba974837dace1d420266569596ebd" name="a34dba974837dace1d420266569596ebd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34dba974837dace1d420266569596ebd">&#9670;&#160;</a></span>CreateDefaultSubobject() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/def/classUObject.html">UObject</a> * FObjectInitializer::CreateDefaultSubobject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Outer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>SubobjectFName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>ReturnType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>ClassToCreateByDefault</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bIsRequired</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bIsTransient</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Create a component or subobject </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TReturnType</td><td>class of return type, all overrides must be of this type </td></tr>
+    <tr><td class="paramname">TClassToConstructByDefault</td><td>if the derived class has not overridden, create a component of this type (default is TReturnType) </td></tr>
+    <tr><td class="paramname">Outer</td><td>outer to construct the subobject in </td></tr>
+    <tr><td class="paramname">SubobjectName</td><td>name of the new component </td></tr>
+    <tr><td class="paramname">bIsRequired</td><td>true if the component is required and will always be created even if DoNotCreateDefaultSubobject was specified. </td></tr>
+    <tr><td class="paramname">bIsTransient</td><td>true if the component is being assigned to a transient property </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9af26d248b690207fb2272a39639ed5c" name="a9af26d248b690207fb2272a39639ed5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9af26d248b690207fb2272a39639ed5c">&#9670;&#160;</a></span>CreateDefaultSubobject() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class TReturnType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TReturnType * FObjectInitializer::CreateDefaultSubobject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Outer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>SubobjectName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bTransient</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a component or subobject </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TReturnType</td><td>class of return type, all overrides must be of this type </td></tr>
+    <tr><td class="paramname">Outer</td><td>outer to construct the subobject in </td></tr>
+    <tr><td class="paramname">SubobjectName</td><td>name of the new component </td></tr>
+    <tr><td class="paramname">bTransient</td><td>true if the component is being assigned to a transient property </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4ff3dd031cb36aef2100452e3ccd7b9f" name="a4ff3dd031cb36aef2100452e3ccd7b9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ff3dd031cb36aef2100452e3ccd7b9f">&#9670;&#160;</a></span>CreateDefaultSubobject() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class TReturnType , class TClassToConstructByDefault &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TReturnType * FObjectInitializer::CreateDefaultSubobject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Outer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>SubobjectName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bTransient</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a component or subobject </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TReturnType</td><td>class of return type, all overrides must be of this type </td></tr>
+    <tr><td class="paramname">TClassToConstructByDefault</td><td>class to construct by default </td></tr>
+    <tr><td class="paramname">Outer</td><td>outer to construct the subobject in </td></tr>
+    <tr><td class="paramname">SubobjectName</td><td>name of the new component </td></tr>
+    <tr><td class="paramname">bTransient</td><td>true if the component is being assigned to a transient property </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aaa270d1d3cdb42d23ed09924e2e055fa" name="aaa270d1d3cdb42d23ed09924e2e055fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa270d1d3cdb42d23ed09924e2e055fa">&#9670;&#160;</a></span>CreateEditorOnlyDefaultSubobject() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class TReturnType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TReturnType * FObjectInitializer::CreateEditorOnlyDefaultSubobject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Outer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>SubobjectName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bTransient</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a component or subobject only to be used with the editor. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TReturnType</td><td>class of return type, all overrides must be of this type </td></tr>
+    <tr><td class="paramname">Outer</td><td>outer to construct the subobject in </td></tr>
+    <tr><td class="paramname">SubobjectName</td><td>name of the new component </td></tr>
+    <tr><td class="paramname">bTransient</td><td>true if the component is being assigned to a transient property </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a71205fdca2213399d914b6b63c1a66e3" name="a71205fdca2213399d914b6b63c1a66e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71205fdca2213399d914b6b63c1a66e3">&#9670;&#160;</a></span>CreateEditorOnlyDefaultSubobject() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/def/classUObject.html">UObject</a> * FObjectInitializer::CreateEditorOnlyDefaultSubobject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Outer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>SubobjectName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>ReturnType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bTransient</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Create a component or subobject only to be used with the editor. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TReturnType</td><td>class of return type, all overrides must be of this type </td></tr>
+    <tr><td class="paramname">Outer</td><td>outer to construct the subobject in </td></tr>
+    <tr><td class="paramname">ReturnType</td><td>type of the new component </td></tr>
+    <tr><td class="paramname">SubobjectName</td><td>name of the new component </td></tr>
+    <tr><td class="paramname">bTransient</td><td>true if the component is being assigned to a transient property </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a593d312e95e84fa768e178e82ade641f" name="a593d312e95e84fa768e178e82ade641f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a593d312e95e84fa768e178e82ade641f">&#9670;&#160;</a></span>CreateOptionalDefaultSubobject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class TReturnType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TReturnType * FObjectInitializer::CreateOptionalDefaultSubobject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Outer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>SubobjectName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bTransient</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create optional component or subobject. </p>
+<p >Optional subobjects may not get created when a derived class specified DoNotCreateDefaultSubobject with the subobject's name. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TReturnType</td><td>class of return type, all overrides must be of this type </td></tr>
+    <tr><td class="paramname">Outer</td><td>outer to construct the subobject in </td></tr>
+    <tr><td class="paramname">SubobjectName</td><td>name of the new component </td></tr>
+    <tr><td class="paramname">bTransient</td><td>true if the component is being assigned to a transient property </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5d1ff318e3661e6705a42045fd0dd36c" name="a5d1ff318e3661e6705a42045fd0dd36c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d1ff318e3661e6705a42045fd0dd36c">&#9670;&#160;</a></span>DoNotCreateDefaultSubobject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> const  &amp; FObjectInitializer::DoNotCreateDefaultSubobject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>SubobjectName</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Indicates that a base class should not create a component </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SubobjectName</td><td>name of the new component or subobject to not create </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a3ab3a5eb9bb94e7fabd8f722288da7c7" name="a3ab3a5eb9bb94e7fabd8f722288da7c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ab3a5eb9bb94e7fabd8f722288da7c7">&#9670;&#160;</a></span>Get()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> &amp; FObjectInitializer::Get </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets ObjectInitializer for the currently constructed object. </p>
+<p >Can only be used inside of a constructor of UObject-derived class. </p>
+
+</div>
+</div>
+<a id="ac3cdae2f13832fe6287b69e30f5b1404" name="ac3cdae2f13832fe6287b69e30f5b1404"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3cdae2f13832fe6287b69e30f5b1404">&#9670;&#160;</a></span>SetDefaultSubobjectClass() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> const  &amp; FObjectInitializer::SetDefaultSubobjectClass </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>SubobjectName</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the class to use for a subobject defined in a base class, the class must be a subclass of the class used by the base class. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SubobjectName</td><td>name of the new component or subobject </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6752f9781b341217e3a8b71371b7305d" name="a6752f9781b341217e3a8b71371b7305d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6752f9781b341217e3a8b71371b7305d">&#9670;&#160;</a></span>SetDefaultSubobjectClass() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> const  &amp; FObjectInitializer::SetDefaultSubobjectClass </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>SubobjectName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>Class</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the class to use for a subobject defined in a base class, the class must be a subclass of the class used by the base class. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SubobjectName</td><td>name of the new component or subobject </td></tr>
+    <tr><td class="paramname">Class</td><td>The class to use for the specified subobject or component. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>UObjectGlobals.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

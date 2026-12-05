@@ -1,0 +1,125 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: TSequenceHistory&lt; HistorySize &gt; 模板类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../de/d7e/classTSequenceHistory-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">TSequenceHistory&lt; HistorySize &gt; 模板类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Util class to manage history of received sequence numbers  
+ <a href="../../d1/d42/classTSequenceHistory.html#details">更多...</a></p>
+
+<p><code>#include &lt;SequenceHistory.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a79c841f213c195e5f07621f9175e79f5"><td class="memItemLeft" align="right" valign="top"><a id="a79c841f213c195e5f07621f9175e79f5" name="a79c841f213c195e5f07621f9175e79f5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddDeliveryStatus</b> (bool Delivered)</td></tr>
+<tr class="memdesc:a79c841f213c195e5f07621f9175e79f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Store delivery status, oldest will be dropped <br /></td></tr>
+<tr class="separator:a79c841f213c195e5f07621f9175e79f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac171c12cdba9cce0bf63276d46493147"><td class="memItemLeft" align="right" valign="top"><a id="ac171c12cdba9cce0bf63276d46493147" name="ac171c12cdba9cce0bf63276d46493147"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsDelivered</b> (SIZE_T Index) const</td></tr>
+<tr class="memdesc:ac171c12cdba9cce0bf63276d46493147"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query the status of a specific index, index 0 is last stored status <br /></td></tr>
+<tr class="separator:ac171c12cdba9cce0bf63276d46493147"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace4e4baec529d249d9bc78244b635b1d"><td class="memItemLeft" align="right" valign="top"><a id="ace4e4baec529d249d9bc78244b635b1d" name="ace4e4baec529d249d9bc78244b635b1d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Read</b> (FBitReader &amp;Reader, SIZE_T NumWords)</td></tr>
+<tr class="memdesc:ace4e4baec529d249d9bc78244b635b1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read history from BitStream <br /></td></tr>
+<tr class="separator:ace4e4baec529d249d9bc78244b635b1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aef1c1523bfb1fc90f14c11692f0c0ab1"><td class="memItemLeft" align="right" valign="top"><a id="aef1c1523bfb1fc90f14c11692f0c0ab1" name="aef1c1523bfb1fc90f14c11692f0c0ab1"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Reset</b> ()</td></tr>
+<tr class="memdesc:aef1c1523bfb1fc90f14c11692f0c0ab1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset <br /></td></tr>
+<tr class="separator:aef1c1523bfb1fc90f14c11692f0c0ab1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e1d43730135f071746b6ef1b68c003d"><td class="memItemLeft" align="right" valign="top"><a id="a9e1d43730135f071746b6ef1b68c003d" name="a9e1d43730135f071746b6ef1b68c003d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Write</b> (FBitWriter &amp;Writer, SIZE_T NumWords) const</td></tr>
+<tr class="memdesc:a9e1d43730135f071746b6ef1b68c003d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write history to BitStream <br /></td></tr>
+<tr class="separator:a9e1d43730135f071746b6ef1b68c003d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;SIZE_T HistorySize&gt;<br />
+class TSequenceHistory&lt; HistorySize &gt;</div><p >Util class to manage history of received sequence numbers </p>
+</div><hr/>该类的文档由以下文件生成:<ul>
+<li>SequenceHistory.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

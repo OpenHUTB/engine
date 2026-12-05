@@ -1,0 +1,194 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FExpressionGrammar类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d3/d09/classFExpressionGrammar-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FExpressionGrammar类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A lexical gammer defining how to parse an expression.  
+ <a href="../../d2/dc5/classFExpressionGrammar.html#details">更多...</a></p>
+
+<p><code>#include &lt;ExpressionParserTypes.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a650e523322768f9c5b805754d0cd7d67"><td class="memTemplParams" colspan="2">template&lt;typename TExpressionNode &gt; </td></tr>
+<tr class="memitem:a650e523322768f9c5b805754d0cd7d67"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d2/dc5/classFExpressionGrammar.html#a650e523322768f9c5b805754d0cd7d67">DefineBinaryOperator</a> (int32 InPrecedence, EAssociativity InAssociativity=EAssociativity::RightToLeft, bool bCanShortCircuit=false)</td></tr>
+<tr class="memdesc:a650e523322768f9c5b805754d0cd7d67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define a binary operator for the specified symbol, with the specified precedence and associativity NOTE: Associativity defaults to RightToLeft for legacy reasons.  <a href="../../d2/dc5/classFExpressionGrammar.html#a650e523322768f9c5b805754d0cd7d67">更多...</a><br /></td></tr>
+<tr class="separator:a650e523322768f9c5b805754d0cd7d67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a7f96552761f827249eddafc6911c9b"><td class="memTemplParams" colspan="2"><a id="a8a7f96552761f827249eddafc6911c9b" name="a8a7f96552761f827249eddafc6911c9b"></a>
+template&lt;typename TStartGroup , typename TEndGroup &gt; </td></tr>
+<tr class="memitem:a8a7f96552761f827249eddafc6911c9b"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>DefineGrouping</b> ()</td></tr>
+<tr class="memdesc:a8a7f96552761f827249eddafc6911c9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define a grouping operator from two expression node types <br /></td></tr>
+<tr class="separator:a8a7f96552761f827249eddafc6911c9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a946231c50c85122de15caa5ee32c5387"><td class="memTemplParams" colspan="2"><a id="a946231c50c85122de15caa5ee32c5387" name="a946231c50c85122de15caa5ee32c5387"></a>
+template&lt;typename TExpressionNode &gt; </td></tr>
+<tr class="memitem:a946231c50c85122de15caa5ee32c5387"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>DefinePostUnaryOperator</b> ()</td></tr>
+<tr class="memdesc:a946231c50c85122de15caa5ee32c5387"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define a post-unary operator for the specified symbol <br /></td></tr>
+<tr class="separator:a946231c50c85122de15caa5ee32c5387"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a278adb8dfa8e3223ed2b08e6eaa7b715"><td class="memTemplParams" colspan="2"><a id="a278adb8dfa8e3223ed2b08e6eaa7b715" name="a278adb8dfa8e3223ed2b08e6eaa7b715"></a>
+template&lt;typename TExpressionNode &gt; </td></tr>
+<tr class="memitem:a278adb8dfa8e3223ed2b08e6eaa7b715"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>DefinePreUnaryOperator</b> ()</td></tr>
+<tr class="memdesc:a278adb8dfa8e3223ed2b08e6eaa7b715"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define a pre-unary operator for the specified symbol <br /></td></tr>
+<tr class="separator:a278adb8dfa8e3223ed2b08e6eaa7b715"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf4fcf2d12a774b9cf3f2697f91fbf68"><td class="memItemLeft" align="right" valign="top"><a id="acf4fcf2d12a774b9cf3f2697f91fbf68" name="acf4fcf2d12a774b9cf3f2697f91fbf68"></a>
+const <a class="el" href="../../d6/dd7/structFOpParameters.html">FOpParameters</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetBinaryOperatorDefParameters</b> (const <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &amp;TypeId) const</td></tr>
+<tr class="memdesc:acf4fcf2d12a774b9cf3f2697f91fbf68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the binary operator precedence and associativity parameters, for the specified symbol, if any <br /></td></tr>
+<tr class="separator:acf4fcf2d12a774b9cf3f2697f91fbf68"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0725b0bccb2272e7072ea044891846df"><td class="memItemLeft" align="right" valign="top"><a id="a0725b0bccb2272e7072ea044891846df" name="a0725b0bccb2272e7072ea044891846df"></a>
+const <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetGrouping</b> (const <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &amp;TypeId) const</td></tr>
+<tr class="memdesc:a0725b0bccb2272e7072ea044891846df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve the corresponding grouping token for the specified open group type, or nullptr if it's not a group token <br /></td></tr>
+<tr class="separator:a0725b0bccb2272e7072ea044891846df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0954f4332f6e0a84cad05ca5de29603"><td class="memItemLeft" align="right" valign="top"><a id="aa0954f4332f6e0a84cad05ca5de29603" name="aa0954f4332f6e0a84cad05ca5de29603"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasPostUnaryOperator</b> (const <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &amp;TypeId) const</td></tr>
+<tr class="memdesc:aa0954f4332f6e0a84cad05ca5de29603"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if this grammar defines a post-unary operator for the specified symbol <br /></td></tr>
+<tr class="separator:aa0954f4332f6e0a84cad05ca5de29603"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae678c1734a9262ff0553aee6fff7e6c9"><td class="memItemLeft" align="right" valign="top"><a id="ae678c1734a9262ff0553aee6fff7e6c9" name="ae678c1734a9262ff0553aee6fff7e6c9"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasPreUnaryOperator</b> (const <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &amp;TypeId) const</td></tr>
+<tr class="memdesc:ae678c1734a9262ff0553aee6fff7e6c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if this grammar defines a pre-unary operator for the specified symbol <br /></td></tr>
+<tr class="separator:ae678c1734a9262ff0553aee6fff7e6c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A lexical gammer defining how to parse an expression. </p>
+<p >Clients must define the tokens and operators to be interpreted by the parser. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a650e523322768f9c5b805754d0cd7d67" name="a650e523322768f9c5b805754d0cd7d67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a650e523322768f9c5b805754d0cd7d67">&#9670;&#160;</a></span>DefineBinaryOperator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename TExpressionNode &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FExpressionGrammar::DefineBinaryOperator </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InPrecedence</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EAssociativity&#160;</td>
+          <td class="paramname"><em>InAssociativity</em> = <code>EAssociativity::RightToLeft</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bCanShortCircuit</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Define a binary operator for the specified symbol, with the specified precedence and associativity NOTE: Associativity defaults to RightToLeft for legacy reasons. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InPrecedence</td><td>The precedence (priority of execution) this operator should have </td></tr>
+    <tr><td class="paramname">InAssociativity</td><td>With operators of the same precedence, determines whether they execute left to right, or right to left </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ExpressionParserTypes.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

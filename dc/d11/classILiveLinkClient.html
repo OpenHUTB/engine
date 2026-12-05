@@ -1,0 +1,1004 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: ILiveLinkClient类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d1/d51/classILiveLinkClient-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">ILiveLinkClient类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for streaming and consuming data from external sources into UE4.  
+ <a href="../../dc/d11/classILiveLinkClient.html#details">更多...</a></p>
+
+<p><code>#include &lt;ILiveLinkClient.h&gt;</code></p>
+
+<p>继承自 ILiveLinkClient_Base_DEPRECATED .</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ae981c2f394e5d89fff2f83252e0e41f4"><td class="memItemLeft" align="right" valign="top"><a id="ae981c2f394e5d89fff2f83252e0e41f4" name="ae981c2f394e5d89fff2f83252e0e41f4"></a>
+virtual <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a>&#160;</td><td class="memItemRight" valign="bottom"><b>AddSource</b> (<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; ILiveLinkSource &gt; Source)=0</td></tr>
+<tr class="memdesc:ae981c2f394e5d89fff2f83252e0e41f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new live link source to the client <br /></td></tr>
+<tr class="separator:ae981c2f394e5d89fff2f83252e0e41f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1c3a0fcdfe3ca92f4bbe4a0eb19e274"><td class="memItemLeft" align="right" valign="top"><a id="ad1c3a0fcdfe3ca92f4bbe4a0eb19e274" name="ad1c3a0fcdfe3ca92f4bbe4a0eb19e274"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>AddVirtualSubject</b> (const FLiveLinkSubjectKey &amp;VirtualSubjectKey, <a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; ULiveLinkVirtualSubject &gt; VirtualSubjectClass)=0</td></tr>
+<tr class="memdesc:ad1c3a0fcdfe3ca92f4bbe4a0eb19e274"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new virtual subject to the client <br /></td></tr>
+<tr class="separator:ad1c3a0fcdfe3ca92f4bbe4a0eb19e274"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad926acd5aa62ca3bb5632c57ac247e2a"><td class="memItemLeft" align="right" valign="top"><a id="ad926acd5aa62ca3bb5632c57ac247e2a" name="ad926acd5aa62ca3bb5632c57ac247e2a"></a>
+virtual <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a>&#160;</td><td class="memItemRight" valign="bottom"><b>AddVirtualSubjectSource</b> (<a class="el" href="../../d0/d53/classFName.html">FName</a> SourceName)=0</td></tr>
+<tr class="memdesc:ad926acd5aa62ca3bb5632c57ac247e2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new live link VirtualSubject source to the client <br /></td></tr>
+<tr class="separator:ad926acd5aa62ca3bb5632c57ac247e2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9edef5ac98794b9e6d4dd70c59f7909d"><td class="memItemLeft" align="right" valign="top"><a id="a9edef5ac98794b9e6d4dd70c59f7909d" name="a9edef5ac98794b9e6d4dd70c59f7909d"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearAllSubjectsFrames_AnyThread</b> ()=0</td></tr>
+<tr class="memdesc:a9edef5ac98794b9e6d4dd70c59f7909d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear all subjects frames <br /></td></tr>
+<tr class="separator:a9edef5ac98794b9e6d4dd70c59f7909d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8e48ff87312fec5c7a4b1ac0eb9d180"><td class="memItemLeft" align="right" valign="top"><a id="ac8e48ff87312fec5c7a4b1ac0eb9d180" name="ac8e48ff87312fec5c7a4b1ac0eb9d180"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearSubjectsFrames_AnyThread</b> (const FLiveLinkSubjectKey &amp;SubjectKey)=0</td></tr>
+<tr class="memdesc:ac8e48ff87312fec5c7a4b1ac0eb9d180"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the stored frames associated with the subject <br /></td></tr>
+<tr class="separator:ac8e48ff87312fec5c7a4b1ac0eb9d180"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9907d77de40daed72d24569a04d8ee33"><td class="memItemLeft" align="right" valign="top"><a id="a9907d77de40daed72d24569a04d8ee33" name="a9907d77de40daed72d24569a04d8ee33"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearSubjectsFrames_AnyThread</b> (FLiveLinkSubjectName SubjectName)=0</td></tr>
+<tr class="memdesc:a9907d77de40daed72d24569a04d8ee33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the stored frames associated with the enabled subject <br /></td></tr>
+<tr class="separator:a9907d77de40daed72d24569a04d8ee33"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24e187cdec3b69a646c2a228468d679a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#a24e187cdec3b69a646c2a228468d679a">CreateSource</a> (const FLiveLinkSourcePreset &amp;SourcePreset)=0</td></tr>
+<tr class="memdesc:a24e187cdec3b69a646c2a228468d679a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create from the factory a new live link source and add it to the client.  <a href="../../dc/d11/classILiveLinkClient.html#a24e187cdec3b69a646c2a228468d679a">更多...</a><br /></td></tr>
+<tr class="separator:a24e187cdec3b69a646c2a228468d679a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a469c4455bd677b6fb063fc6e392f48de"><td class="memItemLeft" align="right" valign="top"><a id="a469c4455bd677b6fb063fc6e392f48de" name="a469c4455bd677b6fb063fc6e392f48de"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>CreateSubject</b> (const FLiveLinkSubjectPreset &amp;SubjectPreset)=0</td></tr>
+<tr class="memdesc:a469c4455bd677b6fb063fc6e392f48de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create and add a new live link subject to the client <br /></td></tr>
+<tr class="separator:a469c4455bd677b6fb063fc6e392f48de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfbed528afa638ce15e9579bcd5dc0df"><td class="memItemLeft" align="right" valign="top"><a id="acfbed528afa638ce15e9579bcd5dc0df" name="acfbed528afa638ce15e9579bcd5dc0df"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>DoesSubjectSupportsRole</b> (const FLiveLinkSubjectKey &amp;SubjectKey, <a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt; SupportedRole) const =0</td></tr>
+<tr class="memdesc:acfbed528afa638ce15e9579bcd5dc0df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a subject support a particular role, either directly or through a translator <br /></td></tr>
+<tr class="separator:acfbed528afa638ce15e9579bcd5dc0df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af5ea134ed45d25a690081896acc65006"><td class="memItemLeft" align="right" valign="top"><a id="af5ea134ed45d25a690081896acc65006" name="af5ea134ed45d25a690081896acc65006"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>DoesSubjectSupportsRole</b> (FLiveLinkSubjectName SubjectName, <a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt; SupportedRole) const =0</td></tr>
+<tr class="memdesc:af5ea134ed45d25a690081896acc65006"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a subject support a particular role, either directly or through a translator <br /></td></tr>
+<tr class="separator:af5ea134ed45d25a690081896acc65006"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f95408e0a46520f77acaee990d57773"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#a3f95408e0a46520f77acaee990d57773">EvaluateFrame_AnyThread</a> (FLiveLinkSubjectName SubjectName, <a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt; Role, <a class="el" href="../../d4/ddc/structFLiveLinkSubjectFrameData.html">FLiveLinkSubjectFrameData</a> &amp;OutFrame)=0</td></tr>
+<tr class="memdesc:a3f95408e0a46520f77acaee990d57773"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the evaluated subject snapshot for a specific role.  <a href="../../dc/d11/classILiveLinkClient.html#a3f95408e0a46520f77acaee990d57773">更多...</a><br /></td></tr>
+<tr class="separator:a3f95408e0a46520f77acaee990d57773"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad8be44b25718c1cadd339577e23d430"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#aad8be44b25718c1cadd339577e23d430">EvaluateFrameAtSceneTime_AnyThread</a> (FLiveLinkSubjectName SubjectName, const <a class="el" href="../../d4/df1/structFQualifiedFrameTime.html">FQualifiedFrameTime</a> &amp;SceneTime, <a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt; DesiredRole, <a class="el" href="../../d4/ddc/structFLiveLinkSubjectFrameData.html">FLiveLinkSubjectFrameData</a> &amp;OutFrame)=0</td></tr>
+<tr class="memdesc:aad8be44b25718c1cadd339577e23d430"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluates a subject for a specific role at a scene time.  <a href="../../dc/d11/classILiveLinkClient.html#aad8be44b25718c1cadd339577e23d430">更多...</a><br /></td></tr>
+<tr class="separator:aad8be44b25718c1cadd339577e23d430"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd36d380dc1d3ea981b13481af375d40"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#abd36d380dc1d3ea981b13481af375d40">EvaluateFrameAtWorldTime_AnyThread</a> (FLiveLinkSubjectName SubjectName, double WorldTime, <a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt; DesiredRole, <a class="el" href="../../d4/ddc/structFLiveLinkSubjectFrameData.html">FLiveLinkSubjectFrameData</a> &amp;OutFrame)=0</td></tr>
+<tr class="memdesc:abd36d380dc1d3ea981b13481af375d40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluates a subject for a specific role.  <a href="../../dc/d11/classILiveLinkClient.html#abd36d380dc1d3ea981b13481af375d40">更多...</a><br /></td></tr>
+<tr class="separator:abd36d380dc1d3ea981b13481af375d40"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a786f34599cc40d606809c889bfbd4566"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#a786f34599cc40d606809c889bfbd4566">EvaluateFrameFromSource_AnyThread</a> (const FLiveLinkSubjectKey &amp;SubjectKey, <a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt; Role, <a class="el" href="../../d4/ddc/structFLiveLinkSubjectFrameData.html">FLiveLinkSubjectFrameData</a> &amp;OutFrame)=0</td></tr>
+<tr class="memdesc:a786f34599cc40d606809c889bfbd4566"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the evaluated subject from a specific source snapshot for a specific role.  <a href="../../dc/d11/classILiveLinkClient.html#a786f34599cc40d606809c889bfbd4566">更多...</a><br /></td></tr>
+<tr class="separator:a786f34599cc40d606809c889bfbd4566"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb5cd4cfa976dd11672fc0e6fad89c68"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#aeb5cd4cfa976dd11672fc0e6fad89c68">ForceTick</a> ()=0</td></tr>
+<tr class="memdesc:aeb5cd4cfa976dd11672fc0e6fad89c68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs an internal Tick().  <a href="../../dc/d11/classILiveLinkClient.html#aeb5cd4cfa976dd11672fc0e6fad89c68">更多...</a><br /></td></tr>
+<tr class="separator:aeb5cd4cfa976dd11672fc0e6fad89c68"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab7361b28e2c530496857736fb0e0838c"><td class="memItemLeft" align="right" valign="top">virtual FLiveLinkSourcePreset&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#ab7361b28e2c530496857736fb0e0838c">GetSourcePreset</a> (<a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> SourceGuid, <a class="el" href="../../df/def/classUObject.html">UObject</a> *DuplicatedObjectOuter) const =0</td></tr>
+<tr class="memdesc:ab7361b28e2c530496857736fb0e0838c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the source preset from the live link client.  <a href="../../dc/d11/classILiveLinkClient.html#ab7361b28e2c530496857736fb0e0838c">更多...</a><br /></td></tr>
+<tr class="separator:ab7361b28e2c530496857736fb0e0838c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f989bce3a0497ff5ebcf4589099ccc6"><td class="memItemLeft" align="right" valign="top"><a id="a9f989bce3a0497ff5ebcf4589099ccc6" name="a9f989bce3a0497ff5ebcf4589099ccc6"></a>
+virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetSources</b> () const =0</td></tr>
+<tr class="memdesc:a9f989bce3a0497ff5ebcf4589099ccc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a list of all the sources <br /></td></tr>
+<tr class="separator:a9f989bce3a0497ff5ebcf4589099ccc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af2f208e24adfec545b06af88105d958e"><td class="memItemLeft" align="right" valign="top"><a id="af2f208e24adfec545b06af88105d958e" name="af2f208e24adfec545b06af88105d958e"></a>
+virtual <a class="el" href="../../de/d53/classULiveLinkSourceSettings.html">ULiveLinkSourceSettings</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetSourceSettings</b> (const <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &amp;SourceKey) const =0</td></tr>
+<tr class="memdesc:af2f208e24adfec545b06af88105d958e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the Settings of this source. <br /></td></tr>
+<tr class="separator:af2f208e24adfec545b06af88105d958e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa232ac16b90e13c5f4bfb995c7d220da"><td class="memItemLeft" align="right" valign="top"><a id="aa232ac16b90e13c5f4bfb995c7d220da" name="aa232ac16b90e13c5f4bfb995c7d220da"></a>
+virtual FText&#160;</td><td class="memItemRight" valign="bottom"><b>GetSourceType</b> (<a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> SourceGuid) const =0</td></tr>
+<tr class="memdesc:aa232ac16b90e13c5f4bfb995c7d220da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the type of a source <br /></td></tr>
+<tr class="separator:aa232ac16b90e13c5f4bfb995c7d220da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75a46a9b5d0ce2bf1be7b0205575ac0c"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FLiveLinkTime &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#a75a46a9b5d0ce2bf1be7b0205575ac0c">GetSubjectFrameTimes</a> (const FLiveLinkSubjectKey &amp;SubjectKey) const =0</td></tr>
+<tr class="memdesc:a75a46a9b5d0ce2bf1be7b0205575ac0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the time of all the frames for a specific source.  <a href="../../dc/d11/classILiveLinkClient.html#a75a46a9b5d0ce2bf1be7b0205575ac0c">更多...</a><br /></td></tr>
+<tr class="separator:a75a46a9b5d0ce2bf1be7b0205575ac0c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11e51030a00fdb085be24bf492846dfb"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FLiveLinkTime &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#a11e51030a00fdb085be24bf492846dfb">GetSubjectFrameTimes</a> (FLiveLinkSubjectName SubjectName) const =0</td></tr>
+<tr class="memdesc:a11e51030a00fdb085be24bf492846dfb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the time of all the frames for a source.  <a href="../../dc/d11/classILiveLinkClient.html#a11e51030a00fdb085be24bf492846dfb">更多...</a><br /></td></tr>
+<tr class="separator:a11e51030a00fdb085be24bf492846dfb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae072ef7bc431e7444cfa78d2311fd733"><td class="memItemLeft" align="right" valign="top">virtual FLiveLinkSubjectPreset&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#ae072ef7bc431e7444cfa78d2311fd733">GetSubjectPreset</a> (const FLiveLinkSubjectKey &amp;SubjectKey, <a class="el" href="../../df/def/classUObject.html">UObject</a> *DuplicatedObjectOuter) const =0</td></tr>
+<tr class="memdesc:ae072ef7bc431e7444cfa78d2311fd733"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the subject preset from the live link client.  <a href="../../dc/d11/classILiveLinkClient.html#ae072ef7bc431e7444cfa78d2311fd733">更多...</a><br /></td></tr>
+<tr class="separator:ae072ef7bc431e7444cfa78d2311fd733"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8773b9f73f8d24f9603f512994ff2533"><td class="memItemLeft" align="right" valign="top"><a id="a8773b9f73f8d24f9603f512994ff2533" name="a8773b9f73f8d24f9603f512994ff2533"></a>
+virtual <a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetSubjectRole</b> (const FLiveLinkSubjectKey &amp;SubjectKey) const =0</td></tr>
+<tr class="memdesc:a8773b9f73f8d24f9603f512994ff2533"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the role of a subject from a specific source <br /></td></tr>
+<tr class="separator:a8773b9f73f8d24f9603f512994ff2533"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0cb6ebc4732cb4170a73191d5105718"><td class="memItemLeft" align="right" valign="top"><a id="af0cb6ebc4732cb4170a73191d5105718" name="af0cb6ebc4732cb4170a73191d5105718"></a>
+virtual <a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetSubjectRole</b> (FLiveLinkSubjectName SubjectName) const =0</td></tr>
+<tr class="memdesc:af0cb6ebc4732cb4170a73191d5105718"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the role of the subject with this name <br /></td></tr>
+<tr class="separator:af0cb6ebc4732cb4170a73191d5105718"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae644802a424a4b76096b12fb7fce6032"><td class="memItemLeft" align="right" valign="top"><a id="ae644802a424a4b76096b12fb7fce6032" name="ae644802a424a4b76096b12fb7fce6032"></a>
+virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FLiveLinkSubjectKey &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetSubjects</b> (bool bIncludeDisabledSubject, bool bIncludeVirtualSubject) const =0</td></tr>
+<tr class="memdesc:ae644802a424a4b76096b12fb7fce6032"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a list of all subjects <br /></td></tr>
+<tr class="separator:ae644802a424a4b76096b12fb7fce6032"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac75f6dc8396360320c839c5e59f362d5"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#ac75f6dc8396360320c839c5e59f362d5">GetSubjectSettings</a> (const FLiveLinkSubjectKey &amp;SubjectKey) const =0</td></tr>
+<tr class="memdesc:ac75f6dc8396360320c839c5e59f362d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the Settings of this subject.  <a href="../../dc/d11/classILiveLinkClient.html#ac75f6dc8396360320c839c5e59f362d5">更多...</a><br /></td></tr>
+<tr class="separator:ac75f6dc8396360320c839c5e59f362d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a157663449b97da310e83ab00ee3807ca"><td class="memItemLeft" align="right" valign="top"><a id="a157663449b97da310e83ab00ee3807ca" name="a157663449b97da310e83ab00ee3807ca"></a>
+virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FLiveLinkSubjectKey &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetSubjectsSupportingRole</b> (<a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt; SupportedRole, bool bIncludeDisabledSubject, bool bIncludeVirtualSubject) const =0</td></tr>
+<tr class="memdesc:a157663449b97da310e83ab00ee3807ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a list of name of subjects supporting a certain role <br /></td></tr>
+<tr class="separator:a157663449b97da310e83ab00ee3807ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adf24727a7790b373ef94358f3eb69763"><td class="memItemLeft" align="right" valign="top"><a id="adf24727a7790b373ef94358f3eb69763" name="adf24727a7790b373ef94358f3eb69763"></a>
+virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetVirtualSources</b> () const =0</td></tr>
+<tr class="memdesc:adf24727a7790b373ef94358f3eb69763"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a list of all the VirtualSubjects sources <br /></td></tr>
+<tr class="separator:adf24727a7790b373ef94358f3eb69763"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adc698cd4e80ffd76f199de9e8dfe05c4"><td class="memItemLeft" align="right" valign="top"><a id="adc698cd4e80ffd76f199de9e8dfe05c4" name="adc698cd4e80ffd76f199de9e8dfe05c4"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasSourceBeenAdded</b> (<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; ILiveLinkSource &gt; Source) const =0</td></tr>
+<tr class="memdesc:adc698cd4e80ffd76f199de9e8dfe05c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is the source been added <br /></td></tr>
+<tr class="separator:adc698cd4e80ffd76f199de9e8dfe05c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c8ce9daecd14fb99b4d72804527c015"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#a1c8ce9daecd14fb99b4d72804527c015">IsSubjectEnabled</a> (const FLiveLinkSubjectKey &amp;SubjectKey, bool bForThisFrame) const =0</td></tr>
+<tr class="memdesc:a1c8ce9daecd14fb99b4d72804527c015"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not a subject from the specific source is the enabled subject.  <a href="../../dc/d11/classILiveLinkClient.html#a1c8ce9daecd14fb99b4d72804527c015">更多...</a><br /></td></tr>
+<tr class="separator:a1c8ce9daecd14fb99b4d72804527c015"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a02061cd994b9c08db868949f4b4ea486"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#a02061cd994b9c08db868949f4b4ea486">IsSubjectEnabled</a> (FLiveLinkSubjectName SubjectName) const =0</td></tr>
+<tr class="memdesc:a02061cd994b9c08db868949f4b4ea486"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not the client has a subject with this name enabled Only 1 subject with the same name can be enabled.  <a href="../../dc/d11/classILiveLinkClient.html#a02061cd994b9c08db868949f4b4ea486">更多...</a><br /></td></tr>
+<tr class="separator:a02061cd994b9c08db868949f4b4ea486"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a043520130d8347a4176b66f93629389f"><td class="memItemLeft" align="right" valign="top"><a id="a043520130d8347a4176b66f93629389f" name="a043520130d8347a4176b66f93629389f"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsSubjectTimeSynchronized</b> (const FLiveLinkSubjectKey &amp;SubjectKey) const =0</td></tr>
+<tr class="memdesc:a043520130d8347a4176b66f93629389f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not the subject's data, from a specific source, is time synchronized or not <br /></td></tr>
+<tr class="separator:a043520130d8347a4176b66f93629389f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a636bf465e24b7f730e6e99d670c9e86a"><td class="memItemLeft" align="right" valign="top"><a id="a636bf465e24b7f730e6e99d670c9e86a" name="a636bf465e24b7f730e6e99d670c9e86a"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsSubjectTimeSynchronized</b> (FLiveLinkSubjectName SubjectName) const =0</td></tr>
+<tr class="memdesc:a636bf465e24b7f730e6e99d670c9e86a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not the subject's data is time synchronized or not <br /></td></tr>
+<tr class="separator:a636bf465e24b7f730e6e99d670c9e86a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13f6308a89095e9317ca84a4af1192f8"><td class="memItemLeft" align="right" valign="top"><a id="a13f6308a89095e9317ca84a4af1192f8" name="a13f6308a89095e9317ca84a4af1192f8"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsSubjectValid</b> (const FLiveLinkSubjectKey &amp;SubjectKey) const =0</td></tr>
+<tr class="memdesc:a13f6308a89095e9317ca84a4af1192f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not a subject from a specific source is valid and has valid snapshot data <br /></td></tr>
+<tr class="separator:a13f6308a89095e9317ca84a4af1192f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a802cc3e90e4860bc9262bf0bd5eac00d"><td class="memItemLeft" align="right" valign="top"><a id="a802cc3e90e4860bc9262bf0bd5eac00d" name="a802cc3e90e4860bc9262bf0bd5eac00d"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsSubjectValid</b> (FLiveLinkSubjectName SubjectName) const =0</td></tr>
+<tr class="memdesc:a802cc3e90e4860bc9262bf0bd5eac00d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not the client has a subject with this name that is valid and has valid snapshot data <br /></td></tr>
+<tr class="separator:a802cc3e90e4860bc9262bf0bd5eac00d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc1dbb149419506fda4bb6f4bab68757"><td class="memItemLeft" align="right" valign="top"><a id="acc1dbb149419506fda4bb6f4bab68757" name="acc1dbb149419506fda4bb6f4bab68757"></a>
+virtual FOnLiveLinkSourceChangedDelegate &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>OnLiveLinkSourceAdded</b> ()=0</td></tr>
+<tr class="memdesc:acc1dbb149419506fda4bb6f4bab68757"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notify when a new source has been added <br /></td></tr>
+<tr class="separator:acc1dbb149419506fda4bb6f4bab68757"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4a0e34715a46f2f1b014abc4eab175d6"><td class="memItemLeft" align="right" valign="top"><a id="a4a0e34715a46f2f1b014abc4eab175d6" name="a4a0e34715a46f2f1b014abc4eab175d6"></a>
+virtual FOnLiveLinkSourceChangedDelegate &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>OnLiveLinkSourceRemoved</b> ()=0</td></tr>
+<tr class="memdesc:a4a0e34715a46f2f1b014abc4eab175d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notify when a source has been removed <br /></td></tr>
+<tr class="separator:a4a0e34715a46f2f1b014abc4eab175d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9a8d7a1a2a48ebdc1fedbe772cfb241"><td class="memItemLeft" align="right" valign="top"><a id="ad9a8d7a1a2a48ebdc1fedbe772cfb241" name="ad9a8d7a1a2a48ebdc1fedbe772cfb241"></a>
+virtual FSimpleMulticastDelegate &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>OnLiveLinkSourcesChanged</b> ()=0</td></tr>
+<tr class="memdesc:ad9a8d7a1a2a48ebdc1fedbe772cfb241"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notify when the list of sources has changed. <br /></td></tr>
+<tr class="separator:ad9a8d7a1a2a48ebdc1fedbe772cfb241"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afeee56b8890410a91a48cec6827c37b6"><td class="memItemLeft" align="right" valign="top"><a id="afeee56b8890410a91a48cec6827c37b6" name="afeee56b8890410a91a48cec6827c37b6"></a>
+virtual FOnLiveLinkSubjectChangedDelegate &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>OnLiveLinkSubjectAdded</b> ()=0</td></tr>
+<tr class="memdesc:afeee56b8890410a91a48cec6827c37b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notify when a new subject has been added <br /></td></tr>
+<tr class="separator:afeee56b8890410a91a48cec6827c37b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee5843cc2357c79281abbd46bc7844e1"><td class="memItemLeft" align="right" valign="top"><a id="aee5843cc2357c79281abbd46bc7844e1" name="aee5843cc2357c79281abbd46bc7844e1"></a>
+virtual FOnLiveLinkSubjectChangedDelegate &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>OnLiveLinkSubjectRemoved</b> ()=0</td></tr>
+<tr class="memdesc:aee5843cc2357c79281abbd46bc7844e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notify when a subject has been removed <br /></td></tr>
+<tr class="separator:aee5843cc2357c79281abbd46bc7844e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a782b8a6c8c96a7852a322bb766c5c4ac"><td class="memItemLeft" align="right" valign="top"><a id="a782b8a6c8c96a7852a322bb766c5c4ac" name="a782b8a6c8c96a7852a322bb766c5c4ac"></a>
+virtual FSimpleMulticastDelegate &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>OnLiveLinkSubjectsChanged</b> ()=0</td></tr>
+<tr class="memdesc:a782b8a6c8c96a7852a322bb766c5c4ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notify when the list of subject has changed. <br /></td></tr>
+<tr class="separator:a782b8a6c8c96a7852a322bb766c5c4ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0b4eb10e52bbc55cffcb4e1627403ee"><td class="memItemLeft" align="right" valign="top"><a id="af0b4eb10e52bbc55cffcb4e1627403ee" name="af0b4eb10e52bbc55cffcb4e1627403ee"></a>
+virtual FSimpleMulticastDelegate &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>OnLiveLinkTicked</b> ()=0</td></tr>
+<tr class="memdesc:af0b4eb10e52bbc55cffcb4e1627403ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notify when the LiveLinkClient has ticked. <br /></td></tr>
+<tr class="separator:af0b4eb10e52bbc55cffcb4e1627403ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16a4351512ba20a39b758b6857b2744c"><td class="memItemLeft" align="right" valign="top"><a id="a16a4351512ba20a39b758b6857b2744c" name="a16a4351512ba20a39b758b6857b2744c"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>PushSubjectFrameData_AnyThread</b> (const FLiveLinkSubjectKey &amp;SubjectKey, <a class="el" href="../../d2/d86/classFLiveLinkBaseDataStruct.html">FLiveLinkFrameDataStruct</a> &amp;&amp;FrameData)=0</td></tr>
+<tr class="memdesc:a16a4351512ba20a39b758b6857b2744c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Push frame data for a specific subject for a certain role <br /></td></tr>
+<tr class="separator:a16a4351512ba20a39b758b6857b2744c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9caed2d39042d802e344aa1966acc960"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#a9caed2d39042d802e344aa1966acc960">PushSubjectStaticData_AnyThread</a> (const FLiveLinkSubjectKey &amp;SubjectKey, <a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt; Role, <a class="el" href="../../d2/d86/classFLiveLinkBaseDataStruct.html">FLiveLinkStaticDataStruct</a> &amp;&amp;StaticData)=0</td></tr>
+<tr class="memdesc:a9caed2d39042d802e344aa1966acc960"><td class="mdescLeft">&#160;</td><td class="mdescRight">Push static data for a specific subject for a certain role.  <a href="../../dc/d11/classILiveLinkClient.html#a9caed2d39042d802e344aa1966acc960">更多...</a><br /></td></tr>
+<tr class="separator:a9caed2d39042d802e344aa1966acc960"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a583336893cff65bf8f1b2625346794fb"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#a583336893cff65bf8f1b2625346794fb">RegisterForFrameDataReceived</a> (const FLiveLinkSubjectKey &amp;InSubjectKey, const FOnLiveLinkSubjectStaticDataReceived::FDelegate &amp;OnStaticDataReceived_AnyThread, const FOnLiveLinkSubjectFrameDataReceived::FDelegate &amp;OnFrameDataReceived_AnyThread, <a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> &amp;OutStaticDataReceivedHandle, <a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> &amp;OutFrameDataReceivedHandleconst)=0</td></tr>
+<tr class="memdesc:a583336893cff65bf8f1b2625346794fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register for when a frame data was received.  <a href="../../dc/d11/classILiveLinkClient.html#a583336893cff65bf8f1b2625346794fb">更多...</a><br /></td></tr>
+<tr class="separator:a583336893cff65bf8f1b2625346794fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8c6c26a98502cf6427bfec7ee3d02e4e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#a8c6c26a98502cf6427bfec7ee3d02e4e">RegisterForSubjectFrames</a> (FLiveLinkSubjectName SubjectName, const FOnLiveLinkSubjectStaticDataAdded::FDelegate &amp;OnStaticDataAdded, const FOnLiveLinkSubjectFrameDataAdded::FDelegate &amp;OnFrameDataAddedd, <a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> &amp;OutStaticDataAddedHandle, <a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> &amp;OutFrameDataAddeddHandle, <a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt; &amp;OutSubjectRole, <a class="el" href="../../d2/d86/classFLiveLinkBaseDataStruct.html">FLiveLinkStaticDataStruct</a> *OutStaticData=nullptr)=0</td></tr>
+<tr class="memdesc:a8c6c26a98502cf6427bfec7ee3d02e4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register for when a frame has been validated, added and ready to be used.  <a href="../../dc/d11/classILiveLinkClient.html#a8c6c26a98502cf6427bfec7ee3d02e4e">更多...</a><br /></td></tr>
+<tr class="separator:a8c6c26a98502cf6427bfec7ee3d02e4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60c7790eecf1e18eb5e0a8b3ca9903cd"><td class="memItemLeft" align="right" valign="top"><a id="a60c7790eecf1e18eb5e0a8b3ca9903cd" name="a60c7790eecf1e18eb5e0a8b3ca9903cd"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveSource</b> (<a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> SourceGuid)=0</td></tr>
+<tr class="memdesc:a60c7790eecf1e18eb5e0a8b3ca9903cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the source specified by the source Id from the live link client <br /></td></tr>
+<tr class="separator:a60c7790eecf1e18eb5e0a8b3ca9903cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a6351659c49c19254c135063b6bf5f4"><td class="memItemLeft" align="right" valign="top"><a id="a1a6351659c49c19254c135063b6bf5f4" name="a1a6351659c49c19254c135063b6bf5f4"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveSource</b> (<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; ILiveLinkSource &gt; Source)=0</td></tr>
+<tr class="memdesc:a1a6351659c49c19254c135063b6bf5f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the specified source from the live link client <br /></td></tr>
+<tr class="separator:a1a6351659c49c19254c135063b6bf5f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a057a74f8ae102411fc46b1a7e20292f3"><td class="memItemLeft" align="right" valign="top"><a id="a057a74f8ae102411fc46b1a7e20292f3" name="a057a74f8ae102411fc46b1a7e20292f3"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveSubject_AnyThread</b> (const FLiveLinkSubjectKey &amp;SubjectName)=0</td></tr>
+<tr class="memdesc:a057a74f8ae102411fc46b1a7e20292f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the subject from the specific source <br /></td></tr>
+<tr class="separator:a057a74f8ae102411fc46b1a7e20292f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a626a15c3f1a37dfdefb78b54b418bef1"><td class="memItemLeft" align="right" valign="top"><a id="a626a15c3f1a37dfdefb78b54b418bef1" name="a626a15c3f1a37dfdefb78b54b418bef1"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveVirtualSubject</b> (const FLiveLinkSubjectKey &amp;VirtualSubjectKey)=0</td></tr>
+<tr class="memdesc:a626a15c3f1a37dfdefb78b54b418bef1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a virtual subject from the client <br /></td></tr>
+<tr class="separator:a626a15c3f1a37dfdefb78b54b418bef1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10a79125af6335a654ec80672542ea73"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d11/classILiveLinkClient.html#a10a79125af6335a654ec80672542ea73">SetSubjectEnabled</a> (const FLiveLinkSubjectKey &amp;SubjectKey, bool bEnabled)=0</td></tr>
+<tr class="memdesc:a10a79125af6335a654ec80672542ea73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the subject's from a specific source to enabled, disabling the other in the process.  <a href="../../dc/d11/classILiveLinkClient.html#a10a79125af6335a654ec80672542ea73">更多...</a><br /></td></tr>
+<tr class="separator:a10a79125af6335a654ec80672542ea73"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2d01a33e967f99f62afa2a2eece0e99e"><td class="memItemLeft" align="right" valign="top"><a id="a2d01a33e967f99f62afa2a2eece0e99e" name="a2d01a33e967f99f62afa2a2eece0e99e"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>UnregisterForFrameDataReceived</b> (const FLiveLinkSubjectKey &amp;InSubjectKey, <a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> InStaticDataReceivedHandle, <a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> InFrameDataReceivedHandle)=0</td></tr>
+<tr class="memdesc:a2d01a33e967f99f62afa2a2eece0e99e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregister delegate registered with RegisterForFrameDataReceived. <br /></td></tr>
+<tr class="separator:a2d01a33e967f99f62afa2a2eece0e99e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2d39c547bcdee3a466802963d30ed0de"><td class="memItemLeft" align="right" valign="top"><a id="a2d39c547bcdee3a466802963d30ed0de" name="a2d39c547bcdee3a466802963d30ed0de"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>UnregisterSubjectFramesHandle</b> (FLiveLinkSubjectName SubjectName, <a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> StaticDataAddedHandle, <a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> FrameDataAddedHandle)=0</td></tr>
+<tr class="memdesc:a2d39c547bcdee3a466802963d30ed0de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregister delegates registered with RegisterForSubjectFrames. <br /></td></tr>
+<tr class="separator:a2d39c547bcdee3a466802963d30ed0de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for streaming and consuming data from external sources into UE4. </p>
+<p >A LiveLinkSource, may stream multiple LiveLinkSubject. Pushing and evaluating data can be executed on any thread. The other functions must be executed on the Game Thread. Subject may shared name between sources, but only 1 of those subjects may be enabled. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a24e187cdec3b69a646c2a228468d679a" name="a24e187cdec3b69a646c2a228468d679a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24e187cdec3b69a646c2a228468d679a">&#9670;&#160;</a></span>CreateSource()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ILiveLinkClient::CreateSource </td>
+          <td>(</td>
+          <td class="paramtype">const FLiveLinkSourcePreset &amp;&#160;</td>
+          <td class="paramname"><em>SourcePreset</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create from the factory a new live link source and add it to the client. </p>
+<p >The settings will be duplicated. </p>
+
+</div>
+</div>
+<a id="a3f95408e0a46520f77acaee990d57773" name="a3f95408e0a46520f77acaee990d57773"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f95408e0a46520f77acaee990d57773">&#9670;&#160;</a></span>EvaluateFrame_AnyThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ILiveLinkClient::EvaluateFrame_AnyThread </td>
+          <td>(</td>
+          <td class="paramtype">FLiveLinkSubjectName&#160;</td>
+          <td class="paramname"><em>SubjectName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt;&#160;</td>
+          <td class="paramname"><em>Role</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/ddc/structFLiveLinkSubjectFrameData.html">FLiveLinkSubjectFrameData</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutFrame</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the evaluated subject snapshot for a specific role. </p>
+<p >The subject may go through a translator to get the desired role's frame data. </p><dl class="section return"><dt>返回</dt><dd>True if the snapshot is valid. </dd></dl>
+<dl class="section note"><dt>注解</dt><dd>This will always return the same value for a specific frame. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d53/classULiveLinkSourceSettings.html" title="Base class for live link source settings (can be replaced by sources themselves)">ULiveLinkSourceSettings</a> </dd></dl>
+
+</div>
+</div>
+<a id="aad8be44b25718c1cadd339577e23d430" name="aad8be44b25718c1cadd339577e23d430"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad8be44b25718c1cadd339577e23d430">&#9670;&#160;</a></span>EvaluateFrameAtSceneTime_AnyThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ILiveLinkClient::EvaluateFrameAtSceneTime_AnyThread </td>
+          <td>(</td>
+          <td class="paramtype">FLiveLinkSubjectName&#160;</td>
+          <td class="paramname"><em>SubjectName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/df1/structFQualifiedFrameTime.html">FQualifiedFrameTime</a> &amp;&#160;</td>
+          <td class="paramname"><em>SceneTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt;&#160;</td>
+          <td class="paramname"><em>DesiredRole</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/ddc/structFLiveLinkSubjectFrameData.html">FLiveLinkSubjectFrameData</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutFrame</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Evaluates a subject for a specific role at a scene time. </p>
+<p >The subject may go through a translator to get the desired role's frame data. If it's a virtual subject EvaluateFrame_AnyThread will be used instead. </p><dl class="section return"><dt>返回</dt><dd>True if a frame data was calculated. </dd></dl>
+<dl class="section note"><dt>注解</dt><dd>This value is not cached. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d53/classULiveLinkSourceSettings.html" title="Base class for live link source settings (can be replaced by sources themselves)">ULiveLinkSourceSettings</a> </dd></dl>
+
+</div>
+</div>
+<a id="abd36d380dc1d3ea981b13481af375d40" name="abd36d380dc1d3ea981b13481af375d40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd36d380dc1d3ea981b13481af375d40">&#9670;&#160;</a></span>EvaluateFrameAtWorldTime_AnyThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ILiveLinkClient::EvaluateFrameAtWorldTime_AnyThread </td>
+          <td>(</td>
+          <td class="paramtype">FLiveLinkSubjectName&#160;</td>
+          <td class="paramname"><em>SubjectName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>WorldTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt;&#160;</td>
+          <td class="paramname"><em>DesiredRole</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/ddc/structFLiveLinkSubjectFrameData.html">FLiveLinkSubjectFrameData</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutFrame</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Evaluates a subject for a specific role. </p>
+<p >The subject may go through a translator to get the desired role's frame data. If it's a virtual subject EvaluateFrame_AnyThread will be used instead. </p><dl class="section return"><dt>返回</dt><dd>True if a frame data was calculated. </dd></dl>
+<dl class="section note"><dt>注解</dt><dd>This value is not cached. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d53/classULiveLinkSourceSettings.html" title="Base class for live link source settings (can be replaced by sources themselves)">ULiveLinkSourceSettings</a> </dd></dl>
+
+</div>
+</div>
+<a id="a786f34599cc40d606809c889bfbd4566" name="a786f34599cc40d606809c889bfbd4566"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a786f34599cc40d606809c889bfbd4566">&#9670;&#160;</a></span>EvaluateFrameFromSource_AnyThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ILiveLinkClient::EvaluateFrameFromSource_AnyThread </td>
+          <td>(</td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>SubjectKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt;&#160;</td>
+          <td class="paramname"><em>Role</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/ddc/structFLiveLinkSubjectFrameData.html">FLiveLinkSubjectFrameData</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutFrame</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the evaluated subject from a specific source snapshot for a specific role. </p>
+<p >A subject could have to go through a translator to output in the desired role. </p><dl class="section note"><dt>注解</dt><dd>This will always return the same value for a specific frame. </dd>
+<dd>
+The prefer method is EvaluateFrame_AnyThread this method should be used for diagnostic or replication. </dd></dl>
+
+</div>
+</div>
+<a id="aeb5cd4cfa976dd11672fc0e6fad89c68" name="aeb5cd4cfa976dd11672fc0e6fad89c68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb5cd4cfa976dd11672fc0e6fad89c68">&#9670;&#160;</a></span>ForceTick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ILiveLinkClient::ForceTick </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Performs an internal Tick(). </p>
+<p >This is to be used when we want to run live link outside of the normal engine tick workflow, for example when we need to export data that requires live link evaluation during the export process. </p>
+
+</div>
+</div>
+<a id="ab7361b28e2c530496857736fb0e0838c" name="ab7361b28e2c530496857736fb0e0838c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7361b28e2c530496857736fb0e0838c">&#9670;&#160;</a></span>GetSourcePreset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FLiveLinkSourcePreset ILiveLinkClient::GetSourcePreset </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/d29/structFGuid.html">FGuid</a>&#160;</td>
+          <td class="paramname"><em>SourceGuid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>DuplicatedObjectOuter</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the source preset from the live link client. </p>
+<p >The settings will be duplicated into DuplicatedObjectOuter. </p>
+
+</div>
+</div>
+<a id="a75a46a9b5d0ce2bf1be7b0205575ac0c" name="a75a46a9b5d0ce2bf1be7b0205575ac0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75a46a9b5d0ce2bf1be7b0205575ac0c">&#9670;&#160;</a></span>GetSubjectFrameTimes() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FLiveLinkTime &gt; ILiveLinkClient::GetSubjectFrameTimes </td>
+          <td>(</td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>SubjectKey</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the time of all the frames for a specific source. </p>
+<dl class="section note"><dt>注解</dt><dd>Use for debugging purposes. </dd></dl>
+
+</div>
+</div>
+<a id="a11e51030a00fdb085be24bf492846dfb" name="a11e51030a00fdb085be24bf492846dfb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11e51030a00fdb085be24bf492846dfb">&#9670;&#160;</a></span>GetSubjectFrameTimes() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FLiveLinkTime &gt; ILiveLinkClient::GetSubjectFrameTimes </td>
+          <td>(</td>
+          <td class="paramtype">FLiveLinkSubjectName&#160;</td>
+          <td class="paramname"><em>SubjectName</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the time of all the frames for a source. </p>
+<dl class="section note"><dt>注解</dt><dd>Use for debugging purposes. </dd></dl>
+
+</div>
+</div>
+<a id="ae072ef7bc431e7444cfa78d2311fd733" name="ae072ef7bc431e7444cfa78d2311fd733"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae072ef7bc431e7444cfa78d2311fd733">&#9670;&#160;</a></span>GetSubjectPreset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FLiveLinkSubjectPreset ILiveLinkClient::GetSubjectPreset </td>
+          <td>(</td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>SubjectKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>DuplicatedObjectOuter</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the subject preset from the live link client. </p>
+<p >The settings will be duplicated into DuplicatedObjectOuter. </p>
+
+</div>
+</div>
+<a id="ac75f6dc8396360320c839c5e59f362d5" name="ac75f6dc8396360320c839c5e59f362d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac75f6dc8396360320c839c5e59f362d5">&#9670;&#160;</a></span>GetSubjectSettings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/def/classUObject.html">UObject</a> * ILiveLinkClient::GetSubjectSettings </td>
+          <td>(</td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>SubjectKey</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the Settings of this subject. </p>
+<dl class="section note"><dt>注解</dt><dd>If subject is a VirtualSubject, the VirtualSubject itself is returned. </dd></dl>
+
+</div>
+</div>
+<a id="a1c8ce9daecd14fb99b4d72804527c015" name="a1c8ce9daecd14fb99b4d72804527c015"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c8ce9daecd14fb99b4d72804527c015">&#9670;&#160;</a></span>IsSubjectEnabled() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ILiveLinkClient::IsSubjectEnabled </td>
+          <td>(</td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>SubjectKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bForThisFrame</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether or not a subject from the specific source is the enabled subject. </p>
+<p >Only 1 subject with the same name can be enabled. At the start of the frame, a snapshot of the enabled subjects will be made. That snapshot dictate which subject will be used for the duration of that frame. </p>
+
+</div>
+</div>
+<a id="a02061cd994b9c08db868949f4b4ea486" name="a02061cd994b9c08db868949f4b4ea486"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02061cd994b9c08db868949f4b4ea486">&#9670;&#160;</a></span>IsSubjectEnabled() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ILiveLinkClient::IsSubjectEnabled </td>
+          <td>(</td>
+          <td class="paramtype">FLiveLinkSubjectName&#160;</td>
+          <td class="paramname"><em>SubjectName</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether or not the client has a subject with this name enabled Only 1 subject with the same name can be enabled. </p>
+<p >At the start of the frame, a snapshot of the enabled subjects will be made. That snapshot dictate which subject will be used for the duration of that frame. </p>
+
+</div>
+</div>
+<a id="a9caed2d39042d802e344aa1966acc960" name="a9caed2d39042d802e344aa1966acc960"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9caed2d39042d802e344aa1966acc960">&#9670;&#160;</a></span>PushSubjectStaticData_AnyThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ILiveLinkClient::PushSubjectStaticData_AnyThread </td>
+          <td>(</td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>SubjectKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt;&#160;</td>
+          <td class="paramname"><em>Role</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d86/classFLiveLinkBaseDataStruct.html">FLiveLinkStaticDataStruct</a> &amp;&amp;&#160;</td>
+          <td class="paramname"><em>StaticData</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Push static data for a specific subject for a certain role. </p>
+<p >This will clear all buffered frames </p>
+
+</div>
+</div>
+<a id="a583336893cff65bf8f1b2625346794fb" name="a583336893cff65bf8f1b2625346794fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a583336893cff65bf8f1b2625346794fb">&#9670;&#160;</a></span>RegisterForFrameDataReceived()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ILiveLinkClient::RegisterForFrameDataReceived </td>
+          <td>(</td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>InSubjectKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FOnLiveLinkSubjectStaticDataReceived::FDelegate &amp;&#160;</td>
+          <td class="paramname"><em>OnStaticDataReceived_AnyThread</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FOnLiveLinkSubjectFrameDataReceived::FDelegate &amp;&#160;</td>
+          <td class="paramname"><em>OnFrameDataReceived_AnyThread</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutStaticDataReceivedHandle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutFrameDataReceivedHandleconst</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Register for when a frame data was received. </p>
+<p >This will be called as soon as it is received. It has not been validated or added. The frame is not ready to be used. The callback may be call on any thread. </p>
+
+</div>
+</div>
+<a id="a8c6c26a98502cf6427bfec7ee3d02e4e" name="a8c6c26a98502cf6427bfec7ee3d02e4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c6c26a98502cf6427bfec7ee3d02e4e">&#9670;&#160;</a></span>RegisterForSubjectFrames()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ILiveLinkClient::RegisterForSubjectFrames </td>
+          <td>(</td>
+          <td class="paramtype">FLiveLinkSubjectName&#160;</td>
+          <td class="paramname"><em>SubjectName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FOnLiveLinkSubjectStaticDataAdded::FDelegate &amp;&#160;</td>
+          <td class="paramname"><em>OnStaticDataAdded</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FOnLiveLinkSubjectFrameDataAdded::FDelegate &amp;&#160;</td>
+          <td class="paramname"><em>OnFrameDataAddedd</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutStaticDataAddedHandle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutFrameDataAddeddHandle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; <a class="el" href="../../dc/df8/classULiveLinkRole.html">ULiveLinkRole</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutSubjectRole</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d86/classFLiveLinkBaseDataStruct.html">FLiveLinkStaticDataStruct</a> *&#160;</td>
+          <td class="paramname"><em>OutStaticData</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Register for when a frame has been validated, added and ready to be used. </p>
+<p >If provided, OutStaticData may be invalid if the Subject has not received Static Data, or if the static data has not been processed yet.</p>
+<dl class="section return"><dt>返回</dt><dd>True if the subject was found and the delegates were registered. False otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a10a79125af6335a654ec80672542ea73" name="a10a79125af6335a654ec80672542ea73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10a79125af6335a654ec80672542ea73">&#9670;&#160;</a></span>SetSubjectEnabled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ILiveLinkClient::SetSubjectEnabled </td>
+          <td>(</td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>SubjectKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bEnabled</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the subject's from a specific source to enabled, disabling the other in the process. </p>
+<p >Only 1 subject with the same name can be enabled. At the start of the frame, a snapshot of the enabled subjects will be made. That snapshot dictate which subject will be used for the duration of that frame. SetSubjectEnabled will take effect on the next frame. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ILiveLinkClient.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

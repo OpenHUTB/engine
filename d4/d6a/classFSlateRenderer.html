@@ -1,0 +1,1252 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FSlateRenderer类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="../../d3/d5f/classFSlateRenderer-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FSlateRenderer类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Abstract base class for Slate renderers.  
+ <a href="../../d4/d6a/classFSlateRenderer.html#details">更多...</a></p>
+
+<p><code>#include &lt;SlateRenderer.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a29c99908fb4ece6f95c6de71929c391b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a29c99908fb4ece6f95c6de71929c391b">AddWidgetRendererUpdate</a> (const struct <a class="el" href="../../d7/d4e/structFRenderThreadUpdateContext.html">FRenderThreadUpdateContext</a> &amp;Context, bool bDeferredRenderTargetUpdate)</td></tr>
+<tr class="memdesc:a29c99908fb4ece6f95c6de71929c391b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lets the renderer know that we need to render some widgets to a render target.  <a href="../../d4/d6a/classFSlateRenderer.html#a29c99908fb4ece6f95c6de71929c391b">更多...</a><br /></td></tr>
+<tr class="separator:a29c99908fb4ece6f95c6de71929c391b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2901a046f2e0a88899b10a78b565fc4c"><td class="memItemLeft" align="right" valign="top"><a id="a2901a046f2e0a88899b10a78b565fc4c" name="a2901a046f2e0a88899b10a78b565fc4c"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>AreShadersInitialized</b> () const</td></tr>
+<tr class="memdesc:a2901a046f2e0a88899b10a78b565fc4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether shaders that Slate depends on have been compiled. <br /></td></tr>
+<tr class="separator:a2901a046f2e0a88899b10a78b565fc4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adaeb165aa97b03952833689bc4e8d99f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#adaeb165aa97b03952833689bc4e8d99f">BeginFrame</a> () const</td></tr>
+<tr class="memdesc:adaeb165aa97b03952833689bc4e8d99f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indicates the start of a new frame to the Renderer.  <a href="../../d4/d6a/classFSlateRenderer.html#adaeb165aa97b03952833689bc4e8d99f">更多...</a><br /></td></tr>
+<tr class="separator:adaeb165aa97b03952833689bc4e8d99f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3675839289d2554a37bcf7ba6995e5c9"><td class="memItemLeft" align="right" valign="top"><a id="a3675839289d2554a37bcf7ba6995e5c9" name="a3675839289d2554a37bcf7ba6995e5c9"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanRenderResource</b> (<a class="el" href="../../df/def/classUObject.html">UObject</a> &amp;InResourceObject) const</td></tr>
+<tr class="memdesc:a3675839289d2554a37bcf7ba6995e5c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The default implementation assumes all things are renderable. <br /></td></tr>
+<tr class="separator:a3675839289d2554a37bcf7ba6995e5c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b1b9d5820726f66a8a7654024244e3d"><td class="memItemLeft" align="right" valign="top"><a id="a8b1b9d5820726f66a8a7654024244e3d" name="a8b1b9d5820726f66a8a7654024244e3d"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearScenes</b> ()=0</td></tr>
+<tr class="memdesc:a8b1b9d5820726f66a8a7654024244e3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset the internal Scene tracking. <br /></td></tr>
+<tr class="separator:a8b1b9d5820726f66a8a7654024244e3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:accdc55904a8e6958f5aba7233160e2fa"><td class="memItemLeft" align="right" valign="top"><a id="accdc55904a8e6958f5aba7233160e2fa" name="accdc55904a8e6958f5aba7233160e2fa"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>CopyWindowsToVirtualScreenBuffer</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;KeypressBuffer)</td></tr>
+<tr class="memdesc:accdc55904a8e6958f5aba7233160e2fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies all slate windows out to a buffer at half resolution with debug information like the mouse cursor and any keypresses. <br /></td></tr>
+<tr class="separator:accdc55904a8e6958f5aba7233160e2fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a902db1949c4cc3c548e5c89050be7420"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../da/df0/classFSlateUpdatableTexture.html">FSlateUpdatableTexture</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a902db1949c4cc3c548e5c89050be7420">CreateUpdatableTexture</a> (uint32 Width, uint32 Height)=0</td></tr>
+<tr class="memdesc:a902db1949c4cc3c548e5c89050be7420"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create an updatable texture that can receive new data dynamically  <a href="../../d4/d6a/classFSlateRenderer.html#a902db1949c4cc3c548e5c89050be7420">更多...</a><br /></td></tr>
+<tr class="separator:a902db1949c4cc3c548e5c89050be7420"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aebcde2c68b8a7f9cfa360047b4d380cb"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#aebcde2c68b8a7f9cfa360047b4d380cb">CreateViewport</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &gt; InWindow)=0</td></tr>
+<tr class="memdesc:aebcde2c68b8a7f9cfa360047b4d380cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a rendering viewport  <a href="../../d4/d6a/classFSlateRenderer.html#aebcde2c68b8a7f9cfa360047b4d380cb">更多...</a><br /></td></tr>
+<tr class="separator:aebcde2c68b8a7f9cfa360047b4d380cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acaa5dc87b03c69dd5ee08cef98c2a162"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#acaa5dc87b03c69dd5ee08cef98c2a162">DECLARE_MULTICAST_DELEGATE_OneParam</a> (FOnPostResizeWindowBackbuffer, void *)</td></tr>
+<tr class="memdesc:acaa5dc87b03c69dd5ee08cef98c2a162"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called on the game thread right after a window backbuffer has been resized  <a href="../../d4/d6a/classFSlateRenderer.html#acaa5dc87b03c69dd5ee08cef98c2a162">更多...</a><br /></td></tr>
+<tr class="separator:acaa5dc87b03c69dd5ee08cef98c2a162"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ce88f59a9fda814a7c92c9db2813fd1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a5ce88f59a9fda814a7c92c9db2813fd1">DECLARE_MULTICAST_DELEGATE_OneParam</a> (FOnPreResizeWindowBackbuffer, void *)</td></tr>
+<tr class="memdesc:a5ce88f59a9fda814a7c92c9db2813fd1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called on the game thread right before a window backbuffer is about to be resized  <a href="../../d4/d6a/classFSlateRenderer.html#a5ce88f59a9fda814a7c92c9db2813fd1">更多...</a><br /></td></tr>
+<tr class="separator:a5ce88f59a9fda814a7c92c9db2813fd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17e0bd3d9b00cd59228f10ec27232bf1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a17e0bd3d9b00cd59228f10ec27232bf1">DECLARE_MULTICAST_DELEGATE_OneParam</a> (FOnSlateWindowDestroyed, void *)</td></tr>
+<tr class="memdesc:a17e0bd3d9b00cd59228f10ec27232bf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called on the game thread right before the slate window handle is destroyed.  <a href="../../d4/d6a/classFSlateRenderer.html#a17e0bd3d9b00cd59228f10ec27232bf1">更多...</a><br /></td></tr>
+<tr class="separator:a17e0bd3d9b00cd59228f10ec27232bf1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a054a811e3e27db4381ac56b3f78f71fb"><td class="memItemLeft" align="right" valign="top"><a id="a054a811e3e27db4381ac56b3f78f71fb" name="a054a811e3e27db4381ac56b3f78f71fb"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>DECLARE_MULTICAST_DELEGATE_TwoParams</b> (FOnBackBufferReadyToPresent, <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &amp;, const <a class="el" href="../../da/da2/classTRefCountPtr.html">FTexture2DRHIRef</a> &amp;)</td></tr>
+<tr class="memdesc:a054a811e3e27db4381ac56b3f78f71fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback on the render thread after slate rendering finishes and right before present is called <br /></td></tr>
+<tr class="separator:a054a811e3e27db4381ac56b3f78f71fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae43cf87c83fb981a72671f89a4cd92b8"><td class="memItemLeft" align="right" valign="top"><a id="ae43cf87c83fb981a72671f89a4cd92b8" name="ae43cf87c83fb981a72671f89a4cd92b8"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>DECLARE_MULTICAST_DELEGATE_TwoParams</b> (FOnSlateWindowRendered, <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &amp;, void *)</td></tr>
+<tr class="memdesc:ae43cf87c83fb981a72671f89a4cd92b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback that fires after Slate has rendered each window, each frame <br /></td></tr>
+<tr class="separator:ae43cf87c83fb981a72671f89a4cd92b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7bef9ad1dc6c4286301a8e0aa5850e82"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a7bef9ad1dc6c4286301a8e0aa5850e82">DrawWindows</a> (<a class="el" href="../../d4/d54/classFSlateDrawBuffer.html">FSlateDrawBuffer</a> &amp;InWindowDrawBuffer)=0</td></tr>
+<tr class="memdesc:a7bef9ad1dc6c4286301a8e0aa5850e82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates necessary resources to render a window and sends draw commands to the rendering thread  <a href="../../d4/d6a/classFSlateRenderer.html#a7bef9ad1dc6c4286301a8e0aa5850e82">更多...</a><br /></td></tr>
+<tr class="separator:a7bef9ad1dc6c4286301a8e0aa5850e82"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af179d01cb11a4ade05fb5e91509559de"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#af179d01cb11a4ade05fb5e91509559de">EndFrame</a> () const</td></tr>
+<tr class="memdesc:af179d01cb11a4ade05fb5e91509559de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indicates the end of the current frame to the Renderer.  <a href="../../d4/d6a/classFSlateRenderer.html#af179d01cb11a4ade05fb5e91509559de">更多...</a><br /></td></tr>
+<tr class="separator:af179d01cb11a4ade05fb5e91509559de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab9275b8a6aa62dbd61a9c0df0829af28"><td class="memItemLeft" align="right" valign="top"><a id="ab9275b8a6aa62dbd61a9c0df0829af28" name="ab9275b8a6aa62dbd61a9c0df0829af28"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>FlushCommands</b> () const</td></tr>
+<tr class="memdesc:ab9275b8a6aa62dbd61a9c0df0829af28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives the renderer a chance to wait for any render commands to be completed before returning/ <br /></td></tr>
+<tr class="separator:ab9275b8a6aa62dbd61a9c0df0829af28"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a472e8fc5cda40241ae5261c0aa0d105a"><td class="memItemLeft" align="right" valign="top"><a id="a472e8fc5cda40241ae5261c0aa0d105a" name="a472e8fc5cda40241ae5261c0aa0d105a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>FlushFontCache</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;FlushReason)</td></tr>
+<tr class="memdesc:a472e8fc5cda40241ae5261c0aa0d105a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flushes all cached data from the font cache for the current thread <br /></td></tr>
+<tr class="separator:a472e8fc5cda40241ae5261c0aa0d105a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a187346c95ab0503464c2328d7fc0a6e4"><td class="memItemLeft" align="right" valign="top"><a id="a187346c95ab0503464c2328d7fc0a6e4" name="a187346c95ab0503464c2328d7fc0a6e4"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FSlateRenderer</b> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/dc3/classFSlateFontServices.html">FSlateFontServices</a> &gt; &amp;InSlateFontServices)</td></tr>
+<tr class="memdesc:a187346c95ab0503464c2328d7fc0a6e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor. <br /></td></tr>
+<tr class="separator:a187346c95ab0503464c2328d7fc0a6e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae8012d91bd26c6d5b50a0c76ffc7e4e7"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#ae8012d91bd26c6d5b50a0c76ffc7e4e7">GenerateDynamicImageResource</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTextureName)</td></tr>
+<tr class="memdesc:ae8012d91bd26c6d5b50a0c76ffc7e4e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a dynamic image resource and returns its size  <a href="../../d4/d6a/classFSlateRenderer.html#ae8012d91bd26c6d5b50a0c76ffc7e4e7">更多...</a><br /></td></tr>
+<tr class="separator:ae8012d91bd26c6d5b50a0c76ffc7e4e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1629a4f287ee9caebf62ac9800ea6912"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a1629a4f287ee9caebf62ac9800ea6912">GenerateDynamicImageResource</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> ResourceName, uint32 Width, uint32 Height, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint8 &gt; &amp;Bytes)</td></tr>
+<tr class="memdesc:a1629a4f287ee9caebf62ac9800ea6912"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a dynamic image resource  <a href="../../d4/d6a/classFSlateRenderer.html#a1629a4f287ee9caebf62ac9800ea6912">更多...</a><br /></td></tr>
+<tr class="separator:a1629a4f287ee9caebf62ac9800ea6912"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae733145dbf16a0b8289680b9a7571b88"><td class="memItemLeft" align="right" valign="top"><a id="ae733145dbf16a0b8289680b9a7571b88" name="ae733145dbf16a0b8289680b9a7571b88"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetCurrentSceneIndex</b> () const =0</td></tr>
+<tr class="memdesc:ae733145dbf16a0b8289680b9a7571b88"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the currently registered scene index (set by RegisterCurrentScene) <br /></td></tr>
+<tr class="separator:ae733145dbf16a0b8289680b9a7571b88"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4bbb2941f786df179bc19f8daf517c41"><td class="memItemLeft" align="right" valign="top"><a id="a4bbb2941f786df179bc19f8daf517c41" name="a4bbb2941f786df179bc19f8daf517c41"></a>
+virtual <a class="el" href="../../d4/d54/classFSlateDrawBuffer.html">FSlateDrawBuffer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetDrawBuffer</b> ()=0</td></tr>
+<tr class="memdesc:a4bbb2941f786df179bc19f8daf517c41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a draw buffer that can be used by Slate windows to draw window elements <br /></td></tr>
+<tr class="separator:a4bbb2941f786df179bc19f8daf517c41"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39fa931ba224720fcc6d895b4aa41a33"><td class="memItemLeft" align="right" valign="top"><a id="a39fa931ba224720fcc6d895b4aa41a33" name="a39fa931ba224720fcc6d895b4aa41a33"></a>
+virtual <a class="el" href="../../de/de8/classISlateAtlasProvider.html">ISlateAtlasProvider</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetFontAtlasProvider</b> ()</td></tr>
+<tr class="memdesc:a39fa931ba224720fcc6d895b4aa41a33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the way to access the font atlas information for this renderer <br /></td></tr>
+<tr class="separator:a39fa931ba224720fcc6d895b4aa41a33"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1bb60dc8a1da9838f22f2b9bdc96ef73"><td class="memItemLeft" align="right" valign="top"><a id="a1bb60dc8a1da9838f22f2b9bdc96ef73" name="a1bb60dc8a1da9838f22f2b9bdc96ef73"></a>
+<a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; class <a class="el" href="../../de/d59/classFSlateFontCache.html">FSlateFontCache</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetFontCache</b> () const</td></tr>
+<tr class="memdesc:a1bb60dc8a1da9838f22f2b9bdc96ef73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the font cache to use for the current thread <br /></td></tr>
+<tr class="separator:a1bb60dc8a1da9838f22f2b9bdc96ef73"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64c6e3b3c9d121d399602a8082ea0218"><td class="memItemLeft" align="right" valign="top"><a id="a64c6e3b3c9d121d399602a8082ea0218" name="a64c6e3b3c9d121d399602a8082ea0218"></a>
+<a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; class FSlateFontMeasure &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetFontMeasureService</b> () const</td></tr>
+<tr class="memdesc:a64c6e3b3c9d121d399602a8082ea0218"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get access to the font measure service (game thread only!) <br /></td></tr>
+<tr class="separator:a64c6e3b3c9d121d399602a8082ea0218"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace279373c8f77ace850b90b5c459508e"><td class="memItemLeft" align="right" valign="top"><a id="ace279373c8f77ace850b90b5c459508e" name="ace279373c8f77ace850b90b5c459508e"></a>
+<a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/dc3/classFSlateFontServices.html">FSlateFontServices</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetFontServices</b> () const</td></tr>
+<tr class="memdesc:ace279373c8f77ace850b90b5c459508e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get access to the font services used by this renderer <br /></td></tr>
+<tr class="separator:ace279373c8f77ace850b90b5c459508e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2674725720fa0c35d50661d2ab8b3a9d"><td class="memItemLeft" align="right" valign="top"><a id="a2674725720fa0c35d50661d2ab8b3a9d" name="a2674725720fa0c35d50661d2ab8b3a9d"></a>
+virtual <a class="el" href="../../dd/de2/classFPThreadsCriticalSection.html">FCriticalSection</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetResourceCriticalSection</b> ()=0</td></tr>
+<tr class="memdesc:a2674725720fa0c35d50661d2ab8b3a9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Necessary to grab before flushing the resource pool, as it may be being accessed by multiple threads when loading. <br /></td></tr>
+<tr class="separator:a2674725720fa0c35d50661d2ab8b3a9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae14613b3110ef5e799c00e9f24a4efe3"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d2/df0/classFSlateResourceHandle.html">FSlateResourceHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#ae14613b3110ef5e799c00e9f24a4efe3">GetResourceHandle</a> (const <a class="el" href="../../d4/d54/structFSlateBrush.html">FSlateBrush</a> &amp;Brush)=0</td></tr>
+<tr class="memdesc:ae14613b3110ef5e799c00e9f24a4efe3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a handle to a Slate resource A handle is used as fast path for looking up a rendering resource for a given brush when adding Slate draw elements This can be cached and stored safely in code.  <a href="../../d4/d6a/classFSlateRenderer.html#ae14613b3110ef5e799c00e9f24a4efe3">更多...</a><br /></td></tr>
+<tr class="separator:ae14613b3110ef5e799c00e9f24a4efe3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac1be9db9bcc6c90d02f4ddca5cee691f"><td class="memItemLeft" align="right" valign="top"><a id="ac1be9db9bcc6c90d02f4ddca5cee691f" name="ac1be9db9bcc6c90d02f4ddca5cee691f"></a>
+virtual <a class="el" href="../../de/de8/classISlateAtlasProvider.html">ISlateAtlasProvider</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetTextureAtlasProvider</b> ()</td></tr>
+<tr class="memdesc:ac1be9db9bcc6c90d02f4ddca5cee691f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the way to access the texture atlas information for this renderer <br /></td></tr>
+<tr class="separator:ac1be9db9bcc6c90d02f4ddca5cee691f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a581f325147a7879b319d04d588f3f0af"><td class="memItemLeft" align="right" valign="top">virtual void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a581f325147a7879b319d04d588f3f0af">GetViewportResource</a> (const <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &amp;Window)</td></tr>
+<tr class="memdesc:a581f325147a7879b319d04d588f3f0af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the viewport rendering resource (backbuffer) for the provided window  <a href="../../d4/d6a/classFSlateRenderer.html#a581f325147a7879b319d04d588f3f0af">更多...</a><br /></td></tr>
+<tr class="separator:a581f325147a7879b319d04d588f3f0af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac4c7bb50849ccec4ed3a8f7f6a51340b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#ac4c7bb50849ccec4ed3a8f7f6a51340b">InvalidateAllViewports</a> ()</td></tr>
+<tr class="memdesc:ac4c7bb50849ccec4ed3a8f7f6a51340b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes references to FViewportRHI's.  <a href="../../d4/d6a/classFSlateRenderer.html#ac4c7bb50849ccec4ed3a8f7f6a51340b">更多...</a><br /></td></tr>
+<tr class="separator:ac4c7bb50849ccec4ed3a8f7f6a51340b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb04ab569fd59961fc884f6abec5abe3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#adb04ab569fd59961fc884f6abec5abe3">IsViewportFullscreen</a> (const <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &amp;Window) const</td></tr>
+<tr class="memdesc:adb04ab569fd59961fc884f6abec5abe3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether or not a viewport should be in fullscreen  <a href="../../d4/d6a/classFSlateRenderer.html#adb04ab569fd59961fc884f6abec5abe3">更多...</a><br /></td></tr>
+<tr class="separator:adb04ab569fd59961fc884f6abec5abe3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4f4d147abdf88c168bcc9419e8dda11"><td class="memItemLeft" align="right" valign="top"><a id="ad4f4d147abdf88c168bcc9419e8dda11" name="ad4f4d147abdf88c168bcc9419e8dda11"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>LoadStyleResources</b> (const ISlateStyle &amp;Style)</td></tr>
+<tr class="memdesc:ad4f4d147abdf88c168bcc9419e8dda11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads all the resources used by the specified SlateStyle <br /></td></tr>
+<tr class="separator:ad4f4d147abdf88c168bcc9419e8dda11"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54c6efb77e094704e38ab0fbbb87c396"><td class="memItemLeft" align="right" valign="top"><a id="a54c6efb77e094704e38ab0fbbb87c396" name="a54c6efb77e094704e38ab0fbbb87c396"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>MapVirtualScreenBuffer</b> (FMappedTextureBuffer *OutImageData)</td></tr>
+<tr class="memdesc:a54c6efb77e094704e38ab0fbbb87c396"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allows and disallows access to the crash tracker buffer data on the CPU <br /></td></tr>
+<tr class="separator:a54c6efb77e094704e38ab0fbbb87c396"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeafd7be617eaa9c1b1e12c0ab74e204b"><td class="memItemLeft" align="right" valign="top"><a id="aeafd7be617eaa9c1b1e12c0ab74e204b" name="aeafd7be617eaa9c1b1e12c0ab74e204b"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>OnWindowDestroyed</b> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &gt; &amp;InWindow)=0</td></tr>
+<tr class="memdesc:aeafd7be617eaa9c1b1e12c0ab74e204b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a window is destroyed to give the renderer a chance to free resources <br /></td></tr>
+<tr class="separator:aeafd7be617eaa9c1b1e12c0ab74e204b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1f99234e91e8325bc2f75b1d1fe9e171"><td class="memItemLeft" align="right" valign="top"><a id="a1f99234e91e8325bc2f75b1d1fe9e171" name="a1f99234e91e8325bc2f75b1d1fe9e171"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>OnWindowFinishReshaped</b> (const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &gt; &amp;InWindow)</td></tr>
+<tr class="memdesc:a1f99234e91e8325bc2f75b1d1fe9e171"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a window is finished being reshaped <br /></td></tr>
+<tr class="separator:a1f99234e91e8325bc2f75b1d1fe9e171"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7978ea3aa2e5317e491559f20f273fae"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a7978ea3aa2e5317e491559f20f273fae">PrepareToTakeScreenshot</a> (const <a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a> &amp;Rect, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; *OutColorData, <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> *InScreenshotWindow)</td></tr>
+<tr class="memdesc:a7978ea3aa2e5317e491559f20f273fae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prepares the renderer to take a screenshot of the UI.  <a href="../../d4/d6a/classFSlateRenderer.html#a7978ea3aa2e5317e491559f20f273fae">更多...</a><br /></td></tr>
+<tr class="separator:a7978ea3aa2e5317e491559f20f273fae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9d40b999079294285e97c2b448037b1"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#ad9d40b999079294285e97c2b448037b1">RegisterCurrentScene</a> (<a class="el" href="../../d9/daf/classFSceneInterface.html">FSceneInterface</a> *Scene)=0</td></tr>
+<tr class="memdesc:ad9d40b999079294285e97c2b448037b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register the active scene pointer with the renderer.  <a href="../../d4/d6a/classFSlateRenderer.html#ad9d40b999079294285e97c2b448037b1">更多...</a><br /></td></tr>
+<tr class="separator:ad9d40b999079294285e97c2b448037b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45e15dba07c6dc5ff6d595c092e42eba"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a45e15dba07c6dc5ff6d595c092e42eba">ReleaseAccessedResources</a> (bool bImmediatelyFlush)</td></tr>
+<tr class="memdesc:a45e15dba07c6dc5ff6d595c092e42eba"><td class="mdescLeft">&#160;</td><td class="mdescRight">A renderer may need to keep a cache of accessed garbage collectible objects alive for the duration of their usage.  <a href="../../d4/d6a/classFSlateRenderer.html#a45e15dba07c6dc5ff6d595c092e42eba">更多...</a><br /></td></tr>
+<tr class="separator:a45e15dba07c6dc5ff6d595c092e42eba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afbcccf6df626f0ecd7d9516c680ba264"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#afbcccf6df626f0ecd7d9516c680ba264">ReleaseDynamicResource</a> (const <a class="el" href="../../d4/d54/structFSlateBrush.html">FSlateBrush</a> &amp;Brush)=0</td></tr>
+<tr class="memdesc:afbcccf6df626f0ecd7d9516c680ba264"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases a specific resource.  <a href="../../d4/d6a/classFSlateRenderer.html#afbcccf6df626f0ecd7d9516c680ba264">更多...</a><br /></td></tr>
+<tr class="separator:afbcccf6df626f0ecd7d9516c680ba264"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaad548b62df19a4e2f1c5c5443141917"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#aaad548b62df19a4e2f1c5c5443141917">ReleaseUpdatableTexture</a> (<a class="el" href="../../da/df0/classFSlateUpdatableTexture.html">FSlateUpdatableTexture</a> *Texture)=0</td></tr>
+<tr class="memdesc:aaad548b62df19a4e2f1c5c5443141917"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return an updatable texture to the renderer for release  <a href="../../d4/d6a/classFSlateRenderer.html#aaad548b62df19a4e2f1c5c5443141917">更多...</a><br /></td></tr>
+<tr class="separator:aaad548b62df19a4e2f1c5c5443141917"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25a6f9a124af1afc481ca8df0898b689"><td class="memItemLeft" align="right" valign="top"><a id="a25a6f9a124af1afc481ca8df0898b689" name="a25a6f9a124af1afc481ca8df0898b689"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ReloadTextureResources</b> ()</td></tr>
+<tr class="memdesc:a25a6f9a124af1afc481ca8df0898b689"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reloads all texture resources from disk <br /></td></tr>
+<tr class="separator:a25a6f9a124af1afc481ca8df0898b689"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ae8461223b85d34338ad1098c0713bc"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a3ae8461223b85d34338ad1098c0713bc">RemoveDynamicBrushResource</a> (<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../dd/db5/structFSlateDynamicImageBrush.html">FSlateDynamicImageBrush</a> &gt; BrushToRemove)=0</td></tr>
+<tr class="memdesc:a3ae8461223b85d34338ad1098c0713bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Queues a dynamic brush for removal when it is safe.  <a href="../../d4/d6a/classFSlateRenderer.html#a3ae8461223b85d34338ad1098c0713bc">更多...</a><br /></td></tr>
+<tr class="separator:a3ae8461223b85d34338ad1098c0713bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25a1ffd2b3df4fce38b50e87cab7329d"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a25a1ffd2b3df4fce38b50e87cab7329d">RequestResize</a> (const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &gt; &amp;InWindow, uint32 NewSizeX, uint32 NewSizeY)=0</td></tr>
+<tr class="memdesc:a25a1ffd2b3df4fce38b50e87cab7329d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Requests that a rendering viewport be resized  <a href="../../d4/d6a/classFSlateRenderer.html#a25a1ffd2b3df4fce38b50e87cab7329d">更多...</a><br /></td></tr>
+<tr class="separator:a25a1ffd2b3df4fce38b50e87cab7329d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b20a7c8be0f7afbd0732570d6a89e24"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a8b20a7c8be0f7afbd0732570d6a89e24">RestoreSystemResolution</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &gt; InWindow)=0</td></tr>
+<tr class="memdesc:a8b20a7c8be0f7afbd0732570d6a89e24"><td class="mdescLeft">&#160;</td><td class="mdescRight">Restore the given window to the resolution settings currently cached by the engine  <a href="../../d4/d6a/classFSlateRenderer.html#a8b20a7c8be0f7afbd0732570d6a89e24">更多...</a><br /></td></tr>
+<tr class="separator:a8b20a7c8be0f7afbd0732570d6a89e24"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf91aa4c367f7b1a2daba38b5f7d99af"><td class="memItemLeft" align="right" valign="top"><a id="acf91aa4c367f7b1a2daba38b5f7d99af" name="acf91aa4c367f7b1a2daba38b5f7d99af"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetColorVisionDeficiencyType</b> (EColorVisionDeficiency Type, int32 Severity, bool bCorrectDeficiency, bool bShowCorrectionWithDeficiency)</td></tr>
+<tr class="memdesc:acf91aa4c367f7b1a2daba38b5f7d99af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets which color vision filter to use <br /></td></tr>
+<tr class="separator:acf91aa4c367f7b1a2daba38b5f7d99af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b3d454fdc35216c1b52e983e9b7790a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#a8b3d454fdc35216c1b52e983e9b7790a">SetSystemResolution</a> (uint32 Width, uint32 Height)=0</td></tr>
+<tr class="memdesc:a8b3d454fdc35216c1b52e983e9b7790a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the resolution cached by the engine  <a href="../../d4/d6a/classFSlateRenderer.html#a8b3d454fdc35216c1b52e983e9b7790a">更多...</a><br /></td></tr>
+<tr class="separator:a8b3d454fdc35216c1b52e983e9b7790a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49181699c21caf874dd5b4470bd644cf"><td class="memItemLeft" align="right" valign="top"><a id="a49181699c21caf874dd5b4470bd644cf" name="a49181699c21caf874dd5b4470bd644cf"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetWindowRenderTarget</b> (const <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &amp;Window, class IViewportRenderTargetProvider *Provider)</td></tr>
+<tr class="memdesc:a49181699c21caf874dd5b4470bd644cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pushes the rendering of the specified window to the specified render target <br /></td></tr>
+<tr class="separator:a49181699c21caf874dd5b4470bd644cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaab8110e7e70dd38bdc1d744c9ea22aa"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#aaab8110e7e70dd38bdc1d744c9ea22aa">Sync</a> () const</td></tr>
+<tr class="memdesc:aaab8110e7e70dd38bdc1d744c9ea22aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives the renderer a chance to synchronize with another thread in the event that the renderer runs in a multi-threaded environment.  <a href="../../d4/d6a/classFSlateRenderer.html#aaab8110e7e70dd38bdc1d744c9ea22aa">更多...</a><br /></td></tr>
+<tr class="separator:aaab8110e7e70dd38bdc1d744c9ea22aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa555dff766f57a8b192fa319252eae81"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6a/classFSlateRenderer.html#aa555dff766f57a8b192fa319252eae81">UpdateFullscreenState</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &gt; InWindow, uint32 OverrideResX=0, uint32 OverrideResY=0)=0</td></tr>
+<tr class="memdesc:aa555dff766f57a8b192fa319252eae81"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets fullscreen state on the window's rendering viewport  <a href="../../d4/d6a/classFSlateRenderer.html#aa555dff766f57a8b192fa319252eae81">更多...</a><br /></td></tr>
+<tr class="separator:aa555dff766f57a8b192fa319252eae81"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5a4c1ddc522a7037352be53372d4d30f"><td class="memItemLeft" align="right" valign="top"><a id="a5a4c1ddc522a7037352be53372d4d30f" name="a5a4c1ddc522a7037352be53372d4d30f"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FSlateRenderer</b> ()</td></tr>
+<tr class="memdesc:a5a4c1ddc522a7037352be53372d4d30f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:a5a4c1ddc522a7037352be53372d4d30f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:af715da9ed261fac1eba9e2d4a3d92fd3"><td class="memItemLeft" align="right" valign="top"><a id="af715da9ed261fac1eba9e2d4a3d92fd3" name="af715da9ed261fac1eba9e2d4a3d92fd3"></a>
+<a class="el" href="../../dd/de2/classFPThreadsCriticalSection.html">FCriticalSection</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ResourceCriticalSection</b></td></tr>
+<tr class="memdesc:af715da9ed261fac1eba9e2d4a3d92fd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Necessary to grab before flushing the resource pool, as it may be being accessed by multiple threads when loading. <br /></td></tr>
+<tr class="separator:af715da9ed261fac1eba9e2d4a3d92fd3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac059a8343be9d0d961fa864f999bc359"><td class="memItemLeft" align="right" valign="top"><a id="ac059a8343be9d0d961fa864f999bc359" name="ac059a8343be9d0d961fa864f999bc359"></a>
+<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d8/dc3/classFSlateFontServices.html">FSlateFontServices</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>SlateFontServices</b></td></tr>
+<tr class="memdesc:ac059a8343be9d0d961fa864f999bc359"><td class="mdescLeft">&#160;</td><td class="mdescRight">The font services used by this renderer when drawing text <br /></td></tr>
+<tr class="separator:ac059a8343be9d0d961fa864f999bc359"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3b2b13016985387246f01e535241a20"><td class="memItemLeft" align="right" valign="top"><a id="ae3b2b13016985387246f01e535241a20" name="ae3b2b13016985387246f01e535241a20"></a>
+FOnSlateWindowRendered&#160;</td><td class="memItemRight" valign="bottom"><b>SlateWindowRendered</b></td></tr>
+<tr class="memdesc:ae3b2b13016985387246f01e535241a20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback that fires after Slate has rendered each window, each frame <br /></td></tr>
+<tr class="separator:ae3b2b13016985387246f01e535241a20"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Abstract base class for Slate renderers. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a29c99908fb4ece6f95c6de71929c391b" name="a29c99908fb4ece6f95c6de71929c391b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29c99908fb4ece6f95c6de71929c391b">&#9670;&#160;</a></span>AddWidgetRendererUpdate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::AddWidgetRendererUpdate </td>
+          <td>(</td>
+          <td class="paramtype">const struct <a class="el" href="../../d7/d4e/structFRenderThreadUpdateContext.html">FRenderThreadUpdateContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>Context</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bDeferredRenderTargetUpdate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Lets the renderer know that we need to render some widgets to a render target. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Context</td><td>The context that describes what we're rendering to </td></tr>
+    <tr><td class="paramname">bDeferredRenderTargetUpdate</td><td>Whether or not the update is deferred until the end of the frame when it is potentially less expensive to update the render target. See GDeferRetainedRenderingRenderThread for more info. Care must be taken to destroy anything referenced in the context when it is safe to do so. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="adaeb165aa97b03952833689bc4e8d99f" name="adaeb165aa97b03952833689bc4e8d99f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adaeb165aa97b03952833689bc4e8d99f">&#9670;&#160;</a></span>BeginFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::BeginFrame </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Indicates the start of a new frame to the Renderer. </p>
+<p >This is usually handled by the engine loop but certain situations (ie, when the main loop is paused) may require manual calls. </p>
+
+</div>
+</div>
+<a id="a902db1949c4cc3c548e5c89050be7420" name="a902db1949c4cc3c548e5c89050be7420"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a902db1949c4cc3c548e5c89050be7420">&#9670;&#160;</a></span>CreateUpdatableTexture()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../da/df0/classFSlateUpdatableTexture.html">FSlateUpdatableTexture</a> * FSlateRenderer::CreateUpdatableTexture </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Width</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Height</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create an updatable texture that can receive new data dynamically </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Width</td><td>Initial width of the texture </td></tr>
+    <tr><td class="paramname">Height</td><td>Initial height of the texture</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Newly created updatable texture </dd></dl>
+
+</div>
+</div>
+<a id="aebcde2c68b8a7f9cfa360047b4d380cb" name="aebcde2c68b8a7f9cfa360047b4d380cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aebcde2c68b8a7f9cfa360047b4d380cb">&#9670;&#160;</a></span>CreateViewport()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::CreateViewport </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &gt;&#160;</td>
+          <td class="paramname"><em>InWindow</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a rendering viewport </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InWindow</td><td>The window to create the viewport for </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="acaa5dc87b03c69dd5ee08cef98c2a162" name="acaa5dc87b03c69dd5ee08cef98c2a162"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acaa5dc87b03c69dd5ee08cef98c2a162">&#9670;&#160;</a></span>DECLARE_MULTICAST_DELEGATE_OneParam() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FSlateRenderer::DECLARE_MULTICAST_DELEGATE_OneParam </td>
+          <td>(</td>
+          <td class="paramtype">FOnPostResizeWindowBackbuffer&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Called on the game thread right after a window backbuffer has been resized </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Pointer</td><td>to the API specific backbuffer type </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5ce88f59a9fda814a7c92c9db2813fd1" name="a5ce88f59a9fda814a7c92c9db2813fd1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ce88f59a9fda814a7c92c9db2813fd1">&#9670;&#160;</a></span>DECLARE_MULTICAST_DELEGATE_OneParam() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FSlateRenderer::DECLARE_MULTICAST_DELEGATE_OneParam </td>
+          <td>(</td>
+          <td class="paramtype">FOnPreResizeWindowBackbuffer&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Called on the game thread right before a window backbuffer is about to be resized </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Pointer</td><td>to the API specific backbuffer type </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a17e0bd3d9b00cd59228f10ec27232bf1" name="a17e0bd3d9b00cd59228f10ec27232bf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17e0bd3d9b00cd59228f10ec27232bf1">&#9670;&#160;</a></span>DECLARE_MULTICAST_DELEGATE_OneParam() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FSlateRenderer::DECLARE_MULTICAST_DELEGATE_OneParam </td>
+          <td>(</td>
+          <td class="paramtype">FOnSlateWindowDestroyed&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Called on the game thread right before the slate window handle is destroyed. </p>
+<p ><br  />
+ This gives users a chance to release any viewport specific resources they may have active when the window is destroyed </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Pointer</td><td>to the API specific backbuffer type </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7bef9ad1dc6c4286301a8e0aa5850e82" name="a7bef9ad1dc6c4286301a8e0aa5850e82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7bef9ad1dc6c4286301a8e0aa5850e82">&#9670;&#160;</a></span>DrawWindows()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::DrawWindows </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d54/classFSlateDrawBuffer.html">FSlateDrawBuffer</a> &amp;&#160;</td>
+          <td class="paramname"><em>InWindowDrawBuffer</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates necessary resources to render a window and sends draw commands to the rendering thread </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">WindowDrawBuffer</td><td>The buffer containing elements to draw </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af179d01cb11a4ade05fb5e91509559de" name="af179d01cb11a4ade05fb5e91509559de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af179d01cb11a4ade05fb5e91509559de">&#9670;&#160;</a></span>EndFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::EndFrame </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Indicates the end of the current frame to the Renderer. </p>
+<p >This is usually handled by the engine loop but certain situations (ie, when the main loop is paused) may require manual calls. </p>
+
+</div>
+</div>
+<a id="ae8012d91bd26c6d5b50a0c76ffc7e4e7" name="ae8012d91bd26c6d5b50a0c76ffc7e4e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8012d91bd26c6d5b50a0c76ffc7e4e7">&#9670;&#160;</a></span>GenerateDynamicImageResource() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a> FSlateRenderer::GenerateDynamicImageResource </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InTextureName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a dynamic image resource and returns its size </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InTextureName</td><td>The name of the texture resource </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The size of the loaded texture </dd></dl>
+
+</div>
+</div>
+<a id="a1629a4f287ee9caebf62ac9800ea6912" name="a1629a4f287ee9caebf62ac9800ea6912"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1629a4f287ee9caebf62ac9800ea6912">&#9670;&#160;</a></span>GenerateDynamicImageResource() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FSlateRenderer::GenerateDynamicImageResource </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>ResourceName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Width</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Height</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint8 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Bytes</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a dynamic image resource </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ResourceName</td><td>The name of the texture resource </td></tr>
+    <tr><td class="paramname">Width</td><td>The width of the resource </td></tr>
+    <tr><td class="paramname">Height</td><td>The height of the image </td></tr>
+    <tr><td class="paramname">Bytes</td><td>The payload for the resource </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the resource was successfully generated, otherwise false </dd></dl>
+
+</div>
+</div>
+<a id="ae14613b3110ef5e799c00e9f24a4efe3" name="ae14613b3110ef5e799c00e9f24a4efe3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae14613b3110ef5e799c00e9f24a4efe3">&#9670;&#160;</a></span>GetResourceHandle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d2/df0/classFSlateResourceHandle.html">FSlateResourceHandle</a> FSlateRenderer::GetResourceHandle </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d54/structFSlateBrush.html">FSlateBrush</a> &amp;&#160;</td>
+          <td class="paramname"><em>Brush</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a handle to a Slate resource A handle is used as fast path for looking up a rendering resource for a given brush when adding Slate draw elements This can be cached and stored safely in code. </p>
+<p >It will become invalid when a resource is destroyed It is expensive to create a resource so do not do it in time sensitive areas</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Brush</td><td>The brush to get a rendering resource handle </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The created resource handle. <br  />
+ </dd></dl>
+
+</div>
+</div>
+<a id="a581f325147a7879b319d04d588f3f0af" name="a581f325147a7879b319d04d588f3f0af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a581f325147a7879b319d04d588f3f0af">&#9670;&#160;</a></span>GetViewportResource()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void * FSlateRenderer::GetViewportResource </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &amp;&#160;</td>
+          <td class="paramname"><em>Window</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the viewport rendering resource (backbuffer) for the provided window </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Window</td><td>The window to get the viewport from </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ac4c7bb50849ccec4ed3a8f7f6a51340b" name="ac4c7bb50849ccec4ed3a8f7f6a51340b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4c7bb50849ccec4ed3a8f7f6a51340b">&#9670;&#160;</a></span>InvalidateAllViewports()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::InvalidateAllViewports </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes references to FViewportRHI's. </p>
+<p ><br  />
+ This has to be done explicitly instead of using the <a class="el" href="../../d8/ddf/classFRenderResource.html" title="A rendering resource which is owned by the rendering thread.">FRenderResource</a> mechanism because FViewportRHI's are managed by the game thread. This is needed before destroying the RHI device. </p>
+
+</div>
+</div>
+<a id="adb04ab569fd59961fc884f6abec5abe3" name="adb04ab569fd59961fc884f6abec5abe3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb04ab569fd59961fc884f6abec5abe3">&#9670;&#160;</a></span>IsViewportFullscreen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FSlateRenderer::IsViewportFullscreen </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &amp;&#160;</td>
+          <td class="paramname"><em>Window</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns whether or not a viewport should be in fullscreen </p>
+<p >@Window The window to check for fullscreen </p><dl class="section return"><dt>返回</dt><dd>true if the window's viewport should be fullscreen </dd></dl>
+
+</div>
+</div>
+<a id="a7978ea3aa2e5317e491559f20f273fae" name="a7978ea3aa2e5317e491559f20f273fae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7978ea3aa2e5317e491559f20f273fae">&#9670;&#160;</a></span>PrepareToTakeScreenshot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::PrepareToTakeScreenshot </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a> &amp;&#160;</td>
+          <td class="paramname"><em>Rect</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; *&#160;</td>
+          <td class="paramname"><em>OutColorData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> *&#160;</td>
+          <td class="paramname"><em>InScreenshotWindow</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Prepares the renderer to take a screenshot of the UI. </p>
+<p >The Rect is portion of the rendered output that will be stored into the <a class="el" href="../../d4/d52/classTArray.html" title="Templated dynamic array">TArray</a> of FColors. </p>
+
+</div>
+</div>
+<a id="ad9d40b999079294285e97c2b448037b1" name="ad9d40b999079294285e97c2b448037b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9d40b999079294285e97c2b448037b1">&#9670;&#160;</a></span>RegisterCurrentScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 FSlateRenderer::RegisterCurrentScene </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/daf/classFSceneInterface.html">FSceneInterface</a> *&#160;</td>
+          <td class="paramname"><em>Scene</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Register the active scene pointer with the renderer. </p>
+<p >This will return the scene internal index that will be used for all subsequent elements drawn. </p>
+
+</div>
+</div>
+<a id="a45e15dba07c6dc5ff6d595c092e42eba" name="a45e15dba07c6dc5ff6d595c092e42eba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45e15dba07c6dc5ff6d595c092e42eba">&#9670;&#160;</a></span>ReleaseAccessedResources()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::ReleaseAccessedResources </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bImmediatelyFlush</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A renderer may need to keep a cache of accessed garbage collectible objects alive for the duration of their usage. </p>
+<p >During some operations like ending a game. It becomes important to immediately release game related resources. This should flush any buffer holding onto those referenced objects. </p>
+
+</div>
+</div>
+<a id="afbcccf6df626f0ecd7d9516c680ba264" name="afbcccf6df626f0ecd7d9516c680ba264"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbcccf6df626f0ecd7d9516c680ba264">&#9670;&#160;</a></span>ReleaseDynamicResource()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::ReleaseDynamicResource </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d54/structFSlateBrush.html">FSlateBrush</a> &amp;&#160;</td>
+          <td class="paramname"><em>Brush</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Releases a specific resource. </p>
+<p ><br  />
+ It is unlikely that you want to call this directly. Use RemoveDynamicBrushResource instead </p>
+
+</div>
+</div>
+<a id="aaad548b62df19a4e2f1c5c5443141917" name="aaad548b62df19a4e2f1c5c5443141917"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaad548b62df19a4e2f1c5c5443141917">&#9670;&#160;</a></span>ReleaseUpdatableTexture()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::ReleaseUpdatableTexture </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/df0/classFSlateUpdatableTexture.html">FSlateUpdatableTexture</a> *&#160;</td>
+          <td class="paramname"><em>Texture</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return an updatable texture to the renderer for release </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Texture</td><td>The texture we are releasing (should not use this pointer after calling) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a3ae8461223b85d34338ad1098c0713bc" name="a3ae8461223b85d34338ad1098c0713bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ae8461223b85d34338ad1098c0713bc">&#9670;&#160;</a></span>RemoveDynamicBrushResource()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::RemoveDynamicBrushResource </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../dd/db5/structFSlateDynamicImageBrush.html">FSlateDynamicImageBrush</a> &gt;&#160;</td>
+          <td class="paramname"><em>BrushToRemove</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Queues a dynamic brush for removal when it is safe. </p>
+<p >The brush is not immediately released but you should consider the brush destroyed and no longer usable</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">BrushToRemove</td><td>The brush to queue for removal which is no longer valid to use </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a25a1ffd2b3df4fce38b50e87cab7329d" name="a25a1ffd2b3df4fce38b50e87cab7329d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25a1ffd2b3df4fce38b50e87cab7329d">&#9670;&#160;</a></span>RequestResize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::RequestResize </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InWindow</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>NewSizeX</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>NewSizeY</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Requests that a rendering viewport be resized </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Window</td><td>The window to resize </td></tr>
+    <tr><td class="paramname">Width</td><td>The new width of the window </td></tr>
+    <tr><td class="paramname">Height</td><td>The new height of the window </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8b20a7c8be0f7afbd0732570d6a89e24" name="a8b20a7c8be0f7afbd0732570d6a89e24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b20a7c8be0f7afbd0732570d6a89e24">&#9670;&#160;</a></span>RestoreSystemResolution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::RestoreSystemResolution </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &gt;&#160;</td>
+          <td class="paramname"><em>InWindow</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Restore the given window to the resolution settings currently cached by the engine </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InWindow</td><td>-&gt; The window to restore to the cached settings </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8b3d454fdc35216c1b52e983e9b7790a" name="a8b3d454fdc35216c1b52e983e9b7790a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b3d454fdc35216c1b52e983e9b7790a">&#9670;&#160;</a></span>SetSystemResolution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::SetSystemResolution </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Width</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Height</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the resolution cached by the engine </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Width</td><td>Width of the system resolution </td></tr>
+    <tr><td class="paramname">Height</td><td>Height of the system resolution </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aaab8110e7e70dd38bdc1d744c9ea22aa" name="aaab8110e7e70dd38bdc1d744c9ea22aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaab8110e7e70dd38bdc1d744c9ea22aa">&#9670;&#160;</a></span>Sync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::Sync </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gives the renderer a chance to synchronize with another thread in the event that the renderer runs in a multi-threaded environment. </p>
+<p >This function does not return until the sync is complete </p>
+
+</div>
+</div>
+<a id="aa555dff766f57a8b192fa319252eae81" name="aa555dff766f57a8b192fa319252eae81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa555dff766f57a8b192fa319252eae81">&#9670;&#160;</a></span>UpdateFullscreenState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FSlateRenderer::UpdateFullscreenState </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &gt;&#160;</td>
+          <td class="paramname"><em>InWindow</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>OverrideResX</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>OverrideResY</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets fullscreen state on the window's rendering viewport </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InWindow</td><td>The window to update fullscreen state on </td></tr>
+    <tr><td class="paramname">OverrideResX</td><td>0 if no override </td></tr>
+    <tr><td class="paramname">OverrideResY</td><td>0 if no override </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>SlateRenderer.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

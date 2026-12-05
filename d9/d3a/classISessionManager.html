@@ -1,0 +1,671 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: ISessionManager类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d5/daa/classISessionManager-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">ISessionManager类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for the session manager.  
+ <a href="../../d9/d3a/classISessionManager.html#details">更多...</a></p>
+
+<p><code>#include &lt;ISessionManager.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aeba9523135d2eb8baa7b8832b3a7ef1f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#aeba9523135d2eb8baa7b8832b3a7ef1f">AddOwner</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InOwner)=0</td></tr>
+<tr class="memdesc:aeba9523135d2eb8baa7b8832b3a7ef1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds an owner whose sessions we are interested in  <a href="../../d9/d3a/classISessionManager.html#aeba9523135d2eb8baa7b8832b3a7ef1f">更多...</a><br /></td></tr>
+<tr class="separator:aeba9523135d2eb8baa7b8832b3a7ef1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a553b278a4307577ac0ca63171140bba8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#a553b278a4307577ac0ca63171140bba8">DECLARE_EVENT_OneParam</a> (<a class="el" href="../../d9/d3a/classISessionManager.html">ISessionManager</a>, FSelectedSessionChangedEvent, const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &amp;) virtual FSelectedSessionChangedEvent &amp;OnSelectedSessionChanged()=0</td></tr>
+<tr class="memdesc:a553b278a4307577ac0ca63171140bba8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a delegate that is executed when the selected session changed.  <a href="../../d9/d3a/classISessionManager.html#a553b278a4307577ac0ca63171140bba8">更多...</a><br /></td></tr>
+<tr class="separator:a553b278a4307577ac0ca63171140bba8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b81e60c6bdc315cce44fe19dc7845a2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#a5b81e60c6bdc315cce44fe19dc7845a2">DECLARE_EVENT_ThreeParams</a> (<a class="el" href="../../d9/d3a/classISessionManager.html">ISessionManager</a>, FLogReceivedEvent, const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &amp;, const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/dfd/classISessionInstanceInfo.html">ISessionInstanceInfo</a> &gt; &amp;, const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d3/d69/structFSessionLogMessage.html">FSessionLogMessage</a> &gt; &amp;)</td></tr>
+<tr class="memdesc:a5b81e60c6bdc315cce44fe19dc7845a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a delegate that is executed when the selected session received a log message from one of its instances.  <a href="../../d9/d3a/classISessionManager.html#a5b81e60c6bdc315cce44fe19dc7845a2">更多...</a><br /></td></tr>
+<tr class="separator:a5b81e60c6bdc315cce44fe19dc7845a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5bac8d7dfd58c41046ac48019f434e42"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#a5bac8d7dfd58c41046ac48019f434e42">DECLARE_EVENT_TwoParams</a> (<a class="el" href="../../d9/d3a/classISessionManager.html">ISessionManager</a>, FCanSelectSessionEvent, const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &amp;, bool &amp;) virtual FCanSelectSessionEvent &amp;OnCanSelectSession()=0</td></tr>
+<tr class="memdesc:a5bac8d7dfd58c41046ac48019f434e42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a delegate that is executed before a session is being selected.  <a href="../../d9/d3a/classISessionManager.html#a5bac8d7dfd58c41046ac48019f434e42">更多...</a><br /></td></tr>
+<tr class="separator:a5bac8d7dfd58c41046ac48019f434e42"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29e6e81f80be5300e435423bae3ad53b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#a29e6e81f80be5300e435423bae3ad53b">DECLARE_EVENT_TwoParams</a> (<a class="el" href="../../d9/d3a/classISessionManager.html">ISessionManager</a>, FInstanceSelectionChangedEvent, const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d4/dfd/classISessionInstanceInfo.html">ISessionInstanceInfo</a> &gt; &amp;, bool) virtual FInstanceSelectionChangedEvent &amp;OnInstanceSelectionChanged()=0</td></tr>
+<tr class="memdesc:a29e6e81f80be5300e435423bae3ad53b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a delegate that is executed when an instance changes its selection state.  <a href="../../d9/d3a/classISessionManager.html#a29e6e81f80be5300e435423bae3ad53b">更多...</a><br /></td></tr>
+<tr class="separator:a29e6e81f80be5300e435423bae3ad53b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af34c9a41f8e4fa2a0f71a8a2ccf70176"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d4/dfd/classISessionInstanceInfo.html">ISessionInstanceInfo</a> &gt; &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#af34c9a41f8e4fa2a0f71a8a2ccf70176">GetSelectedInstances</a> () const =0</td></tr>
+<tr class="memdesc:af34c9a41f8e4fa2a0f71a8a2ccf70176"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the collection of currently selected engine instances.  <a href="../../d9/d3a/classISessionManager.html#af34c9a41f8e4fa2a0f71a8a2ccf70176">更多...</a><br /></td></tr>
+<tr class="separator:af34c9a41f8e4fa2a0f71a8a2ccf70176"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53810f420edc1778f0813120fa37edaf"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#a53810f420edc1778f0813120fa37edaf">GetSelectedSession</a> () const =0</td></tr>
+<tr class="memdesc:a53810f420edc1778f0813120fa37edaf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the selected session - as chosen in the session browser  <a href="../../d9/d3a/classISessionManager.html#a53810f420edc1778f0813120fa37edaf">更多...</a><br /></td></tr>
+<tr class="separator:a53810f420edc1778f0813120fa37edaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:addb0e4be236fcf62538cc3dbc0239b21"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#addb0e4be236fcf62538cc3dbc0239b21">GetSessions</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &gt; &amp;OutSessions) const =0</td></tr>
+<tr class="memdesc:addb0e4be236fcf62538cc3dbc0239b21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the list of all discovered sessions.  <a href="../../d9/d3a/classISessionManager.html#addb0e4be236fcf62538cc3dbc0239b21">更多...</a><br /></td></tr>
+<tr class="separator:addb0e4be236fcf62538cc3dbc0239b21"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad3a7307f8a281324105d52d6a8468ace"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#ad3a7307f8a281324105d52d6a8468ace">IsInstanceSelected</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/dfd/classISessionInstanceInfo.html">ISessionInstanceInfo</a> &gt; &amp;Instance) const =0</td></tr>
+<tr class="memdesc:ad3a7307f8a281324105d52d6a8468ace"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the given instance is currently selected.  <a href="../../d9/d3a/classISessionManager.html#ad3a7307f8a281324105d52d6a8468ace">更多...</a><br /></td></tr>
+<tr class="separator:ad3a7307f8a281324105d52d6a8468ace"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a742d8a8ab2df21e4a78a2b8e836856ce"><td class="memItemLeft" align="right" valign="top">virtual FSimpleMulticastDelegate &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#a742d8a8ab2df21e4a78a2b8e836856ce">OnSessionInstanceUpdated</a> ()=0</td></tr>
+<tr class="memdesc:a742d8a8ab2df21e4a78a2b8e836856ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a delegate that is executed when a session instance is updated.  <a href="../../d9/d3a/classISessionManager.html#a742d8a8ab2df21e4a78a2b8e836856ce">更多...</a><br /></td></tr>
+<tr class="separator:a742d8a8ab2df21e4a78a2b8e836856ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f136c3f628c4efd3651a621d6695eea"><td class="memItemLeft" align="right" valign="top">virtual FSimpleMulticastDelegate &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#a2f136c3f628c4efd3651a621d6695eea">OnSessionsUpdated</a> ()=0</td></tr>
+<tr class="memdesc:a2f136c3f628c4efd3651a621d6695eea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a delegate that is executed when the list of sessions has changed.  <a href="../../d9/d3a/classISessionManager.html#a2f136c3f628c4efd3651a621d6695eea">更多...</a><br /></td></tr>
+<tr class="separator:a2f136c3f628c4efd3651a621d6695eea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ff7f7d81717bb0a6cfbbbd87e5e1c19"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#a7ff7f7d81717bb0a6cfbbbd87e5e1c19">RemoveOwner</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InOwner)=0</td></tr>
+<tr class="memdesc:a7ff7f7d81717bb0a6cfbbbd87e5e1c19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes an owner whose sessions we are no longer interested in  <a href="../../d9/d3a/classISessionManager.html#a7ff7f7d81717bb0a6cfbbbd87e5e1c19">更多...</a><br /></td></tr>
+<tr class="separator:a7ff7f7d81717bb0a6cfbbbd87e5e1c19"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94993a7425517c5cf93061d4dc87afb3"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#a94993a7425517c5cf93061d4dc87afb3">SelectSession</a> (const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &amp;Session)=0</td></tr>
+<tr class="memdesc:a94993a7425517c5cf93061d4dc87afb3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Selects the specified session.  <a href="../../d9/d3a/classISessionManager.html#a94993a7425517c5cf93061d4dc87afb3">更多...</a><br /></td></tr>
+<tr class="separator:a94993a7425517c5cf93061d4dc87afb3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a701b56279ae14cb2d89719e6f136e752"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d3a/classISessionManager.html#a701b56279ae14cb2d89719e6f136e752">SetInstanceSelected</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/dfd/classISessionInstanceInfo.html">ISessionInstanceInfo</a> &gt; &amp;Instance, bool Selected)=0</td></tr>
+<tr class="memdesc:a701b56279ae14cb2d89719e6f136e752"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks the specified item as selected or unselected.  <a href="../../d9/d3a/classISessionManager.html#a701b56279ae14cb2d89719e6f136e752">更多...</a><br /></td></tr>
+<tr class="separator:a701b56279ae14cb2d89719e6f136e752"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e3270334e6ac1f3aee3e56efb2f247e"><td class="memItemLeft" align="right" valign="top"><a id="a0e3270334e6ac1f3aee3e56efb2f247e" name="a0e3270334e6ac1f3aee3e56efb2f247e"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~ISessionManager</b> ()</td></tr>
+<tr class="memdesc:a0e3270334e6ac1f3aee3e56efb2f247e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:a0e3270334e6ac1f3aee3e56efb2f247e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for the session manager. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="aeba9523135d2eb8baa7b8832b3a7ef1f" name="aeba9523135d2eb8baa7b8832b3a7ef1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeba9523135d2eb8baa7b8832b3a7ef1f">&#9670;&#160;</a></span>AddOwner()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ISessionManager::AddOwner </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InOwner</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adds an owner whose sessions we are interested in </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InOwner</td><td>Session owner we want to view sessions from </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a553b278a4307577ac0ca63171140bba8" name="a553b278a4307577ac0ca63171140bba8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a553b278a4307577ac0ca63171140bba8">&#9670;&#160;</a></span>DECLARE_EVENT_OneParam()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ISessionManager::DECLARE_EVENT_OneParam </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d3a/classISessionManager.html">ISessionManager</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FSelectedSessionChangedEvent&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &amp;&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> &amp;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a delegate that is executed when the selected session changed. </p>
+<dl class="section return"><dt>返回</dt><dd>The delegate. </dd></dl>
+
+</div>
+</div>
+<a id="a5b81e60c6bdc315cce44fe19dc7845a2" name="a5b81e60c6bdc315cce44fe19dc7845a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b81e60c6bdc315cce44fe19dc7845a2">&#9670;&#160;</a></span>DECLARE_EVENT_ThreeParams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ISessionManager::DECLARE_EVENT_ThreeParams </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d3a/classISessionManager.html">ISessionManager</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FLogReceivedEvent&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &amp;&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/dfd/classISessionInstanceInfo.html">ISessionInstanceInfo</a> &gt; &amp;&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d3/d69/structFSessionLogMessage.html">FSessionLogMessage</a> &gt; &amp;&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a delegate that is executed when the selected session received a log message from one of its instances. </p>
+<dl class="section return"><dt>返回</dt><dd>The delegate. </dd></dl>
+
+</div>
+</div>
+<a id="a5bac8d7dfd58c41046ac48019f434e42" name="a5bac8d7dfd58c41046ac48019f434e42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bac8d7dfd58c41046ac48019f434e42">&#9670;&#160;</a></span>DECLARE_EVENT_TwoParams() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ISessionManager::DECLARE_EVENT_TwoParams </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d3a/classISessionManager.html">ISessionManager</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCanSelectSessionEvent&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &amp;&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> &amp;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a delegate that is executed before a session is being selected. </p>
+<dl class="section return"><dt>返回</dt><dd>The delegate. </dd></dl>
+
+</div>
+</div>
+<a id="a29e6e81f80be5300e435423bae3ad53b" name="a29e6e81f80be5300e435423bae3ad53b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29e6e81f80be5300e435423bae3ad53b">&#9670;&#160;</a></span>DECLARE_EVENT_TwoParams() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ISessionManager::DECLARE_EVENT_TwoParams </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d3a/classISessionManager.html">ISessionManager</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FInstanceSelectionChangedEvent&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d4/dfd/classISessionInstanceInfo.html">ISessionInstanceInfo</a> &gt; &amp;&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> &amp;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a delegate that is executed when an instance changes its selection state. </p>
+<dl class="section return"><dt>返回</dt><dd>The delegate. </dd></dl>
+
+</div>
+</div>
+<a id="af34c9a41f8e4fa2a0f71a8a2ccf70176" name="af34c9a41f8e4fa2a0f71a8a2ccf70176"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af34c9a41f8e4fa2a0f71a8a2ccf70176">&#9670;&#160;</a></span>GetSelectedInstances()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d4/dfd/classISessionInstanceInfo.html">ISessionInstanceInfo</a> &gt; &gt; &amp; ISessionManager::GetSelectedInstances </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the collection of currently selected engine instances. </p>
+<dl class="section return"><dt>返回</dt><dd>The selected instances. </dd></dl>
+
+</div>
+</div>
+<a id="a53810f420edc1778f0813120fa37edaf" name="a53810f420edc1778f0813120fa37edaf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53810f420edc1778f0813120fa37edaf">&#9670;&#160;</a></span>GetSelectedSession()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &amp; ISessionManager::GetSelectedSession </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the selected session - as chosen in the session browser </p>
+<dl class="section return"><dt>返回</dt><dd>The session ID selected </dd></dl>
+
+</div>
+</div>
+<a id="addb0e4be236fcf62538cc3dbc0239b21" name="addb0e4be236fcf62538cc3dbc0239b21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#addb0e4be236fcf62538cc3dbc0239b21">&#9670;&#160;</a></span>GetSessions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ISessionManager::GetSessions </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutSessions</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the list of all discovered sessions. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutSessions</td><td>Will hold the collection of sessions. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad3a7307f8a281324105d52d6a8468ace" name="ad3a7307f8a281324105d52d6a8468ace"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3a7307f8a281324105d52d6a8468ace">&#9670;&#160;</a></span>IsInstanceSelected()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISessionManager::IsInstanceSelected </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/dfd/classISessionInstanceInfo.html">ISessionInstanceInfo</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Instance</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks whether the given instance is currently selected. </p>
+<dl class="section return"><dt>返回</dt><dd>true if the instance is selected, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a742d8a8ab2df21e4a78a2b8e836856ce" name="a742d8a8ab2df21e4a78a2b8e836856ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a742d8a8ab2df21e4a78a2b8e836856ce">&#9670;&#160;</a></span>OnSessionInstanceUpdated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FSimpleMulticastDelegate &amp; ISessionManager::OnSessionInstanceUpdated </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a delegate that is executed when a session instance is updated. </p>
+<dl class="section return"><dt>返回</dt><dd>The delegate. </dd></dl>
+
+</div>
+</div>
+<a id="a2f136c3f628c4efd3651a621d6695eea" name="a2f136c3f628c4efd3651a621d6695eea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f136c3f628c4efd3651a621d6695eea">&#9670;&#160;</a></span>OnSessionsUpdated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FSimpleMulticastDelegate &amp; ISessionManager::OnSessionsUpdated </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a delegate that is executed when the list of sessions has changed. </p>
+<dl class="section return"><dt>返回</dt><dd>The delegate. </dd></dl>
+
+</div>
+</div>
+<a id="a7ff7f7d81717bb0a6cfbbbd87e5e1c19" name="a7ff7f7d81717bb0a6cfbbbd87e5e1c19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ff7f7d81717bb0a6cfbbbd87e5e1c19">&#9670;&#160;</a></span>RemoveOwner()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ISessionManager::RemoveOwner </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InOwner</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes an owner whose sessions we are no longer interested in </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InOwner</td><td>Session owner we want to remove </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a94993a7425517c5cf93061d4dc87afb3" name="a94993a7425517c5cf93061d4dc87afb3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94993a7425517c5cf93061d4dc87afb3">&#9670;&#160;</a></span>SelectSession()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISessionManager::SelectSession </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/df6/classISessionInfo.html">ISessionInfo</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Session</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Selects the specified session. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Session</td><td>The session to the select (can be NULL to select none). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the session was selected, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a701b56279ae14cb2d89719e6f136e752" name="a701b56279ae14cb2d89719e6f136e752"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a701b56279ae14cb2d89719e6f136e752">&#9670;&#160;</a></span>SetInstanceSelected()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISessionManager::SetInstanceSelected </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/dfd/classISessionInstanceInfo.html">ISessionInstanceInfo</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Instance</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>Selected</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Marks the specified item as selected or unselected. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Instance</td><td>The instance to mark. </td></tr>
+    <tr><td class="paramname">Selected</td><td>Whether the instance should be selected (true) or unselected (false). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the instance was selected, false otherwise. </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ISessionManager.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

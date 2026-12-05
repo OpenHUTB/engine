@@ -1,0 +1,500 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: USoundSubmix类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="../../d7/d1a/classUSoundSubmix-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">USoundSubmix类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Sound Submix class meant for applying an effect to the downmixed sum of multiple audio sources.  
+ <a href="../../db/df3/classUSoundSubmix.html#details">更多...</a></p>
+
+<p><code>#include &lt;SoundSubmix.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 USoundSubmix 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../db/df3/classUSoundSubmix.png" usemap="#USoundSubmix_map" alt=""/>
+  <map id="USoundSubmix_map" name="USoundSubmix_map">
+<area href="../../d9/d7a/classUSoundSubmixWithParentBase.html" title="This submix class can be derived from for submixes that output to a parent submix." alt="USoundSubmixWithParentBase" shape="rect" coords="0,0,185,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a6989799808f2edd45eb2970610717f43"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/df3/classUSoundSubmix.html#a6989799808f2edd45eb2970610717f43">AddEnvelopeFollowerDelegate</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *WorldContextObject, const FOnSubmixEnvelopeBP &amp;OnSubmixEnvelopeBP)</td></tr>
+<tr class="memdesc:a6989799808f2edd45eb2970610717f43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds an envelope follower delegate to the submix when envelope following is enabled on this submix.  <a href="../../db/df3/classUSoundSubmix.html#a6989799808f2edd45eb2970610717f43">更多...</a><br /></td></tr>
+<tr class="separator:a6989799808f2edd45eb2970610717f43"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aacec05bc436875d5b71a84bfccb8810a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/df3/classUSoundSubmix.html#aacec05bc436875d5b71a84bfccb8810a">AddSpectralAnalysisDelegate</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *WorldContextObject, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FSoundSubmixSpectralAnalysisBandSettings &gt; &amp;InBandSettings, const FOnSubmixSpectralAnalysisBP &amp;OnSubmixSpectralAnalysisBP, float UpdateRate=10.f, float DecibelNoiseFloor=-40.f, bool bDoNormalize=true, bool bDoAutoRange=false, float AutoRangeAttackTime=0.1f, float AutoRangeReleaseTime=60.f)</td></tr>
+<tr class="memdesc:aacec05bc436875d5b71a84bfccb8810a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a spectral analysis delegate to receive notifications when this submix has spectrum analysis enabled.  <a href="../../db/df3/classUSoundSubmix.html#aacec05bc436875d5b71a84bfccb8810a">更多...</a><br /></td></tr>
+<tr class="separator:aacec05bc436875d5b71a84bfccb8810a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20a69813fe8028cd86d6e6dd4caed453"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/df3/classUSoundSubmix.html#a20a69813fe8028cd86d6e6dd4caed453">RemoveSpectralAnalysisDelegate</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *WorldContextObject, const FOnSubmixSpectralAnalysisBP &amp;OnSubmixSpectralAnalysisBP)</td></tr>
+<tr class="memdesc:a20a69813fe8028cd86d6e6dd4caed453"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove a spectral analysis delegate.  <a href="../../db/df3/classUSoundSubmix.html#a20a69813fe8028cd86d6e6dd4caed453">更多...</a><br /></td></tr>
+<tr class="separator:a20a69813fe8028cd86d6e6dd4caed453"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b98f42a8e3f1c25e06151b95af0faeb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/df3/classUSoundSubmix.html#a2b98f42a8e3f1c25e06151b95af0faeb">SetSubmixOutputVolume</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *WorldContextObject, float InOutputVolume)</td></tr>
+<tr class="memdesc:a2b98f42a8e3f1c25e06151b95af0faeb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the output volume of the submix.  <a href="../../db/df3/classUSoundSubmix.html#a2b98f42a8e3f1c25e06151b95af0faeb">更多...</a><br /></td></tr>
+<tr class="separator:a2b98f42a8e3f1c25e06151b95af0faeb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6a9f5cf1c7782c92ebf50f8d11a53f4"><td class="memItemLeft" align="right" valign="top"><a id="ac6a9f5cf1c7782c92ebf50f8d11a53f4" name="ac6a9f5cf1c7782c92ebf50f8d11a53f4"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StartSpectralAnalysis</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *WorldContextObject, EFFTSize FFTSize=EFFTSize::DefaultSize, EFFTPeakInterpolationMethod InterpolationMethod=EFFTPeakInterpolationMethod::Linear, EFFTWindowType WindowType=EFFTWindowType::Hann, float HopSize=0, EAudioSpectrumType SpectrumType=EAudioSpectrumType::MagnitudeSpectrum)</td></tr>
+<tr class="memdesc:ac6a9f5cf1c7782c92ebf50f8d11a53f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start spectrum analysis of the audio output. <br /></td></tr>
+<tr class="separator:ac6a9f5cf1c7782c92ebf50f8d11a53f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b819ab824fd0b89c4da5323d7f90074"><td class="memItemLeft" align="right" valign="top"><a id="a2b819ab824fd0b89c4da5323d7f90074" name="a2b819ab824fd0b89c4da5323d7f90074"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StopSpectralAnalysis</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *WorldContextObject)</td></tr>
+<tr class="memdesc:a2b819ab824fd0b89c4da5323d7f90074"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start spectrum analysis of the audio output. <br /></td></tr>
+<tr class="separator:a2b819ab824fd0b89c4da5323d7f90074"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classUSoundSubmixWithParentBase"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classUSoundSubmixWithParentBase')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d9/d7a/classUSoundSubmixWithParentBase.html">USoundSubmixWithParentBase</a></td></tr>
+<tr class="memitem:aa08c125757a0552c4299b72c404fac7a inherit pub_methods_classUSoundSubmixWithParentBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d7a/classUSoundSubmixWithParentBase.html#aa08c125757a0552c4299b72c404fac7a">SetParentSubmix</a> (USoundSubmixBase *InParentSubmix)</td></tr>
+<tr class="memdesc:aa08c125757a0552c4299b72c404fac7a inherit pub_methods_classUSoundSubmixWithParentBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the parent submix of this SoundSubmix, removing it as a child from its previous owner  <a href="../../d9/d7a/classUSoundSubmixWithParentBase.html#aa08c125757a0552c4299b72c404fac7a">更多...</a><br /></td></tr>
+<tr class="separator:aa08c125757a0552c4299b72c404fac7a inherit pub_methods_classUSoundSubmixWithParentBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:a4b213d4ffd0ad6ae2d8f2b795327df08"><td class="memItemLeft" align="right" valign="top"><a id="a4b213d4ffd0ad6ae2d8f2b795327df08" name="a4b213d4ffd0ad6ae2d8f2b795327df08"></a>
+<a class="el" href="../../d3/d9f/classUSoundfieldEncodingSettingsBase.html">USoundfieldEncodingSettingsBase</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>AmbisonicsPluginSettings</b></td></tr>
+<tr class="memdesc:a4b213d4ffd0ad6ae2d8f2b795327df08"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optional settings used by plugins which support ambisonics file playback. <br /></td></tr>
+<tr class="separator:a4b213d4ffd0ad6ae2d8f2b795327df08"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8fa7cf6235803aba55c87272aa5c83a5"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/df3/classUSoundSubmix.html#a8fa7cf6235803aba55c87272aa5c83a5">bMuteWhenBackgrounded</a>: 1</td></tr>
+<tr class="memdesc:a8fa7cf6235803aba55c87272aa5c83a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mute this submix when the application is muted or in the background.  <a href="../../db/df3/classUSoundSubmix.html#a8fa7cf6235803aba55c87272aa5c83a5">更多...</a><br /></td></tr>
+<tr class="separator:a8fa7cf6235803aba55c87272aa5c83a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a694fc2e40bd42dc87dc6f7b085a8542d"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/df3/classUSoundSubmix.html#a694fc2e40bd42dc87dc6f7b085a8542d">DryLevel</a></td></tr>
+<tr class="memdesc:a694fc2e40bd42dc87dc6f7b085a8542d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The dry level of the submix.  <a href="../../db/df3/classUSoundSubmix.html#a694fc2e40bd42dc87dc6f7b085a8542d">更多...</a><br /></td></tr>
+<tr class="separator:a694fc2e40bd42dc87dc6f7b085a8542d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11a018324b1a38ae2eba9b15f05a24f8"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/df3/classUSoundSubmix.html#a11a018324b1a38ae2eba9b15f05a24f8">EnvelopeFollowerAttackTime</a></td></tr>
+<tr class="memdesc:a11a018324b1a38ae2eba9b15f05a24f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">The attack time in milliseconds for the envelope follower.  <a href="../../db/df3/classUSoundSubmix.html#a11a018324b1a38ae2eba9b15f05a24f8">更多...</a><br /></td></tr>
+<tr class="separator:a11a018324b1a38ae2eba9b15f05a24f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a2473c607fd8f625f148e7046f001d6"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/df3/classUSoundSubmix.html#a7a2473c607fd8f625f148e7046f001d6">EnvelopeFollowerReleaseTime</a></td></tr>
+<tr class="memdesc:a7a2473c607fd8f625f148e7046f001d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">The release time in milliseconds for the envelope follower.  <a href="../../db/df3/classUSoundSubmix.html#a7a2473c607fd8f625f148e7046f001d6">更多...</a><br /></td></tr>
+<tr class="separator:a7a2473c607fd8f625f148e7046f001d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2fd0cb8a29bb9ae7f1f49795b83caf17"><td class="memItemLeft" align="right" valign="top"><a id="a2fd0cb8a29bb9ae7f1f49795b83caf17" name="a2fd0cb8a29bb9ae7f1f49795b83caf17"></a>
+EGainParamMode&#160;</td><td class="memItemRight" valign="bottom"><b>GainMode</b></td></tr>
+<tr class="memdesc:a2fd0cb8a29bb9ae7f1f49795b83caf17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether to treat submix gain levels as linear or decibel values. <br /></td></tr>
+<tr class="separator:a2fd0cb8a29bb9ae7f1f49795b83caf17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a997fc28749dbdb98b2757660d547ce5c"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/df3/classUSoundSubmix.html#a997fc28749dbdb98b2757660d547ce5c">OutputVolume</a></td></tr>
+<tr class="memdesc:a997fc28749dbdb98b2757660d547ce5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The output volume of the submix.  <a href="../../db/df3/classUSoundSubmix.html#a997fc28749dbdb98b2757660d547ce5c">更多...</a><br /></td></tr>
+<tr class="separator:a997fc28749dbdb98b2757660d547ce5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a195c1394ed9d6654ee2692d33d61b1b3"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/df3/classUSoundSubmix.html#a195c1394ed9d6654ee2692d33d61b1b3">WetLevel</a></td></tr>
+<tr class="memdesc:a195c1394ed9d6654ee2692d33d61b1b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The wet level of the submix.  <a href="../../db/df3/classUSoundSubmix.html#a195c1394ed9d6654ee2692d33d61b1b3">更多...</a><br /></td></tr>
+<tr class="separator:a195c1394ed9d6654ee2692d33d61b1b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a7c855452b1ac25b3d0e1d73081a67fe7"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/df3/classUSoundSubmix.html#a7c855452b1ac25b3d0e1d73081a67fe7">PostLoad</a> () override</td></tr>
+<tr class="memdesc:a7c855452b1ac25b3d0e1d73081a67fe7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Do any object-specific cleanup required immediately after loading an object.  <a href="../../db/df3/classUSoundSubmix.html#a7c855452b1ac25b3d0e1d73081a67fe7">更多...</a><br /></td></tr>
+<tr class="separator:a7c855452b1ac25b3d0e1d73081a67fe7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Sound Submix class meant for applying an effect to the downmixed sum of multiple audio sources. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a6989799808f2edd45eb2970610717f43" name="a6989799808f2edd45eb2970610717f43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6989799808f2edd45eb2970610717f43">&#9670;&#160;</a></span>AddEnvelopeFollowerDelegate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void USoundSubmix::AddEnvelopeFollowerDelegate </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>WorldContextObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FOnSubmixEnvelopeBP &amp;&#160;</td>
+          <td class="paramname"><em>OnSubmixEnvelopeBP</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds an envelope follower delegate to the submix when envelope following is enabled on this submix. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OnSubmixEnvelopeBP</td><td>Event to fire when new envelope data is available. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aacec05bc436875d5b71a84bfccb8810a" name="aacec05bc436875d5b71a84bfccb8810a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacec05bc436875d5b71a84bfccb8810a">&#9670;&#160;</a></span>AddSpectralAnalysisDelegate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void USoundSubmix::AddSpectralAnalysisDelegate </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>WorldContextObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FSoundSubmixSpectralAnalysisBandSettings &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InBandSettings</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FOnSubmixSpectralAnalysisBP &amp;&#160;</td>
+          <td class="paramname"><em>OnSubmixSpectralAnalysisBP</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>UpdateRate</em> = <code>10.f</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DecibelNoiseFloor</em> = <code>-40.f</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bDoNormalize</em> = <code>true</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bDoAutoRange</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>AutoRangeAttackTime</em> = <code>0.1f</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>AutoRangeReleaseTime</em> = <code>60.f</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds a spectral analysis delegate to receive notifications when this submix has spectrum analysis enabled. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBandsettings</td><td>The frequency bands to analyze and their envelope-following settings. </td></tr>
+    <tr><td class="paramname">OnSubmixSpectralAnalysisBP</td><td>Event to fire when new spectral data is available. </td></tr>
+    <tr><td class="paramname">UpdateRate</td><td>How often to retrieve the data from the spectral analyzer and broadcast the event. Max is 30 times per second. </td></tr>
+    <tr><td class="paramname">InterpMethod</td><td>Method to used for band peak calculation. </td></tr>
+    <tr><td class="paramname">SpectrumType</td><td>Metric to use when returning spectrum values. </td></tr>
+    <tr><td class="paramname">DecibelNoiseFloor</td><td>Decibel Noise Floor to consider as silence silence when using a Decibel Spectrum Type. </td></tr>
+    <tr><td class="paramname">bDoNormalize</td><td>If true, output band values will be normalized between zero and one. </td></tr>
+    <tr><td class="paramname">bDoAutoRange</td><td>If true, output band values will have their ranges automatically adjusted to the minimum and maximum values in the audio. Output band values will be normalized between zero and one. </td></tr>
+    <tr><td class="paramname">AutoRangeAttackTime</td><td>The time (in seconds) it takes for the range to expand to 90% of a larger range. </td></tr>
+    <tr><td class="paramname">AutoRangeReleaseTime</td><td>The time (in seconds) it takes for the range to shrink to 90% of a smaller range. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7c855452b1ac25b3d0e1d73081a67fe7" name="a7c855452b1ac25b3d0e1d73081a67fe7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c855452b1ac25b3d0e1d73081a67fe7">&#9670;&#160;</a></span>PostLoad()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void USoundSubmix::PostLoad </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Do any object-specific cleanup required immediately after loading an object. </p>
+<p >This is not called for newly-created objects, and by default will always execute on the game thread. </p>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a77e580f9f109594d45d96986957aaced">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a20a69813fe8028cd86d6e6dd4caed453" name="a20a69813fe8028cd86d6e6dd4caed453"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20a69813fe8028cd86d6e6dd4caed453">&#9670;&#160;</a></span>RemoveSpectralAnalysisDelegate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void USoundSubmix::RemoveSpectralAnalysisDelegate </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>WorldContextObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FOnSubmixSpectralAnalysisBP &amp;&#160;</td>
+          <td class="paramname"><em>OnSubmixSpectralAnalysisBP</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove a spectral analysis delegate. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OnSubmixSpectralAnalysisBP</td><td>The event delegate to remove. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2b98f42a8e3f1c25e06151b95af0faeb" name="a2b98f42a8e3f1c25e06151b95af0faeb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b98f42a8e3f1c25e06151b95af0faeb">&#9670;&#160;</a></span>SetSubmixOutputVolume()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void USoundSubmix::SetSubmixOutputVolume </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>WorldContextObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>InOutputVolume</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets the output volume of the submix. </p>
+<p >This dynamic volume scales with the OutputVolume property of this submix. </p>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a8fa7cf6235803aba55c87272aa5c83a5" name="a8fa7cf6235803aba55c87272aa5c83a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8fa7cf6235803aba55c87272aa5c83a5">&#9670;&#160;</a></span>bMuteWhenBackgrounded</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8 USoundSubmix::bMuteWhenBackgrounded</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Mute this submix when the application is muted or in the background. </p>
+<p >Used to prevent submix effect tails from continuing when tabbing out of application or if application is muted. </p>
+
+</div>
+</div>
+<a id="a694fc2e40bd42dc87dc6f7b085a8542d" name="a694fc2e40bd42dc87dc6f7b085a8542d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a694fc2e40bd42dc87dc6f7b085a8542d">&#9670;&#160;</a></span>DryLevel</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float USoundSubmix::DryLevel</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The dry level of the submix. </p>
+<p >Applied before submix effects and analysis are performed. </p>
+
+</div>
+</div>
+<a id="a11a018324b1a38ae2eba9b15f05a24f8" name="a11a018324b1a38ae2eba9b15f05a24f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11a018324b1a38ae2eba9b15f05a24f8">&#9670;&#160;</a></span>EnvelopeFollowerAttackTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 USoundSubmix::EnvelopeFollowerAttackTime</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The attack time in milliseconds for the envelope follower. </p>
+<p >Delegate callbacks can be registered to get the envelope value of sounds played with this submix. </p>
+
+</div>
+</div>
+<a id="a7a2473c607fd8f625f148e7046f001d6" name="a7a2473c607fd8f625f148e7046f001d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a2473c607fd8f625f148e7046f001d6">&#9670;&#160;</a></span>EnvelopeFollowerReleaseTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 USoundSubmix::EnvelopeFollowerReleaseTime</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The release time in milliseconds for the envelope follower. </p>
+<p >Delegate callbacks can be registered to get the envelope value of sounds played with this submix. </p>
+
+</div>
+</div>
+<a id="a997fc28749dbdb98b2757660d547ce5c" name="a997fc28749dbdb98b2757660d547ce5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a997fc28749dbdb98b2757660d547ce5c">&#9670;&#160;</a></span>OutputVolume</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float USoundSubmix::OutputVolume</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The output volume of the submix. </p>
+<p >Applied after submix effects and analysis are performed. </p>
+
+</div>
+</div>
+<a id="a195c1394ed9d6654ee2692d33d61b1b3" name="a195c1394ed9d6654ee2692d33d61b1b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a195c1394ed9d6654ee2692d33d61b1b3">&#9670;&#160;</a></span>WetLevel</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float USoundSubmix::WetLevel</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The wet level of the submix. </p>
+<p >Applied after submix effects and analysis are performed. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>SoundSubmix.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

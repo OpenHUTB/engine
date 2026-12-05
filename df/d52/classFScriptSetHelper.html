@@ -1,0 +1,783 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FScriptSetHelper类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d2/d0d/classFScriptSetHelper-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FScriptSetHelper类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><a class="el" href="../../df/d52/classFScriptSetHelper.html" title="FScriptSetHelper: Pseudo dynamic Set.">FScriptSetHelper</a>: Pseudo dynamic Set.  
+ <a href="../../df/d52/classFScriptSetHelper.html#details">更多...</a></p>
+
+<p><code>#include &lt;UnrealType.h&gt;</code></p>
+
+<p>被 FScriptSetHelper_InContainer 继承.</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a49006cbba7d80647af2894bbbec7db9f"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a49006cbba7d80647af2894bbbec7db9f">AddDefaultValue_Invalid_NeedsRehash</a> ()</td></tr>
+<tr class="memdesc:a49006cbba7d80647af2894bbbec7db9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a blank, constructed value to a given size.  <a href="../../df/d52/classFScriptSetHelper.html#a49006cbba7d80647af2894bbbec7db9f">更多...</a><br /></td></tr>
+<tr class="separator:a49006cbba7d80647af2894bbbec7db9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a77a9cd4b2af56b96b8924476842bc1ae"><td class="memItemLeft" align="right" valign="top"><a id="a77a9cd4b2af56b96b8924476842bc1ae" name="a77a9cd4b2af56b96b8924476842bc1ae"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddElement</b> (const void *ElementToAdd)</td></tr>
+<tr class="memdesc:a77a9cd4b2af56b96b8924476842bc1ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the element to the set, returning true if the element was added, or false if the element was already present <br /></td></tr>
+<tr class="separator:a77a9cd4b2af56b96b8924476842bc1ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a03917f75efa3e64398dc7f99ccf1c07a"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a03917f75efa3e64398dc7f99ccf1c07a">AddUninitializedValue</a> ()</td></tr>
+<tr class="memdesc:a03917f75efa3e64398dc7f99ccf1c07a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add an uninitialized value to the end of the set.  <a href="../../df/d52/classFScriptSetHelper.html#a03917f75efa3e64398dc7f99ccf1c07a">更多...</a><br /></td></tr>
+<tr class="separator:a03917f75efa3e64398dc7f99ccf1c07a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a86505bd76fe4bbbbc8f6fdaac484cca1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a86505bd76fe4bbbbc8f6fdaac484cca1">EmptyElements</a> (int32 Slack=0)</td></tr>
+<tr class="memdesc:a86505bd76fe4bbbbc8f6fdaac484cca1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all values from the set, calling destructors, etc as appropriate.  <a href="../../df/d52/classFScriptSetHelper.html#a86505bd76fe4bbbbc8f6fdaac484cca1">更多...</a><br /></td></tr>
+<tr class="separator:a86505bd76fe4bbbbc8f6fdaac484cca1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e3895fb2474173955afe07c81136a25"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a1e3895fb2474173955afe07c81136a25">FindElementIndex</a> (const void *ElementToFind, int32 IndexHint=0) const</td></tr>
+<tr class="memdesc:a1e3895fb2474173955afe07c81136a25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the index of an element in a set  <a href="../../df/d52/classFScriptSetHelper.html#a1e3895fb2474173955afe07c81136a25">更多...</a><br /></td></tr>
+<tr class="separator:a1e3895fb2474173955afe07c81136a25"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a542bfb0ad23b8ed5130160d04afdc636"><td class="memItemLeft" align="right" valign="top"><a id="a542bfb0ad23b8ed5130160d04afdc636" name="a542bfb0ad23b8ed5130160d04afdc636"></a>
+FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><b>FindElementIndexFromHash</b> (const void *ElementToFind) const</td></tr>
+<tr class="memdesc:a542bfb0ad23b8ed5130160d04afdc636"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds element index from hash, rather than linearly searching <br /></td></tr>
+<tr class="separator:a542bfb0ad23b8ed5130160d04afdc636"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10bef9d78d9ca911bc1ca57233100925"><td class="memItemLeft" align="right" valign="top">FORCEINLINE uint8 *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a10bef9d78d9ca911bc1ca57233100925">FindElementPtr</a> (const void *ElementToFind, int32 IndexHint=0)</td></tr>
+<tr class="memdesc:a10bef9d78d9ca911bc1ca57233100925"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the pair in a map which matches the key in another pair.  <a href="../../df/d52/classFScriptSetHelper.html#a10bef9d78d9ca911bc1ca57233100925">更多...</a><br /></td></tr>
+<tr class="separator:a10bef9d78d9ca911bc1ca57233100925"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5013c5b18f6397842cb7ac849fe635fa"><td class="memItemLeft" align="right" valign="top"><a id="a5013c5b18f6397842cb7ac849fe635fa" name="a5013c5b18f6397842cb7ac849fe635fa"></a>
+FORCEINLINE uint8 *&#160;</td><td class="memItemRight" valign="bottom"><b>FindElementPtrFromHash</b> (const void *ElementToFind)</td></tr>
+<tr class="memdesc:a5013c5b18f6397842cb7ac849fe635fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds element pointer from hash, rather than linearly searching <br /></td></tr>
+<tr class="separator:a5013c5b18f6397842cb7ac849fe635fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60471080f4801233fe28e2b297455bf2"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a60471080f4801233fe28e2b297455bf2">FindInternalIndex</a> (int32 LogicalIdx) const</td></tr>
+<tr class="memdesc:a60471080f4801233fe28e2b297455bf2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maps have gaps in their indices, so this function translates a logical index (ie.  <a href="../../df/d52/classFScriptSetHelper.html#a60471080f4801233fe28e2b297455bf2">更多...</a><br /></td></tr>
+<tr class="separator:a60471080f4801233fe28e2b297455bf2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad6b8abfe526a4ea73045c63373aeac23"><td class="memItemLeft" align="right" valign="top">FORCEINLINE&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#ad6b8abfe526a4ea73045c63373aeac23">FScriptSetHelper</a> (const FSetProperty *InProperty, const void *InSet)</td></tr>
+<tr class="memdesc:ad6b8abfe526a4ea73045c63373aeac23"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor, brings together a property and an instance of the property located in memory  <a href="../../df/d52/classFScriptSetHelper.html#ad6b8abfe526a4ea73045c63373aeac23">更多...</a><br /></td></tr>
+<tr class="separator:ad6b8abfe526a4ea73045c63373aeac23"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa269126bd2b46561217fe09c4c76ff26"><td class="memItemLeft" align="right" valign="top"><a id="aa269126bd2b46561217fe09c4c76ff26" name="aa269126bd2b46561217fe09c4c76ff26"></a>
+FProperty *&#160;</td><td class="memItemRight" valign="bottom"><b>GetElementProperty</b> () const</td></tr>
+<tr class="memdesc:aa269126bd2b46561217fe09c4c76ff26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the property representing the element of the set <br /></td></tr>
+<tr class="separator:aa269126bd2b46561217fe09c4c76ff26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad16d8a3083066b0a60136666655a22c0"><td class="memItemLeft" align="right" valign="top">FORCEINLINE uint8 *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#ad16d8a3083066b0a60136666655a22c0">GetElementPtr</a> (int32 Index)</td></tr>
+<tr class="memdesc:ad16d8a3083066b0a60136666655a22c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a uint8 pointer to the element in the set.  <a href="../../df/d52/classFScriptSetHelper.html#ad16d8a3083066b0a60136666655a22c0">更多...</a><br /></td></tr>
+<tr class="separator:ad16d8a3083066b0a60136666655a22c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a01ee499d6368e96cc01cb2b5119b3c32"><td class="memItemLeft" align="right" valign="top">FORCEINLINE const uint8 *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a01ee499d6368e96cc01cb2b5119b3c32">GetElementPtr</a> (int32 Index) const</td></tr>
+<tr class="memdesc:a01ee499d6368e96cc01cb2b5119b3c32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a uint8 pointer to the element in the set.  <a href="../../df/d52/classFScriptSetHelper.html#a01ee499d6368e96cc01cb2b5119b3c32">更多...</a><br /></td></tr>
+<tr class="separator:a01ee499d6368e96cc01cb2b5119b3c32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92235702efc964d84a31aaf9039357c5"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a92235702efc964d84a31aaf9039357c5">GetMaxIndex</a> () const</td></tr>
+<tr class="memdesc:a92235702efc964d84a31aaf9039357c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the (non-inclusive) maximum index of elements in the set.  <a href="../../df/d52/classFScriptSetHelper.html#a92235702efc964d84a31aaf9039357c5">更多...</a><br /></td></tr>
+<tr class="separator:a92235702efc964d84a31aaf9039357c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39a59e91d9c20691b3db46cbd4b57308"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a39a59e91d9c20691b3db46cbd4b57308">HasElement</a> (void *InBaseAddress, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InElementValue) const</td></tr>
+<tr class="memdesc:a39a59e91d9c20691b3db46cbd4b57308"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if an element has already been added to the set  <a href="../../df/d52/classFScriptSetHelper.html#a39a59e91d9c20691b3db46cbd4b57308">更多...</a><br /></td></tr>
+<tr class="separator:a39a59e91d9c20691b3db46cbd4b57308"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae93cba9a0aac98a8d3c8c27a8c094d2a"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#ae93cba9a0aac98a8d3c8c27a8c094d2a">IsValidIndex</a> (int32 Index) const</td></tr>
+<tr class="memdesc:ae93cba9a0aac98a8d3c8c27a8c094d2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Index range check  <a href="../../df/d52/classFScriptSetHelper.html#ae93cba9a0aac98a8d3c8c27a8c094d2a">更多...</a><br /></td></tr>
+<tr class="separator:ae93cba9a0aac98a8d3c8c27a8c094d2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7dc409a8b212ce152161ce8c0d52a302"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a7dc409a8b212ce152161ce8c0d52a302">MoveAssign</a> (void *InOtherSet)</td></tr>
+<tr class="memdesc:a7dc409a8b212ce152161ce8c0d52a302"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move the allocation from another set and make it our own.  <a href="../../df/d52/classFScriptSetHelper.html#a7dc409a8b212ce152161ce8c0d52a302">更多...</a><br /></td></tr>
+<tr class="separator:a7dc409a8b212ce152161ce8c0d52a302"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d65d281262efb262981d10cb2d91bf3"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a7d65d281262efb262981d10cb2d91bf3">Num</a> () const</td></tr>
+<tr class="memdesc:a7d65d281262efb262981d10cb2d91bf3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of elements in the set.  <a href="../../df/d52/classFScriptSetHelper.html#a7d65d281262efb262981d10cb2d91bf3">更多...</a><br /></td></tr>
+<tr class="separator:a7d65d281262efb262981d10cb2d91bf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a12e2f20a2eed48798d14efc3b836d69b"><td class="memItemLeft" align="right" valign="top">COREUOBJECT_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a12e2f20a2eed48798d14efc3b836d69b">Rehash</a> ()</td></tr>
+<tr class="memdesc:a12e2f20a2eed48798d14efc3b836d69b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rehashes the keys in the set.  <a href="../../df/d52/classFScriptSetHelper.html#a12e2f20a2eed48798d14efc3b836d69b">更多...</a><br /></td></tr>
+<tr class="separator:a12e2f20a2eed48798d14efc3b836d69b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af85633ffbc4a73ddec8cbfddea0d166f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#af85633ffbc4a73ddec8cbfddea0d166f">RemoveAt</a> (int32 Index, int32 Count=1)</td></tr>
+<tr class="memdesc:af85633ffbc4a73ddec8cbfddea0d166f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes an element at the specified index, destroying it.  <a href="../../df/d52/classFScriptSetHelper.html#af85633ffbc4a73ddec8cbfddea0d166f">更多...</a><br /></td></tr>
+<tr class="separator:af85633ffbc4a73ddec8cbfddea0d166f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83ece55c12b51fb888807e5a6100e9ad"><td class="memItemLeft" align="right" valign="top"><a id="a83ece55c12b51fb888807e5a6100e9ad" name="a83ece55c12b51fb888807e5a6100e9ad"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveElement</b> (const void *ElementToRemove)</td></tr>
+<tr class="memdesc:a83ece55c12b51fb888807e5a6100e9ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the element from the set <br /></td></tr>
+<tr class="separator:a83ece55c12b51fb888807e5a6100e9ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a0a4d494f0ca5d15e5e75ab65fccbe361"><td class="memItemLeft" align="right" valign="top">static FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d52/classFScriptSetHelper.html#a0a4d494f0ca5d15e5e75ab65fccbe361">Num</a> (const void *Target)</td></tr>
+<tr class="memdesc:a0a4d494f0ca5d15e5e75ab65fccbe361"><td class="mdescLeft">&#160;</td><td class="mdescRight">Static version of Num() used when you don't need to bother to construct a <a class="el" href="../../df/d52/classFScriptSetHelper.html" title="FScriptSetHelper: Pseudo dynamic Set.">FScriptSetHelper</a>.  <a href="../../df/d52/classFScriptSetHelper.html#a0a4d494f0ca5d15e5e75ab65fccbe361">更多...</a><br /></td></tr>
+<tr class="separator:a0a4d494f0ca5d15e5e75ab65fccbe361"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p ><a class="el" href="../../df/d52/classFScriptSetHelper.html" title="FScriptSetHelper: Pseudo dynamic Set.">FScriptSetHelper</a>: Pseudo dynamic Set. </p>
+<p >Used to work with Set properties in a sensible way. </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="ad6b8abfe526a4ea73045c63373aeac23" name="ad6b8abfe526a4ea73045c63373aeac23"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6b8abfe526a4ea73045c63373aeac23">&#9670;&#160;</a></span>FScriptSetHelper()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE FScriptSetHelper::FScriptSetHelper </td>
+          <td>(</td>
+          <td class="paramtype">const FSetProperty *&#160;</td>
+          <td class="paramname"><em>InProperty</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>InSet</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructor, brings together a property and an instance of the property located in memory </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InProperty</td><td>The property associated with this memory </td></tr>
+    <tr><td class="paramname">InSet</td><td>Pointer to raw memory that corresponds to this Set. This can be NULL, and sometimes is, but in that case almost all operations will crash. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a49006cbba7d80647af2894bbbec7db9f" name="a49006cbba7d80647af2894bbbec7db9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49006cbba7d80647af2894bbbec7db9f">&#9670;&#160;</a></span>AddDefaultValue_Invalid_NeedsRehash()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 FScriptSetHelper::AddDefaultValue_Invalid_NeedsRehash </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adds a blank, constructed value to a given size. </p>
+<p >Note that this will create an invalid Set because all the keys will be default constructed, and the set needs rehashing.</p>
+<dl class="section return"><dt>返回</dt><dd>The index of the first element added. </dd></dl>
+
+</div>
+</div>
+<a id="a03917f75efa3e64398dc7f99ccf1c07a" name="a03917f75efa3e64398dc7f99ccf1c07a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03917f75efa3e64398dc7f99ccf1c07a">&#9670;&#160;</a></span>AddUninitializedValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int32 FScriptSetHelper::AddUninitializedValue </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add an uninitialized value to the end of the set. </p>
+<dl class="section return"><dt>返回</dt><dd>The index of the added element. </dd></dl>
+
+</div>
+</div>
+<a id="a86505bd76fe4bbbbc8f6fdaac484cca1" name="a86505bd76fe4bbbbc8f6fdaac484cca1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86505bd76fe4bbbbc8f6fdaac484cca1">&#9670;&#160;</a></span>EmptyElements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FScriptSetHelper::EmptyElements </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Slack</em> = <code>0</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove all values from the set, calling destructors, etc as appropriate. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Slack</td><td>used to presize the set for a subsequent add, to avoid reallocation. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1e3895fb2474173955afe07c81136a25" name="a1e3895fb2474173955afe07c81136a25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e3895fb2474173955afe07c81136a25">&#9670;&#160;</a></span>FindElementIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 FScriptSetHelper::FindElementIndex </td>
+          <td>(</td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>ElementToFind</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>IndexHint</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds the index of an element in a set </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ElementToFind</td><td>The address of an element to search for. </td></tr>
+    <tr><td class="paramname">IndexHint</td><td>The index to start searching from.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The index of an element found in SetHelper, or -1 if none was found. </dd></dl>
+
+</div>
+</div>
+<a id="a10bef9d78d9ca911bc1ca57233100925" name="a10bef9d78d9ca911bc1ca57233100925"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10bef9d78d9ca911bc1ca57233100925">&#9670;&#160;</a></span>FindElementPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE uint8 * FScriptSetHelper::FindElementPtr </td>
+          <td>(</td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>ElementToFind</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>IndexHint</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds the pair in a map which matches the key in another pair. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PairWithKeyToFind</td><td>The address of a map pair which contains the key to search for. </td></tr>
+    <tr><td class="paramname">IndexHint</td><td>The index to start searching from.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A pointer to the found pair, or nullptr if none was found. </dd></dl>
+
+</div>
+</div>
+<a id="a60471080f4801233fe28e2b297455bf2" name="a60471080f4801233fe28e2b297455bf2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60471080f4801233fe28e2b297455bf2">&#9670;&#160;</a></span>FindInternalIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 FScriptSetHelper::FindInternalIndex </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>LogicalIdx</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Maps have gaps in their indices, so this function translates a logical index (ie. </p>
+<p >Nth element) to an internal index that can be used for the other functions in this class. NOTE: This is slow, do not use this for iteration! </p>
+
+</div>
+</div>
+<a id="ad16d8a3083066b0a60136666655a22c0" name="ad16d8a3083066b0a60136666655a22c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad16d8a3083066b0a60136666655a22c0">&#9670;&#160;</a></span>GetElementPtr() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE uint8 * FScriptSetHelper::GetElementPtr </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a uint8 pointer to the element in the set. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>index of the item to return a pointer to.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the element, or nullptr if the set is empty. </dd></dl>
+
+</div>
+</div>
+<a id="a01ee499d6368e96cc01cb2b5119b3c32" name="a01ee499d6368e96cc01cb2b5119b3c32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01ee499d6368e96cc01cb2b5119b3c32">&#9670;&#160;</a></span>GetElementPtr() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE const uint8 * FScriptSetHelper::GetElementPtr </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a uint8 pointer to the element in the set. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>index of the item to return a pointer to.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the element, or nullptr if the set is empty. </dd></dl>
+
+</div>
+</div>
+<a id="a92235702efc964d84a31aaf9039357c5" name="a92235702efc964d84a31aaf9039357c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92235702efc964d84a31aaf9039357c5">&#9670;&#160;</a></span>GetMaxIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int32 FScriptSetHelper::GetMaxIndex </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the (non-inclusive) maximum index of elements in the set. </p>
+<dl class="section return"><dt>返回</dt><dd>The (non-inclusive) maximum index of elements in the set. </dd></dl>
+
+</div>
+</div>
+<a id="a39a59e91d9c20691b3db46cbd4b57308" name="a39a59e91d9c20691b3db46cbd4b57308"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39a59e91d9c20691b3db46cbd4b57308">&#9670;&#160;</a></span>HasElement()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FScriptSetHelper::HasElement </td>
+          <td>(</td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>InBaseAddress</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InElementValue</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if an element has already been added to the set </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBaseAddress</td><td>The base address of the set </td></tr>
+    <tr><td class="paramname">InElementValue</td><td>The element value to check for</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the element is found in the set, false otherwise </dd></dl>
+
+</div>
+</div>
+<a id="ae93cba9a0aac98a8d3c8c27a8c094d2a" name="ae93cba9a0aac98a8d3c8c27a8c094d2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae93cba9a0aac98a8d3c8c27a8c094d2a">&#9670;&#160;</a></span>IsValidIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool FScriptSetHelper::IsValidIndex </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Index range check </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>Index to check</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if accessing this element is legal. </dd></dl>
+
+</div>
+</div>
+<a id="a7dc409a8b212ce152161ce8c0d52a302" name="a7dc409a8b212ce152161ce8c0d52a302"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7dc409a8b212ce152161ce8c0d52a302">&#9670;&#160;</a></span>MoveAssign()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FScriptSetHelper::MoveAssign </td>
+          <td>(</td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>InOtherSet</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Move the allocation from another set and make it our own. </p>
+<dl class="section note"><dt>注解</dt><dd>The sets MUST be of the same type, and this function will NOT validate that!</dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InOtherSet</td><td>The set to move the allocation from. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7d65d281262efb262981d10cb2d91bf3" name="a7d65d281262efb262981d10cb2d91bf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d65d281262efb262981d10cb2d91bf3">&#9670;&#160;</a></span>Num() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int32 FScriptSetHelper::Num </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the number of elements in the set. </p>
+<dl class="section return"><dt>返回</dt><dd>The number of elements in the set. </dd></dl>
+
+</div>
+</div>
+<a id="a0a4d494f0ca5d15e5e75ab65fccbe361" name="a0a4d494f0ca5d15e5e75ab65fccbe361"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a4d494f0ca5d15e5e75ab65fccbe361">&#9670;&#160;</a></span>Num() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static FORCEINLINE int32 FScriptSetHelper::Num </td>
+          <td>(</td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>Target</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Static version of Num() used when you don't need to bother to construct a <a class="el" href="../../df/d52/classFScriptSetHelper.html" title="FScriptSetHelper: Pseudo dynamic Set.">FScriptSetHelper</a>. </p>
+<p >Returns the number of elements in the set.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Target</td><td>Pointer to the raw memory associated with a FScriptSet</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The number of elements in the set. </dd></dl>
+
+</div>
+</div>
+<a id="a12e2f20a2eed48798d14efc3b836d69b" name="a12e2f20a2eed48798d14efc3b836d69b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12e2f20a2eed48798d14efc3b836d69b">&#9670;&#160;</a></span>Rehash()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">COREUOBJECT_API void FScriptSetHelper::Rehash </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Rehashes the keys in the set. </p>
+<p >This function must be called to create a valid set. </p>
+
+</div>
+</div>
+<a id="af85633ffbc4a73ddec8cbfddea0d166f" name="af85633ffbc4a73ddec8cbfddea0d166f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af85633ffbc4a73ddec8cbfddea0d166f">&#9670;&#160;</a></span>RemoveAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FScriptSetHelper::RemoveAt </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Count</em> = <code>1</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes an element at the specified index, destroying it. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>The index of the element to remove. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>UnrealType.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

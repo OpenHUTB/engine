@@ -1,0 +1,263 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FRawDistribution结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="../../df/d9b/structFRawDistribution-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FRawDistribution结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Raw distribution used to quickly sample distributions at runtime.  
+ <a href="../../d0/dc8/structFRawDistribution.html#details">更多...</a></p>
+
+<p><code>#include &lt;Distributions.h&gt;</code></p>
+
+<p>被 FRawDistributionFloat , 以及 FRawDistributionVector 继承.</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a00f1ee413282d7645dac623e9b5c9ff3"><td class="memItemLeft" align="right" valign="top"><a id="a00f1ee413282d7645dac623e9b5c9ff3" name="a00f1ee413282d7645dac623e9b5c9ff3"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FRawDistribution</b> ()</td></tr>
+<tr class="memdesc:a00f1ee413282d7645dac623e9b5c9ff3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor. <br /></td></tr>
+<tr class="separator:a00f1ee413282d7645dac623e9b5c9ff3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a80149b742e43179e7ee77014638a2c9f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/dc8/structFRawDistribution.html#a80149b742e43179e7ee77014638a2c9f">GetValue</a> (float Time, float *Value, int32 NumCoords, int32 Extreme, struct <a class="el" href="../../d6/da3/structFRandomStream.html">FRandomStream</a> *InRandomStream) const</td></tr>
+<tr class="memdesc:a80149b742e43179e7ee77014638a2c9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calcuate the float or vector value at the given time  <a href="../../d0/dc8/structFRawDistribution.html#a80149b742e43179e7ee77014638a2c9f">更多...</a><br /></td></tr>
+<tr class="separator:a80149b742e43179e7ee77014638a2c9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a05b47f7fadf390cefbe36f6001058b82"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/dc8/structFRawDistribution.html#a05b47f7fadf390cefbe36f6001058b82">Serialize</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar)</td></tr>
+<tr class="memdesc:a05b47f7fadf390cefbe36f6001058b82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serialization.  <a href="../../d0/dc8/structFRawDistribution.html#a05b47f7fadf390cefbe36f6001058b82">更多...</a><br /></td></tr>
+<tr class="separator:a05b47f7fadf390cefbe36f6001058b82"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a7da58c6171b543781c30e93a8b8e5c4d"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/dc8/structFRawDistribution.html#a7da58c6171b543781c30e93a8b8e5c4d">TryGetDistributionObjectFromRawDistributionProperty</a> (FStructProperty *Property, uint8 *Data)</td></tr>
+<tr class="memdesc:a7da58c6171b543781c30e93a8b8e5c4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the UDistribution* variable if the given StructProperty points to a FRawDistribution* struct  <a href="../../d0/dc8/structFRawDistribution.html#a7da58c6171b543781c30e93a8b8e5c4d">更多...</a><br /></td></tr>
+<tr class="separator:a7da58c6171b543781c30e93a8b8e5c4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:a7b8d9e9b6c4f5ca145569109b4743533"><td class="memItemLeft" align="right" valign="top"><a id="a7b8d9e9b6c4f5ca145569109b4743533" name="a7b8d9e9b6c4f5ca145569109b4743533"></a>
+<a class="el" href="../../dd/db0/structFDistributionLookupTable.html">FDistributionLookupTable</a>&#160;</td><td class="memItemRight" valign="bottom"><b>LookupTable</b></td></tr>
+<tr class="memdesc:a7b8d9e9b6c4f5ca145569109b4743533"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lookup table of values <br /></td></tr>
+<tr class="separator:a7b8d9e9b6c4f5ca145569109b4743533"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Raw distribution used to quickly sample distributions at runtime. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a80149b742e43179e7ee77014638a2c9f" name="a80149b742e43179e7ee77014638a2c9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80149b742e43179e7ee77014638a2c9f">&#9670;&#160;</a></span>GetValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FRawDistribution::GetValue </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>Time</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float *&#160;</td>
+          <td class="paramname"><em>Value</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>NumCoords</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Extreme</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">struct <a class="el" href="../../d6/da3/structFRandomStream.html">FRandomStream</a> *&#160;</td>
+          <td class="paramname"><em>InRandomStream</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calcuate the float or vector value at the given time </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Time</td><td>The time to evaluate </td></tr>
+    <tr><td class="paramname">Value</td><td>An array of (1 or 3) FLOATs to receive the values </td></tr>
+    <tr><td class="paramname">NumCoords</td><td>The number of floats in the Value array </td></tr>
+    <tr><td class="paramname">Extreme</td><td>For distributions that use one of the extremes, this is which extreme to use </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a05b47f7fadf390cefbe36f6001058b82" name="a05b47f7fadf390cefbe36f6001058b82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05b47f7fadf390cefbe36f6001058b82">&#9670;&#160;</a></span>Serialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FRawDistribution::Serialize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Serialization. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Ar</td><td>- The archive with which to serialize. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if serialization was successful. </dd></dl>
+
+</div>
+</div>
+<a id="a7da58c6171b543781c30e93a8b8e5c4d" name="a7da58c6171b543781c30e93a8b8e5c4d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7da58c6171b543781c30e93a8b8e5c4d">&#9670;&#160;</a></span>TryGetDistributionObjectFromRawDistributionProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../df/def/classUObject.html">UObject</a> * FRawDistribution::TryGetDistributionObjectFromRawDistributionProperty </td>
+          <td>(</td>
+          <td class="paramtype">FStructProperty *&#160;</td>
+          <td class="paramname"><em>Property</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8 *&#160;</td>
+          <td class="paramname"><em>Data</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the UDistribution* variable if the given StructProperty points to a FRawDistribution* struct </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Property</td><td>Some UStructProperyy </td></tr>
+    <tr><td class="paramname">Data</td><td>Memory that owns the property </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The UDisitribution* object if this is a FRawDistribution* struct, or NULL otherwise </dd></dl>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>Distribution.h</li>
+<li>Distributions.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

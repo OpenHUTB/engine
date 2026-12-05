@@ -1,0 +1,555 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FGPUDefragAllocator::FMemoryChunk类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="../../d8/dae/classFGPUDefragAllocator.html">FGPUDefragAllocator</a></li><li class="navelem"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../dc/d36/classFGPUDefragAllocator_1_1FMemoryChunk-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FGPUDefragAllocator::FMemoryChunk类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Contains information of a single allocation or free block.  
+ <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#details">更多...</a></p>
+
+<p><code>#include &lt;GPUDefragAllocator.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a2666e744e03b72f4cf270f2a97a6381a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a2666e744e03b72f4cf270f2a97a6381a">FMemoryChunk</a> (uint8 *InBase, int64 InSize, <a class="el" href="../../d8/dae/classFGPUDefragAllocator.html">FGPUDefragAllocator</a> &amp;InBestFitAllocator, <a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a> *&amp;ChunkToInsertAfter, TStatId InStat)</td></tr>
+<tr class="memdesc:a2666e744e03b72f4cf270f2a97a6381a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Private constructor.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a2666e744e03b72f4cf270f2a97a6381a">更多...</a><br /></td></tr>
+<tr class="separator:a2666e744e03b72f4cf270f2a97a6381a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a84c6ac130293a1f02e35860e81fd45db"><td class="memItemLeft" align="right" valign="top"><a id="a84c6ac130293a1f02e35860e81fd45db" name="a84c6ac130293a1f02e35860e81fd45db"></a>
+int64&#160;</td><td class="memItemRight" valign="bottom"><b>GetAvailableSize</b> () const</td></tr>
+<tr class="memdesc:a84c6ac130293a1f02e35860e81fd45db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of uint8s that can be allocated from this chunk. <br /></td></tr>
+<tr class="separator:a84c6ac130293a1f02e35860e81fd45db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a269333aed38fc76ad8d92998f30e5485"><td class="memItemLeft" align="right" valign="top"><a id="a269333aed38fc76ad8d92998f30e5485" name="a269333aed38fc76ad8d92998f30e5485"></a>
+int64&#160;</td><td class="memItemRight" valign="bottom"><b>GetFinalSize</b> () const</td></tr>
+<tr class="memdesc:a269333aed38fc76ad8d92998f30e5485"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the current size (in uint8s), or the final size if it has a reallocating request. <br /></td></tr>
+<tr class="separator:a269333aed38fc76ad8d92998f30e5485"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ea7f4322b94c68990c21cd65d861ac8"><td class="memItemLeft" align="right" valign="top"><a id="a0ea7f4322b94c68990c21cd65d861ac8" name="a0ea7f4322b94c68990c21cd65d861ac8"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>GetSyncIndex</b> () const</td></tr>
+<tr class="memdesc:a0ea7f4322b94c68990c21cd65d861ac8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the relocation sync index. <br /></td></tr>
+<tr class="separator:a0ea7f4322b94c68990c21cd65d861ac8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5fb97a73fb9fb3b63902a873eb08c039"><td class="memItemLeft" align="right" valign="top"><a id="a5fb97a73fb9fb3b63902a873eb08c039" name="a5fb97a73fb9fb3b63902a873eb08c039"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsRelocating</b> () const</td></tr>
+<tr class="memdesc:a5fb97a73fb9fb3b63902a873eb08c039"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the Chunk is being asynchronously relocated due to reallocation or defrag. <br /></td></tr>
+<tr class="separator:a5fb97a73fb9fb3b63902a873eb08c039"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52c2d2f45a0dd9f4474355653dd3ca60"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a52c2d2f45a0dd9f4474355653dd3ca60">Link</a> (<a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a> *&amp;ChunkToInsertAfter)</td></tr>
+<tr class="memdesc:a52c2d2f45a0dd9f4474355653dd3ca60"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts this chunk after the passed in one.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a52c2d2f45a0dd9f4474355653dd3ca60">更多...</a><br /></td></tr>
+<tr class="separator:a52c2d2f45a0dd9f4474355653dd3ca60"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae66d7d441d208d626f58c86d39a3cd99"><td class="memItemLeft" align="right" valign="top"><a id="ae66d7d441d208d626f58c86d39a3cd99" name="ae66d7d441d208d626f58c86d39a3cd99"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>LinkFree</b> (<a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a> *FirstFreeChunkToSearch)</td></tr>
+<tr class="memdesc:ae66d7d441d208d626f58c86d39a3cd99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts this chunk at the head of the free chunk list. <br /></td></tr>
+<tr class="separator:ae66d7d441d208d626f58c86d39a3cd99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17bdc8fe390c64b89e530237c90d7e9a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a17bdc8fe390c64b89e530237c90d7e9a">SetSyncIndex</a> (uint32 InSyncIndex, int64 InSyncSize)</td></tr>
+<tr class="memdesc:a17bdc8fe390c64b89e530237c90d7e9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the relocation sync index.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a17bdc8fe390c64b89e530237c90d7e9a">更多...</a><br /></td></tr>
+<tr class="separator:a17bdc8fe390c64b89e530237c90d7e9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aba707738ff6b21b0c1991f765f0e2d7a"><td class="memItemLeft" align="right" valign="top"><a id="aba707738ff6b21b0c1991f765f0e2d7a" name="aba707738ff6b21b0c1991f765f0e2d7a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Unlink</b> ()</td></tr>
+<tr class="memdesc:aba707738ff6b21b0c1991f765f0e2d7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes itself for linked list. <br /></td></tr>
+<tr class="separator:aba707738ff6b21b0c1991f765f0e2d7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7344a13b33029389d2a2f9149e28682"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#ae7344a13b33029389d2a2f9149e28682">UnlinkFree</a> ()</td></tr>
+<tr class="memdesc:ae7344a13b33029389d2a2f9149e28682"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes itself for linked "free" list.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#ae7344a13b33029389d2a2f9149e28682">更多...</a><br /></td></tr>
+<tr class="separator:ae7344a13b33029389d2a2f9149e28682"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a68031db04e2f9a52f1edf768902f86dd"><td class="memItemLeft" align="right" valign="top"><a id="a68031db04e2f9a52f1edf768902f86dd" name="a68031db04e2f9a52f1edf768902f86dd"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>~FMemoryChunk</b> ()</td></tr>
+<tr class="memdesc:a68031db04e2f9a52f1edf768902f86dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unlinks/ removes the chunk from the linked lists it belongs to. <br /></td></tr>
+<tr class="separator:a68031db04e2f9a52f1edf768902f86dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:af171c4549c2fae4ff02d78ca4dc2e88b"><td class="memItemLeft" align="right" valign="top"><a id="af171c4549c2fae4ff02d78ca4dc2e88b" name="af171c4549c2fae4ff02d78ca4dc2e88b"></a>
+static uint64&#160;</td><td class="memItemRight" valign="bottom"><b>Compare</b> (const <a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a> *A, const <a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a> *B)</td></tr>
+<tr class="memdesc:af171c4549c2fae4ff02d78ca4dc2e88b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Comparison function for Sort(), etc, based on increasing base address. <br /></td></tr>
+<tr class="separator:af171c4549c2fae4ff02d78ca4dc2e88b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:ab01b693ae30d0a38771e8ac31a7979e0"><td class="memItemLeft" align="right" valign="top">uint8 *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#ab01b693ae30d0a38771e8ac31a7979e0">Base</a></td></tr>
+<tr class="memdesc:ab01b693ae30d0a38771e8ac31a7979e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base of chunk.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#ab01b693ae30d0a38771e8ac31a7979e0">更多...</a><br /></td></tr>
+<tr class="separator:ab01b693ae30d0a38771e8ac31a7979e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adc07541351a14c5cfabb47e339a5149d"><td class="memItemLeft" align="right" valign="top"><a id="adc07541351a14c5cfabb47e339a5149d" name="adc07541351a14c5cfabb47e339a5149d"></a>
+<a class="el" href="../../d8/dae/classFGPUDefragAllocator.html">FGPUDefragAllocator</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>BestFitAllocator</b></td></tr>
+<tr class="memdesc:adc07541351a14c5cfabb47e339a5149d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allows access to FBestFitAllocator members such as FirstChunk, FirstFreeChunk and LastChunk. <br /></td></tr>
+<tr class="separator:adc07541351a14c5cfabb47e339a5149d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:accee1f812f7673b55465f00122ba3fe0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#accee1f812f7673b55465f00122ba3fe0">bIsAvailable</a></td></tr>
+<tr class="memdesc:accee1f812f7673b55465f00122ba3fe0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the chunk is available.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#accee1f812f7673b55465f00122ba3fe0">更多...</a><br /></td></tr>
+<tr class="separator:accee1f812f7673b55465f00122ba3fe0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60ba4bab5d124f9de38e910fa8d218a6"><td class="memItemLeft" align="right" valign="top">uint16&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a60ba4bab5d124f9de38e910fa8d218a6">DefragCounter</a></td></tr>
+<tr class="memdesc:a60ba4bab5d124f9de38e910fa8d218a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defrag counter.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a60ba4bab5d124f9de38e910fa8d218a6">更多...</a><br /></td></tr>
+<tr class="separator:a60ba4bab5d124f9de38e910fa8d218a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c8dbc368bf260a615bd7cde89790d32"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a3c8dbc368bf260a615bd7cde89790d32">LockCount</a></td></tr>
+<tr class="memdesc:a3c8dbc368bf260a615bd7cde89790d32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the chunk has been locked.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a3c8dbc368bf260a615bd7cde89790d32">更多...</a><br /></td></tr>
+<tr class="separator:a3c8dbc368bf260a615bd7cde89790d32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf2dc1ae46783f22a9b8ea32ba4e23f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#aaf2dc1ae46783f22a9b8ea32ba4e23f5">NextChunk</a></td></tr>
+<tr class="memdesc:aaf2dc1ae46783f22a9b8ea32ba4e23f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to next chunk.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#aaf2dc1ae46783f22a9b8ea32ba4e23f5">更多...</a><br /></td></tr>
+<tr class="separator:aaf2dc1ae46783f22a9b8ea32ba4e23f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab959d9b3256e091b9edff412765890f2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#ab959d9b3256e091b9edff412765890f2">NextFreeChunk</a></td></tr>
+<tr class="memdesc:ab959d9b3256e091b9edff412765890f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to next free chunk.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#ab959d9b3256e091b9edff412765890f2">更多...</a><br /></td></tr>
+<tr class="separator:ab959d9b3256e091b9edff412765890f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b76d1ff9d6b3e94a789ffd64011e023"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a5b76d1ff9d6b3e94a789ffd64011e023">PreviousChunk</a></td></tr>
+<tr class="memdesc:a5b76d1ff9d6b3e94a789ffd64011e023"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to previous chunk.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a5b76d1ff9d6b3e94a789ffd64011e023">更多...</a><br /></td></tr>
+<tr class="separator:a5b76d1ff9d6b3e94a789ffd64011e023"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb6bd175f67feaa014c285fbc0601d2d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#aeb6bd175f67feaa014c285fbc0601d2d">PreviousFreeChunk</a></td></tr>
+<tr class="memdesc:aeb6bd175f67feaa014c285fbc0601d2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to previous free chunk.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#aeb6bd175f67feaa014c285fbc0601d2d">更多...</a><br /></td></tr>
+<tr class="separator:aeb6bd175f67feaa014c285fbc0601d2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3adf65b88e8f6e8e86d8773187278032"><td class="memItemLeft" align="right" valign="top">int64&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a3adf65b88e8f6e8e86d8773187278032">Size</a></td></tr>
+<tr class="memdesc:a3adf65b88e8f6e8e86d8773187278032"><td class="mdescLeft">&#160;</td><td class="mdescRight">Size of chunk.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#a3adf65b88e8f6e8e86d8773187278032">更多...</a><br /></td></tr>
+<tr class="separator:a3adf65b88e8f6e8e86d8773187278032"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c29b87fd9943f11826ef06196556cb2"><td class="memItemLeft" align="right" valign="top"><a id="a5c29b87fd9943f11826ef06196556cb2" name="a5c29b87fd9943f11826ef06196556cb2"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>SyncIndex</b></td></tr>
+<tr class="memdesc:a5c29b87fd9943f11826ef06196556cb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">SyncIndex that must be exceeded before accessing the data within this chunk. <br /></td></tr>
+<tr class="separator:a5c29b87fd9943f11826ef06196556cb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab8299a5206d0babd349f149e96c9443b"><td class="memItemLeft" align="right" valign="top"><a id="ab8299a5206d0babd349f149e96c9443b" name="ab8299a5206d0babd349f149e96c9443b"></a>
+int64&#160;</td><td class="memItemRight" valign="bottom"><b>SyncSize</b></td></tr>
+<tr class="memdesc:ab8299a5206d0babd349f149e96c9443b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of uint8s covered by the SyncIndex (starting from the beginning of the chunk). <br /></td></tr>
+<tr class="separator:ab8299a5206d0babd349f149e96c9443b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7f732922a200fd3bfa7112f72fad1c4"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#af7f732922a200fd3bfa7112f72fad1c4">UserPayload</a></td></tr>
+<tr class="memdesc:af7f732922a200fd3bfa7112f72fad1c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">User payload, e.g.  <a href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html#af7f732922a200fd3bfa7112f72fad1c4">更多...</a><br /></td></tr>
+<tr class="separator:af7f732922a200fd3bfa7112f72fad1c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Contains information of a single allocation or free block. </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a2666e744e03b72f4cf270f2a97a6381a" name="a2666e744e03b72f4cf270f2a97a6381a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2666e744e03b72f4cf270f2a97a6381a">&#9670;&#160;</a></span>FMemoryChunk()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FGPUDefragAllocator::FMemoryChunk::FMemoryChunk </td>
+          <td>(</td>
+          <td class="paramtype">uint8 *&#160;</td>
+          <td class="paramname"><em>InBase</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>InSize</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/dae/classFGPUDefragAllocator.html">FGPUDefragAllocator</a> &amp;&#160;</td>
+          <td class="paramname"><em>InBestFitAllocator</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a> *&amp;&#160;</td>
+          <td class="paramname"><em>ChunkToInsertAfter</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TStatId&#160;</td>
+          <td class="paramname"><em>InStat</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Private constructor. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBase</td><td>Pointer to base of chunk </td></tr>
+    <tr><td class="paramname">InSize</td><td>Size of chunk </td></tr>
+    <tr><td class="paramname">ChunkToInsertAfter</td><td>Chunk to insert this after. </td></tr>
+    <tr><td class="paramname">FirstFreeChunk</td><td>Reference to first free chunk Pointer. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a52c2d2f45a0dd9f4474355653dd3ca60" name="a52c2d2f45a0dd9f4474355653dd3ca60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52c2d2f45a0dd9f4474355653dd3ca60">&#9670;&#160;</a></span>Link()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FGPUDefragAllocator::FMemoryChunk::Link </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a> *&amp;&#160;</td>
+          <td class="paramname"><em>ChunkToInsertAfter</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Inserts this chunk after the passed in one. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ChunkToInsertAfter</td><td>Chunk to insert after </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a17bdc8fe390c64b89e530237c90d7e9a" name="a17bdc8fe390c64b89e530237c90d7e9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17bdc8fe390c64b89e530237c90d7e9a">&#9670;&#160;</a></span>SetSyncIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FGPUDefragAllocator::FMemoryChunk::SetSyncIndex </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InSyncIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>InSyncSize</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the relocation sync index. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InSyncIndex</td><td>GPU synchronization identifier that can be compared with BestFitAllocator::CompletedSyncIndex </td></tr>
+    <tr><td class="paramname">InSyncSize</td><td>Number of uint8s that require GPU synchronization (starting from the beginning of the chunk) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ae7344a13b33029389d2a2f9149e28682" name="ae7344a13b33029389d2a2f9149e28682"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7344a13b33029389d2a2f9149e28682">&#9670;&#160;</a></span>UnlinkFree()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FGPUDefragAllocator::FMemoryChunk::UnlinkFree </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes itself for linked "free" list. </p>
+<p >Maint32ains the free-list order. </p>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="ab01b693ae30d0a38771e8ac31a7979e0" name="ab01b693ae30d0a38771e8ac31a7979e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab01b693ae30d0a38771e8ac31a7979e0">&#9670;&#160;</a></span>Base</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8* FGPUDefragAllocator::FMemoryChunk::Base</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Base of chunk. </p>
+<p ><br  />
+ </p>
+
+</div>
+</div>
+<a id="accee1f812f7673b55465f00122ba3fe0" name="accee1f812f7673b55465f00122ba3fe0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accee1f812f7673b55465f00122ba3fe0">&#9670;&#160;</a></span>bIsAvailable</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FGPUDefragAllocator::FMemoryChunk::bIsAvailable</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Whether the chunk is available. </p>
+<p ><br  />
+ </p>
+
+</div>
+</div>
+<a id="a60ba4bab5d124f9de38e910fa8d218a6" name="a60ba4bab5d124f9de38e910fa8d218a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60ba4bab5d124f9de38e910fa8d218a6">&#9670;&#160;</a></span>DefragCounter</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint16 FGPUDefragAllocator::FMemoryChunk::DefragCounter</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Defrag counter. </p>
+<p >If this chunk failed to defrag, it won't try it again until the counter is 0. </p>
+
+</div>
+</div>
+<a id="a3c8dbc368bf260a615bd7cde89790d32" name="a3c8dbc368bf260a615bd7cde89790d32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c8dbc368bf260a615bd7cde89790d32">&#9670;&#160;</a></span>LockCount</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 FGPUDefragAllocator::FMemoryChunk::LockCount</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Whether the chunk has been locked. </p>
+<p ><br  />
+ </p>
+
+</div>
+</div>
+<a id="aaf2dc1ae46783f22a9b8ea32ba4e23f5" name="aaf2dc1ae46783f22a9b8ea32ba4e23f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf2dc1ae46783f22a9b8ea32ba4e23f5">&#9670;&#160;</a></span>NextChunk</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a>* FGPUDefragAllocator::FMemoryChunk::NextChunk</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pointer to next chunk. </p>
+<p ><br  />
+ </p>
+
+</div>
+</div>
+<a id="ab959d9b3256e091b9edff412765890f2" name="ab959d9b3256e091b9edff412765890f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab959d9b3256e091b9edff412765890f2">&#9670;&#160;</a></span>NextFreeChunk</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a>* FGPUDefragAllocator::FMemoryChunk::NextFreeChunk</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pointer to next free chunk. </p>
+<p ><br  />
+ </p>
+
+</div>
+</div>
+<a id="a5b76d1ff9d6b3e94a789ffd64011e023" name="a5b76d1ff9d6b3e94a789ffd64011e023"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b76d1ff9d6b3e94a789ffd64011e023">&#9670;&#160;</a></span>PreviousChunk</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a>* FGPUDefragAllocator::FMemoryChunk::PreviousChunk</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pointer to previous chunk. </p>
+<p ><br  />
+ </p>
+
+</div>
+</div>
+<a id="aeb6bd175f67feaa014c285fbc0601d2d" name="aeb6bd175f67feaa014c285fbc0601d2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb6bd175f67feaa014c285fbc0601d2d">&#9670;&#160;</a></span>PreviousFreeChunk</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/d2a/classFGPUDefragAllocator_1_1FMemoryChunk.html">FMemoryChunk</a>* FGPUDefragAllocator::FMemoryChunk::PreviousFreeChunk</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pointer to previous free chunk. </p>
+<p ><br  />
+ </p>
+
+</div>
+</div>
+<a id="a3adf65b88e8f6e8e86d8773187278032" name="a3adf65b88e8f6e8e86d8773187278032"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3adf65b88e8f6e8e86d8773187278032">&#9670;&#160;</a></span>Size</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int64 FGPUDefragAllocator::FMemoryChunk::Size</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Size of chunk. </p>
+<p ><br  />
+ </p>
+
+</div>
+</div>
+<a id="af7f732922a200fd3bfa7112f72fad1c4" name="af7f732922a200fd3bfa7112f72fad1c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7f732922a200fd3bfa7112f72fad1c4">&#9670;&#160;</a></span>UserPayload</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void* FGPUDefragAllocator::FMemoryChunk::UserPayload</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>User payload, e.g. </p>
+<p >platform-specific texture Pointer. Only chunks with payload can be relocated. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>GPUDefragAllocator.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

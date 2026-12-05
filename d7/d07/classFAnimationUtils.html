@@ -1,0 +1,390 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FAnimationUtils类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d1/dcd/classFAnimationUtils-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FAnimationUtils类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A collection of useful functions for skeletal mesh animation.  
+ <a href="../../d7/d07/classFAnimationUtils.html#details">更多...</a></p>
+
+<p><code>#include &lt;AnimationUtils.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a1e22b147bfec3c4e6a9c9c443e1a8091"><td class="memItemLeft" align="right" valign="top"><a id="a1e22b147bfec3c4e6a9c9c443e1a8091" name="a1e22b147bfec3c4e6a9c9c443e1a8091"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>BuildComponentSpaceTransform</b> (<a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;OutTransform, int32 BoneIndex, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;BoneSpaceTransforms, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d6/d33/classFBoneData.html">FBoneData</a> &gt; &amp;BoneData)</td></tr>
+<tr class="memdesc:a1e22b147bfec3c4e6a9c9c443e1a8091"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds the local-to-component matrix for the specified bone. <br /></td></tr>
+<tr class="separator:a1e22b147bfec3c4e6a9c9c443e1a8091"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14a0178d2b4e63f39dd087599907f4a3"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d07/classFAnimationUtils.html#a14a0178d2b4e63f39dd087599907f4a3">CalculateTrackHeights</a> (const FCompressibleAnimData &amp;CompressibleAnimData, int NumTracks, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt; &amp;TrackHeights)</td></tr>
+<tr class="memdesc:a14a0178d2b4e63f39dd087599907f4a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the 'height' of each track, relative to a given animation linkup.  <a href="../../d7/d07/classFAnimationUtils.html#a14a0178d2b4e63f39dd087599907f4a3">更多...</a><br /></td></tr>
+<tr class="separator:a14a0178d2b4e63f39dd087599907f4a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab5eba5a900d9c63c561a01e63045cb1d"><td class="memItemLeft" align="right" valign="top"><a id="ab5eba5a900d9c63c561a01e63045cb1d" name="ab5eba5a900d9c63c561a01e63045cb1d"></a>
+static ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>EnsureAnimSequenceLoaded</b> (UAnimSequence &amp;AnimSeq)</td></tr>
+<tr class="memdesc:ab5eba5a900d9c63c561a01e63045cb1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes sure that the animation sequence and all its dependencies required for compression are loaded. <br /></td></tr>
+<tr class="separator:ab5eba5a900d9c63c561a01e63045cb1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a18eb31a1f7751c4dcbef30f2e9fe90d3"><td class="memItemLeft" align="right" valign="top">static ENGINE_API <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d07/classFAnimationUtils.html#a18eb31a1f7751c4dcbef30f2e9fe90d3">GetAnimationCompressionFormatString</a> (enum AnimationCompressionFormat InFormat)</td></tr>
+<tr class="memdesc:a18eb31a1f7751c4dcbef30f2e9fe90d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts an animation compression type into a human readable string  <a href="../../d7/d07/classFAnimationUtils.html#a18eb31a1f7751c4dcbef30f2e9fe90d3">更多...</a><br /></td></tr>
+<tr class="separator:a18eb31a1f7751c4dcbef30f2e9fe90d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17cf2404461f418af6c3b9fd408ca711"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d07/classFAnimationUtils.html#a17cf2404461f418af6c3b9fd408ca711">GetAnimationKeyFormatString</a> (enum AnimationKeyFormat InFormat)</td></tr>
+<tr class="memdesc:a17cf2404461f418af6c3b9fd408ca711"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts an animation codec format into a human readable string  <a href="../../d7/d07/classFAnimationUtils.html#a17cf2404461f418af6c3b9fd408ca711">更多...</a><br /></td></tr>
+<tr class="separator:a17cf2404461f418af6c3b9fd408ca711"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0fc82d19e73f4651c4e9077df77c1540"><td class="memItemLeft" align="right" valign="top"><a id="a0fc82d19e73f4651c4e9077df77c1540" name="a0fc82d19e73f4651c4e9077df77c1540"></a>
+static ENGINE_API UAnimBoneCompressionSettings *&#160;</td><td class="memItemRight" valign="bottom"><b>GetDefaultAnimationBoneCompressionSettings</b> ()</td></tr>
+<tr class="memdesc:a0fc82d19e73f4651c4e9077df77c1540"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the default animation bone compression settings, can never by null. <br /></td></tr>
+<tr class="separator:a0fc82d19e73f4651c4e9077df77c1540"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a07db3a02f95d1a9e93c3f7abaf84d8d0"><td class="memItemLeft" align="right" valign="top"><a id="a07db3a02f95d1a9e93c3f7abaf84d8d0" name="a07db3a02f95d1a9e93c3f7abaf84d8d0"></a>
+static ENGINE_API UAnimCurveCompressionSettings *&#160;</td><td class="memItemRight" valign="bottom"><b>GetDefaultAnimationCurveCompressionSettings</b> ()</td></tr>
+<tr class="memdesc:a07db3a02f95d1a9e93c3f7abaf84d8d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the default animation curve compression settings, can never by null. <br /></td></tr>
+<tr class="separator:a07db3a02f95d1a9e93c3f7abaf84d8d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2244234324dd66331f13ef50ba426aa4"><td class="memItemLeft" align="right" valign="top"><a id="a2244234324dd66331f13ef50ba426aa4" name="a2244234324dd66331f13ef50ba426aa4"></a>
+static ENGINE_API UAnimBoneCompressionSettings *&#160;</td><td class="memItemRight" valign="bottom"><b>GetDefaultAnimationRecorderBoneCompressionSettings</b> ()</td></tr>
+<tr class="memdesc:a2244234324dd66331f13ef50ba426aa4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the default animation bone compression settings for the FAnimRecorder, can never by null. <br /></td></tr>
+<tr class="separator:a2244234324dd66331f13ef50ba426aa4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad0c69d79b37704dd2a095711da31070f"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d07/classFAnimationUtils.html#ad0c69d79b37704dd2a095711da31070f">GetDefaultAnimSequenceOuter</a> (UAnimSet *InAnimSet, bool bCreateIfNotFound)</td></tr>
+<tr class="memdesc:ad0c69d79b37704dd2a095711da31070f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get default Outer for AnimSequences contained in this AnimSet.  <a href="../../d7/d07/classFAnimationUtils.html#ad0c69d79b37704dd2a095711da31070f">更多...</a><br /></td></tr>
+<tr class="separator:ad0c69d79b37704dd2a095711da31070f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7dc9aa20bdec77d0088a9ac54db2bd0e"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d07/classFAnimationUtils.html#a7dc9aa20bdec77d0088a9ac54db2bd0e">GetForcedRecompressionSetting</a> ()</td></tr>
+<tr class="memdesc:a7dc9aa20bdec77d0088a9ac54db2bd0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the current setting for recompressing all animations upon load.  <a href="../../d7/d07/classFAnimationUtils.html#a7dc9aa20bdec77d0088a9ac54db2bd0e">更多...</a><br /></td></tr>
+<tr class="separator:a7dc9aa20bdec77d0088a9ac54db2bd0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a301abd5f7ddc42f37f7576435e612704"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d07/classFAnimationUtils.html#a301abd5f7ddc42f37f7576435e612704">HasUniformKeySpacing</a> (int32 NumFrames, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; float &gt; &amp;Times)</td></tr>
+<tr class="memdesc:a301abd5f7ddc42f37f7576435e612704"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks a set of key times to see if the spacing is uniform or non-uniform.  <a href="../../d7/d07/classFAnimationUtils.html#a301abd5f7ddc42f37f7576435e612704">更多...</a><br /></td></tr>
+<tr class="separator:a301abd5f7ddc42f37f7576435e612704"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c8c6104fc3ea653b7eb1ba78a0e7199"><td class="memItemLeft" align="right" valign="top"><a id="a1c8c6104fc3ea653b7eb1ba78a0e7199" name="a1c8c6104fc3ea653b7eb1ba78a0e7199"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>TallyErrorsFromPerturbation</b> (const FCompressibleAnimData &amp;CompressibleAnimData, int32 NumTracks, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;PositionNudge, const FQuat &amp;RotationNudge, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;ScaleNudge, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/dbc/structFAnimPerturbationError.html">FAnimPerturbationError</a> &gt; &amp;InducedErrors)</td></tr>
+<tr class="memdesc:a1c8c6104fc3ea653b7eb1ba78a0e7199"><td class="mdescLeft">&#160;</td><td class="mdescRight">Perturbs the bone(s) associated with each track in turn, measuring the maximum error introduced in end effectors as a result <br /></td></tr>
+<tr class="separator:a1c8c6104fc3ea653b7eb1ba78a0e7199"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A collection of useful functions for skeletal mesh animation. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a14a0178d2b4e63f39dd087599907f4a3" name="a14a0178d2b4e63f39dd087599907f4a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14a0178d2b4e63f39dd087599907f4a3">&#9670;&#160;</a></span>CalculateTrackHeights()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationUtils::CalculateTrackHeights </td>
+          <td>(</td>
+          <td class="paramtype">const FCompressibleAnimData &amp;&#160;</td>
+          <td class="paramname"><em>CompressibleAnimData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>NumTracks</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>TrackHeights</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Computes the 'height' of each track, relative to a given animation linkup. </p>
+<p >The track height is defined as the minimal number of bones away from an end effector (end effectors are 0, their parents are 1, etc...)</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">AnimLinkup</td><td>The animation linkup </td></tr>
+    <tr><td class="paramname">NumTracks</td><td>The number of tracks </td></tr>
+    <tr><td class="paramname">TrackHeights</td><td>[OUT] The computed track heights </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a18eb31a1f7751c4dcbef30f2e9fe90d3" name="a18eb31a1f7751c4dcbef30f2e9fe90d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18eb31a1f7751c4dcbef30f2e9fe90d3">&#9670;&#160;</a></span>GetAnimationCompressionFormatString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API <a class="el" href="../../df/dc0/classFString.html">FString</a> FAnimationUtils::GetAnimationCompressionFormatString </td>
+          <td>(</td>
+          <td class="paramtype">enum AnimationCompressionFormat&#160;</td>
+          <td class="paramname"><em>InFormat</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts an animation compression type into a human readable string </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFormat</td><td>The compression format to convert into a string </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The format as a string </dd></dl>
+
+</div>
+</div>
+<a id="a17cf2404461f418af6c3b9fd408ca711" name="a17cf2404461f418af6c3b9fd408ca711"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17cf2404461f418af6c3b9fd408ca711">&#9670;&#160;</a></span>GetAnimationKeyFormatString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../df/dc0/classFString.html">FString</a> FAnimationUtils::GetAnimationKeyFormatString </td>
+          <td>(</td>
+          <td class="paramtype">enum AnimationKeyFormat&#160;</td>
+          <td class="paramname"><em>InFormat</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts an animation codec format into a human readable string </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFormat</td><td>The format to convert into a string </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The format as a string </dd></dl>
+
+</div>
+</div>
+<a id="ad0c69d79b37704dd2a095711da31070f" name="ad0c69d79b37704dd2a095711da31070f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0c69d79b37704dd2a095711da31070f">&#9670;&#160;</a></span>GetDefaultAnimSequenceOuter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../df/def/classUObject.html">UObject</a> * FAnimationUtils::GetDefaultAnimSequenceOuter </td>
+          <td>(</td>
+          <td class="paramtype">UAnimSet *&#160;</td>
+          <td class="paramname"><em>InAnimSet</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bCreateIfNotFound</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get default Outer for AnimSequences contained in this AnimSet. </p>
+<p >The intent is to use that when Constructing new AnimSequences to put into that set. The Outer will be Package.&lt;AnimSetName&gt;_Group. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bCreateIfNotFound</td><td>if true, Group will be created. This is only in the editor. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7dc9aa20bdec77d0088a9ac54db2bd0e" name="a7dc9aa20bdec77d0088a9ac54db2bd0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7dc9aa20bdec77d0088a9ac54db2bd0e">&#9670;&#160;</a></span>GetForcedRecompressionSetting()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FAnimationUtils::GetForcedRecompressionSetting </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Determines the current setting for recompressing all animations upon load. </p>
+<p >The default value is False, but may be overridden by an optional field in the base engine INI file.</p>
+<dl class="section return"><dt>返回</dt><dd>true if the engine settings request that all animations be recompiled </dd></dl>
+
+</div>
+</div>
+<a id="a301abd5f7ddc42f37f7576435e612704" name="a301abd5f7ddc42f37f7576435e612704"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a301abd5f7ddc42f37f7576435e612704">&#9670;&#160;</a></span>HasUniformKeySpacing()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FAnimationUtils::HasUniformKeySpacing </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>NumFrames</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; float &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Times</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks a set of key times to see if the spacing is uniform or non-uniform. </p>
+<p >Note: If there are as many times as frames, they are automatically assumed to be uniformly spaced. Note: If there are two or fewer times, they are automatically assumed to be uniformly spaced.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NumFrames</td><td>The number of frames in the source animation data </td></tr>
+    <tr><td class="paramname">Times</td><td>The array of key times</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the keys are uniformly spaced (or one of the trivial conditions is detected). false if any key spacing is greater than 1e-4 off. </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>AnimationUtils.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

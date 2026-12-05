@@ -1,0 +1,1382 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: USkeletalMesh类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="../../d0/df4/classUSkeletalMesh-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">USkeletalMesh类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>SkeletalMesh is geometry bound to a hierarchical skeleton of bones which can be animated for the purpose of deforming the mesh.  
+ <a href="../../db/d22/classUSkeletalMesh.html#details">更多...</a></p>
+
+<p><code>#include &lt;SkeletalMesh.h&gt;</code></p>
+
+<p>继承自 UStreamableRenderAsset, IInterface_CollisionDataProvider, IInterface_AssetUserData , 以及 INodeMappingProviderInterface .</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:af0d2a24d550e93b37cddc4245286a9b9"><td class="memItemLeft" align="right" valign="top"><a id="af0d2a24d550e93b37cddc4245286a9b9" name="af0d2a24d550e93b37cddc4245286a9b9"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddClothingAsset</b> (UClothingAssetBase *InNewAsset)</td></tr>
+<tr class="memdesc:af0d2a24d550e93b37cddc4245286a9b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds an asset to this mesh with validation and event broadcast <br /></td></tr>
+<tr class="separator:af0d2a24d550e93b37cddc4245286a9b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1527b48f29fa83b81e2ef1c0bdc71198"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a1527b48f29fa83b81e2ef1c0bdc71198">AllocateResourceForRendering</a> ()</td></tr>
+<tr class="memdesc:a1527b48f29fa83b81e2ef1c0bdc71198"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocate a new FSkeletalMeshRenderData and assign to SkeletalMeshRenderData member.  <a href="../../db/d22/classUSkeletalMesh.html#a1527b48f29fa83b81e2ef1c0bdc71198">更多...</a><br /></td></tr>
+<tr class="separator:a1527b48f29fa83b81e2ef1c0bdc71198"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a077f7d249404a9b6bc45c9c765c725e6"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a077f7d249404a9b6bc45c9c765c725e6">BeginDestroy</a> () override</td></tr>
+<tr class="memdesc:a077f7d249404a9b6bc45c9c765c725e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called before destroying the object.  <a href="../../db/d22/classUSkeletalMesh.html#a077f7d249404a9b6bc45c9c765c725e6">更多...</a><br /></td></tr>
+<tr class="separator:a077f7d249404a9b6bc45c9c765c725e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae09edd082aa8d5abaf7e33ef73391c9e"><td class="memItemLeft" align="right" valign="top"><a id="ae09edd082aa8d5abaf7e33ef73391c9e" name="ae09edd082aa8d5abaf7e33ef73391c9e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CalculateExtendedBounds</b> ()</td></tr>
+<tr class="memdesc:ae09edd082aa8d5abaf7e33ef73391c9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the extended bounds based on the imported bounds and the extension values <br /></td></tr>
+<tr class="separator:ae09edd082aa8d5abaf7e33ef73391c9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa357419ebabfe0a69c3cf1b1bc12f286"><td class="memItemLeft" align="right" valign="top"><a id="aa357419ebabfe0a69c3cf1b1bc12f286" name="aa357419ebabfe0a69c3cf1b1bc12f286"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CalculateInvRefMatrices</b> ()</td></tr>
+<tr class="memdesc:aa357419ebabfe0a69c3cf1b1bc12f286"><td class="mdescLeft">&#160;</td><td class="mdescRight">Setup-only routines - not concerned with the instance. <br /></td></tr>
+<tr class="separator:aa357419ebabfe0a69c3cf1b1bc12f286"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9ae62194eb57a7361471d66ae25ff478"><td class="memItemLeft" align="right" valign="top"><a id="a9ae62194eb57a7361471d66ae25ff478" name="a9ae62194eb57a7361471d66ae25ff478"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CopyMirrorTableFrom</b> (<a class="el" href="../../db/d22/classUSkeletalMesh.html">USkeletalMesh</a> *SrcMesh)</td></tr>
+<tr class="memdesc:a9ae62194eb57a7361471d66ae25ff478"><td class="mdescLeft">&#160;</td><td class="mdescRight">Utility for copying and converting a mirroring table from another <a class="el" href="../../db/d22/classUSkeletalMesh.html" title="SkeletalMesh is geometry bound to a hierarchical skeleton of bones which can be animated for the purp...">USkeletalMesh</a>. <br /></td></tr>
+<tr class="separator:a9ae62194eb57a7361471d66ae25ff478"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f362703d2d169deb174ff5df9b06543"><td class="memItemLeft" align="right" valign="top"><a id="a9f362703d2d169deb174ff5df9b06543" name="a9f362703d2d169deb174ff5df9b06543"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>DebugVerifySkeletalMeshLOD</b> ()</td></tr>
+<tr class="memdesc:a9f362703d2d169deb174ff5df9b06543"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verify SkeletalMeshLOD is set up correctly <br  />
+ <br /></td></tr>
+<tr class="separator:a9f362703d2d169deb174ff5df9b06543"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adac15d0cfd4ec75ce482cd3137170e88"><td class="memItemLeft" align="right" valign="top">UMorphTarget *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#adac15d0cfd4ec75ce482cd3137170e88">FindMorphTarget</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> MorphTargetName) const</td></tr>
+<tr class="memdesc:adac15d0cfd4ec75ce482cd3137170e88"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a named MorphTarget from the MorphSets array in the SkinnedMeshComponent.  <a href="../../db/d22/classUSkeletalMesh.html#adac15d0cfd4ec75ce482cd3137170e88">更多...</a><br /></td></tr>
+<tr class="separator:adac15d0cfd4ec75ce482cd3137170e88"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a902ad1b07ab624fdcb697ea32fdb9059"><td class="memItemLeft" align="right" valign="top">USkeletalMeshSocket *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a902ad1b07ab624fdcb697ea32fdb9059">FindSocket</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> InSocketName) const</td></tr>
+<tr class="memdesc:a902ad1b07ab624fdcb697ea32fdb9059"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a socket object in this SkeletalMesh by name.  <a href="../../db/d22/classUSkeletalMesh.html#a902ad1b07ab624fdcb697ea32fdb9059">更多...</a><br /></td></tr>
+<tr class="separator:a902ad1b07ab624fdcb697ea32fdb9059"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5eec753eed218008605ff9ab0695335d"><td class="memItemLeft" align="right" valign="top">USkeletalMeshSocket *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a5eec753eed218008605ff9ab0695335d">FindSocketAndIndex</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> InSocketName, int32 &amp;OutIndex) const</td></tr>
+<tr class="memdesc:a5eec753eed218008605ff9ab0695335d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a socket object in this SkeletalMesh by name.  <a href="../../db/d22/classUSkeletalMesh.html#a5eec753eed218008605ff9ab0695335d">更多...</a><br /></td></tr>
+<tr class="separator:a5eec753eed218008605ff9ab0695335d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aceabcacfed07047a7be097523d5e787b"><td class="memItemLeft" align="right" valign="top">USkeletalMeshSocket *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#aceabcacfed07047a7be097523d5e787b">FindSocketInfo</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> InSocketName, <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;OutTransform, int32 &amp;OutBoneIndex, int32 &amp;OutIndex) const</td></tr>
+<tr class="memdesc:aceabcacfed07047a7be097523d5e787b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a socket object and asscociated info in this SkeletalMesh by name.  <a href="../../db/d22/classUSkeletalMesh.html#aceabcacfed07047a7be097523d5e787b">更多...</a><br /></td></tr>
+<tr class="separator:aceabcacfed07047a7be097523d5e787b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1174a922866ca001d3f385c910d739d5"><td class="memItemLeft" align="right" valign="top"><a id="a1174a922866ca001d3f385c910d739d5" name="a1174a922866ca001d3f385c910d739d5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>FlushRenderState</b> ()</td></tr>
+<tr class="memdesc:a1174a922866ca001d3f385c910d739d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flush current render state <br /></td></tr>
+<tr class="separator:a1174a922866ca001d3f385c910d739d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a90665cf9b27ba59b63fcdbf8c846406a"><td class="memItemLeft" align="right" valign="top"><a id="a90665cf9b27ba59b63fcdbf8c846406a" name="a90665cf9b27ba59b63fcdbf8c846406a"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; USkeletalMeshSocket * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetActiveSocketList</b> () const</td></tr>
+<tr class="memdesc:a90665cf9b27ba59b63fcdbf8c846406a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the "active" socket list - all sockets from this mesh plus all non-duplicates from the skeleton Const ref return value as this cannot be modified externally <br /></td></tr>
+<tr class="separator:a90665cf9b27ba59b63fcdbf8c846406a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c1322982d3801973220853343e279a5"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a9c1322982d3801973220853343e279a5">GetAssetRegistryTags</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d3/d11/structUObject_1_1FAssetRegistryTag.html">FAssetRegistryTag</a> &gt; &amp;OutTags) const override</td></tr>
+<tr class="memdesc:a9c1322982d3801973220853343e279a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gathers a list of asset registry searchable tags which are name/value pairs with some type information This only needs to be implemented for asset objects  <a href="../../db/d22/classUSkeletalMesh.html#a9c1322982d3801973220853343e279a5">更多...</a><br /></td></tr>
+<tr class="separator:a9c1322982d3801973220853343e279a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81c84af4fd0a3a6b776076e5220f7f9a"><td class="memItemLeft" align="right" valign="top"><a id="a81c84af4fd0a3a6b776076e5220f7f9a" name="a81c84af4fd0a3a6b776076e5220f7f9a"></a>
+const UAnimSequence *&#160;</td><td class="memItemRight" valign="bottom"><b>GetBakePose</b> (int32 LODIndex) const</td></tr>
+<tr class="memdesc:a81c84af4fd0a3a6b776076e5220f7f9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get BakePose for the given LOD <br /></td></tr>
+<tr class="separator:a81c84af4fd0a3a6b776076e5220f7f9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ea6ab3943c5fccb51cf1832be11d9fb"><td class="memItemLeft" align="right" valign="top"><a id="a2ea6ab3943c5fccb51cf1832be11d9fb" name="a2ea6ab3943c5fccb51cf1832be11d9fb"></a>
+<a class="el" href="../../d6/d1d/structFBoxSphereBounds.html">FBoxSphereBounds</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetBounds</b> () const</td></tr>
+<tr class="memdesc:a2ea6ab3943c5fccb51cf1832be11d9fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the extended bounds of this mesh (imported bounds plus bounds extension) <br /></td></tr>
+<tr class="separator:a2ea6ab3943c5fccb51cf1832be11d9fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af9bf52cbd5e3a64b66d3fd68095555f4"><td class="memItemLeft" align="right" valign="top"><a id="af9bf52cbd5e3a64b66d3fd68095555f4" name="af9bf52cbd5e3a64b66d3fd68095555f4"></a>
+UClothingAssetBase *&#160;</td><td class="memItemRight" valign="bottom"><b>GetClothingAsset</b> (const <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &amp;InAssetGuid) const</td></tr>
+<tr class="memdesc:af9bf52cbd5e3a64b66d3fd68095555f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a clothing asset from its associated GUID (returns nullptr if no match is found) <br /></td></tr>
+<tr class="separator:af9bf52cbd5e3a64b66d3fd68095555f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2cd806de2dc2b6ab11720ace39659beb"><td class="memItemLeft" align="right" valign="top"><a id="a2cd806de2dc2b6ab11720ace39659beb" name="a2cd806de2dc2b6ab11720ace39659beb"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>GetClothingAssetsInUse</b> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; UClothingAssetBase * &gt; &amp;OutClothingAssets) const</td></tr>
+<tr class="memdesc:a2cd806de2dc2b6ab11720ace39659beb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Populates OutClothingAssets with all clothing assets that are mapped to sections in the mesh. <br /></td></tr>
+<tr class="separator:a2cd806de2dc2b6ab11720ace39659beb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afbf651846047c5ee7c36e38e1be66867"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#afbf651846047c5ee7c36e38e1be66867">GetComposedRefPoseMatrix</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> InBoneName) const</td></tr>
+<tr class="memdesc:afbf651846047c5ee7c36e38e1be66867"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the component orientation of a bone or socket.  <a href="../../db/d22/classUSkeletalMesh.html#afbf651846047c5ee7c36e38e1be66867">更多...</a><br /></td></tr>
+<tr class="separator:afbf651846047c5ee7c36e38e1be66867"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca0b652bdbf7d52c1c8abefc25583b19"><td class="memItemLeft" align="right" valign="top"><a id="aca0b652bdbf7d52c1c8abefc25583b19" name="aca0b652bdbf7d52c1c8abefc25583b19"></a>
+virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetDesc</b> () override</td></tr>
+<tr class="memdesc:aca0b652bdbf7d52c1c8abefc25583b19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a one line description of an object for viewing in the thumbnail view of the generic browser <br /></td></tr>
+<tr class="separator:aca0b652bdbf7d52c1c8abefc25583b19"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85c32574cb7245b02d6722fa0e127335"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a85c32574cb7245b02d6722fa0e127335">GetDetailedInfoInternal</a> () const override</td></tr>
+<tr class="memdesc:a85c32574cb7245b02d6722fa0e127335"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function actually does the work for the <a class="el" href="../../df/def/classUObject.html#a661a1f4a872d1ad4a670a8ea8854f58c" title="This will return detail info about this specific object.">GetDetailedInfo()</a> and is virtual.  <a href="../../db/d22/classUSkeletalMesh.html#a85c32574cb7245b02d6722fa0e127335">更多...</a><br /></td></tr>
+<tr class="separator:a85c32574cb7245b02d6722fa0e127335"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a579304c08f3e62c051c0fe356bde48a5"><td class="memItemLeft" align="right" valign="top"><a id="a579304c08f3e62c051c0fe356bde48a5" name="a579304c08f3e62c051c0fe356bde48a5"></a>
+<a class="el" href="../../d6/d1d/structFBoxSphereBounds.html">FBoxSphereBounds</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetImportedBounds</b> () const</td></tr>
+<tr class="memdesc:a579304c08f3e62c051c0fe356bde48a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the original imported bounds of the skel mesh <br /></td></tr>
+<tr class="separator:a579304c08f3e62c051c0fe356bde48a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72d09664ef7b4f2fa22f54d052753d10"><td class="memItemLeft" align="right" valign="top"><a id="a72d09664ef7b4f2fa22f54d052753d10" name="a72d09664ef7b4f2fa22f54d052753d10"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; USkeletalMeshSocket * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetMeshOnlySocketList</b> ()</td></tr>
+<tr class="memdesc:a72d09664ef7b4f2fa22f54d052753d10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the mesh only socket list - this ignores any sockets in the skeleton Return value is a non-const reference so the socket list can be changed <br /></td></tr>
+<tr class="separator:a72d09664ef7b4f2fa22f54d052753d10"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b00055c3a8861918a8e7c17d82dbcb0"><td class="memItemLeft" align="right" valign="top"><a id="a7b00055c3a8861918a8e7c17d82dbcb0" name="a7b00055c3a8861918a8e7c17d82dbcb0"></a>
+const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; USkeletalMeshSocket * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetMeshOnlySocketList</b> () const</td></tr>
+<tr class="memdesc:a7b00055c3a8861918a8e7c17d82dbcb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Const version Returns the mesh only socket list - this ignores any sockets in the skeleton Return value is a non-const reference so the socket list can be changed <br /></td></tr>
+<tr class="separator:a7b00055c3a8861918a8e7c17d82dbcb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab0a760f31410e0a2cfcc630b651d634a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#ab0a760f31410e0a2cfcc630b651d634a">GetPreloadDependencies</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt; &amp;OutDeps) override</td></tr>
+<tr class="memdesc:ab0a760f31410e0a2cfcc630b651d634a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called during cooking.  <a href="../../db/d22/classUSkeletalMesh.html#ab0a760f31410e0a2cfcc630b651d634a">更多...</a><br /></td></tr>
+<tr class="separator:ab0a760f31410e0a2cfcc630b651d634a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc715dbfa5e414760dd3cba4a8f619c6"><td class="memItemLeft" align="right" valign="top"><a id="abc715dbfa5e414760dd3cba4a8f619c6" name="abc715dbfa5e414760dd3cba4a8f619c6"></a>
+FORCEINLINE FSkeletalMeshRenderData *&#160;</td><td class="memItemRight" valign="bottom"><b>GetResourceForRendering</b> () const</td></tr>
+<tr class="memdesc:abc715dbfa5e414760dd3cba4a8f619c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the data to use for rendering. <br /></td></tr>
+<tr class="separator:abc715dbfa5e414760dd3cba4a8f619c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a67847f6e63b79d92ac6395ed0d4e35"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a3a67847f6e63b79d92ac6395ed0d4e35">GetResourceSizeEx</a> (<a class="el" href="../../da/dcf/structFResourceSizeEx.html">FResourceSizeEx</a> &amp;CumulativeResourceSize) override</td></tr>
+<tr class="memdesc:a3a67847f6e63b79d92ac6395ed0d4e35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of the object/resource for use in memory tools or to display to artists/LDs in the Editor This is the extended version which separates up the used memory into different memory regions (the actual definition of which may be platform specific).  <a href="../../db/d22/classUSkeletalMesh.html#a3a67847f6e63b79d92ac6395ed0d4e35">更多...</a><br /></td></tr>
+<tr class="separator:a3a67847f6e63b79d92ac6395ed0d4e35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b2c7d047b3b109831b6e1008e849072"><td class="memItemLeft" align="right" valign="top">UClothingAssetBase *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a2b2c7d047b3b109831b6e1008e849072">GetSectionClothingAsset</a> (int32 InLodIndex, int32 InSectionIndex)</td></tr>
+<tr class="memdesc:a2b2c7d047b3b109831b6e1008e849072"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given an LOD and section index, retrieve a clothing asset bound to that section.  <a href="../../db/d22/classUSkeletalMesh.html#a2b2c7d047b3b109831b6e1008e849072">更多...</a><br /></td></tr>
+<tr class="separator:a2b2c7d047b3b109831b6e1008e849072"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a549ae52b96595bb82e5ec0ca81f2491b"><td class="memItemLeft" align="right" valign="top">USkeletalMeshSocket *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a549ae52b96595bb82e5ec0ca81f2491b">GetSocketByIndex</a> (int32 Index) const</td></tr>
+<tr class="memdesc:a549ae52b96595bb82e5ec0ca81f2491b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a socket by index.  <a href="../../db/d22/classUSkeletalMesh.html#a549ae52b96595bb82e5ec0ca81f2491b">更多...</a><br /></td></tr>
+<tr class="separator:a549ae52b96595bb82e5ec0ca81f2491b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20a25318c3e1de217689d474b483ba66"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../dc/d05/structFMeshUVChannelInfo.html">FMeshUVChannelInfo</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a20a25318c3e1de217689d474b483ba66">GetUVChannelData</a> (int32 MaterialIndex) const</td></tr>
+<tr class="memdesc:a20a25318c3e1de217689d474b483ba66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the UV channel data for a given material index.  <a href="../../db/d22/classUSkeletalMesh.html#a20a25318c3e1de217689d474b483ba66">更多...</a><br /></td></tr>
+<tr class="separator:a20a25318c3e1de217689d474b483ba66"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afafa24efbe40bcb2ad8be63267fde070"><td class="memItemLeft" align="right" valign="top"><a id="afafa24efbe40bcb2ad8be63267fde070" name="afafa24efbe40bcb2ad8be63267fde070"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>GetVertexBufferFlags</b> () const</td></tr>
+<tr class="memdesc:afafa24efbe40bcb2ad8be63267fde070"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes flags for building vertex buffers. <br /></td></tr>
+<tr class="separator:afafa24efbe40bcb2ad8be63267fde070"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4991f23cc77464d925a7bee924bd0c9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../d9/d59/structFVector.html">FVector</a>, FColor &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#af4991f23cc77464d925a7bee924bd0c9">GetVertexColorData</a> (const uint32 PaintingMeshLODIndex=0) const</td></tr>
+<tr class="memdesc:af4991f23cc77464d925a7bee924bd0c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns vertex color data by position.  <a href="../../db/d22/classUSkeletalMesh.html#af4991f23cc77464d925a7bee924bd0c9">更多...</a><br /></td></tr>
+<tr class="separator:af4991f23cc77464d925a7bee924bd0c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc787fecbe9d2012c1f90d7cd9cdc8b0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#abc787fecbe9d2012c1f90d7cd9cdc8b0">InitBoneMirrorInfo</a> ()</td></tr>
+<tr class="memdesc:abc787fecbe9d2012c1f90d7cd9cdc8b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocate and initialise bone mirroring table for this skeletal mesh.  <a href="../../db/d22/classUSkeletalMesh.html#abc787fecbe9d2012c1f90d7cd9cdc8b0">更多...</a><br /></td></tr>
+<tr class="separator:abc787fecbe9d2012c1f90d7cd9cdc8b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c821a8f1938b98f49177190d3560af7"><td class="memItemLeft" align="right" valign="top"><a id="a9c821a8f1938b98f49177190d3560af7" name="a9c821a8f1938b98f49177190d3560af7"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>InitMorphTargets</b> ()</td></tr>
+<tr class="memdesc:a9c821a8f1938b98f49177190d3560af7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize MorphSets look up table : MorphTargetIndexMap <br /></td></tr>
+<tr class="separator:a9c821a8f1938b98f49177190d3560af7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac2d4e01e5f56f8cedf1e68e9b67bcbdc"><td class="memItemLeft" align="right" valign="top"><a id="ac2d4e01e5f56f8cedf1e68e9b67bcbdc" name="ac2d4e01e5f56f8cedf1e68e9b67bcbdc"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>InitResources</b> ()</td></tr>
+<tr class="memdesc:ac2d4e01e5f56f8cedf1e68e9b67bcbdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the mesh's render resources. <br /></td></tr>
+<tr class="separator:ac2d4e01e5f56f8cedf1e68e9b67bcbdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac68f8d6080835f55b0839f3bd0dd56ce"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#ac68f8d6080835f55b0839f3bd0dd56ce">IsReadyForFinishDestroy</a> () override</td></tr>
+<tr class="memdesc:ac68f8d6080835f55b0839f3bd0dd56ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to check if the object is ready for FinishDestroy.  <a href="../../db/d22/classUSkeletalMesh.html#ac68f8d6080835f55b0839f3bd0dd56ce">更多...</a><br /></td></tr>
+<tr class="separator:ac68f8d6080835f55b0839f3bd0dd56ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a34b1554ebd0846427099ef751b0956e9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a34b1554ebd0846427099ef751b0956e9">IsSectionUsingCloth</a> (int32 InSectionIndex, bool bCheckCorrespondingSections=true) const</td></tr>
+<tr class="memdesc:a34b1554ebd0846427099ef751b0956e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the provided section is using APEX cloth.  <a href="../../db/d22/classUSkeletalMesh.html#a34b1554ebd0846427099ef751b0956e9">更多...</a><br /></td></tr>
+<tr class="separator:a34b1554ebd0846427099ef751b0956e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad5385c74b6be9ac2f16c72159cd9dfb9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#ad5385c74b6be9ac2f16c72159cd9dfb9">K2_GetAllMorphTargetNames</a> () const</td></tr>
+<tr class="memdesc:ad5385c74b6be9ac2f16c72159cd9dfb9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the list of all morph targets of this skeletal mesh  <a href="../../db/d22/classUSkeletalMesh.html#ad5385c74b6be9ac2f16c72159cd9dfb9">更多...</a><br /></td></tr>
+<tr class="separator:ad5385c74b6be9ac2f16c72159cd9dfb9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e40954f5da203639fefa1c790880d3f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a1e40954f5da203639fefa1c790880d3f">MirrorTableIsGood</a> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ProblemBones) const</td></tr>
+<tr class="memdesc:a1e40954f5da203639fefa1c790880d3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Utility for checking that the bone mirroring table of this mesh is good.  <a href="../../db/d22/classUSkeletalMesh.html#a1e40954f5da203639fefa1c790880d3f">更多...</a><br /></td></tr>
+<tr class="separator:a1e40954f5da203639fefa1c790880d3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0f3633a1aa78725a034e9d20ce52f7ba"><td class="memItemLeft" align="right" valign="top"><a id="a0f3633a1aa78725a034e9d20ce52f7ba" name="a0f3633a1aa78725a034e9d20ce52f7ba"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>NeedCPUData</b> (int32 LODIndex) const</td></tr>
+<tr class="memdesc:a0f3633a1aa78725a034e9d20ce52f7ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if this mesh LOD needs to keep it's data on CPU. <br /></td></tr>
+<tr class="separator:a0f3633a1aa78725a034e9d20ce52f7ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38a3e781e6185e11798ba646b2d1bae5"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a38a3e781e6185e11798ba646b2d1bae5">NumSockets</a> () const</td></tr>
+<tr class="memdesc:a38a3e781e6185e11798ba646b2d1bae5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of sockets available.  <a href="../../db/d22/classUSkeletalMesh.html#a38a3e781e6185e11798ba646b2d1bae5">更多...</a><br /></td></tr>
+<tr class="separator:a38a3e781e6185e11798ba646b2d1bae5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5db218f9113a268c2b8b9718deb86e4c"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a5db218f9113a268c2b8b9718deb86e4c">PostDuplicate</a> (bool bDuplicateForPIE) override</td></tr>
+<tr class="memdesc:a5db218f9113a268c2b8b9718deb86e4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called after duplication &amp; serialization and before PostLoad.  <a href="../../db/d22/classUSkeletalMesh.html#a5db218f9113a268c2b8b9718deb86e4c">更多...</a><br /></td></tr>
+<tr class="separator:a5db218f9113a268c2b8b9718deb86e4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a34762ac3b57a89deaf0dec42bb6da970"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a34762ac3b57a89deaf0dec42bb6da970">PostInitProperties</a> () override</td></tr>
+<tr class="memdesc:a34762ac3b57a89deaf0dec42bb6da970"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called after the C++ constructor and after the properties have been initialized, including those loaded from config.  <a href="../../db/d22/classUSkeletalMesh.html#a34762ac3b57a89deaf0dec42bb6da970">更多...</a><br /></td></tr>
+<tr class="separator:a34762ac3b57a89deaf0dec42bb6da970"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a04fba3493ff534619abdf11c4a31a607"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a04fba3493ff534619abdf11c4a31a607">PostLoad</a> () override</td></tr>
+<tr class="memdesc:a04fba3493ff534619abdf11c4a31a607"><td class="mdescLeft">&#160;</td><td class="mdescRight">Do any object-specific cleanup required immediately after loading an object.  <a href="../../db/d22/classUSkeletalMesh.html#a04fba3493ff534619abdf11c4a31a607">更多...</a><br /></td></tr>
+<tr class="separator:a04fba3493ff534619abdf11c4a31a607"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae241451ec2a635df04346cac41f37d65"><td class="memItemLeft" align="right" valign="top"><a id="ae241451ec2a635df04346cac41f37d65" name="ae241451ec2a635df04346cac41f37d65"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>PostRename</b> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *OldOuter, const <a class="el" href="../../d0/d53/classFName.html">FName</a> OldName) override</td></tr>
+<tr class="memdesc:ae241451ec2a635df04346cac41f37d65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called at the end of <a class="el" href="../../df/def/classUObject.html#addd59205a5965fd3ba8fa529eaf8276b" title="Rename this object to a unique name, or change its outer.">Rename()</a>, but only if the rename was actually carried out <br /></td></tr>
+<tr class="separator:ae241451ec2a635df04346cac41f37d65"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65abd959aea6846747edd781733a7876"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a65abd959aea6846747edd781733a7876">PreSave</a> (const class ITargetPlatform *TargetPlatform) override</td></tr>
+<tr class="memdesc:a65abd959aea6846747edd781733a7876"><td class="mdescLeft">&#160;</td><td class="mdescRight">Presave function.  <a href="../../db/d22/classUSkeletalMesh.html#a65abd959aea6846747edd781733a7876">更多...</a><br /></td></tr>
+<tr class="separator:a65abd959aea6846747edd781733a7876"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a05c5a36f0ef96c92c43ad17419ac66e3"><td class="memItemLeft" align="right" valign="top"><a id="a05c5a36f0ef96c92c43ad17419ac66e3" name="a05c5a36f0ef96c92c43ad17419ac66e3"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RebuildSocketMap</b> ()</td></tr>
+<tr class="memdesc:a05c5a36f0ef96c92c43ad17419ac66e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to rebuild an out-of-date or invalid socket map <br /></td></tr>
+<tr class="separator:a05c5a36f0ef96c92c43ad17419ac66e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55255db8e576e295dd74541886d049ed"><td class="memItemLeft" align="right" valign="top"><a id="a55255db8e576e295dd74541886d049ed" name="a55255db8e576e295dd74541886d049ed"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>RegisterMorphTarget</b> (UMorphTarget *MorphTarget, bool bInvalidateRenderData=true)</td></tr>
+<tr class="memdesc:a55255db8e576e295dd74541886d049ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">if name conflicts, it will overwrite the reference <br /></td></tr>
+<tr class="separator:a55255db8e576e295dd74541886d049ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c268449261de67f9410de5253ff046a"><td class="memItemLeft" align="right" valign="top"><a id="a1c268449261de67f9410de5253ff046a" name="a1c268449261de67f9410de5253ff046a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReleaseCPUResources</b> ()</td></tr>
+<tr class="memdesc:a1c268449261de67f9410de5253ff046a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release CPU access version of buffer <br /></td></tr>
+<tr class="separator:a1c268449261de67f9410de5253ff046a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af98ec8fc356d90e05be4ac2c36a03569"><td class="memItemLeft" align="right" valign="top"><a id="af98ec8fc356d90e05be4ac2c36a03569" name="af98ec8fc356d90e05be4ac2c36a03569"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReleaseResources</b> ()</td></tr>
+<tr class="memdesc:af98ec8fc356d90e05be4ac2c36a03569"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the mesh's render resources. <br /></td></tr>
+<tr class="separator:af98ec8fc356d90e05be4ac2c36a03569"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a793d9bb0ce34da4fe364e570e5222449"><td class="memItemLeft" align="right" valign="top"><a id="a793d9bb0ce34da4fe364e570e5222449" name="a793d9bb0ce34da4fe364e570e5222449"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReleaseSkinWeightProfileResources</b> ()</td></tr>
+<tr class="memdesc:a793d9bb0ce34da4fe364e570e5222449"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases all allocated Skin Weight Profile resources, assumes none are currently in use <br /></td></tr>
+<tr class="separator:a793d9bb0ce34da4fe364e570e5222449"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a15c014fadf0ba10807c2d40cfb8fd568"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a15c014fadf0ba10807c2d40cfb8fd568">Serialize</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar) override</td></tr>
+<tr class="memdesc:a15c014fadf0ba10807c2d40cfb8fd568"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handles reading, writing, and reference collecting using <a class="el" href="../../d0/df8/classFArchive.html" title="Base class for archives that can be used for loading, saving, and garbage collecting in a byte order ...">FArchive</a>.  <a href="../../db/d22/classUSkeletalMesh.html#a15c014fadf0ba10807c2d40cfb8fd568">更多...</a><br /></td></tr>
+<tr class="separator:a15c014fadf0ba10807c2d40cfb8fd568"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d73f7a5d98712fb757edbe264c23840"><td class="memItemLeft" align="right" valign="top"><a id="a3d73f7a5d98712fb757edbe264c23840" name="a3d73f7a5d98712fb757edbe264c23840"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetImportedBounds</b> (const <a class="el" href="../../d6/d1d/structFBoxSphereBounds.html">FBoxSphereBounds</a> &amp;InBounds)</td></tr>
+<tr class="memdesc:a3d73f7a5d98712fb757edbe264c23840"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the original imported bounds of the skel mesh, will recalculate extended bounds <br /></td></tr>
+<tr class="separator:a3d73f7a5d98712fb757edbe264c23840"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aadc1f001018a18114b54dd6fa65168e3"><td class="memItemLeft" align="right" valign="top"><a id="aadc1f001018a18114b54dd6fa65168e3" name="aadc1f001018a18114b54dd6fa65168e3"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetNegativeBoundsExtension</b> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InExtension)</td></tr>
+<tr class="memdesc:aadc1f001018a18114b54dd6fa65168e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set bound extension values in the negative direction of XYZ, positive value increases bound size <br /></td></tr>
+<tr class="separator:aadc1f001018a18114b54dd6fa65168e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a06b29e406baaf0d533ddeefeabb3dc4b"><td class="memItemLeft" align="right" valign="top"><a id="a06b29e406baaf0d533ddeefeabb3dc4b" name="a06b29e406baaf0d533ddeefeabb3dc4b"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetPositiveBoundsExtension</b> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InExtension)</td></tr>
+<tr class="memdesc:a06b29e406baaf0d533ddeefeabb3dc4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set bound extension values in the positive direction of XYZ, positive value increases bound size <br /></td></tr>
+<tr class="separator:a06b29e406baaf0d533ddeefeabb3dc4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93e410b547b37bd1ebd88eb072b78a41"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a93e410b547b37bd1ebd88eb072b78a41">UpdateUVChannelData</a> (bool bResetOverrides)</td></tr>
+<tr class="memdesc:a93e410b547b37bd1ebd88eb072b78a41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the material UV channel data used by the texture streamer.  <a href="../../db/d22/classUSkeletalMesh.html#a93e410b547b37bd1ebd88eb072b78a41">更多...</a><br /></td></tr>
+<tr class="separator:a93e410b547b37bd1ebd88eb072b78a41"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a441943517998049c86b66717536ca398"><td class="memItemLeft" align="right" valign="top"><a id="a441943517998049c86b66717536ca398" name="a441943517998049c86b66717536ca398"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ValidateBoundsExtension</b> ()</td></tr>
+<tr class="memdesc:a441943517998049c86b66717536ca398"><td class="mdescLeft">&#160;</td><td class="mdescRight">Alters the bounds extension values to fit correctly into the current bounds (so negative values never extend the bounds etc.) <br /></td></tr>
+<tr class="separator:a441943517998049c86b66717536ca398"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a62f34fe48584d34816a9ad4b14bcca8a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a62f34fe48584d34816a9ad4b14bcca8a">CancelAllPendingStreamingActions</a> ()</td></tr>
+<tr class="memdesc:a62f34fe48584d34816a9ad4b14bcca8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cancels any pending static mesh streaming actions if possible.  <a href="../../db/d22/classUSkeletalMesh.html#a62f34fe48584d34816a9ad4b14bcca8a">更多...</a><br /></td></tr>
+<tr class="separator:a62f34fe48584d34816a9ad4b14bcca8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:a18598d393080ab9470de7db10fb3bfaf"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a18598d393080ab9470de7db10fb3bfaf">bEnablePerPolyCollision</a>: 1</td></tr>
+<tr class="memdesc:a18598d393080ab9470de7db10fb3bfaf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Uses skinned data for collision data.  <a href="../../db/d22/classUSkeletalMesh.html#a18598d393080ab9470de7db10fb3bfaf">更多...</a><br /></td></tr>
+<tr class="separator:a18598d393080ab9470de7db10fb3bfaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1847d4e3f235717a30ea0b1a411dcd99"><td class="memItemLeft" align="right" valign="top"><a id="a1847d4e3f235717a30ea0b1a411dcd99" name="a1847d4e3f235717a30ea0b1a411dcd99"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bHasBeenSimplified</b>:1</td></tr>
+<tr class="memdesc:a1847d4e3f235717a30ea0b1a411dcd99"><td class="mdescLeft">&#160;</td><td class="mdescRight">true if this mesh has ever been simplified with Simplygon. <br /></td></tr>
+<tr class="separator:a1847d4e3f235717a30ea0b1a411dcd99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa197a9e8d43334677396dd6b19b899a0"><td class="memItemLeft" align="right" valign="top"><a id="aa197a9e8d43334677396dd6b19b899a0" name="aa197a9e8d43334677396dd6b19b899a0"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bHasVertexColors</b>:1</td></tr>
+<tr class="memdesc:aa197a9e8d43334677396dd6b19b899a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not the mesh has vertex colors <br /></td></tr>
+<tr class="separator:aa197a9e8d43334677396dd6b19b899a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b2bc93fd4c48c4554cc014521fc5b46"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a8b2bc93fd4c48c4554cc014521fc5b46">bUseFullPrecisionUVs_DEPRECATED</a>:1</td></tr>
+<tr class="memdesc:a8b2bc93fd4c48c4554cc014521fc5b46"><td class="mdescLeft">&#160;</td><td class="mdescRight">If true, use 32 bit UVs.  <a href="../../db/d22/classUSkeletalMesh.html#a8b2bc93fd4c48c4554cc014521fc5b46">更多...</a><br /></td></tr>
+<tr class="separator:a8b2bc93fd4c48c4554cc014521fc5b46"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a76a3b991c9fa15199806387b7b6732d1"><td class="memItemLeft" align="right" valign="top"><a id="a76a3b991c9fa15199806387b7b6732d1" name="a76a3b991c9fa15199806387b7b6732d1"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bUseHighPrecisionTangentBasis_DEPRECATED</b>: 1</td></tr>
+<tr class="memdesc:a76a3b991c9fa15199806387b7b6732d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">If true, tangents will be stored at 16 bit vs 8 bit precision <br /></td></tr>
+<tr class="separator:a76a3b991c9fa15199806387b7b6732d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2daee192ff2d48c8e78c8eca575fa476"><td class="memItemLeft" align="right" valign="top"><a id="a2daee192ff2d48c8e78c8eca575fa476" name="a2daee192ff2d48c8e78c8eca575fa476"></a>
+<a class="el" href="../../d7/d74/structFPerPlatformBool.html">FPerPlatformBool</a>&#160;</td><td class="memItemRight" valign="bottom"><b>DisableBelowMinLodStripping</b></td></tr>
+<tr class="memdesc:a2daee192ff2d48c8e78c8eca575fa476"><td class="mdescLeft">&#160;</td><td class="mdescRight">when true all lods below minlod will still be cooked <br /></td></tr>
+<tr class="separator:a2daee192ff2d48c8e78c8eca575fa476"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab6d6fc7c471c2c21424d73bb35f494a7"><td class="memItemLeft" align="right" valign="top"><a id="ab6d6fc7c471c2c21424d73bb35f494a7" name="ab6d6fc7c471c2c21424d73bb35f494a7"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FSkeletalMaterial &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>Materials</b></td></tr>
+<tr class="memdesc:ab6d6fc7c471c2c21424d73bb35f494a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of materials applied to this mesh. <br /></td></tr>
+<tr class="separator:ab6d6fc7c471c2c21424d73bb35f494a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a628c470c6b3e2b7b5bf781de089b3c53"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; UClothingAssetBase * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a628c470c6b3e2b7b5bf781de089b3c53">MeshClothingAssets</a></td></tr>
+<tr class="memdesc:a628c470c6b3e2b7b5bf781de089b3c53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clothing assets imported to this mesh.  <a href="../../db/d22/classUSkeletalMesh.html#a628c470c6b3e2b7b5bf781de089b3c53">更多...</a><br /></td></tr>
+<tr class="separator:a628c470c6b3e2b7b5bf781de089b3c53"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d191483e389a2994fecc7e96a8b5787"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../db/d35/structFPerPlatformInt.html">FPerPlatformInt</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a3d191483e389a2994fecc7e96a8b5787">MinLod</a></td></tr>
+<tr class="memdesc:a3d191483e389a2994fecc7e96a8b5787"><td class="mdescLeft">&#160;</td><td class="mdescRight">Minimum LOD to render.  <a href="../../db/d22/classUSkeletalMesh.html#a3d191483e389a2994fecc7e96a8b5787">更多...</a><br /></td></tr>
+<tr class="separator:a3d191483e389a2994fecc7e96a8b5787"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a731edfb9c66d7cbc9818ab0fa553fff6"><td class="memItemLeft" align="right" valign="top"><a id="a731edfb9c66d7cbc9818ab0fa553fff6" name="a731edfb9c66d7cbc9818ab0fa553fff6"></a>
+<a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../d0/d53/classFName.html">FName</a>, int32 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>MorphTargetIndexMap</b></td></tr>
+<tr class="memdesc:a731edfb9c66d7cbc9818ab0fa553fff6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Map of morph target name to index into USkeletalMesh::MorphTargets <br /></td></tr>
+<tr class="separator:a731edfb9c66d7cbc9818ab0fa553fff6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5771482adf3be686eec4fb747911da02"><td class="memItemLeft" align="right" valign="top"><a id="a5771482adf3be686eec4fb747911da02" name="a5771482adf3be686eec4fb747911da02"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; class UNodeMappingContainer * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>NodeMappingData</b></td></tr>
+<tr class="memdesc:a5771482adf3be686eec4fb747911da02"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mapping data that is saved <br /></td></tr>
+<tr class="separator:a5771482adf3be686eec4fb747911da02"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8ee2427ddc8f924bb6becdeb9e8ab13"><td class="memItemLeft" align="right" valign="top">class <a class="el" href="../../d0/d8e/classUPhysicsAsset.html">UPhysicsAsset</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#ac8ee2427ddc8f924bb6becdeb9e8ab13">PhysicsAsset</a></td></tr>
+<tr class="memdesc:ac8ee2427ddc8f924bb6becdeb9e8ab13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Physics and collision information used for this <a class="el" href="../../db/d22/classUSkeletalMesh.html" title="SkeletalMesh is geometry bound to a hierarchical skeleton of bones which can be animated for the purp...">USkeletalMesh</a>, set up in Physics Asset Editor.  <a href="../../db/d22/classUSkeletalMesh.html#ac8ee2427ddc8f924bb6becdeb9e8ab13">更多...</a><br /></td></tr>
+<tr class="separator:ac8ee2427ddc8f924bb6becdeb9e8ab13"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9ecf78b431c6e3cf954070e0487c7033"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; UAnimInstance &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a9ecf78b431c6e3cf954070e0487c7033">PostProcessAnimBlueprint</a></td></tr>
+<tr class="memdesc:a9ecf78b431c6e3cf954070e0487c7033"><td class="mdescLeft">&#160;</td><td class="mdescRight">Animation Blueprint class to run as a post process for this mesh.  <a href="../../db/d22/classUSkeletalMesh.html#a9ecf78b431c6e3cf954070e0487c7033">更多...</a><br /></td></tr>
+<tr class="separator:a9ecf78b431c6e3cf954070e0487c7033"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade31fc00010f6c48e03f4a3eb9b9f02a"><td class="memItemLeft" align="right" valign="top"><a id="ade31fc00010f6c48e03f4a3eb9b9f02a" name="ade31fc00010f6c48e03f4a3eb9b9f02a"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>RefBasesInvMatrix</b></td></tr>
+<tr class="memdesc:ade31fc00010f6c48e03f4a3eb9b9f02a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reference skeleton precomputed bases. <br /></td></tr>
+<tr class="separator:ade31fc00010f6c48e03f4a3eb9b9f02a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad593208878cea25e9e59ab0a664543b6"><td class="memItemLeft" align="right" valign="top"><a id="ad593208878cea25e9e59ab0a664543b6" name="ad593208878cea25e9e59ab0a664543b6"></a>
+<a class="el" href="../../d4/d8d/structFReferenceSkeleton.html">FReferenceSkeleton</a>&#160;</td><td class="memItemRight" valign="bottom"><b>RefSkeleton</b></td></tr>
+<tr class="memdesc:ad593208878cea25e9e59ab0a664543b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">New Reference skeleton type <br /></td></tr>
+<tr class="separator:ad593208878cea25e9e59ab0a664543b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac1c27f282a77fd95dd27f318cb3fb630"><td class="memItemLeft" align="right" valign="top"><a id="ac1c27f282a77fd95dd27f318cb3fb630" name="ac1c27f282a77fd95dd27f318cb3fb630"></a>
+<a class="el" href="../../d1/d97/classFRenderCommandFence.html">FRenderCommandFence</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ReleaseResourcesFence</b></td></tr>
+<tr class="memdesc:ac1c27f282a77fd95dd27f318cb3fb630"><td class="mdescLeft">&#160;</td><td class="mdescRight">A fence which is used to keep track of the rendering thread releasing the static mesh resources. <br /></td></tr>
+<tr class="separator:ac1c27f282a77fd95dd27f318cb3fb630"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a796d3a130d977321bb4517b56bb3f2f8"><td class="memItemLeft" align="right" valign="top">class <a class="el" href="../../d0/d8e/classUPhysicsAsset.html">UPhysicsAsset</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a796d3a130d977321bb4517b56bb3f2f8">ShadowPhysicsAsset</a></td></tr>
+<tr class="memdesc:a796d3a130d977321bb4517b56bb3f2f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Physics asset whose shapes will be used for shadowing when components have bCastCharacterCapsuleDirectShadow or bCastCharacterCapsuleIndirectShadow enabled.  <a href="../../db/d22/classUSkeletalMesh.html#a796d3a130d977321bb4517b56bb3f2f8">更多...</a><br /></td></tr>
+<tr class="separator:a796d3a130d977321bb4517b56bb3f2f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac837567d95bd66c96a80168d89330350"><td class="memItemLeft" align="right" valign="top"><a id="ac837567d95bd66c96a80168d89330350" name="ac837567d95bd66c96a80168d89330350"></a>
+<a class="el" href="../../d2/df8/classUSkeleton.html">USkeleton</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>Skeleton</b></td></tr>
+<tr class="memdesc:ac837567d95bd66c96a80168d89330350"><td class="mdescLeft">&#160;</td><td class="mdescRight">Skeleton of this skeletal mesh <br /></td></tr>
+<tr class="separator:ac837567d95bd66c96a80168d89330350"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4f9aad1fbb02d25c77a04f4d6449648a"><td class="memItemLeft" align="right" valign="top"><a id="a4f9aad1fbb02d25c77a04f4d6449648a" name="a4f9aad1fbb02d25c77a04f4d6449648a"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; struct FBoneMirrorInfo &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>SkelMirrorTable</b></td></tr>
+<tr class="memdesc:a4f9aad1fbb02d25c77a04f4d6449648a"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of bones that should be mirrored. <br /></td></tr>
+<tr class="separator:a4f9aad1fbb02d25c77a04f4d6449648a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:abf64f073c03ad76a1f25b5a1d8fa0691"><td class="memItemLeft" align="right" valign="top"><a id="abf64f073c03ad76a1f25b5a1d8fa0691" name="abf64f073c03ad76a1f25b5a1d8fa0691"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../db/d1d/classUAssetUserData.html">UAssetUserData</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>AssetUserData</b></td></tr>
+<tr class="memdesc:abf64f073c03ad76a1f25b5a1d8fa0691"><td class="mdescLeft">&#160;</td><td class="mdescRight">Array of user data stored with the asset <br /></td></tr>
+<tr class="separator:abf64f073c03ad76a1f25b5a1d8fa0691"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf6db33e1f6c869ca969cd1cbc9c4a4f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#acf6db33e1f6c869ca969cd1cbc9c4a4f">NegativeBoundsExtension</a></td></tr>
+<tr class="memdesc:acf6db33e1f6c869ca969cd1cbc9c4a4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bound extension values in addition to imported bound in the negative direction of XYZ, positive value increases bound size and negative value decreases bound size.  <a href="../../db/d22/classUSkeletalMesh.html#acf6db33e1f6c869ca969cd1cbc9c4a4f">更多...</a><br /></td></tr>
+<tr class="separator:acf6db33e1f6c869ca969cd1cbc9c4a4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a99db51168376ce9fbcf5748bc56fd209"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d22/classUSkeletalMesh.html#a99db51168376ce9fbcf5748bc56fd209">PositiveBoundsExtension</a></td></tr>
+<tr class="memdesc:a99db51168376ce9fbcf5748bc56fd209"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bound extension values in addition to imported bound in the positive direction of XYZ, positive value increases bound size and negative value decreases bound size.  <a href="../../db/d22/classUSkeletalMesh.html#a99db51168376ce9fbcf5748bc56fd209">更多...</a><br /></td></tr>
+<tr class="separator:a99db51168376ce9fbcf5748bc56fd209"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92f8be5077f6a45d44f1ed7957be8876"><td class="memItemLeft" align="right" valign="top"><a id="a92f8be5077f6a45d44f1ed7957be8876" name="a92f8be5077f6a45d44f1ed7957be8876"></a>
+FSkeletalMeshSamplingInfo&#160;</td><td class="memItemRight" valign="bottom"><b>SamplingInfo</b></td></tr>
+<tr class="memdesc:a92f8be5077f6a45d44f1ed7957be8876"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines if and how to generate a set of precomputed data allowing targeted and fast sampling of this mesh on the CPU. <br /></td></tr>
+<tr class="separator:a92f8be5077f6a45d44f1ed7957be8876"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad2261e1c6c259e6168833e5e708c66be"><td class="memItemLeft" align="right" valign="top"><a id="ad2261e1c6c259e6168833e5e708c66be" name="ad2261e1c6c259e6168833e5e708c66be"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d6/dfe/structFSkinWeightProfileInfo.html">FSkinWeightProfileInfo</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>SkinWeightProfiles</b></td></tr>
+<tr class="memdesc:ad2261e1c6c259e6168833e5e708c66be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set of skin weight profiles associated with this mesh <br /></td></tr>
+<tr class="separator:ad2261e1c6c259e6168833e5e708c66be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >SkeletalMesh is geometry bound to a hierarchical skeleton of bones which can be animated for the purpose of deforming the mesh. </p>
+<p >Skeletal Meshes are built up of two parts; a set of polygons composed to make up the surface of the mesh, and a hierarchical skeleton which can be used to animate the polygons. The 3D models, rigging, and animations are created in an external modeling and animation application (3DSMax, Maya, Softimage, etc).</p>
+<dl class="section see"><dt>参见</dt><dd><a href="https://docs.unrealengine.com/latest/INT/Engine/Content/Types/SkeletalMeshes/">https://docs.unrealengine.com/latest/INT/Engine/Content/Types/SkeletalMeshes/</a> </dd></dl>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a1527b48f29fa83b81e2ef1c0bdc71198" name="a1527b48f29fa83b81e2ef1c0bdc71198"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1527b48f29fa83b81e2ef1c0bdc71198">&#9670;&#160;</a></span>AllocateResourceForRendering()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void USkeletalMesh::AllocateResourceForRendering </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Allocate a new FSkeletalMeshRenderData and assign to SkeletalMeshRenderData member. </p>
+<p ><br  />
+ </p>
+
+</div>
+</div>
+<a id="a077f7d249404a9b6bc45c9c765c725e6" name="a077f7d249404a9b6bc45c9c765c725e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a077f7d249404a9b6bc45c9c765c725e6">&#9670;&#160;</a></span>BeginDestroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void USkeletalMesh::BeginDestroy </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called before destroying the object. </p>
+<p >This is called immediately upon deciding to destroy the object, to allow the object to begin an asynchronous cleanup process. </p>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#adb92057619b9275063b651ec0033047b">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a62f34fe48584d34816a9ad4b14bcca8a" name="a62f34fe48584d34816a9ad4b14bcca8a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62f34fe48584d34816a9ad4b14bcca8a">&#9670;&#160;</a></span>CancelAllPendingStreamingActions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void USkeletalMesh::CancelAllPendingStreamingActions </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cancels any pending static mesh streaming actions if possible. </p>
+<p >Returns when no more async loading requests are in flight. </p>
+
+</div>
+</div>
+<a id="adac15d0cfd4ec75ce482cd3137170e88" name="adac15d0cfd4ec75ce482cd3137170e88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adac15d0cfd4ec75ce482cd3137170e88">&#9670;&#160;</a></span>FindMorphTarget()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">UMorphTarget * USkeletalMesh::FindMorphTarget </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>MorphTargetName</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Find a named MorphTarget from the MorphSets array in the SkinnedMeshComponent. </p>
+<p >This searches the array in the same way as FindAnimSequence</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MorphTargetName</td><td>Name of MorphTarget to look for.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Pointer to found MorphTarget. Returns NULL if could not find target with that name. </dd></dl>
+
+</div>
+</div>
+<a id="a902ad1b07ab624fdcb697ea32fdb9059" name="a902ad1b07ab624fdcb697ea32fdb9059"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a902ad1b07ab624fdcb697ea32fdb9059">&#9670;&#160;</a></span>FindSocket()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">USkeletalMeshSocket * USkeletalMesh::FindSocket </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InSocketName</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Find a socket object in this SkeletalMesh by name. </p>
+<p >Entering NAME_None will return NULL. If there are multiple sockets with the same name, will return the first one. </p>
+
+</div>
+</div>
+<a id="a5eec753eed218008605ff9ab0695335d" name="a5eec753eed218008605ff9ab0695335d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5eec753eed218008605ff9ab0695335d">&#9670;&#160;</a></span>FindSocketAndIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">USkeletalMeshSocket * USkeletalMesh::FindSocketAndIndex </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InSocketName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>OutIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Find a socket object in this SkeletalMesh by name. </p>
+<p >Entering NAME_None will return NULL. If there are multiple sockets with the same name, will return the first one. Also returns the index for the socket allowing for future fast access via <a class="el" href="../../db/d22/classUSkeletalMesh.html#a549ae52b96595bb82e5ec0ca81f2491b" title="Returns a socket by index.">GetSocketByIndex()</a> </p>
+
+</div>
+</div>
+<a id="aceabcacfed07047a7be097523d5e787b" name="aceabcacfed07047a7be097523d5e787b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aceabcacfed07047a7be097523d5e787b">&#9670;&#160;</a></span>FindSocketInfo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">USkeletalMeshSocket * USkeletalMesh::FindSocketInfo </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InSocketName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutTransform</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>OutBoneIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>OutIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Find a socket object and asscociated info in this SkeletalMesh by name. </p>
+<p >Entering NAME_None will return NULL. If there are multiple sockets with the same name, will return the first one. Also returns the index for the socket allowing for future fast access via <a class="el" href="../../db/d22/classUSkeletalMesh.html#a549ae52b96595bb82e5ec0ca81f2491b" title="Returns a socket by index.">GetSocketByIndex()</a> Also rteturns the socket loca transform and the bone index (if any) </p>
+
+</div>
+</div>
+<a id="a9c1322982d3801973220853343e279a5" name="a9c1322982d3801973220853343e279a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c1322982d3801973220853343e279a5">&#9670;&#160;</a></span>GetAssetRegistryTags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void USkeletalMesh::GetAssetRegistryTags </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d3/d11/structUObject_1_1FAssetRegistryTag.html">FAssetRegistryTag</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutTags</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gathers a list of asset registry searchable tags which are name/value pairs with some type information This only needs to be implemented for asset objects </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutTags</td><td>A list of key-value pairs associated with this object and their types </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a59f261e56b0fe291d94db055aabc8514">UObject</a> .</p>
+
+</div>
+</div>
+<a id="afbf651846047c5ee7c36e38e1be66867" name="afbf651846047c5ee7c36e38e1be66867"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbf651846047c5ee7c36e38e1be66867">&#9670;&#160;</a></span>GetComposedRefPoseMatrix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a> USkeletalMesh::GetComposedRefPoseMatrix </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InBoneName</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the component orientation of a bone or socket. </p>
+<p >Transforms by parent bones. </p>
+
+</div>
+</div>
+<a id="a85c32574cb7245b02d6722fa0e127335" name="a85c32574cb7245b02d6722fa0e127335"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85c32574cb7245b02d6722fa0e127335">&#9670;&#160;</a></span>GetDetailedInfoInternal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> USkeletalMesh::GetDetailedInfoInternal </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>This function actually does the work for the <a class="el" href="../../df/def/classUObject.html#a661a1f4a872d1ad4a670a8ea8854f58c" title="This will return detail info about this specific object.">GetDetailedInfo()</a> and is virtual. </p>
+<p ><br  />
+ It should only be called from GetDetailedInfo as GetDetailedInfo is safe to call on NULL object pointers </p>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a10b810a54466104016dadfc4a2a8e9ae">UObject</a> .</p>
+
+</div>
+</div>
+<a id="ab0a760f31410e0a2cfcc630b651d634a" name="ab0a760f31410e0a2cfcc630b651d634a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0a760f31410e0a2cfcc630b651d634a">&#9670;&#160;</a></span>GetPreloadDependencies()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void USkeletalMesh::GetPreloadDependencies </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutDeps</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called during cooking. </p>
+<p >Must return all objects that will be Preload()ed when this is serialized at load time. Only used by the EDL.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutDeps</td><td>all objects that will be preloaded when this is serialized at load time </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#afb8b51147b45203539c5e87aac2d0b7c">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a3a67847f6e63b79d92ac6395ed0d4e35" name="a3a67847f6e63b79d92ac6395ed0d4e35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a67847f6e63b79d92ac6395ed0d4e35">&#9670;&#160;</a></span>GetResourceSizeEx()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void USkeletalMesh::GetResourceSizeEx </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/dcf/structFResourceSizeEx.html">FResourceSizeEx</a> &amp;&#160;</td>
+          <td class="paramname"><em>CumulativeResourceSize</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the size of the object/resource for use in memory tools or to display to artists/LDs in the Editor This is the extended version which separates up the used memory into different memory regions (the actual definition of which may be platform specific). </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">CumulativeResourceSize</td><td>Struct used to count up the cumulative size of the resource as to be displayed to artists/LDs in the Editor. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a468e315f9864792b2023b47e1fdb5e27">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a2b2c7d047b3b109831b6e1008e849072" name="a2b2c7d047b3b109831b6e1008e849072"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b2c7d047b3b109831b6e1008e849072">&#9670;&#160;</a></span>GetSectionClothingAsset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">UClothingAssetBase * USkeletalMesh::GetSectionClothingAsset </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InLodIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InSectionIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Given an LOD and section index, retrieve a clothing asset bound to that section. </p>
+<p >If no clothing asset is in use, returns nullptr </p>
+
+</div>
+</div>
+<a id="a549ae52b96595bb82e5ec0ca81f2491b" name="a549ae52b96595bb82e5ec0ca81f2491b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a549ae52b96595bb82e5ec0ca81f2491b">&#9670;&#160;</a></span>GetSocketByIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">USkeletalMeshSocket * USkeletalMesh::GetSocketByIndex </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a socket by index. </p>
+<p >Max index is <a class="el" href="../../db/d22/classUSkeletalMesh.html#a38a3e781e6185e11798ba646b2d1bae5" title="Returns the number of sockets available.">NumSockets()</a>. The meshes sockets are accessed first, then the skeletons. <br  />
+ </p>
+
+</div>
+</div>
+<a id="a20a25318c3e1de217689d474b483ba66" name="a20a25318c3e1de217689d474b483ba66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20a25318c3e1de217689d474b483ba66">&#9670;&#160;</a></span>GetUVChannelData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../dc/d05/structFMeshUVChannelInfo.html">FMeshUVChannelInfo</a> * USkeletalMesh::GetUVChannelData </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>MaterialIndex</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the UV channel data for a given material index. </p>
+<p >Used by the texture streamer. This data applies to all lod-section using the same material.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MaterialIndex</td><td>the material index for which to get the data for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>the data, or null if none exists. </dd></dl>
+
+</div>
+</div>
+<a id="af4991f23cc77464d925a7bee924bd0c9" name="af4991f23cc77464d925a7bee924bd0c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4991f23cc77464d925a7bee924bd0c9">&#9670;&#160;</a></span>GetVertexColorData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../d9/d59/structFVector.html">FVector</a>, FColor &gt; USkeletalMesh::GetVertexColorData </td>
+          <td>(</td>
+          <td class="paramtype">const uint32&#160;</td>
+          <td class="paramname"><em>PaintingMeshLODIndex</em> = <code>0</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns vertex color data by position. </p>
+<p >For matching to reimported meshes that may have changed or copying vertex paint data from mesh to mesh.</p>
+<dl class="section return"><dt>返回</dt><dd>VertexColorData Returns a map of vertex position and their associated color. </dd></dl>
+
+</div>
+</div>
+<a id="abc787fecbe9d2012c1f90d7cd9cdc8b0" name="abc787fecbe9d2012c1f90d7cd9cdc8b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc787fecbe9d2012c1f90d7cd9cdc8b0">&#9670;&#160;</a></span>InitBoneMirrorInfo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void USkeletalMesh::InitBoneMirrorInfo </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Allocate and initialise bone mirroring table for this skeletal mesh. </p>
+<p >Default is source = destination for each bone. </p>
+
+</div>
+</div>
+<a id="ac68f8d6080835f55b0839f3bd0dd56ce" name="ac68f8d6080835f55b0839f3bd0dd56ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac68f8d6080835f55b0839f3bd0dd56ce">&#9670;&#160;</a></span>IsReadyForFinishDestroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool USkeletalMesh::IsReadyForFinishDestroy </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called to check if the object is ready for FinishDestroy. </p>
+<p >This is called after BeginDestroy to check the completion of the potentially asynchronous object cleanup. </p><dl class="section return"><dt>返回</dt><dd>True if the object's asynchronous cleanup has completed and it is ready for FinishDestroy to be called. </dd></dl>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a4449e20f16f43ca1f37b7d0451e3c152">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a34b1554ebd0846427099ef751b0956e9" name="a34b1554ebd0846427099ef751b0956e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34b1554ebd0846427099ef751b0956e9">&#9670;&#160;</a></span>IsSectionUsingCloth()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool USkeletalMesh::IsSectionUsingCloth </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InSectionIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bCheckCorrespondingSections</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks whether the provided section is using APEX cloth. </p>
+<p >if bCheckCorrespondingSections is true disabled sections will defer to correspond sections to see if they use cloth (non-cloth sections are disabled and another section added when cloth is enabled, using this flag allows for a check on the original section to succeed) </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InSectionIndex</td><td>Index to check </td></tr>
+    <tr><td class="paramname">bCheckCorrespondingSections</td><td>Whether to check corresponding sections for disabled sections </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad5385c74b6be9ac2f16c72159cd9dfb9" name="ad5385c74b6be9ac2f16c72159cd9dfb9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5385c74b6be9ac2f16c72159cd9dfb9">&#9670;&#160;</a></span>K2_GetAllMorphTargetNames()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; USkeletalMesh::K2_GetAllMorphTargetNames </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the list of all morph targets of this skeletal mesh </p>
+<dl class="section return"><dt>返回</dt><dd>The list of morph targets </dd></dl>
+
+</div>
+</div>
+<a id="a1e40954f5da203639fefa1c790880d3f" name="a1e40954f5da203639fefa1c790880d3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e40954f5da203639fefa1c790880d3f">&#9670;&#160;</a></span>MirrorTableIsGood()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool USkeletalMesh::MirrorTableIsGood </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>ProblemBones</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Utility for checking that the bone mirroring table of this mesh is good. </p>
+<p >Return true if mirror table is OK, false if there are problems. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ProblemBones</td><td>Output string containing information on bones that are currently bad. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a38a3e781e6185e11798ba646b2d1bae5" name="a38a3e781e6185e11798ba646b2d1bae5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38a3e781e6185e11798ba646b2d1bae5">&#9670;&#160;</a></span>NumSockets()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 USkeletalMesh::NumSockets </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the number of sockets available. </p>
+<p >Both on this mesh and it's skeleton. </p>
+
+</div>
+</div>
+<a id="a5db218f9113a268c2b8b9718deb86e4c" name="a5db218f9113a268c2b8b9718deb86e4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5db218f9113a268c2b8b9718deb86e4c">&#9670;&#160;</a></span>PostDuplicate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void USkeletalMesh::PostDuplicate </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bDuplicateForPIE</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called after duplication &amp; serialization and before PostLoad. </p>
+<p >Used to e.g. make sure <a class="el" href="../../d3/d42/classUStaticMesh.html" title="A StaticMesh is a piece of geometry that consists of a static set of polygons.">UStaticMesh</a>'s UModel gets copied as well. Note: NOT called on components on actor duplication (alt-drag or copy-paste). Use PostEditImport as well to cover that case. </p>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a23e49d5e900c7ba542d980c168ca5ab2">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a34762ac3b57a89deaf0dec42bb6da970" name="a34762ac3b57a89deaf0dec42bb6da970"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34762ac3b57a89deaf0dec42bb6da970">&#9670;&#160;</a></span>PostInitProperties()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void USkeletalMesh::PostInitProperties </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called after the C++ constructor and after the properties have been initialized, including those loaded from config. </p>
+<p >This is called before any serialization or other setup has happened. </p>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a599b07310870ea60eeb57d4edbeca668">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a04fba3493ff534619abdf11c4a31a607" name="a04fba3493ff534619abdf11c4a31a607"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a04fba3493ff534619abdf11c4a31a607">&#9670;&#160;</a></span>PostLoad()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void USkeletalMesh::PostLoad </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Do any object-specific cleanup required immediately after loading an object. </p>
+<p >This is not called for newly-created objects, and by default will always execute on the game thread. </p>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a77e580f9f109594d45d96986957aaced">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a65abd959aea6846747edd781733a7876" name="a65abd959aea6846747edd781733a7876"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65abd959aea6846747edd781733a7876">&#9670;&#160;</a></span>PreSave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void USkeletalMesh::PreSave </td>
+          <td>(</td>
+          <td class="paramtype">const class ITargetPlatform *&#160;</td>
+          <td class="paramname"><em>TargetPlatform</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Presave function. </p>
+<p >Gets called once before an object gets serialized for saving. This function is necessary for save time computation as Serialize gets called three times per object from within SavePackage.</p>
+<dl class="section warning"><dt>警告</dt><dd>: Objects created from within PreSave will NOT have PreSave called on them!!! </dd></dl>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a6177eafcd4096915d51f3db56ae46c5a">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a15c014fadf0ba10807c2d40cfb8fd568" name="a15c014fadf0ba10807c2d40cfb8fd568"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15c014fadf0ba10807c2d40cfb8fd568">&#9670;&#160;</a></span>Serialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void USkeletalMesh::Serialize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Handles reading, writing, and reference collecting using <a class="el" href="../../d0/df8/classFArchive.html" title="Base class for archives that can be used for loading, saving, and garbage collecting in a byte order ...">FArchive</a>. </p>
+<p >This implementation handles all FProperty serialization, but can be overridden for native variables. </p>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#ab15675bbdb377f92426c0a9d90cf0197">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a93e410b547b37bd1ebd88eb072b78a41" name="a93e410b547b37bd1ebd88eb072b78a41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93e410b547b37bd1ebd88eb072b78a41">&#9670;&#160;</a></span>UpdateUVChannelData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void USkeletalMesh::UpdateUVChannelData </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bResetOverrides</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Update the material UV channel data used by the texture streamer. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bResetOverrides</td><td>True if overridden values should be reset. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a18598d393080ab9470de7db10fb3bfaf" name="a18598d393080ab9470de7db10fb3bfaf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18598d393080ab9470de7db10fb3bfaf">&#9670;&#160;</a></span>bEnablePerPolyCollision</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8 USkeletalMesh::bEnablePerPolyCollision</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Uses skinned data for collision data. </p>
+<p >Per poly collision cannot be used for simulation, in most cases you are better off using the physics asset </p>
+
+</div>
+</div>
+<a id="a8b2bc93fd4c48c4554cc014521fc5b46" name="a8b2bc93fd4c48c4554cc014521fc5b46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b2bc93fd4c48c4554cc014521fc5b46">&#9670;&#160;</a></span>bUseFullPrecisionUVs_DEPRECATED</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8 USkeletalMesh::bUseFullPrecisionUVs_DEPRECATED</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>If true, use 32 bit UVs. </p>
+<p >If false, use 16 bit UVs to save memory </p>
+
+</div>
+</div>
+<a id="a628c470c6b3e2b7b5bf781de089b3c53" name="a628c470c6b3e2b7b5bf781de089b3c53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a628c470c6b3e2b7b5bf781de089b3c53">&#9670;&#160;</a></span>MeshClothingAssets</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt;UClothingAssetBase*&gt; USkeletalMesh::MeshClothingAssets</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Clothing assets imported to this mesh. </p>
+<p >May or may not be in use currently on the mesh. Ordering not guaranteed, use the provided getters to access elements in this array whenever possible </p>
+
+</div>
+</div>
+<a id="a3d191483e389a2994fecc7e96a8b5787" name="a3d191483e389a2994fecc7e96a8b5787"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d191483e389a2994fecc7e96a8b5787">&#9670;&#160;</a></span>MinLod</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../db/d35/structFPerPlatformInt.html">FPerPlatformInt</a> USkeletalMesh::MinLod</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Minimum LOD to render. </p>
+<p >Can be overridden per component as well as set here for all mesh instances here </p>
+
+</div>
+</div>
+<a id="acf6db33e1f6c869ca969cd1cbc9c4a4f" name="acf6db33e1f6c869ca969cd1cbc9c4a4f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf6db33e1f6c869ca969cd1cbc9c4a4f">&#9670;&#160;</a></span>NegativeBoundsExtension</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d9/d59/structFVector.html">FVector</a> USkeletalMesh::NegativeBoundsExtension</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Bound extension values in addition to imported bound in the negative direction of XYZ, positive value increases bound size and negative value decreases bound size. </p>
+<p >The final bound would be from [Imported Bound - Negative Bound] to [Imported Bound + Positive Bound]. </p>
+
+</div>
+</div>
+<a id="ac8ee2427ddc8f924bb6becdeb9e8ab13" name="ac8ee2427ddc8f924bb6becdeb9e8ab13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8ee2427ddc8f924bb6becdeb9e8ab13">&#9670;&#160;</a></span>PhysicsAsset</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">class <a class="el" href="../../d0/d8e/classUPhysicsAsset.html">UPhysicsAsset</a>* USkeletalMesh::PhysicsAsset</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Physics and collision information used for this <a class="el" href="../../db/d22/classUSkeletalMesh.html" title="SkeletalMesh is geometry bound to a hierarchical skeleton of bones which can be animated for the purp...">USkeletalMesh</a>, set up in Physics Asset Editor. </p>
+<p >This is used for per-bone hit detection, accurate bounding box calculation and ragdoll physics for example. </p>
+
+</div>
+</div>
+<a id="a99db51168376ce9fbcf5748bc56fd209" name="a99db51168376ce9fbcf5748bc56fd209"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99db51168376ce9fbcf5748bc56fd209">&#9670;&#160;</a></span>PositiveBoundsExtension</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d9/d59/structFVector.html">FVector</a> USkeletalMesh::PositiveBoundsExtension</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Bound extension values in addition to imported bound in the positive direction of XYZ, positive value increases bound size and negative value decreases bound size. </p>
+<p >The final bound would be from [Imported Bound - Negative Bound] to [Imported Bound + Positive Bound]. </p>
+
+</div>
+</div>
+<a id="a9ecf78b431c6e3cf954070e0487c7033" name="a9ecf78b431c6e3cf954070e0487c7033"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ecf78b431c6e3cf954070e0487c7033">&#9670;&#160;</a></span>PostProcessAnimBlueprint</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt;UAnimInstance&gt; USkeletalMesh::PostProcessAnimBlueprint</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Animation Blueprint class to run as a post process for this mesh. </p>
+<p >This blueprint will be ran before physics, but after the main anim instance for any skeletal mesh component using this mesh. </p>
+
+</div>
+</div>
+<a id="a796d3a130d977321bb4517b56bb3f2f8" name="a796d3a130d977321bb4517b56bb3f2f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a796d3a130d977321bb4517b56bb3f2f8">&#9670;&#160;</a></span>ShadowPhysicsAsset</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">class <a class="el" href="../../d0/d8e/classUPhysicsAsset.html">UPhysicsAsset</a>* USkeletalMesh::ShadowPhysicsAsset</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Physics asset whose shapes will be used for shadowing when components have bCastCharacterCapsuleDirectShadow or bCastCharacterCapsuleIndirectShadow enabled. </p>
+<p >Only spheres and sphyl shapes in the physics asset can be supported. The more shapes used, the higher the cost of the capsule shadows will be. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>SkeletalMesh.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

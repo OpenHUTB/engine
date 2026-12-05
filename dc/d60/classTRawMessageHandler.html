@@ -1,0 +1,236 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: TRawMessageHandler&lt; MessageType, HandlerType &gt; 模板类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d1/d2e/classTRawMessageHandler-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">TRawMessageHandler&lt; MessageType, HandlerType &gt; 模板类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Template for handlers of one specific message type (via raw function pointers).  
+ <a href="../../dc/d60/classTRawMessageHandler.html#details">更多...</a></p>
+
+<p><code>#include &lt;MessageHandlers.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 TRawMessageHandler&lt; MessageType, HandlerType &gt; 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../dc/d60/classTRawMessageHandler.png" usemap="#TRawMessageHandler_3C_20MessageType_2C_20HandlerType_20_3E_map" alt=""/>
+  <map id="TRawMessageHandler_3C_20MessageType_2C_20HandlerType_20_3E_map" name="TRawMessageHandler_3C_20MessageType_2C_20HandlerType_20_3E_map">
+<area href="../../d5/db3/classIMessageHandler.html" title="Interface for message handlers." alt="IMessageHandler" shape="rect" coords="0,0,324,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:a9aa18063d93b413396409fe734b88d4d"><td class="memItemLeft" align="right" valign="top"><a id="a9aa18063d93b413396409fe734b88d4d" name="a9aa18063d93b413396409fe734b88d4d"></a>
+typedef void(HandlerType::*&#160;</td><td class="memItemRight" valign="bottom"><b>FuncType</b>) (const MessageType &amp;, const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d85/classIMessageContext.html">IMessageContext</a>, ESPMode::ThreadSafe &gt; &amp;)</td></tr>
+<tr class="memdesc:a9aa18063d93b413396409fe734b88d4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type definition for function pointers that are compatible with this <a class="el" href="../../dc/d60/classTRawMessageHandler.html" title="Template for handlers of one specific message type (via raw function pointers).">TRawMessageHandler</a>. <br /></td></tr>
+<tr class="separator:a9aa18063d93b413396409fe734b88d4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a82f312ae95dbd4a5393d355cadd1c453"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d60/classTRawMessageHandler.html#a82f312ae95dbd4a5393d355cadd1c453">HandleMessage</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d85/classIMessageContext.html">IMessageContext</a>, ESPMode::ThreadSafe &gt; &amp;Context) override</td></tr>
+<tr class="memdesc:a82f312ae95dbd4a5393d355cadd1c453"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handles the specified message.  <a href="../../dc/d60/classTRawMessageHandler.html#a82f312ae95dbd4a5393d355cadd1c453">更多...</a><br /></td></tr>
+<tr class="separator:a82f312ae95dbd4a5393d355cadd1c453"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae82fbda1b31f83924fd53ea0a2246d03"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d60/classTRawMessageHandler.html#ae82fbda1b31f83924fd53ea0a2246d03">TRawMessageHandler</a> (HandlerType *InHandler, <a class="el" href="../../dc/d60/classTRawMessageHandler.html#a9aa18063d93b413396409fe734b88d4d">FuncType</a> InFunc)</td></tr>
+<tr class="memdesc:ae82fbda1b31f83924fd53ea0a2246d03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates and initializes a new message handler.  <a href="../../dc/d60/classTRawMessageHandler.html#ae82fbda1b31f83924fd53ea0a2246d03">更多...</a><br /></td></tr>
+<tr class="separator:ae82fbda1b31f83924fd53ea0a2246d03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf01567f64915784ba45e5e273abbe54"><td class="memItemLeft" align="right" valign="top"><a id="aaf01567f64915784ba45e5e273abbe54" name="aaf01567f64915784ba45e5e273abbe54"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>~TRawMessageHandler</b> ()</td></tr>
+<tr class="memdesc:aaf01567f64915784ba45e5e273abbe54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:aaf01567f64915784ba45e5e273abbe54"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classIMessageHandler"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classIMessageHandler')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d5/db3/classIMessageHandler.html">IMessageHandler</a></td></tr>
+<tr class="memitem:a84271a66af101aa98b8a1e7c29098658 inherit pub_methods_classIMessageHandler"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/db3/classIMessageHandler.html#a84271a66af101aa98b8a1e7c29098658">HandleMessage</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d85/classIMessageContext.html">IMessageContext</a>, ESPMode::ThreadSafe &gt; &amp;Context)=0</td></tr>
+<tr class="memdesc:a84271a66af101aa98b8a1e7c29098658 inherit pub_methods_classIMessageHandler"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handles the specified message.  <a href="../../d5/db3/classIMessageHandler.html#a84271a66af101aa98b8a1e7c29098658">更多...</a><br /></td></tr>
+<tr class="separator:a84271a66af101aa98b8a1e7c29098658 inherit pub_methods_classIMessageHandler"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11c206af6b19336e974f6b5b5b4e6762 inherit pub_methods_classIMessageHandler"><td class="memItemLeft" align="right" valign="top"><a id="a11c206af6b19336e974f6b5b5b4e6762" name="a11c206af6b19336e974f6b5b5b4e6762"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IMessageHandler</b> ()</td></tr>
+<tr class="memdesc:a11c206af6b19336e974f6b5b5b4e6762 inherit pub_methods_classIMessageHandler"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:a11c206af6b19336e974f6b5b5b4e6762 inherit pub_methods_classIMessageHandler"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename MessageType, typename HandlerType&gt;<br />
+class TRawMessageHandler&lt; MessageType, HandlerType &gt;</div><p >Template for handlers of one specific message type (via raw function pointers). </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MessageType</td><td>The type of message to handle. </td></tr>
+    <tr><td class="paramname">HandlerType</td><td>The type of the handler class. </td></tr>
+  </table>
+  </dd>
+</dl>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="ae82fbda1b31f83924fd53ea0a2246d03" name="ae82fbda1b31f83924fd53ea0a2246d03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae82fbda1b31f83924fd53ea0a2246d03">&#9670;&#160;</a></span>TRawMessageHandler()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename MessageType , typename HandlerType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dc/d60/classTRawMessageHandler.html">TRawMessageHandler</a>&lt; MessageType, HandlerType &gt;<a class="el" href="../../dc/d60/classTRawMessageHandler.html">::TRawMessageHandler</a> </td>
+          <td>(</td>
+          <td class="paramtype">HandlerType *&#160;</td>
+          <td class="paramname"><em>InHandler</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dc/d60/classTRawMessageHandler.html#a9aa18063d93b413396409fe734b88d4d">FuncType</a>&#160;</td>
+          <td class="paramname"><em>InFunc</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates and initializes a new message handler. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandler</td><td>The object that will handle the messages. </td></tr>
+    <tr><td class="paramname">InFunc</td><td>The object's message handling function. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a82f312ae95dbd4a5393d355cadd1c453" name="a82f312ae95dbd4a5393d355cadd1c453"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82f312ae95dbd4a5393d355cadd1c453">&#9670;&#160;</a></span>HandleMessage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename MessageType , typename HandlerType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void <a class="el" href="../../dc/d60/classTRawMessageHandler.html">TRawMessageHandler</a>&lt; MessageType, HandlerType &gt;::HandleMessage </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d85/classIMessageContext.html">IMessageContext</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Context</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Handles the specified message. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Context</td><td>The context of the message to handle. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>实现了 <a class="el" href="../../d5/db3/classIMessageHandler.html#a84271a66af101aa98b8a1e7c29098658">IMessageHandler</a>.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>MessageHandlers.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

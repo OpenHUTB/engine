@@ -1,0 +1,186 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FUserWidgetPool结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../df/d48/structFUserWidgetPool-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FUserWidgetPool结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Pools <a class="el" href="../../da/d52/classUUserWidget.html" title="The user widget is extensible by users through the WidgetBlueprint.">UUserWidget</a> instances to minimize <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> and <a class="el" href="../../dd/de2/classSWidget.html" title="HOW TO DEPRECATE SLATE_ATTRIBUTES">SWidget</a> allocations for UMG elements with dynamic entries.  
+ <a href="../../d8/df0/structFUserWidgetPool.html#details">更多...</a></p>
+
+<p><code>#include &lt;UserWidgetPool.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a074010639f030f072835635a96eb90cd"><td class="memItemLeft" align="right" valign="top"><a id="a074010639f030f072835635a96eb90cd" name="a074010639f030f072835635a96eb90cd"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddReferencedObjects</b> (<a class="el" href="../../d9/d05/classFReferenceCollector.html">FReferenceCollector</a> &amp;Collector)</td></tr>
+<tr class="memdesc:a074010639f030f072835635a96eb90cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Report any references to UObjects to the reference collector (only necessary if this is not already a UPROPERTY) <br /></td></tr>
+<tr class="separator:a074010639f030f072835635a96eb90cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4262af310594afeb24168cac8cb57011"><td class="memTemplParams" colspan="2">template&lt;typename UserWidgetT  = UUserWidget&gt; </td></tr>
+<tr class="memitem:a4262af310594afeb24168cac8cb57011"><td class="memTemplItemLeft" align="right" valign="top">UserWidgetT *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d8/df0/structFUserWidgetPool.html#a4262af310594afeb24168cac8cb57011">GetOrCreateInstance</a> (<a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; UserWidgetT &gt; WidgetClass)</td></tr>
+<tr class="memdesc:a4262af310594afeb24168cac8cb57011"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an instance of a widget of the given class.  <a href="../../d8/df0/structFUserWidgetPool.html#a4262af310594afeb24168cac8cb57011">更多...</a><br /></td></tr>
+<tr class="separator:a4262af310594afeb24168cac8cb57011"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b0e6e4b4e216d0ce5f8224ad9d8f129"><td class="memTemplParams" colspan="2"><a id="a7b0e6e4b4e216d0ce5f8224ad9d8f129" name="a7b0e6e4b4e216d0ce5f8224ad9d8f129"></a>
+template&lt;typename UserWidgetT  = UUserWidget&gt; </td></tr>
+<tr class="memitem:a7b0e6e4b4e216d0ce5f8224ad9d8f129"><td class="memTemplItemLeft" align="right" valign="top">UserWidgetT *&#160;</td><td class="memTemplItemRight" valign="bottom"><b>GetOrCreateInstance</b> (<a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; UserWidgetT &gt; WidgetClass, <a class="el" href="../../de/d23/classTFunctionRef.html">WidgetConstructFunc</a> ConstructWidgetFunc)</td></tr>
+<tr class="memdesc:a7b0e6e4b4e216d0ce5f8224ad9d8f129"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an instance of the widget this factory is for with a custom underlying <a class="el" href="../../d4/dc2/classSObjectWidget.html" title="The SObjectWidget allows UMG to insert an SWidget into the hierarchy that manages the lifetime of the...">SObjectWidget</a> type <br /></td></tr>
+<tr class="separator:a7b0e6e4b4e216d0ce5f8224ad9d8f129"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8dc46c006aefad1fb35b58756c826ae"><td class="memItemLeft" align="right" valign="top"><a id="ad8dc46c006aefad1fb35b58756c826ae" name="ad8dc46c006aefad1fb35b58756c826ae"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RebuildWidgets</b> ()</td></tr>
+<tr class="memdesc:ad8dc46c006aefad1fb35b58756c826ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triggers RebuildWidget on all currently active UserWidget instances <br /></td></tr>
+<tr class="separator:ad8dc46c006aefad1fb35b58756c826ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24165d0053453416c73e8a472c65a4ab"><td class="memItemLeft" align="right" valign="top"><a id="a24165d0053453416c73e8a472c65a4ab" name="a24165d0053453416c73e8a472c65a4ab"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Release</b> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../da/d52/classUUserWidget.html">UUserWidget</a> * &gt; Widgets, bool bReleaseSlate=false)</td></tr>
+<tr class="memdesc:a24165d0053453416c73e8a472c65a4ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a widget object to the pool, allowing it to be reused in the future <br /></td></tr>
+<tr class="separator:a24165d0053453416c73e8a472c65a4ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a73c90bb0c4917aa1316e481525642ce2"><td class="memItemLeft" align="right" valign="top"><a id="a73c90bb0c4917aa1316e481525642ce2" name="a73c90bb0c4917aa1316e481525642ce2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Release</b> (<a class="el" href="../../da/d52/classUUserWidget.html">UUserWidget</a> *Widget, bool bReleaseSlate=false)</td></tr>
+<tr class="memdesc:a73c90bb0c4917aa1316e481525642ce2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a widget object to the pool, allowing it to be reused in the future <br /></td></tr>
+<tr class="separator:a73c90bb0c4917aa1316e481525642ce2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a663a8ef9d197d5aa6f06c4e0799846b6"><td class="memItemLeft" align="right" valign="top"><a id="a663a8ef9d197d5aa6f06c4e0799846b6" name="a663a8ef9d197d5aa6f06c4e0799846b6"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReleaseAll</b> (bool bReleaseSlate=false)</td></tr>
+<tr class="memdesc:a663a8ef9d197d5aa6f06c4e0799846b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns all active widget objects to the inactive pool and optionally destroys all cached underlying slate widgets. <br /></td></tr>
+<tr class="separator:a663a8ef9d197d5aa6f06c4e0799846b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88d490b171a148589505179978c19644"><td class="memItemLeft" align="right" valign="top"><a id="a88d490b171a148589505179978c19644" name="a88d490b171a148589505179978c19644"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReleaseAllSlateResources</b> ()</td></tr>
+<tr class="memdesc:a88d490b171a148589505179978c19644"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset of all cached underlying Slate widgets, but not the active <a class="el" href="../../da/d52/classUUserWidget.html" title="The user widget is extensible by users through the WidgetBlueprint.">UUserWidget</a> objects <br /></td></tr>
+<tr class="separator:a88d490b171a148589505179978c19644"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a740dc2e1c909957dd5334764446d6a3f"><td class="memItemLeft" align="right" valign="top"><a id="a740dc2e1c909957dd5334764446d6a3f" name="a740dc2e1c909957dd5334764446d6a3f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReleaseInactiveSlateResources</b> ()</td></tr>
+<tr class="memdesc:a740dc2e1c909957dd5334764446d6a3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset of all cached underlying Slate widgets, only for inactive widgets in the pool. <br /></td></tr>
+<tr class="separator:a740dc2e1c909957dd5334764446d6a3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a931bcc782387472d015dbb87d64cf086"><td class="memItemLeft" align="right" valign="top"><a id="a931bcc782387472d015dbb87d64cf086" name="a931bcc782387472d015dbb87d64cf086"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ResetPool</b> ()</td></tr>
+<tr class="memdesc:a931bcc782387472d015dbb87d64cf086"><td class="mdescLeft">&#160;</td><td class="mdescRight">Full reset of all created widget objects (and any cached underlying slate) <br /></td></tr>
+<tr class="separator:a931bcc782387472d015dbb87d64cf086"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3303fc2ba747484261206e45cf780033"><td class="memItemLeft" align="right" valign="top"><a id="a3303fc2ba747484261206e45cf780033" name="a3303fc2ba747484261206e45cf780033"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetWorld</b> (<a class="el" href="../../dc/db2/classUWorld.html">UWorld</a> *OwningWorld)</td></tr>
+<tr class="memdesc:a3303fc2ba747484261206e45cf780033"><td class="mdescLeft">&#160;</td><td class="mdescRight">In the case that you don't have an owner widget, you should set a world to your pool, or it won't be able to construct widgets. <br /></td></tr>
+<tr class="separator:a3303fc2ba747484261206e45cf780033"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Pools <a class="el" href="../../da/d52/classUUserWidget.html" title="The user widget is extensible by users through the WidgetBlueprint.">UUserWidget</a> instances to minimize <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> and <a class="el" href="../../dd/de2/classSWidget.html" title="HOW TO DEPRECATE SLATE_ATTRIBUTES">SWidget</a> allocations for UMG elements with dynamic entries. </p>
+<p >Note that if underlying Slate instances are released when a UserWidget instance becomes inactive, NativeConstruct &amp; NativeDestruct will be called when <a class="el" href="../../da/d52/classUUserWidget.html" title="The user widget is extensible by users through the WidgetBlueprint.">UUserWidget</a> instances are made active or inactive, respectively, provided the widget isn't actively referenced in the Slate hierarchy (i.e. if the shared reference count on the widget goes from/to 0).</p>
+<p >WARNING: Be sure to release the pool's Slate widgets within the owning widget's ReleaseSlateResources call to prevent leaking due to circular references Otherwise the cached references to SObjectWidgets will keep the UUserWidgets - and all that they reference - alive</p>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../dc/dcb/classUListView.html" title="A virtualized list that allows up to thousands of items to be displayed.">UListView</a> </dd>
+<dd>
+<a class="el" href="../../d4/dcf/classUDynamicEntryBox.html" title="A special box panel that auto-generates its entries at both design-time and runtime.">UDynamicEntryBox</a> </dd></dl>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a4262af310594afeb24168cac8cb57011" name="a4262af310594afeb24168cac8cb57011"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4262af310594afeb24168cac8cb57011">&#9670;&#160;</a></span>GetOrCreateInstance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename UserWidgetT  = UUserWidget&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">UserWidgetT * FUserWidgetPool::GetOrCreateInstance </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a>&lt; UserWidgetT &gt;&#160;</td>
+          <td class="paramname"><em>WidgetClass</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets an instance of a widget of the given class. </p>
+<p >The underlying slate is stored automatically as well, so the returned widget is fully constructed and GetCachedWidget will return a valid <a class="el" href="../../dd/de2/classSWidget.html" title="HOW TO DEPRECATE SLATE_ATTRIBUTES">SWidget</a>. </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>UserWidgetPool.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

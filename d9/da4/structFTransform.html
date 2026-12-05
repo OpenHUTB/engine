@@ -1,0 +1,1774 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FTransform结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-static-attribs">静态 Public 属性</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="../../d6/d15/structFTransform-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FTransform结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Transform composed of Scale, Rotation (as a quaternion), and Translation.  
+ <a href="../../d9/da4/structFTransform.html#details">更多...</a></p>
+
+<p><code>#include &lt;TransformNonVectorized.h&gt;</code></p>
+
+<p>被 Chaos::TRigidTransform&lt; float, 2 &gt; , 以及 Chaos::TRigidTransform&lt; float, 3 &gt; 继承.</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ac5420733c952357e78329632a3c0ec21"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#ac5420733c952357e78329632a3c0ec21">Accumulate</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;Atom, float BlendWeight)</td></tr>
+<tr class="memdesc:ac5420733c952357e78329632a3c0ec21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accumulates another transform with this one, with a blending weight  <a href="../../d9/da4/structFTransform.html#ac5420733c952357e78329632a3c0ec21">更多...</a><br /></td></tr>
+<tr class="separator:ac5420733c952357e78329632a3c0ec21"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae14b6bca297b22f8262ea56efa7e59f1"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#ae14b6bca297b22f8262ea56efa7e59f1">Accumulate</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;SourceAtom)</td></tr>
+<tr class="memdesc:ae14b6bca297b22f8262ea56efa7e59f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accumulates another transform with this one  <a href="../../d9/da4/structFTransform.html#ae14b6bca297b22f8262ea56efa7e59f1">更多...</a><br /></td></tr>
+<tr class="separator:ae14b6bca297b22f8262ea56efa7e59f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa85a05044c72c834c4767926bf1f9e8"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#aaa85a05044c72c834c4767926bf1f9e8">AccumulateWithAdditiveScale</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;Atom, float BlendWeight)</td></tr>
+<tr class="memdesc:aaa85a05044c72c834c4767926bf1f9e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accumulates another transform with this one, with a blending weight  <a href="../../d9/da4/structFTransform.html#aaa85a05044c72c834c4767926bf1f9e8">更多...</a><br /></td></tr>
+<tr class="separator:aaa85a05044c72c834c4767926bf1f9e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad3d8aa714f58b84ebbc973a496828b16"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#ad3d8aa714f58b84ebbc973a496828b16">AccumulateWithShortestRotation</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;DeltaAtom, float BlendWeight)</td></tr>
+<tr class="memdesc:ad3d8aa714f58b84ebbc973a496828b16"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accumulates another transform with this one, with an optional blending weight  <a href="../../d9/da4/structFTransform.html#ad3d8aa714f58b84ebbc973a496828b16">更多...</a><br /></td></tr>
+<tr class="separator:ad3d8aa714f58b84ebbc973a496828b16"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afbb205e6d109b92e65516da1b00a5722"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#afbb205e6d109b92e65516da1b00a5722">AddToTranslation</a> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;DeltaTranslation)</td></tr>
+<tr class="memdesc:afbb205e6d109b92e65516da1b00a5722"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adjusts the translation component of this transformation  <a href="../../d9/da4/structFTransform.html#afbb205e6d109b92e65516da1b00a5722">更多...</a><br /></td></tr>
+<tr class="separator:afbb205e6d109b92e65516da1b00a5722"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d05e2a1dbeedb9295444e1c34489d35"><td class="memItemLeft" align="right" valign="top"><a id="a4d05e2a1dbeedb9295444e1c34489d35" name="a4d05e2a1dbeedb9295444e1c34489d35"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>Blend</b> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;Atom1, const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;Atom2, float Alpha)</td></tr>
+<tr class="memdesc:a4d05e2a1dbeedb9295444e1c34489d35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set this transform to the weighted blend of the supplied two transforms. <br /></td></tr>
+<tr class="separator:a4d05e2a1dbeedb9295444e1c34489d35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae21f48288a6a07a8c792b00069c626c5"><td class="memItemLeft" align="right" valign="top"><a id="ae21f48288a6a07a8c792b00069c626c5" name="ae21f48288a6a07a8c792b00069c626c5"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>BlendWith</b> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;OtherAtom, float Alpha)</td></tr>
+<tr class="memdesc:ae21f48288a6a07a8c792b00069c626c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set this Transform to the weighted blend of it and the supplied Transform. <br /></td></tr>
+<tr class="separator:ae21f48288a6a07a8c792b00069c626c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4598052a5980d064306892f464350d5c"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a4598052a5980d064306892f464350d5c">ConcatenateRotation</a> (const FQuat &amp;DeltaRotation)</td></tr>
+<tr class="memdesc:a4598052a5980d064306892f464350d5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Concatenates another rotation to this transformation  <a href="../../d9/da4/structFTransform.html#a4598052a5980d064306892f464350d5c">更多...</a><br /></td></tr>
+<tr class="separator:a4598052a5980d064306892f464350d5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8dacc6611f1b104caeb067f09e5a3e95"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a8dacc6611f1b104caeb067f09e5a3e95">ContainsNaN</a> () const</td></tr>
+<tr class="memdesc:a8dacc6611f1b104caeb067f09e5a3e95"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks the components for non-finite values (NaN or Inf).  <a href="../../d9/da4/structFTransform.html#a8dacc6611f1b104caeb067f09e5a3e95">更多...</a><br /></td></tr>
+<tr class="separator:a8dacc6611f1b104caeb067f09e5a3e95"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa4ad2dea2c371969920ebf1ee1525259"><td class="memItemLeft" align="right" valign="top"><a id="aa4ad2dea2c371969920ebf1ee1525259" name="aa4ad2dea2c371969920ebf1ee1525259"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>CopyRotation</b> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;Other)</td></tr>
+<tr class="memdesc:aa4ad2dea2c371969920ebf1ee1525259"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy rotation from another <a class="el" href="../../d9/da4/structFTransform.html" title="Transform composed of Scale, Rotation (as a quaternion), and Translation.">FTransform</a>. <br /></td></tr>
+<tr class="separator:aa4ad2dea2c371969920ebf1ee1525259"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36c5c08036ddf548ffdabfba031b964a"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a36c5c08036ddf548ffdabfba031b964a">CopyRotationPart</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;SrcBA)</td></tr>
+<tr class="memdesc:a36c5c08036ddf548ffdabfba031b964a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the Rotation and Scale3D of this transformation from another transform  <a href="../../d9/da4/structFTransform.html#a36c5c08036ddf548ffdabfba031b964a">更多...</a><br /></td></tr>
+<tr class="separator:a36c5c08036ddf548ffdabfba031b964a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca30e6865c5ade74027dee2361652cd1"><td class="memItemLeft" align="right" valign="top"><a id="aca30e6865c5ade74027dee2361652cd1" name="aca30e6865c5ade74027dee2361652cd1"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>CopyScale3D</b> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;Other)</td></tr>
+<tr class="memdesc:aca30e6865c5ade74027dee2361652cd1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy scale from another <a class="el" href="../../d9/da4/structFTransform.html" title="Transform composed of Scale, Rotation (as a quaternion), and Translation.">FTransform</a>. <br /></td></tr>
+<tr class="separator:aca30e6865c5ade74027dee2361652cd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd755a3469dcb3737626bb913d3a0581"><td class="memItemLeft" align="right" valign="top"><a id="abd755a3469dcb3737626bb913d3a0581" name="abd755a3469dcb3737626bb913d3a0581"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>CopyTranslation</b> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;Other)</td></tr>
+<tr class="memdesc:abd755a3469dcb3737626bb913d3a0581"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy translation from another <a class="el" href="../../d9/da4/structFTransform.html" title="Transform composed of Scale, Rotation (as a quaternion), and Translation.">FTransform</a>. <br /></td></tr>
+<tr class="separator:abd755a3469dcb3737626bb913d3a0581"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97dede9342fe4f06f68d8ff8ec7d548d"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a97dede9342fe4f06f68d8ff8ec7d548d">CopyTranslationAndScale3D</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;SrcBA)</td></tr>
+<tr class="memdesc:a97dede9342fe4f06f68d8ff8ec7d548d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the Translation and Scale3D of this transformation from another transform  <a href="../../d9/da4/structFTransform.html#a97dede9342fe4f06f68d8ff8ec7d548d">更多...</a><br /></td></tr>
+<tr class="separator:a97dede9342fe4f06f68d8ff8ec7d548d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a21e7a7671c5a1f8b53847c3ad628ed15"><td class="memItemLeft" align="right" valign="top"><a id="a21e7a7671c5a1f8b53847c3ad628ed15" name="a21e7a7671c5a1f8b53847c3ad628ed15"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>DebugEqualMatrix</b> (const <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a> &amp;Matrix) const</td></tr>
+<tr class="memdesc:a21e7a7671c5a1f8b53847c3ad628ed15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Debug purpose only <br /></td></tr>
+<tr class="separator:a21e7a7671c5a1f8b53847c3ad628ed15"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35be8b8a975a6722fffb6a220e349483"><td class="memItemLeft" align="right" valign="top"><a id="a35be8b8a975a6722fffb6a220e349483" name="a35be8b8a975a6722fffb6a220e349483"></a>
+CORE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>DebugPrint</b> () const</td></tr>
+<tr class="memdesc:a35be8b8a975a6722fffb6a220e349483"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does a debugf of the contents of this Transform. <br /></td></tr>
+<tr class="separator:a35be8b8a975a6722fffb6a220e349483"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92ba871684070cdd7eb1b56e9b9394c3"><td class="memItemLeft" align="right" valign="top"><a id="a92ba871684070cdd7eb1b56e9b9394c3" name="a92ba871684070cdd7eb1b56e9b9394c3"></a>
+FORCEINLINE&#160;</td><td class="memItemRight" valign="bottom"><b>FTransform</b> ()</td></tr>
+<tr class="memdesc:a92ba871684070cdd7eb1b56e9b9394c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor. <br /></td></tr>
+<tr class="separator:a92ba871684070cdd7eb1b56e9b9394c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:affc44f877249d6918b44040dd2ff15f7"><td class="memItemLeft" align="right" valign="top"><a id="affc44f877249d6918b44040dd2ff15f7" name="affc44f877249d6918b44040dd2ff15f7"></a>
+FORCEINLINE&#160;</td><td class="memItemRight" valign="bottom"><b>FTransform</b> (const <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a> &amp;InMatrix)</td></tr>
+<tr class="memdesc:affc44f877249d6918b44040dd2ff15f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor for converting a Matrix (including scale) into a <a class="el" href="../../d9/da4/structFTransform.html" title="Transform composed of Scale, Rotation (as a quaternion), and Translation.">FTransform</a>. <br /></td></tr>
+<tr class="separator:affc44f877249d6918b44040dd2ff15f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a462616f0b7e8dbf31b96d2344f42f1c1"><td class="memItemLeft" align="right" valign="top">FORCEINLINE&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a462616f0b7e8dbf31b96d2344f42f1c1">FTransform</a> (const FQuat &amp;InRotation)</td></tr>
+<tr class="memdesc:a462616f0b7e8dbf31b96d2344f42f1c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with an initial rotation  <a href="../../d9/da4/structFTransform.html#a462616f0b7e8dbf31b96d2344f42f1c1">更多...</a><br /></td></tr>
+<tr class="separator:a462616f0b7e8dbf31b96d2344f42f1c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a861d3d092e667499fa95482ef9a471ef"><td class="memItemLeft" align="right" valign="top">FORCEINLINE&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a861d3d092e667499fa95482ef9a471ef">FTransform</a> (const FQuat &amp;InRotation, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InTranslation, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InScale3D=<a class="el" href="../../d9/d59/structFVector.html#aae99b40d998a20a8a3cb18afcad21ce8">FVector::OneVector</a>)</td></tr>
+<tr class="memdesc:a861d3d092e667499fa95482ef9a471ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with all components initialized  <a href="../../d9/da4/structFTransform.html#a861d3d092e667499fa95482ef9a471ef">更多...</a><br /></td></tr>
+<tr class="separator:a861d3d092e667499fa95482ef9a471ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adadff82b6c4c0a7f0bdf001b7b15ea74"><td class="memItemLeft" align="right" valign="top">FORCEINLINE&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#adadff82b6c4c0a7f0bdf001b7b15ea74">FTransform</a> (const <a class="el" href="../../de/daa/structFRotator.html">FRotator</a> &amp;InRotation)</td></tr>
+<tr class="memdesc:adadff82b6c4c0a7f0bdf001b7b15ea74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with an initial rotation  <a href="../../d9/da4/structFTransform.html#adadff82b6c4c0a7f0bdf001b7b15ea74">更多...</a><br /></td></tr>
+<tr class="separator:adadff82b6c4c0a7f0bdf001b7b15ea74"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a50efbcee043495ece6306ec589dcc87d"><td class="memItemLeft" align="right" valign="top">FORCEINLINE&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a50efbcee043495ece6306ec589dcc87d">FTransform</a> (const <a class="el" href="../../de/daa/structFRotator.html">FRotator</a> &amp;InRotation, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InTranslation, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InScale3D=<a class="el" href="../../d9/d59/structFVector.html#aae99b40d998a20a8a3cb18afcad21ce8">FVector::OneVector</a>)</td></tr>
+<tr class="memdesc:a50efbcee043495ece6306ec589dcc87d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with all components initialized, taking a <a class="el" href="../../de/daa/structFRotator.html" title="Implements a container for rotation information.">FRotator</a> as the rotation component  <a href="../../d9/da4/structFTransform.html#a50efbcee043495ece6306ec589dcc87d">更多...</a><br /></td></tr>
+<tr class="separator:a50efbcee043495ece6306ec589dcc87d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a575ea5df54d0b38ac04979fc10a033c1"><td class="memItemLeft" align="right" valign="top">FORCEINLINE&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a575ea5df54d0b38ac04979fc10a033c1">FTransform</a> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InTranslation)</td></tr>
+<tr class="memdesc:a575ea5df54d0b38ac04979fc10a033c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with an initial translation  <a href="../../d9/da4/structFTransform.html#a575ea5df54d0b38ac04979fc10a033c1">更多...</a><br /></td></tr>
+<tr class="separator:a575ea5df54d0b38ac04979fc10a033c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a083221e8dca983e94a7e5e2fa7a88103"><td class="memItemLeft" align="right" valign="top"><a id="a083221e8dca983e94a7e5e2fa7a88103" name="a083221e8dca983e94a7e5e2fa7a88103"></a>
+FORCEINLINE&#160;</td><td class="memItemRight" valign="bottom"><b>FTransform</b> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InX, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InY, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InZ, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InTranslation)</td></tr>
+<tr class="memdesc:a083221e8dca983e94a7e5e2fa7a88103"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor that takes basis axes and translation <br /></td></tr>
+<tr class="separator:a083221e8dca983e94a7e5e2fa7a88103"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0fe17651b37a7aa9360f471ac212b71"><td class="memItemLeft" align="right" valign="top"><a id="aa0fe17651b37a7aa9360f471ac212b71" name="aa0fe17651b37a7aa9360f471ac212b71"></a>
+FORCEINLINE&#160;</td><td class="memItemRight" valign="bottom"><b>FTransform</b> (ENoInit)</td></tr>
+<tr class="memdesc:aa0fe17651b37a7aa9360f471ac212b71"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with leaving uninitialized memory <br /></td></tr>
+<tr class="separator:aa0fe17651b37a7aa9360f471ac212b71"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47273f35b41d5c1acf22228855e7f1db"><td class="memItemLeft" align="right" valign="top"><a id="a47273f35b41d5c1acf22228855e7f1db" name="a47273f35b41d5c1acf22228855e7f1db"></a>
+FORCEINLINE float&#160;</td><td class="memItemRight" valign="bottom"><b>GetDeterminant</b> () const</td></tr>
+<tr class="memdesc:a47273f35b41d5c1acf22228855e7f1db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the determinant of this transformation <br /></td></tr>
+<tr class="separator:a47273f35b41d5c1acf22228855e7f1db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33f8b9767cb0d06402d5a5807d02c367"><td class="memItemLeft" align="right" valign="top">FORCEINLINE float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a33f8b9767cb0d06402d5a5807d02c367">GetMaximumAxisScale</a> () const</td></tr>
+<tr class="memdesc:a33f8b9767cb0d06402d5a5807d02c367"><td class="mdescLeft">&#160;</td><td class="mdescRight">same version of <a class="el" href="../../da/da5/structFMatrix.html#a3bb0befc1c0cd5ddef536bbf8ab03177">FMatrix::GetMaximumAxisScale</a> function  <a href="../../d9/da4/structFTransform.html#a33f8b9767cb0d06402d5a5807d02c367">更多...</a><br /></td></tr>
+<tr class="separator:a33f8b9767cb0d06402d5a5807d02c367"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4224bfe9d67f8b180a97b9e0c412aaec"><td class="memItemLeft" align="right" valign="top">FORCEINLINE float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a4224bfe9d67f8b180a97b9e0c412aaec">GetMinimumAxisScale</a> () const</td></tr>
+<tr class="separator:a4224bfe9d67f8b180a97b9e0c412aaec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a043e82e40b344e0642703ec01496af4f"><td class="memItemLeft" align="right" valign="top">FORCEINLINE FQuat&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a043e82e40b344e0642703ec01496af4f">GetRotation</a> () const</td></tr>
+<tr class="memdesc:a043e82e40b344e0642703ec01496af4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the rotation component  <a href="../../d9/da4/structFTransform.html#a043e82e40b344e0642703ec01496af4f">更多...</a><br /></td></tr>
+<tr class="separator:a043e82e40b344e0642703ec01496af4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa57f365da0fbe1b75be09576fd84e9db"><td class="memItemLeft" align="right" valign="top">FORCEINLINE <a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#aa57f365da0fbe1b75be09576fd84e9db">GetScale3D</a> () const</td></tr>
+<tr class="memdesc:aa57f365da0fbe1b75be09576fd84e9db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the Scale3D component  <a href="../../d9/da4/structFTransform.html#aa57f365da0fbe1b75be09576fd84e9db">更多...</a><br /></td></tr>
+<tr class="separator:aa57f365da0fbe1b75be09576fd84e9db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a497a1e15df8166aa3edfc8cad8463347"><td class="memItemLeft" align="right" valign="top"><a id="a497a1e15df8166aa3edfc8cad8463347" name="a497a1e15df8166aa3edfc8cad8463347"></a>
+FORCEINLINE <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetScaled</b> (float Scale) const</td></tr>
+<tr class="memdesc:a497a1e15df8166aa3edfc8cad8463347"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply Scale to this transform <br /></td></tr>
+<tr class="separator:a497a1e15df8166aa3edfc8cad8463347"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0652950c1905e0b4880d07e63489ac5f"><td class="memItemLeft" align="right" valign="top"><a id="a0652950c1905e0b4880d07e63489ac5f" name="a0652950c1905e0b4880d07e63489ac5f"></a>
+FORCEINLINE <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetScaled</b> (<a class="el" href="../../d9/d59/structFVector.html">FVector</a> Scale) const</td></tr>
+<tr class="memdesc:a0652950c1905e0b4880d07e63489ac5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply Scale to this transform <br /></td></tr>
+<tr class="separator:a0652950c1905e0b4880d07e63489ac5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0c177648995db4773744ac46f5fbf23"><td class="memItemLeft" align="right" valign="top">FORCEINLINE <a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#aa0c177648995db4773744ac46f5fbf23">GetTranslation</a> () const</td></tr>
+<tr class="memdesc:aa0c177648995db4773744ac46f5fbf23"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the translation component  <a href="../../d9/da4/structFTransform.html#aa0c177648995db4773744ac46f5fbf23">更多...</a><br /></td></tr>
+<tr class="separator:aa0c177648995db4773744ac46f5fbf23"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a246c906ab909192fd8cbc6ce94e5f263"><td class="memItemLeft" align="right" valign="top"><a id="a246c906ab909192fd8cbc6ce94e5f263" name="a246c906ab909192fd8cbc6ce94e5f263"></a>
+CORE_API bool&#160;</td><td class="memItemRight" valign="bottom"><b>InitFromString</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InSourceString)</td></tr>
+<tr class="memdesc:a246c906ab909192fd8cbc6ce94e5f263"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acceptable form: "%f,%f,%f|%f,%f,%f|%f,%f,%f" <br /></td></tr>
+<tr class="separator:a246c906ab909192fd8cbc6ce94e5f263"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa659dace90de98dc56fcafcfe0c44c68"><td class="memItemLeft" align="right" valign="top"><a id="aa659dace90de98dc56fcafcfe0c44c68" name="aa659dace90de98dc56fcafcfe0c44c68"></a>
+FORCEINLINE <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Inverse</b> () const</td></tr>
+<tr class="memdesc:aa659dace90de98dc56fcafcfe0c44c68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this Transform to inverse. <br /></td></tr>
+<tr class="separator:aa659dace90de98dc56fcafcfe0c44c68"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5716211dec5b10cab2180fc11b824ff8"><td class="memItemLeft" align="right" valign="top"><a id="a5716211dec5b10cab2180fc11b824ff8" name="a5716211dec5b10cab2180fc11b824ff8"></a>
+FORCEINLINE <a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><b>InverseTransformPosition</b> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;V) const</td></tr>
+<tr class="memdesc:a5716211dec5b10cab2180fc11b824ff8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inverts the transform and then transforms V - correctly handles scaling in this transform. <br /></td></tr>
+<tr class="separator:a5716211dec5b10cab2180fc11b824ff8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aedec258ae797f4b4232f0623feaf2f63"><td class="memItemLeft" align="right" valign="top">FORCEINLINE FQuat&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#aedec258ae797f4b4232f0623feaf2f63">InverseTransformRotation</a> (const FQuat &amp;Q) const</td></tr>
+<tr class="memdesc:aedec258ae797f4b4232f0623feaf2f63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inverse transform a rotation.  <a href="../../d9/da4/structFTransform.html#aedec258ae797f4b4232f0623feaf2f63">更多...</a><br /></td></tr>
+<tr class="separator:aedec258ae797f4b4232f0623feaf2f63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2c1f5c02f0db50c1c89feb93bcc62a03"><td class="memItemLeft" align="right" valign="top">FORCEINLINE <a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a2c1f5c02f0db50c1c89feb93bcc62a03">InverseTransformVector</a> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;V) const</td></tr>
+<tr class="memdesc:a2c1f5c02f0db50c1c89feb93bcc62a03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transform a direction vector by the inverse of this transform - will not take into account translation part.  <a href="../../d9/da4/structFTransform.html#a2c1f5c02f0db50c1c89feb93bcc62a03">更多...</a><br /></td></tr>
+<tr class="separator:a2c1f5c02f0db50c1c89feb93bcc62a03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10619aa45ba3a1cd530d2080cdafde04"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a10619aa45ba3a1cd530d2080cdafde04">IsRotationNormalized</a> () const</td></tr>
+<tr class="memdesc:a10619aa45ba3a1cd530d2080cdafde04"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the rotation component is normalized or not  <a href="../../d9/da4/structFTransform.html#a10619aa45ba3a1cd530d2080cdafde04">更多...</a><br /></td></tr>
+<tr class="separator:a10619aa45ba3a1cd530d2080cdafde04"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a776db0db068f4128f88ddc442d92baa2"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a776db0db068f4128f88ddc442d92baa2">LerpTranslationScale3D</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;SourceAtom1, const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;SourceAtom2, ScalarRegister Alpha)</td></tr>
+<tr class="memdesc:a776db0db068f4128f88ddc442d92baa2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the translation and Scale3D components of this transform to a linearly interpolated combination of two other transforms  <a href="../../d9/da4/structFTransform.html#a776db0db068f4128f88ddc442d92baa2">更多...</a><br /></td></tr>
+<tr class="separator:a776db0db068f4128f88ddc442d92baa2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae2409dc20ae22ca42f0f47f483ba72e"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#aae2409dc20ae22ca42f0f47f483ba72e">MultiplyScale3D</a> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Scale3DMultiplier)</td></tr>
+<tr class="memdesc:aae2409dc20ae22ca42f0f47f483ba72e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scales the Scale3D component by a new factor  <a href="../../d9/da4/structFTransform.html#aae2409dc20ae22ca42f0f47f483ba72e">更多...</a><br /></td></tr>
+<tr class="separator:aae2409dc20ae22ca42f0f47f483ba72e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a298cbd57d72d9eca7c32f7fc893f841a"><td class="memItemLeft" align="right" valign="top"><a id="a298cbd57d72d9eca7c32f7fc893f841a" name="a298cbd57d72d9eca7c32f7fc893f841a"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>NormalizeRotation</b> ()</td></tr>
+<tr class="memdesc:a298cbd57d72d9eca7c32f7fc893f841a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Normalize the rotation component of this transformation <br /></td></tr>
+<tr class="separator:a298cbd57d72d9eca7c32f7fc893f841a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a0db27ac5957c1631b8a2dd62a1d094"><td class="memItemLeft" align="right" valign="top">FORCEINLINE <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a7a0db27ac5957c1631b8a2dd62a1d094">operator*</a> (const FQuat &amp;Other) const</td></tr>
+<tr class="memdesc:a7a0db27ac5957c1631b8a2dd62a1d094"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a transform that is the result of this multiplied by another transform (made only from a rotation).  <a href="../../d9/da4/structFTransform.html#a7a0db27ac5957c1631b8a2dd62a1d094">更多...</a><br /></td></tr>
+<tr class="separator:a7a0db27ac5957c1631b8a2dd62a1d094"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0b2ade68275403a0ab16ed453034af62"><td class="memItemLeft" align="right" valign="top">FORCEINLINE <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a0b2ade68275403a0ab16ed453034af62">operator*</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;Other) const</td></tr>
+<tr class="memdesc:a0b2ade68275403a0ab16ed453034af62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a transform that is the result of this multiplied by another transform.  <a href="../../d9/da4/structFTransform.html#a0b2ade68275403a0ab16ed453034af62">更多...</a><br /></td></tr>
+<tr class="separator:a0b2ade68275403a0ab16ed453034af62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8dcd8b109797c245e0a3c1bb10977c4c"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a8dcd8b109797c245e0a3c1bb10977c4c">operator*=</a> (const FQuat &amp;Other)</td></tr>
+<tr class="memdesc:a8dcd8b109797c245e0a3c1bb10977c4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets this transform to the result of this multiplied by another transform (made only from a rotation).  <a href="../../d9/da4/structFTransform.html#a8dcd8b109797c245e0a3c1bb10977c4c">更多...</a><br /></td></tr>
+<tr class="separator:a8dcd8b109797c245e0a3c1bb10977c4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a91c11511c8c083335596bf4e96007aef"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a91c11511c8c083335596bf4e96007aef">operator*=</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;Other)</td></tr>
+<tr class="memdesc:a91c11511c8c083335596bf4e96007aef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets this transform to the result of this multiplied by another transform.  <a href="../../d9/da4/structFTransform.html#a91c11511c8c083335596bf4e96007aef">更多...</a><br /></td></tr>
+<tr class="separator:a91c11511c8c083335596bf4e96007aef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d0af7fd64186dd70812bc22cc237adb"><td class="memItemLeft" align="right" valign="top">FORCEINLINE <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a6d0af7fd64186dd70812bc22cc237adb">operator+</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;Atom) const</td></tr>
+<tr class="memdesc:a6d0af7fd64186dd70812bc22cc237adb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quaternion addition is wrong here.  <a href="../../d9/da4/structFTransform.html#a6d0af7fd64186dd70812bc22cc237adb">更多...</a><br /></td></tr>
+<tr class="separator:a6d0af7fd64186dd70812bc22cc237adb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a098138740c707413725dd7e2632d9333"><td class="memItemLeft" align="right" valign="top"><a id="a098138740c707413725dd7e2632d9333" name="a098138740c707413725dd7e2632d9333"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>ScaleTranslation</b> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InScale3D)</td></tr>
+<tr class="memdesc:a098138740c707413725dd7e2632d9333"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scale the translation part of the Transform by the supplied vector. <br /></td></tr>
+<tr class="separator:a098138740c707413725dd7e2632d9333"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72269eb9af344919894f8e577d7af270"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a72269eb9af344919894f8e577d7af270">SetComponents</a> (const FQuat &amp;InRotation, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InTranslation, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InScale3D)</td></tr>
+<tr class="memdesc:a72269eb9af344919894f8e577d7af270"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the components  <a href="../../d9/da4/structFTransform.html#a72269eb9af344919894f8e577d7af270">更多...</a><br /></td></tr>
+<tr class="separator:a72269eb9af344919894f8e577d7af270"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14e2750e84475abc136e7d19258e6131"><td class="memItemLeft" align="right" valign="top"><a id="a14e2750e84475abc136e7d19258e6131" name="a14e2750e84475abc136e7d19258e6131"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>SetIdentity</b> ()</td></tr>
+<tr class="memdesc:a14e2750e84475abc136e7d19258e6131"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the components to the identity transform: Rotation = (0,0,0,1) Translation = (0,0,0) Scale3D = (1,1,1) <br /></td></tr>
+<tr class="separator:a14e2750e84475abc136e7d19258e6131"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39b03d3924a3dce1d97819e4c861e640"><td class="memItemLeft" align="right" valign="top"><a id="a39b03d3924a3dce1d97819e4c861e640" name="a39b03d3924a3dce1d97819e4c861e640"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>SetLocation</b> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Origin)</td></tr>
+<tr class="memdesc:a39b03d3924a3dce1d97819e4c861e640"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the translation of this transformation <br /></td></tr>
+<tr class="separator:a39b03d3924a3dce1d97819e4c861e640"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a32c2de3336a5ab083447704817c1d970"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a32c2de3336a5ab083447704817c1d970">SetRotation</a> (const FQuat &amp;NewRotation)</td></tr>
+<tr class="memdesc:a32c2de3336a5ab083447704817c1d970"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the rotation component  <a href="../../d9/da4/structFTransform.html#a32c2de3336a5ab083447704817c1d970">更多...</a><br /></td></tr>
+<tr class="separator:a32c2de3336a5ab083447704817c1d970"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3226b7d191bfbbbf6da931c6a479b35"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#ae3226b7d191bfbbbf6da931c6a479b35">SetScale3D</a> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;NewScale3D)</td></tr>
+<tr class="memdesc:ae3226b7d191bfbbbf6da931c6a479b35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the Scale3D component  <a href="../../d9/da4/structFTransform.html#ae3226b7d191bfbbbf6da931c6a479b35">更多...</a><br /></td></tr>
+<tr class="separator:ae3226b7d191bfbbbf6da931c6a479b35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad46e9259cefb43b8759d0118a7c1933e"><td class="memItemLeft" align="right" valign="top">CORE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#ad46e9259cefb43b8759d0118a7c1933e">SetToRelativeTransform</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;ParentTransform)</td></tr>
+<tr class="memdesc:ad46e9259cefb43b8759d0118a7c1933e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set current transform and the relative to ParentTransform.  <a href="../../d9/da4/structFTransform.html#ad46e9259cefb43b8759d0118a7c1933e">更多...</a><br /></td></tr>
+<tr class="separator:ad46e9259cefb43b8759d0118a7c1933e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a321b6abae7922dc82f6c5ac9309702f0"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a321b6abae7922dc82f6c5ac9309702f0">SetTranslation</a> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;NewTranslation)</td></tr>
+<tr class="memdesc:a321b6abae7922dc82f6c5ac9309702f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the translation component  <a href="../../d9/da4/structFTransform.html#a321b6abae7922dc82f6c5ac9309702f0">更多...</a><br /></td></tr>
+<tr class="separator:a321b6abae7922dc82f6c5ac9309702f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d99f59ade2e8a2eefaac8537370465b"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a6d99f59ade2e8a2eefaac8537370465b">SetTranslationAndScale3D</a> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;NewTranslation, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;NewScale3D)</td></tr>
+<tr class="memdesc:a6d99f59ade2e8a2eefaac8537370465b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets both the translation and Scale3D components at the same time  <a href="../../d9/da4/structFTransform.html#a6d99f59ade2e8a2eefaac8537370465b">更多...</a><br /></td></tr>
+<tr class="separator:a6d99f59ade2e8a2eefaac8537370465b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ea01a20b37a0abd753a9555155006a8"><td class="memItemLeft" align="right" valign="top"><a id="a0ea01a20b37a0abd753a9555155006a8" name="a0ea01a20b37a0abd753a9555155006a8"></a>
+CORE_API <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ToHumanReadableString</b> () const</td></tr>
+<tr class="memdesc:a0ea01a20b37a0abd753a9555155006a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert <a class="el" href="../../d9/da4/structFTransform.html" title="Transform composed of Scale, Rotation (as a quaternion), and Translation.">FTransform</a> contents to a string <br /></td></tr>
+<tr class="separator:a0ea01a20b37a0abd753a9555155006a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af532577c1564dc988bd12a6f4190d28a"><td class="memItemLeft" align="right" valign="top"><a id="af532577c1564dc988bd12a6f4190d28a" name="af532577c1564dc988bd12a6f4190d28a"></a>
+FORCEINLINE <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ToInverseMatrixWithScale</b> () const</td></tr>
+<tr class="memdesc:af532577c1564dc988bd12a6f4190d28a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this Transform to matrix with scaling and compute the inverse of that. <br /></td></tr>
+<tr class="separator:af532577c1564dc988bd12a6f4190d28a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a558c45e277eca5563b92a3d7a406aa7d"><td class="memItemLeft" align="right" valign="top"><a id="a558c45e277eca5563b92a3d7a406aa7d" name="a558c45e277eca5563b92a3d7a406aa7d"></a>
+FORCEINLINE <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ToMatrixNoScale</b> () const</td></tr>
+<tr class="memdesc:a558c45e277eca5563b92a3d7a406aa7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this Transform to a transformation matrix, ignoring its scaling <br /></td></tr>
+<tr class="separator:a558c45e277eca5563b92a3d7a406aa7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b658e0a86e6189610e03093108cac6e"><td class="memItemLeft" align="right" valign="top"><a id="a3b658e0a86e6189610e03093108cac6e" name="a3b658e0a86e6189610e03093108cac6e"></a>
+FORCEINLINE <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ToMatrixWithScale</b> () const</td></tr>
+<tr class="memdesc:a3b658e0a86e6189610e03093108cac6e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this Transform to a transformation matrix with scaling. <br /></td></tr>
+<tr class="separator:a3b658e0a86e6189610e03093108cac6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8e1ff7c4841a19ee4aa8ae2df85de60"><td class="memItemLeft" align="right" valign="top"><a id="ad8e1ff7c4841a19ee4aa8ae2df85de60" name="ad8e1ff7c4841a19ee4aa8ae2df85de60"></a>
+FORCEINLINE FVector4&#160;</td><td class="memItemRight" valign="bottom"><b>TransformFVector4</b> (const FVector4 &amp;V) const</td></tr>
+<tr class="memdesc:ad8e1ff7c4841a19ee4aa8ae2df85de60"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transform FVector4 <br /></td></tr>
+<tr class="separator:ad8e1ff7c4841a19ee4aa8ae2df85de60"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa54e3cb4cd11f81be032b63623fe828f"><td class="memItemLeft" align="right" valign="top"><a id="aa54e3cb4cd11f81be032b63623fe828f" name="aa54e3cb4cd11f81be032b63623fe828f"></a>
+FORCEINLINE FVector4&#160;</td><td class="memItemRight" valign="bottom"><b>TransformFVector4NoScale</b> (const FVector4 &amp;V) const</td></tr>
+<tr class="memdesc:aa54e3cb4cd11f81be032b63623fe828f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transform homogenous FVector4, ignoring the scaling part of this transform <br /></td></tr>
+<tr class="separator:aa54e3cb4cd11f81be032b63623fe828f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae14eaa02ad550c5a6d2295d2abb22c0"><td class="memItemLeft" align="right" valign="top">FORCEINLINE FQuat&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#aae14eaa02ad550c5a6d2295d2abb22c0">TransformRotation</a> (const FQuat &amp;Q) const</td></tr>
+<tr class="memdesc:aae14eaa02ad550c5a6d2295d2abb22c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transform a rotation.  <a href="../../d9/da4/structFTransform.html#aae14eaa02ad550c5a6d2295d2abb22c0">更多...</a><br /></td></tr>
+<tr class="separator:aae14eaa02ad550c5a6d2295d2abb22c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a55f34929e9141e7937cff0837057f95a"><td class="memItemLeft" align="right" valign="top">static FORCEINLINE <a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a55f34929e9141e7937cff0837057f95a">AddTranslations</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;A, const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;B)</td></tr>
+<tr class="memdesc:a55f34929e9141e7937cff0837057f95a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add the translations from two FTransforms and return the result.  <a href="../../d9/da4/structFTransform.html#a55f34929e9141e7937cff0837057f95a">更多...</a><br /></td></tr>
+<tr class="separator:a55f34929e9141e7937cff0837057f95a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47654011af4487c862c0eeac94a172ef"><td class="memItemLeft" align="right" valign="top">static FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a47654011af4487c862c0eeac94a172ef">BlendFromIdentityAndAccumulate</a> (<a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;FinalAtom, <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;SourceAtom, float BlendWeight)</td></tr>
+<tr class="memdesc:a47654011af4487c862c0eeac94a172ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blends the Identity transform with a weighted source transform and accumulates that into a destination transform  <a href="../../d9/da4/structFTransform.html#a47654011af4487c862c0eeac94a172ef">更多...</a><br /></td></tr>
+<tr class="separator:a47654011af4487c862c0eeac94a172ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a73d57bb6988921467fca718b59a20a"><td class="memItemLeft" align="right" valign="top">static FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#a3a73d57bb6988921467fca718b59a20a">Multiply</a> (<a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> *OutTransform, const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> *A, const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> *B)</td></tr>
+<tr class="memdesc:a3a73d57bb6988921467fca718b59a20a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a new transform: OutTransform = A * B.  <a href="../../d9/da4/structFTransform.html#a3a73d57bb6988921467fca718b59a20a">更多...</a><br /></td></tr>
+<tr class="separator:a3a73d57bb6988921467fca718b59a20a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aba823681413454f5d7466b43f3bb61a5"><td class="memItemLeft" align="right" valign="top">static FORCEINLINE <a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/da4/structFTransform.html#aba823681413454f5d7466b43f3bb61a5">SubtractTranslations</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;A, const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;B)</td></tr>
+<tr class="memdesc:aba823681413454f5d7466b43f3bb61a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subtract translations from two FTransforms and return the difference.  <a href="../../d9/da4/structFTransform.html#aba823681413454f5d7466b43f3bb61a5">更多...</a><br /></td></tr>
+<tr class="separator:aba823681413454f5d7466b43f3bb61a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静态 Public 属性</h2></td></tr>
+<tr class="memitem:aeb536687c2f791f3e61aca88d8e8a8e9"><td class="memItemLeft" align="right" valign="top"><a id="aeb536687c2f791f3e61aca88d8e8a8e9" name="aeb536687c2f791f3e61aca88d8e8a8e9"></a>
+static CORE_API const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Identity</b></td></tr>
+<tr class="memdesc:aeb536687c2f791f3e61aca88d8e8a8e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The identity transformation (Rotation = FQuat::Identity, Translation = <a class="el" href="../../d9/d59/structFVector.html#a81536e150009c57b2252b539bf7b5e66" title="A zero vector (0,0,0)">FVector::ZeroVector</a>, Scale3D = (1,1,1)). <br /></td></tr>
+<tr class="separator:aeb536687c2f791f3e61aca88d8e8a8e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:ad96f056e0b57583eb4cac57789573ad0"><td class="memItemLeft" align="right" valign="top"><a id="ad96f056e0b57583eb4cac57789573ad0" name="ad96f056e0b57583eb4cac57789573ad0"></a>
+FQuat&#160;</td><td class="memItemRight" valign="bottom"><b>Rotation</b></td></tr>
+<tr class="memdesc:ad96f056e0b57583eb4cac57789573ad0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rotation of this transformation, as a quaternion. <br /></td></tr>
+<tr class="separator:ad96f056e0b57583eb4cac57789573ad0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adde5946e28218ba334457fe8f0a554a7"><td class="memItemLeft" align="right" valign="top"><a id="adde5946e28218ba334457fe8f0a554a7" name="adde5946e28218ba334457fe8f0a554a7"></a>
+<a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Scale3D</b></td></tr>
+<tr class="memdesc:adde5946e28218ba334457fe8f0a554a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">3D scale (always applied in local space) as a vector. <br /></td></tr>
+<tr class="separator:adde5946e28218ba334457fe8f0a554a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afbb97b64538b8fff13e7448d8128c849"><td class="memItemLeft" align="right" valign="top"><a id="afbb97b64538b8fff13e7448d8128c849" name="afbb97b64538b8fff13e7448d8128c849"></a>
+<a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Translation</b></td></tr>
+<tr class="memdesc:afbb97b64538b8fff13e7448d8128c849"><td class="mdescLeft">&#160;</td><td class="mdescRight">Translation of this transformation, as a vector. <br /></td></tr>
+<tr class="separator:afbb97b64538b8fff13e7448d8128c849"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Transform composed of Scale, Rotation (as a quaternion), and Translation. </p>
+<p >Transforms can be used to convert from one space to another, for example by transforming positions and directions from local space to world space.</p>
+<p >Transformation of position vectors is applied in the order: Scale -&gt; Rotate -&gt; Translate. Transformation of direction vectors is applied in the order: Scale -&gt; Rotate.</p>
+<p >Order matters when composing transforms: C = A * B will yield a transform C that logically first applies A then B to any subsequent transformation. Note that this is the opposite order of quaternion (FQuat) multiplication.</p>
+<p >Example: LocalToWorld = (DeltaRotation * LocalToWorld) will change rotation in local space by DeltaRotation. Example: LocalToWorld = (LocalToWorld * DeltaRotation) will change rotation in world space by DeltaRotation. </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a575ea5df54d0b38ac04979fc10a033c1" name="a575ea5df54d0b38ac04979fc10a033c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a575ea5df54d0b38ac04979fc10a033c1">&#9670;&#160;</a></span>FTransform() <span class="overload">[1/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE FTransform::FTransform </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>InTranslation</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructor with an initial translation </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InTranslation</td><td>The value to use for the translation component </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a462616f0b7e8dbf31b96d2344f42f1c1" name="a462616f0b7e8dbf31b96d2344f42f1c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a462616f0b7e8dbf31b96d2344f42f1c1">&#9670;&#160;</a></span>FTransform() <span class="overload">[2/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE FTransform::FTransform </td>
+          <td>(</td>
+          <td class="paramtype">const FQuat &amp;&#160;</td>
+          <td class="paramname"><em>InRotation</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructor with an initial rotation </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InRotation</td><td>The value to use for rotation component </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="adadff82b6c4c0a7f0bdf001b7b15ea74" name="adadff82b6c4c0a7f0bdf001b7b15ea74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adadff82b6c4c0a7f0bdf001b7b15ea74">&#9670;&#160;</a></span>FTransform() <span class="overload">[3/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE FTransform::FTransform </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/daa/structFRotator.html">FRotator</a> &amp;&#160;</td>
+          <td class="paramname"><em>InRotation</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructor with an initial rotation </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InRotation</td><td>The value to use for rotation component (after being converted to a quaternion) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a861d3d092e667499fa95482ef9a471ef" name="a861d3d092e667499fa95482ef9a471ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a861d3d092e667499fa95482ef9a471ef">&#9670;&#160;</a></span>FTransform() <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE FTransform::FTransform </td>
+          <td>(</td>
+          <td class="paramtype">const FQuat &amp;&#160;</td>
+          <td class="paramname"><em>InRotation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>InTranslation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>InScale3D</em> = <code><a class="el" href="../../d9/d59/structFVector.html#aae99b40d998a20a8a3cb18afcad21ce8">FVector::OneVector</a></code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructor with all components initialized </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InRotation</td><td>The value to use for rotation component </td></tr>
+    <tr><td class="paramname">InTranslation</td><td>The value to use for the translation component </td></tr>
+    <tr><td class="paramname">InScale3D</td><td>The value to use for the scale component </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a50efbcee043495ece6306ec589dcc87d" name="a50efbcee043495ece6306ec589dcc87d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50efbcee043495ece6306ec589dcc87d">&#9670;&#160;</a></span>FTransform() <span class="overload">[5/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE FTransform::FTransform </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/daa/structFRotator.html">FRotator</a> &amp;&#160;</td>
+          <td class="paramname"><em>InRotation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>InTranslation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>InScale3D</em> = <code><a class="el" href="../../d9/d59/structFVector.html#aae99b40d998a20a8a3cb18afcad21ce8">FVector::OneVector</a></code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructor with all components initialized, taking a <a class="el" href="../../de/daa/structFRotator.html" title="Implements a container for rotation information.">FRotator</a> as the rotation component </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InRotation</td><td>The value to use for rotation component (after being converted to a quaternion) </td></tr>
+    <tr><td class="paramname">InTranslation</td><td>The value to use for the translation component </td></tr>
+    <tr><td class="paramname">InScale3D</td><td>The value to use for the scale component </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="ac5420733c952357e78329632a3c0ec21" name="ac5420733c952357e78329632a3c0ec21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5420733c952357e78329632a3c0ec21">&#9670;&#160;</a></span>Accumulate() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::Accumulate </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>Atom</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>BlendWeight</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Accumulates another transform with this one, with a blending weight </p>
+<p >Let SourceAtom = Atom * BlendWeight Rotation is accumulated multiplicatively (Rotation = SourceAtom.Rotation * Rotation). Translation is accumulated additively (Translation += SourceAtom.Translation) Scale3D is accumulated multiplicatively (Scale3D *= SourceAtom.Scale3D)</p>
+<p >Note: Rotation will not be normalized! Will have to be done manually.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Atom</td><td>The other transform to accumulate into this one </td></tr>
+    <tr><td class="paramname">BlendWeight</td><td>The weight to multiply Atom by before it is accumulated. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ae14b6bca297b22f8262ea56efa7e59f1" name="ae14b6bca297b22f8262ea56efa7e59f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae14b6bca297b22f8262ea56efa7e59f1">&#9670;&#160;</a></span>Accumulate() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::Accumulate </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>SourceAtom</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Accumulates another transform with this one </p>
+<dl class="section note"><dt>注解</dt><dd>: Added template type function for Accumulate The template type isn't much useful yet, but it is with the plan to move forward to unify blending features with just type of additive or full pose Eventually it would be nice to just call blend and it all works depending on full pose or additive, but right now that is a lot more refactoring For now this types only defines the different functionality of accumulate</dd></dl>
+<p>Rotation is accumulated multiplicatively (Rotation = SourceAtom.Rotation * Rotation) Translation is accumulated additively (Translation += SourceAtom.Translation) Scale3D is accumulated multiplicatively (Scale3D *= SourceAtom.Scale3D)</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SourceAtom</td><td>The other transform to accumulate into this one </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aaa85a05044c72c834c4767926bf1f9e8" name="aaa85a05044c72c834c4767926bf1f9e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa85a05044c72c834c4767926bf1f9e8">&#9670;&#160;</a></span>AccumulateWithAdditiveScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::AccumulateWithAdditiveScale </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>Atom</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>BlendWeight</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Accumulates another transform with this one, with a blending weight </p>
+<p >Let SourceAtom = Atom * BlendWeight Rotation is accumulated multiplicatively (Rotation = SourceAtom.Rotation * Rotation). Translation is accumulated additively (Translation += SourceAtom.Translation) Scale3D is accumulated assuming incoming scale is additive scale (Scale3D *= (1 + SourceAtom.Scale3D))</p>
+<p >When we create additive, we create additive scale based on [TargetScale/SourceScale -1] because that way when you apply weight of 0.3, you don't shrink. We only saves the % of grow/shrink when we apply that back to it, we add back the 1, so that it goes back to it. This solves issue where you blend two additives with 0.3, you don't come back to 0.6 scale, but 1 scale at the end because [1 + [1-1]*0.3 + [1-1]*0.3] becomes 1, so you don't shrink by applying additive scale</p>
+<p >Note: Rotation will not be normalized! Will have to be done manually.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Atom</td><td>The other transform to accumulate into this one </td></tr>
+    <tr><td class="paramname">BlendWeight</td><td>The weight to multiply Atom by before it is accumulated. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad3d8aa714f58b84ebbc973a496828b16" name="ad3d8aa714f58b84ebbc973a496828b16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3d8aa714f58b84ebbc973a496828b16">&#9670;&#160;</a></span>AccumulateWithShortestRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::AccumulateWithShortestRotation </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>DeltaAtom</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>BlendWeight</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Accumulates another transform with this one, with an optional blending weight </p>
+<p >Rotation is accumulated additively, in the shortest direction (Rotation = Rotation +/- DeltaAtom.Rotation * Weight) Translation is accumulated additively (Translation += DeltaAtom.Translation * Weight) Scale3D is accumulated additively (Scale3D += DeltaAtom.Scale3D * Weight)</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">DeltaAtom</td><td>The other transform to accumulate into this one </td></tr>
+    <tr><td class="paramname">Weight</td><td>The weight to multiply DeltaAtom by before it is accumulated. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afbb205e6d109b92e65516da1b00a5722" name="afbb205e6d109b92e65516da1b00a5722"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbb205e6d109b92e65516da1b00a5722">&#9670;&#160;</a></span>AddToTranslation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::AddToTranslation </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>DeltaTranslation</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adjusts the translation component of this transformation </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">DeltaTranslation</td><td>The translation to add in the following fashion: Translation += DeltaTranslation </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a55f34929e9141e7937cff0837057f95a" name="a55f34929e9141e7937cff0837057f95a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55f34929e9141e7937cff0837057f95a">&#9670;&#160;</a></span>AddTranslations()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static FORCEINLINE <a class="el" href="../../d9/d59/structFVector.html">FVector</a> FTransform::AddTranslations </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>A</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>B</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add the translations from two FTransforms and return the result. </p>
+<dl class="section return"><dt>返回</dt><dd>A.Translation + B.Translation </dd></dl>
+
+</div>
+</div>
+<a id="a47654011af4487c862c0eeac94a172ef" name="a47654011af4487c862c0eeac94a172ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47654011af4487c862c0eeac94a172ef">&#9670;&#160;</a></span>BlendFromIdentityAndAccumulate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static FORCEINLINE void FTransform::BlendFromIdentityAndAccumulate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>FinalAtom</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>SourceAtom</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>BlendWeight</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blends the Identity transform with a weighted source transform and accumulates that into a destination transform </p>
+<p >SourceAtom = Blend(Identity, SourceAtom, BlendWeight) FinalAtom.Rotation = SourceAtom.Rotation * FinalAtom.Rotation FinalAtom.Translation += SourceAtom.Translation FinalAtom.Scale3D *= SourceAtom.Scale3D</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FinalAtom</td><td>[in/out] The atom to accumulate the blended source atom into </td></tr>
+    <tr><td class="paramname">SourceAtom</td><td>The target transformation (used when BlendWeight = 1); this is modified during the process </td></tr>
+    <tr><td class="paramname">BlendWeight</td><td>The blend weight between Identity and SourceAtom </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4598052a5980d064306892f464350d5c" name="a4598052a5980d064306892f464350d5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4598052a5980d064306892f464350d5c">&#9670;&#160;</a></span>ConcatenateRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::ConcatenateRotation </td>
+          <td>(</td>
+          <td class="paramtype">const FQuat &amp;&#160;</td>
+          <td class="paramname"><em>DeltaRotation</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Concatenates another rotation to this transformation </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">DeltaRotation</td><td>The rotation to concatenate in the following fashion: Rotation = Rotation * DeltaRotation </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8dacc6611f1b104caeb067f09e5a3e95" name="a8dacc6611f1b104caeb067f09e5a3e95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8dacc6611f1b104caeb067f09e5a3e95">&#9670;&#160;</a></span>ContainsNaN()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FTransform::ContainsNaN </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks the components for non-finite values (NaN or Inf). </p>
+<dl class="section return"><dt>返回</dt><dd>Returns true if any component (rotation, translation, or scale) is not finite. </dd></dl>
+
+</div>
+</div>
+<a id="a36c5c08036ddf548ffdabfba031b964a" name="a36c5c08036ddf548ffdabfba031b964a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36c5c08036ddf548ffdabfba031b964a">&#9670;&#160;</a></span>CopyRotationPart()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::CopyRotationPart </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>SrcBA</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the Rotation and Scale3D of this transformation from another transform </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SrcBA</td><td>The transform to copy rotation and Scale3D from </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a97dede9342fe4f06f68d8ff8ec7d548d" name="a97dede9342fe4f06f68d8ff8ec7d548d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97dede9342fe4f06f68d8ff8ec7d548d">&#9670;&#160;</a></span>CopyTranslationAndScale3D()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::CopyTranslationAndScale3D </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>SrcBA</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the Translation and Scale3D of this transformation from another transform </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SrcBA</td><td>The transform to copy translation and Scale3D from </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a33f8b9767cb0d06402d5a5807d02c367" name="a33f8b9767cb0d06402d5a5807d02c367"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33f8b9767cb0d06402d5a5807d02c367">&#9670;&#160;</a></span>GetMaximumAxisScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float FTransform::GetMaximumAxisScale </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>same version of <a class="el" href="../../da/da5/structFMatrix.html#a3bb0befc1c0cd5ddef536bbf8ab03177">FMatrix::GetMaximumAxisScale</a> function </p>
+<dl class="section return"><dt>返回</dt><dd>the maximum magnitude of all components of the 3D scale. </dd></dl>
+
+</div>
+</div>
+<a id="a4224bfe9d67f8b180a97b9e0c412aaec" name="a4224bfe9d67f8b180a97b9e0c412aaec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4224bfe9d67f8b180a97b9e0c412aaec">&#9670;&#160;</a></span>GetMinimumAxisScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float FTransform::GetMinimumAxisScale </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>the minimum magnitude of all components of the 3D scale. </dd></dl>
+
+</div>
+</div>
+<a id="a043e82e40b344e0642703ec01496af4f" name="a043e82e40b344e0642703ec01496af4f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a043e82e40b344e0642703ec01496af4f">&#9670;&#160;</a></span>GetRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE FQuat FTransform::GetRotation </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the rotation component </p>
+<dl class="section return"><dt>返回</dt><dd>The rotation component </dd></dl>
+
+</div>
+</div>
+<a id="aa57f365da0fbe1b75be09576fd84e9db" name="aa57f365da0fbe1b75be09576fd84e9db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa57f365da0fbe1b75be09576fd84e9db">&#9670;&#160;</a></span>GetScale3D()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE <a class="el" href="../../d9/d59/structFVector.html">FVector</a> FTransform::GetScale3D </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the Scale3D component </p>
+<dl class="section return"><dt>返回</dt><dd>The Scale3D component </dd></dl>
+
+</div>
+</div>
+<a id="aa0c177648995db4773744ac46f5fbf23" name="aa0c177648995db4773744ac46f5fbf23"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0c177648995db4773744ac46f5fbf23">&#9670;&#160;</a></span>GetTranslation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE <a class="el" href="../../d9/d59/structFVector.html">FVector</a> FTransform::GetTranslation </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the translation component </p>
+<dl class="section return"><dt>返回</dt><dd>The translation component </dd></dl>
+
+</div>
+</div>
+<a id="aedec258ae797f4b4232f0623feaf2f63" name="aedec258ae797f4b4232f0623feaf2f63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aedec258ae797f4b4232f0623feaf2f63">&#9670;&#160;</a></span>InverseTransformRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE FQuat FTransform::InverseTransformRotation </td>
+          <td>(</td>
+          <td class="paramtype">const FQuat &amp;&#160;</td>
+          <td class="paramname"><em>Q</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inverse transform a rotation. </p>
+<p >For example if this is a LocalToWorld transform, InverseTransformRotation(Q) would transform Q from world to local space. </p>
+
+</div>
+</div>
+<a id="a2c1f5c02f0db50c1c89feb93bcc62a03" name="a2c1f5c02f0db50c1c89feb93bcc62a03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c1f5c02f0db50c1c89feb93bcc62a03">&#9670;&#160;</a></span>InverseTransformVector()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE <a class="el" href="../../d9/d59/structFVector.html">FVector</a> FTransform::InverseTransformVector </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>V</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Transform a direction vector by the inverse of this transform - will not take into account translation part. </p>
+<p >If you want to transform a surface normal (or plane) and correctly account for non-uniform scaling you should use TransformByUsingAdjointT with adjoint of matrix inverse. </p>
+
+</div>
+</div>
+<a id="a10619aa45ba3a1cd530d2080cdafde04" name="a10619aa45ba3a1cd530d2080cdafde04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10619aa45ba3a1cd530d2080cdafde04">&#9670;&#160;</a></span>IsRotationNormalized()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool FTransform::IsRotationNormalized </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks whether the rotation component is normalized or not </p>
+<dl class="section return"><dt>返回</dt><dd>true if the rotation component is normalized, and false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a776db0db068f4128f88ddc442d92baa2" name="a776db0db068f4128f88ddc442d92baa2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a776db0db068f4128f88ddc442d92baa2">&#9670;&#160;</a></span>LerpTranslationScale3D()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::LerpTranslationScale3D </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>SourceAtom1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>SourceAtom2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ScalarRegister&#160;</td>
+          <td class="paramname"><em>Alpha</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the translation and Scale3D components of this transform to a linearly interpolated combination of two other transforms </p>
+<p >Translation = <a class="el" href="../../dc/d20/structFMath.html#a9dd86300ceb48b20ed31c6bba87026f5" title="Performs a linear interpolation between two values, Alpha ranges from 0-1">FMath::Lerp</a>(SourceAtom1.Translation, SourceAtom2.Translation, Alpha) Scale3D = <a class="el" href="../../dc/d20/structFMath.html#a9dd86300ceb48b20ed31c6bba87026f5" title="Performs a linear interpolation between two values, Alpha ranges from 0-1">FMath::Lerp</a>(SourceAtom1.Scale3D, SourceAtom2.Scale3D, Alpha)</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SourceAtom1</td><td>The starting point source atom (used 100% if Alpha is 0) </td></tr>
+    <tr><td class="paramname">SourceAtom2</td><td>The ending point source atom (used 100% if Alpha is 1) </td></tr>
+    <tr><td class="paramname">Alpha</td><td>The blending weight between SourceAtom1 and SourceAtom2 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a3a73d57bb6988921467fca718b59a20a" name="a3a73d57bb6988921467fca718b59a20a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a73d57bb6988921467fca718b59a20a">&#9670;&#160;</a></span>Multiply()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::Multiply </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> *&#160;</td>
+          <td class="paramname"><em>OutTransform</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> *&#160;</td>
+          <td class="paramname"><em>A</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> *&#160;</td>
+          <td class="paramname"><em>B</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a new transform: OutTransform = A * B. </p>
+<p >Returns Multiplied Transform of 2 FTransforms</p>
+<p >Order matters when composing transforms : A * B will yield a transform that logically first applies A then B to any subsequent transformation.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutTransform</td><td>pointer to transform that will store the result of A * B. </td></tr>
+    <tr><td class="paramname">A</td><td>Transform A. </td></tr>
+    <tr><td class="paramname">B</td><td>Transform B. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aae2409dc20ae22ca42f0f47f483ba72e" name="aae2409dc20ae22ca42f0f47f483ba72e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae2409dc20ae22ca42f0f47f483ba72e">&#9670;&#160;</a></span>MultiplyScale3D()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::MultiplyScale3D </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>Scale3DMultiplier</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Scales the Scale3D component by a new factor </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Scale3DMultiplier</td><td>The value to multiply Scale3D with </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7a0db27ac5957c1631b8a2dd62a1d094" name="a7a0db27ac5957c1631b8a2dd62a1d094"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a0db27ac5957c1631b8a2dd62a1d094">&#9670;&#160;</a></span>operator*() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> FTransform::operator* </td>
+          <td>(</td>
+          <td class="paramtype">const FQuat &amp;&#160;</td>
+          <td class="paramname"><em>Other</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Return a transform that is the result of this multiplied by another transform (made only from a rotation). </p>
+<p >Order matters when composing transforms : C = A * B will yield a transform C that logically first applies A then B to any subsequent transformation.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Other</td><td>other quaternion rotation by which to multiply. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>new transform: this * <a class="el" href="../../d9/da4/structFTransform.html" title="Transform composed of Scale, Rotation (as a quaternion), and Translation.">FTransform(Other)</a> </dd></dl>
+
+</div>
+</div>
+<a id="a0b2ade68275403a0ab16ed453034af62" name="a0b2ade68275403a0ab16ed453034af62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b2ade68275403a0ab16ed453034af62">&#9670;&#160;</a></span>operator*() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> FTransform::operator* </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>Other</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Return a transform that is the result of this multiplied by another transform. </p>
+<p >Order matters when composing transforms : C = A * B will yield a transform C that logically first applies A then B to any subsequent transformation.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Other</td><td>other transform by which to multiply. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>new transform: this * Other </dd></dl>
+
+</div>
+</div>
+<a id="a8dcd8b109797c245e0a3c1bb10977c4c" name="a8dcd8b109797c245e0a3c1bb10977c4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8dcd8b109797c245e0a3c1bb10977c4c">&#9670;&#160;</a></span>operator*=() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::operator*= </td>
+          <td>(</td>
+          <td class="paramtype">const FQuat &amp;&#160;</td>
+          <td class="paramname"><em>Other</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets this transform to the result of this multiplied by another transform (made only from a rotation). </p>
+<p >Order matters when composing transforms : C = A * B will yield a transform C that logically first applies A then B to any subsequent transformation.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Other</td><td>other quaternion rotation by which to multiply. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a91c11511c8c083335596bf4e96007aef" name="a91c11511c8c083335596bf4e96007aef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91c11511c8c083335596bf4e96007aef">&#9670;&#160;</a></span>operator*=() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::operator*= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>Other</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets this transform to the result of this multiplied by another transform. </p>
+<p >Order matters when composing transforms : C = A * B will yield a transform C that logically first applies A then B to any subsequent transformation.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Other</td><td>other transform by which to multiply. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6d0af7fd64186dd70812bc22cc237adb" name="a6d0af7fd64186dd70812bc22cc237adb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d0af7fd64186dd70812bc22cc237adb">&#9670;&#160;</a></span>operator+()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> FTransform::operator+ </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>Atom</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Quaternion addition is wrong here. </p>
+<p >This is just a special case for linear interpolation. Use only within blends!! Rotation part is NOT normalized!! </p>
+
+</div>
+</div>
+<a id="a72269eb9af344919894f8e577d7af270" name="a72269eb9af344919894f8e577d7af270"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72269eb9af344919894f8e577d7af270">&#9670;&#160;</a></span>SetComponents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::SetComponents </td>
+          <td>(</td>
+          <td class="paramtype">const FQuat &amp;&#160;</td>
+          <td class="paramname"><em>InRotation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>InTranslation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>InScale3D</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the components </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InRotation</td><td>The new value for the Rotation component </td></tr>
+    <tr><td class="paramname">InTranslation</td><td>The new value for the Translation component </td></tr>
+    <tr><td class="paramname">InScale3D</td><td>The new value for the Scale3D component </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a32c2de3336a5ab083447704817c1d970" name="a32c2de3336a5ab083447704817c1d970"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32c2de3336a5ab083447704817c1d970">&#9670;&#160;</a></span>SetRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::SetRotation </td>
+          <td>(</td>
+          <td class="paramtype">const FQuat &amp;&#160;</td>
+          <td class="paramname"><em>NewRotation</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the rotation component </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NewRotation</td><td>The new value for the rotation component </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ae3226b7d191bfbbbf6da931c6a479b35" name="ae3226b7d191bfbbbf6da931c6a479b35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3226b7d191bfbbbf6da931c6a479b35">&#9670;&#160;</a></span>SetScale3D()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::SetScale3D </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>NewScale3D</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the Scale3D component </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NewScale3D</td><td>The new value for the Scale3D component </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad46e9259cefb43b8759d0118a7c1933e" name="ad46e9259cefb43b8759d0118a7c1933e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad46e9259cefb43b8759d0118a7c1933e">&#9670;&#160;</a></span>SetToRelativeTransform()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">CORE_API void FTransform::SetToRelativeTransform </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>ParentTransform</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set current transform and the relative to ParentTransform. </p>
+<p >Equates to This = This-&gt;GetRelativeTransform(Parent), but saves the intermediate <a class="el" href="../../d9/da4/structFTransform.html" title="Transform composed of Scale, Rotation (as a quaternion), and Translation.">FTransform</a> storage and copy. </p>
+
+</div>
+</div>
+<a id="a321b6abae7922dc82f6c5ac9309702f0" name="a321b6abae7922dc82f6c5ac9309702f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a321b6abae7922dc82f6c5ac9309702f0">&#9670;&#160;</a></span>SetTranslation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::SetTranslation </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>NewTranslation</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the translation component </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NewTranslation</td><td>The new value for the translation component </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6d99f59ade2e8a2eefaac8537370465b" name="a6d99f59ade2e8a2eefaac8537370465b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d99f59ade2e8a2eefaac8537370465b">&#9670;&#160;</a></span>SetTranslationAndScale3D()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTransform::SetTranslationAndScale3D </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>NewTranslation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>NewScale3D</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets both the translation and Scale3D components at the same time </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NewTranslation</td><td>The new value for the translation component </td></tr>
+    <tr><td class="paramname">NewScale3D</td><td>The new value for the Scale3D component </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aba823681413454f5d7466b43f3bb61a5" name="aba823681413454f5d7466b43f3bb61a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba823681413454f5d7466b43f3bb61a5">&#9670;&#160;</a></span>SubtractTranslations()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static FORCEINLINE <a class="el" href="../../d9/d59/structFVector.html">FVector</a> FTransform::SubtractTranslations </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>A</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>B</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Subtract translations from two FTransforms and return the difference. </p>
+<dl class="section return"><dt>返回</dt><dd>A.Translation - B.Translation. </dd></dl>
+
+</div>
+</div>
+<a id="aae14eaa02ad550c5a6d2295d2abb22c0" name="aae14eaa02ad550c5a6d2295d2abb22c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae14eaa02ad550c5a6d2295d2abb22c0">&#9670;&#160;</a></span>TransformRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE FQuat FTransform::TransformRotation </td>
+          <td>(</td>
+          <td class="paramtype">const FQuat &amp;&#160;</td>
+          <td class="paramname"><em>Q</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Transform a rotation. </p>
+<p >For example if this is a LocalToWorld transform, TransformRotation(Q) would transform Q from local to world space. </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>TransformNonVectorized.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

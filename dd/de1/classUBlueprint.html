@@ -1,0 +1,517 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: UBlueprint类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d9/d4d/classUBlueprint-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">UBlueprint类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Blueprints are special assets that provide an intuitive, node-based interface that can be used to create new types of Actors and script level events; giving designers and gameplay programmers the tools to quickly create and iterate gameplay from within Unreal Editor without ever needing to write a line of code.  
+ <a href="../../dd/de1/classUBlueprint.html#details">更多...</a></p>
+
+<p><code>#include &lt;Blueprint.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 UBlueprint 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../dd/de1/classUBlueprint.png" usemap="#UBlueprint_map" alt=""/>
+  <map id="UBlueprint_map" name="UBlueprint_map">
+<area href="../../d9/ddd/classUAnimBlueprint.html" title="An Anim Blueprint is essentially a specialized Blueprint whose graphs control the animation of a Skel..." alt="UAnimBlueprint" shape="rect" coords="0,56,134,80"/>
+<area href="../../db/d5c/classULevelScriptBlueprint.html" title="A level blueprint is a specialized type of blueprint." alt="ULevelScriptBlueprint" shape="rect" coords="144,56,278,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a12d08025e0ee5ca0d7ee3d6adab8f486"><td class="memItemLeft" align="right" valign="top"><a id="a12d08025e0ee5ca0d7ee3d6adab8f486" name="a12d08025e0ee5ca0d7ee3d6adab8f486"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>GetAllGraphs</b> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; UEdGraph * &gt; &amp;Graphs) const</td></tr>
+<tr class="memdesc:a12d08025e0ee5ca0d7ee3d6adab8f486"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get all graphs in this blueprint <br /></td></tr>
+<tr class="separator:a12d08025e0ee5ca0d7ee3d6adab8f486"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc130af74653068b5c912b4490c3a4ff"><td class="memItemLeft" align="right" valign="top"><a id="acc130af74653068b5c912b4490c3a4ff" name="acc130af74653068b5c912b4490c3a4ff"></a>
+virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetDesc</b> (void) override</td></tr>
+<tr class="memdesc:acc130af74653068b5c912b4490c3a4ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a one line description of an object for viewing in the thumbnail view of the generic browser <br /></td></tr>
+<tr class="separator:acc130af74653068b5c912b4490c3a4ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a628b9bfc9cc1744f2c0c627d2045d46f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de1/classUBlueprint.html#a628b9bfc9cc1744f2c0c627d2045d46f">GetInstanceActions</a> (FBlueprintActionDatabaseRegistrar &amp;ActionRegistrar) const</td></tr>
+<tr class="memdesc:a628b9bfc9cc1744f2c0c627d2045d46f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allow each blueprint instance to add specific UBlueprintNodeSpawners pertaining to the sub-class type.  <a href="../../dd/de1/classUBlueprint.html#a628b9bfc9cc1744f2c0c627d2045d46f">更多...</a><br /></td></tr>
+<tr class="separator:a628b9bfc9cc1744f2c0c627d2045d46f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17c152fe6a0a3234adbe6282daa88c22"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de1/classUBlueprint.html#a17c152fe6a0a3234adbe6282daa88c22">GetPreloadDependencies</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt; &amp;OutDeps) override</td></tr>
+<tr class="memdesc:a17c152fe6a0a3234adbe6282daa88c22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called during cooking.  <a href="../../dd/de1/classUBlueprint.html#a17c152fe6a0a3234adbe6282daa88c22">更多...</a><br /></td></tr>
+<tr class="separator:a17c152fe6a0a3234adbe6282daa88c22"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c90fee782717777c239ec572ee63021"><td class="memItemLeft" align="right" valign="top"><a id="a4c90fee782717777c239ec572ee63021" name="a4c90fee782717777c239ec572ee63021"></a>
+ETimelineSigType&#160;</td><td class="memItemRight" valign="bottom"><b>GetTimelineSignatureForFunctionByName</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;FunctionName, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;ObjectPropertyName)</td></tr>
+<tr class="memdesc:a4c90fee782717777c239ec572ee63021"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a function given its name and optionally an object property name within this Blueprint <br /></td></tr>
+<tr class="separator:a4c90fee782717777c239ec572ee63021"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71842ceef10f3ac0c47dad543aca3b0f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de1/classUBlueprint.html#a71842ceef10f3ac0c47dad543aca3b0f">GetTypeActions</a> (FBlueprintActionDatabaseRegistrar &amp;ActionRegistrar) const</td></tr>
+<tr class="memdesc:a71842ceef10f3ac0c47dad543aca3b0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allow each blueprint type (AnimBlueprint or ControlRigBlueprint) to add specific UBlueprintNodeSpawners pertaining to the sub-class type.  <a href="../../dd/de1/classUBlueprint.html#a71842ceef10f3ac0c47dad543aca3b0f">更多...</a><br /></td></tr>
+<tr class="separator:a71842ceef10f3ac0c47dad543aca3b0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb6d8b3c45e23f1a1e5958bdd51ba4a8"><td class="memItemLeft" align="right" valign="top"><a id="adb6d8b3c45e23f1a1e5958bdd51ba4a8" name="adb6d8b3c45e23f1a1e5958bdd51ba4a8"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsValidForBytecodeOnlyRecompile</b> () const</td></tr>
+<tr class="memdesc:adb6d8b3c45e23f1a1e5958bdd51ba4a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not this blueprint can be considered for a bytecode only compile <br /></td></tr>
+<tr class="separator:adb6d8b3c45e23f1a1e5958bdd51ba4a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66fbb65a28807e32b1a1a1d3082ac493"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de1/classUBlueprint.html#a66fbb65a28807e32b1a1a1d3082ac493">NeedsLoadForClient</a> () const override</td></tr>
+<tr class="memdesc:a66fbb65a28807e32b1a1a1d3082ac493"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called during saving to determine the load flags to save with the object.  <a href="../../dd/de1/classUBlueprint.html#a66fbb65a28807e32b1a1a1d3082ac493">更多...</a><br /></td></tr>
+<tr class="separator:a66fbb65a28807e32b1a1a1d3082ac493"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6eccc79b5b6b4842baa5eea1c599bef3"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de1/classUBlueprint.html#a6eccc79b5b6b4842baa5eea1c599bef3">NeedsLoadForEditorGame</a> () const override</td></tr>
+<tr class="memdesc:a6eccc79b5b6b4842baa5eea1c599bef3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called during saving to include this object in client/servers running in editor builds, even if they wouldn't normally be.  <a href="../../dd/de1/classUBlueprint.html#a6eccc79b5b6b4842baa5eea1c599bef3">更多...</a><br /></td></tr>
+<tr class="separator:a6eccc79b5b6b4842baa5eea1c599bef3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a260528cbd25876c4c3a54662f50b0bc3"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de1/classUBlueprint.html#a260528cbd25876c4c3a54662f50b0bc3">NeedsLoadForServer</a> () const override</td></tr>
+<tr class="memdesc:a260528cbd25876c4c3a54662f50b0bc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called during saving to determine the load flags to save with the object.  <a href="../../dd/de1/classUBlueprint.html#a260528cbd25876c4c3a54662f50b0bc3">更多...</a><br /></td></tr>
+<tr class="separator:a260528cbd25876c4c3a54662f50b0bc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83f7e92e1f763e5ee69c1d91d56591cc"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de1/classUBlueprint.html#a83f7e92e1f763e5ee69c1d91d56591cc">Serialize</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar) override</td></tr>
+<tr class="memdesc:a83f7e92e1f763e5ee69c1d91d56591cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handles reading, writing, and reference collecting using <a class="el" href="../../d0/df8/classFArchive.html" title="Base class for archives that can be used for loading, saving, and garbage collecting in a byte order ...">FArchive</a>.  <a href="../../dd/de1/classUBlueprint.html#a83f7e92e1f763e5ee69c1d91d56591cc">更多...</a><br /></td></tr>
+<tr class="separator:a83f7e92e1f763e5ee69c1d91d56591cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9ee155076a203f35b9d09c98c66aa2f"><td class="memItemLeft" align="right" valign="top"><a id="ad9ee155076a203f35b9d09c98c66aa2f" name="ad9ee155076a203f35b9d09c98c66aa2f"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>ShouldBeMarkedDirtyUponTransaction</b> () const</td></tr>
+<tr class="memdesc:ad9ee155076a203f35b9d09c98c66aa2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this blueprint should be marked dirty upon a transaction <br /></td></tr>
+<tr class="separator:ad9ee155076a203f35b9d09c98c66aa2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6e3ab7ccfac2f538e8b8bb42f4b34179"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de1/classUBlueprint.html#a6e3ab7ccfac2f538e8b8bb42f4b34179">TagSubobjects</a> (EObjectFlags NewFlags) override</td></tr>
+<tr class="memdesc:a6e3ab7ccfac2f538e8b8bb42f4b34179"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tags objects that are part of the same asset with the specified object flag, used for GC checking  <a href="../../dd/de1/classUBlueprint.html#a6e3ab7ccfac2f538e8b8bb42f4b34179">更多...</a><br /></td></tr>
+<tr class="separator:a6e3ab7ccfac2f538e8b8bb42f4b34179"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a84e6f1b7732aacd0ec0c3d7e3387daac"><td class="memItemLeft" align="right" valign="top"><a id="a84e6f1b7732aacd0ec0c3d7e3387daac" name="a84e6f1b7732aacd0ec0c3d7e3387daac"></a>
+static <a class="el" href="../../dd/de1/classUBlueprint.html">UBlueprint</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetBlueprintFromClass</b> (const <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *InClass)</td></tr>
+<tr class="memdesc:a84e6f1b7732aacd0ec0c3d7e3387daac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the Blueprint object that generated the supplied class <br /></td></tr>
+<tr class="separator:a84e6f1b7732aacd0ec0c3d7e3387daac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af589e7fe0b80d1eae591c9a391c13dc5"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de1/classUBlueprint.html#af589e7fe0b80d1eae591c9a391c13dc5">GetBlueprintHierarchyFromClass</a> (const <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *InClass, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../dd/de1/classUBlueprint.html">UBlueprint</a> * &gt; &amp;OutBlueprintParents)</td></tr>
+<tr class="memdesc:af589e7fe0b80d1eae591c9a391c13dc5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an array of all blueprints used to generate this class and its parents.  <a href="../../dd/de1/classUBlueprint.html#af589e7fe0b80d1eae591c9a391c13dc5">更多...</a><br /></td></tr>
+<tr class="separator:af589e7fe0b80d1eae591c9a391c13dc5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a518bfb884fb2447d1a3deb438c1c05f2"><td class="memItemLeft" align="right" valign="top">static int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de1/classUBlueprint.html#a518bfb884fb2447d1a3deb438c1c05f2">GetCurrentBlueprintSystemVersion</a> ()</td></tr>
+<tr class="memdesc:a518bfb884fb2447d1a3deb438c1c05f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the current blueprint system version.  <a href="../../dd/de1/classUBlueprint.html#a518bfb884fb2447d1a3deb438c1c05f2">更多...</a><br /></td></tr>
+<tr class="separator:a518bfb884fb2447d1a3deb438c1c05f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Blueprints are special assets that provide an intuitive, node-based interface that can be used to create new types of Actors and script level events; giving designers and gameplay programmers the tools to quickly create and iterate gameplay from within Unreal Editor without ever needing to write a line of code. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="af589e7fe0b80d1eae591c9a391c13dc5" name="af589e7fe0b80d1eae591c9a391c13dc5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af589e7fe0b80d1eae591c9a391c13dc5">&#9670;&#160;</a></span>GetBlueprintHierarchyFromClass()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool UBlueprint::GetBlueprintHierarchyFromClass </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>InClass</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../dd/de1/classUBlueprint.html">UBlueprint</a> * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutBlueprintParents</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets an array of all blueprints used to generate this class and its parents. </p>
+<p >0th elements is the BP used to generate InClass</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InClass</td><td>The class to get the blueprint lineage for </td></tr>
+    <tr><td class="paramname">OutBlueprintParents</td><td>Array with the blueprints used to generate this class and its parents. 0th = this, Nth = least derived BP-based parent </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if there were no status errors in any of the parent blueprints, otherwise false </dd></dl>
+
+</div>
+</div>
+<a id="a518bfb884fb2447d1a3deb438c1c05f2" name="a518bfb884fb2447d1a3deb438c1c05f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a518bfb884fb2447d1a3deb438c1c05f2">&#9670;&#160;</a></span>GetCurrentBlueprintSystemVersion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static int32 UBlueprint::GetCurrentBlueprintSystemVersion </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the current blueprint system version. </p>
+<p >Note- incrementing this version will invalidate ALL existing blueprints! </p>
+
+</div>
+</div>
+<a id="a628b9bfc9cc1744f2c0c627d2045d46f" name="a628b9bfc9cc1744f2c0c627d2045d46f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a628b9bfc9cc1744f2c0c627d2045d46f">&#9670;&#160;</a></span>GetInstanceActions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UBlueprint::GetInstanceActions </td>
+          <td>(</td>
+          <td class="paramtype">FBlueprintActionDatabaseRegistrar &amp;&#160;</td>
+          <td class="paramname"><em>ActionRegistrar</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Allow each blueprint instance to add specific UBlueprintNodeSpawners pertaining to the sub-class type. </p>
+<p >Serves as an extensible way for new nodes, and game module nodes to add themselves to context menus.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ActionRegistrar</td><td>BlueprintActionDataBaseRetistrar </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a17c152fe6a0a3234adbe6282daa88c22" name="a17c152fe6a0a3234adbe6282daa88c22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17c152fe6a0a3234adbe6282daa88c22">&#9670;&#160;</a></span>GetPreloadDependencies()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UBlueprint::GetPreloadDependencies </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutDeps</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called during cooking. </p>
+<p >Must return all objects that will be Preload()ed when this is serialized at load time. Only used by the EDL.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutDeps</td><td>all objects that will be preloaded when this is serialized at load time </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#afb8b51147b45203539c5e87aac2d0b7c">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a71842ceef10f3ac0c47dad543aca3b0f" name="a71842ceef10f3ac0c47dad543aca3b0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71842ceef10f3ac0c47dad543aca3b0f">&#9670;&#160;</a></span>GetTypeActions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UBlueprint::GetTypeActions </td>
+          <td>(</td>
+          <td class="paramtype">FBlueprintActionDatabaseRegistrar &amp;&#160;</td>
+          <td class="paramname"><em>ActionRegistrar</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Allow each blueprint type (AnimBlueprint or ControlRigBlueprint) to add specific UBlueprintNodeSpawners pertaining to the sub-class type. </p>
+<p >Serves as an extensible way for new nodes, and game module nodes to add themselves to context menus.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ActionRegistrar</td><td>BlueprintActionDataBaseRetistrar </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a66fbb65a28807e32b1a1a1d3082ac493" name="a66fbb65a28807e32b1a1a1d3082ac493"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66fbb65a28807e32b1a1a1d3082ac493">&#9670;&#160;</a></span>NeedsLoadForClient()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool UBlueprint::NeedsLoadForClient </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called during saving to determine the load flags to save with the object. </p>
+<p >If false, this object will be discarded on clients</p>
+<dl class="section return"><dt>返回</dt><dd>true if this object should be loaded on clients </dd></dl>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#aa3d7279e1a926f0056d53a6a01dbbd36">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a6eccc79b5b6b4842baa5eea1c599bef3" name="a6eccc79b5b6b4842baa5eea1c599bef3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6eccc79b5b6b4842baa5eea1c599bef3">&#9670;&#160;</a></span>NeedsLoadForEditorGame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool UBlueprint::NeedsLoadForEditorGame </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called during saving to include this object in client/servers running in editor builds, even if they wouldn't normally be. </p>
+<p >If false, this object will still get loaded if NeedsLoadForServer/Client are true</p>
+<dl class="section return"><dt>返回</dt><dd>true if this object should always be loaded for games running in editor builds </dd></dl>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#abbdf70e25db901c70126e70fd2f9a68c">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a260528cbd25876c4c3a54662f50b0bc3" name="a260528cbd25876c4c3a54662f50b0bc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a260528cbd25876c4c3a54662f50b0bc3">&#9670;&#160;</a></span>NeedsLoadForServer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool UBlueprint::NeedsLoadForServer </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called during saving to determine the load flags to save with the object. </p>
+<p >If false, this object will be discarded on servers</p>
+<dl class="section return"><dt>返回</dt><dd>true if this object should be loaded on servers </dd></dl>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#a28796f357b9d10e74662ade7fb31094d">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a83f7e92e1f763e5ee69c1d91d56591cc" name="a83f7e92e1f763e5ee69c1d91d56591cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83f7e92e1f763e5ee69c1d91d56591cc">&#9670;&#160;</a></span>Serialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UBlueprint::Serialize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Handles reading, writing, and reference collecting using <a class="el" href="../../d0/df8/classFArchive.html" title="Base class for archives that can be used for loading, saving, and garbage collecting in a byte order ...">FArchive</a>. </p>
+<p >This implementation handles all FProperty serialization, but can be overridden for native variables. </p>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#ab15675bbdb377f92426c0a9d90cf0197">UObject</a> .</p>
+
+</div>
+</div>
+<a id="a6e3ab7ccfac2f538e8b8bb42f4b34179" name="a6e3ab7ccfac2f538e8b8bb42f4b34179"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e3ab7ccfac2f538e8b8bb42f4b34179">&#9670;&#160;</a></span>TagSubobjects()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UBlueprint::TagSubobjects </td>
+          <td>(</td>
+          <td class="paramtype">EObjectFlags&#160;</td>
+          <td class="paramname"><em>NewFlags</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tags objects that are part of the same asset with the specified object flag, used for GC checking </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ObjectFlags</td><td>Object Flags to enable on the related objects </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>重载 <a class="el" href="../../df/def/classUObject.html#aebd2530982aaccadf6609ffea199aaca">UObject</a> .</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>Blueprint.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

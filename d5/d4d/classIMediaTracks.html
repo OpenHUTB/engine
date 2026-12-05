@@ -1,0 +1,719 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IMediaTracks类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d6/d93/classIMediaTracks-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IMediaTracks类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for access to a media player's tracks.  
+ <a href="../../d5/d4d/classIMediaTracks.html#details">更多...</a></p>
+
+<p><code>#include &lt;IMediaTracks.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a3699d8fba066037cfd41d6f255644f62"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#a3699d8fba066037cfd41d6f255644f62">GetAudioTrackFormat</a> (int32 TrackIndex, int32 FormatIndex, <a class="el" href="../../d2/de7/structFMediaAudioTrackFormat.html">FMediaAudioTrackFormat</a> &amp;OutFormat) const =0</td></tr>
+<tr class="memdesc:a3699d8fba066037cfd41d6f255644f62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get details about the specified audio track format.  <a href="../../d5/d4d/classIMediaTracks.html#a3699d8fba066037cfd41d6f255644f62">更多...</a><br /></td></tr>
+<tr class="separator:a3699d8fba066037cfd41d6f255644f62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad2eb84cbd881b86aa21e25fb17ce62a0"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#ad2eb84cbd881b86aa21e25fb17ce62a0">GetNumTrackFormats</a> (EMediaTrackType TrackType, int32 TrackIndex) const =0</td></tr>
+<tr class="memdesc:ad2eb84cbd881b86aa21e25fb17ce62a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of formats of the specified track.  <a href="../../d5/d4d/classIMediaTracks.html#ad2eb84cbd881b86aa21e25fb17ce62a0">更多...</a><br /></td></tr>
+<tr class="separator:ad2eb84cbd881b86aa21e25fb17ce62a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e6c79405d54ec1a089dab3e00e39dac"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#a5e6c79405d54ec1a089dab3e00e39dac">GetNumTracks</a> (EMediaTrackType TrackType) const =0</td></tr>
+<tr class="memdesc:a5e6c79405d54ec1a089dab3e00e39dac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of media tracks of the given type.  <a href="../../d5/d4d/classIMediaTracks.html#a5e6c79405d54ec1a089dab3e00e39dac">更多...</a><br /></td></tr>
+<tr class="separator:a5e6c79405d54ec1a089dab3e00e39dac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87fea546782fca466f91c9dcaa89ad90"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#a87fea546782fca466f91c9dcaa89ad90">GetSelectedTrack</a> (EMediaTrackType TrackType) const =0</td></tr>
+<tr class="memdesc:a87fea546782fca466f91c9dcaa89ad90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the index of the currently selected track of the given type.  <a href="../../d5/d4d/classIMediaTracks.html#a87fea546782fca466f91c9dcaa89ad90">更多...</a><br /></td></tr>
+<tr class="separator:a87fea546782fca466f91c9dcaa89ad90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ce2093b4fb536eeb24567c3dd4955a5"><td class="memItemLeft" align="right" valign="top">virtual FText&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#a1ce2093b4fb536eeb24567c3dd4955a5">GetTrackDisplayName</a> (EMediaTrackType TrackType, int32 TrackIndex) const =0</td></tr>
+<tr class="memdesc:a1ce2093b4fb536eeb24567c3dd4955a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the human readable name of the specified track.  <a href="../../d5/d4d/classIMediaTracks.html#a1ce2093b4fb536eeb24567c3dd4955a5">更多...</a><br /></td></tr>
+<tr class="separator:a1ce2093b4fb536eeb24567c3dd4955a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ef66b74d7713ecf85164e7ac6464836"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#a5ef66b74d7713ecf85164e7ac6464836">GetTrackFormat</a> (EMediaTrackType TrackType, int32 TrackIndex) const =0</td></tr>
+<tr class="memdesc:a5ef66b74d7713ecf85164e7ac6464836"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the index of the currently selected format of the given track type.  <a href="../../d5/d4d/classIMediaTracks.html#a5ef66b74d7713ecf85164e7ac6464836">更多...</a><br /></td></tr>
+<tr class="separator:a5ef66b74d7713ecf85164e7ac6464836"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae17a229219807b6bbbfa0b89e8834c90"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#ae17a229219807b6bbbfa0b89e8834c90">GetTrackLanguage</a> (EMediaTrackType TrackType, int32 TrackIndex) const =0</td></tr>
+<tr class="memdesc:ae17a229219807b6bbbfa0b89e8834c90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the language tag of the specified track.  <a href="../../d5/d4d/classIMediaTracks.html#ae17a229219807b6bbbfa0b89e8834c90">更多...</a><br /></td></tr>
+<tr class="separator:ae17a229219807b6bbbfa0b89e8834c90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac4da7875f9c54f817f1925d26e91034b"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#ac4da7875f9c54f817f1925d26e91034b">GetTrackName</a> (EMediaTrackType TrackType, int32 TrackIndex) const =0</td></tr>
+<tr class="memdesc:ac4da7875f9c54f817f1925d26e91034b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the internal name of the specified track.  <a href="../../d5/d4d/classIMediaTracks.html#ac4da7875f9c54f817f1925d26e91034b">更多...</a><br /></td></tr>
+<tr class="separator:ac4da7875f9c54f817f1925d26e91034b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2386d7e9391c25cea3030edd9b4e39c3"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#a2386d7e9391c25cea3030edd9b4e39c3">GetVideoTrackFormat</a> (int32 TrackIndex, int32 FormatIndex, <a class="el" href="../../db/de2/structFMediaVideoTrackFormat.html">FMediaVideoTrackFormat</a> &amp;OutFormat) const =0</td></tr>
+<tr class="memdesc:a2386d7e9391c25cea3030edd9b4e39c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get details about the specified video track format.  <a href="../../d5/d4d/classIMediaTracks.html#a2386d7e9391c25cea3030edd9b4e39c3">更多...</a><br /></td></tr>
+<tr class="separator:a2386d7e9391c25cea3030edd9b4e39c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8aef695961f5d33e70f1b1a50fbdb221"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#a8aef695961f5d33e70f1b1a50fbdb221">SelectTrack</a> (EMediaTrackType TrackType, int32 TrackIndex)=0</td></tr>
+<tr class="memdesc:a8aef695961f5d33e70f1b1a50fbdb221"><td class="mdescLeft">&#160;</td><td class="mdescRight">Select the active track of the given type.  <a href="../../d5/d4d/classIMediaTracks.html#a8aef695961f5d33e70f1b1a50fbdb221">更多...</a><br /></td></tr>
+<tr class="separator:a8aef695961f5d33e70f1b1a50fbdb221"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a780be4bc30d7375cef11491fddd4a418"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#a780be4bc30d7375cef11491fddd4a418">SetTrackFormat</a> (EMediaTrackType TrackType, int32 TrackIndex, int32 FormatIndex)=0</td></tr>
+<tr class="memdesc:a780be4bc30d7375cef11491fddd4a418"><td class="mdescLeft">&#160;</td><td class="mdescRight">Select the active format on the specified track.  <a href="../../d5/d4d/classIMediaTracks.html#a780be4bc30d7375cef11491fddd4a418">更多...</a><br /></td></tr>
+<tr class="separator:a780be4bc30d7375cef11491fddd4a418"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7057a25f0a9b199b2f694dd15523cbb5"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4d/classIMediaTracks.html#a7057a25f0a9b199b2f694dd15523cbb5">SetVideoTrackFrameRate</a> (int32 TrackIndex, int32 FormatIndex, float FrameRate)</td></tr>
+<tr class="memdesc:a7057a25f0a9b199b2f694dd15523cbb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the frame rate of the specified video track.  <a href="../../d5/d4d/classIMediaTracks.html#a7057a25f0a9b199b2f694dd15523cbb5">更多...</a><br /></td></tr>
+<tr class="separator:a7057a25f0a9b199b2f694dd15523cbb5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad729154d656aadef2fe55b76748be253"><td class="memItemLeft" align="right" valign="top"><a id="ad729154d656aadef2fe55b76748be253" name="ad729154d656aadef2fe55b76748be253"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IMediaTracks</b> ()</td></tr>
+<tr class="memdesc:ad729154d656aadef2fe55b76748be253"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:ad729154d656aadef2fe55b76748be253"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for access to a media player's tracks. </p>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/d78/classIMediaCache.html" title="Interface for access to a media player&#39;s cache.">IMediaCache</a>, <a class="el" href="../../dc/dd1/classIMediaControls.html" title="Interface for controlling media playback.">IMediaControls</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html" title="Interface for media players.">IMediaPlayer</a>, <a class="el" href="../../d7/deb/classIMediaSamples.html" title="Interface for access to a media player&#39;s sample queue.">IMediaSamples</a>, <a class="el" href="../../d6/d1a/classIMediaView.html" title="Interface for a media player&#39;s viewing settings.">IMediaView</a> </dd></dl>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a3699d8fba066037cfd41d6f255644f62" name="a3699d8fba066037cfd41d6f255644f62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3699d8fba066037cfd41d6f255644f62">&#9670;&#160;</a></span>GetAudioTrackFormat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMediaTracks::GetAudioTrackFormat </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>TrackIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>FormatIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/de7/structFMediaAudioTrackFormat.html">FMediaAudioTrackFormat</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutFormat</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get details about the specified audio track format. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackIndex</td><td>The index of the audio track (must be valid). </td></tr>
+    <tr><td class="paramname">FormatIndex</td><td>The index of the track's format (must be valid). </td></tr>
+    <tr><td class="paramname">OutFormat</td><td>Will contain the format details. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true on success, false otherwise. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#a2386d7e9391c25cea3030edd9b4e39c3" title="Get details about the specified video track format.">GetVideoTrackFormat</a> </dd></dl>
+
+</div>
+</div>
+<a id="ad2eb84cbd881b86aa21e25fb17ce62a0" name="ad2eb84cbd881b86aa21e25fb17ce62a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2eb84cbd881b86aa21e25fb17ce62a0">&#9670;&#160;</a></span>GetNumTrackFormats()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 IMediaTracks::GetNumTrackFormats </td>
+          <td>(</td>
+          <td class="paramtype">EMediaTrackType&#160;</td>
+          <td class="paramname"><em>TrackType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>TrackIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the number of formats of the specified track. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackType</td><td>The type of track. </td></tr>
+    <tr><td class="paramname">TrackIndex</td><td>The index of the track (must be valid). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Number of formats. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#a5e6c79405d54ec1a089dab3e00e39dac" title="Get the number of media tracks of the given type.">GetNumTracks</a>, GetTrackFormatType, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a1ce2093b4fb536eeb24567c3dd4955a5" title="Get the human readable name of the specified track.">GetTrackDisplayName</a> </dd></dl>
+
+</div>
+</div>
+<a id="a5e6c79405d54ec1a089dab3e00e39dac" name="a5e6c79405d54ec1a089dab3e00e39dac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e6c79405d54ec1a089dab3e00e39dac">&#9670;&#160;</a></span>GetNumTracks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 IMediaTracks::GetNumTracks </td>
+          <td>(</td>
+          <td class="paramtype">EMediaTrackType&#160;</td>
+          <td class="paramname"><em>TrackType</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the number of media tracks of the given type. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackType</td><td>The type of media tracks. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Number of tracks. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#ad2eb84cbd881b86aa21e25fb17ce62a0" title="Get the number of formats of the specified track.">GetNumTrackFormats</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a87fea546782fca466f91c9dcaa89ad90" title="Get the index of the currently selected track of the given type.">GetSelectedTrack</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a8aef695961f5d33e70f1b1a50fbdb221" title="Select the active track of the given type.">SelectTrack</a> </dd></dl>
+
+</div>
+</div>
+<a id="a87fea546782fca466f91c9dcaa89ad90" name="a87fea546782fca466f91c9dcaa89ad90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87fea546782fca466f91c9dcaa89ad90">&#9670;&#160;</a></span>GetSelectedTrack()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 IMediaTracks::GetSelectedTrack </td>
+          <td>(</td>
+          <td class="paramtype">EMediaTrackType&#160;</td>
+          <td class="paramname"><em>TrackType</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the index of the currently selected track of the given type. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackType</td><td>The type of track to get. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The index of the selected track, or INDEX_NONE if no track is active. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#a5e6c79405d54ec1a089dab3e00e39dac" title="Get the number of media tracks of the given type.">GetNumTracks</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a8aef695961f5d33e70f1b1a50fbdb221" title="Select the active track of the given type.">SelectTrack</a> </dd></dl>
+
+</div>
+</div>
+<a id="a1ce2093b4fb536eeb24567c3dd4955a5" name="a1ce2093b4fb536eeb24567c3dd4955a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ce2093b4fb536eeb24567c3dd4955a5">&#9670;&#160;</a></span>GetTrackDisplayName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FText IMediaTracks::GetTrackDisplayName </td>
+          <td>(</td>
+          <td class="paramtype">EMediaTrackType&#160;</td>
+          <td class="paramname"><em>TrackType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>TrackIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the human readable name of the specified track. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackType</td><td>The type of track. </td></tr>
+    <tr><td class="paramname">TrackIndex</td><td>The index of the track (must be valid). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Display name. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#ae17a229219807b6bbbfa0b89e8834c90" title="Get the language tag of the specified track.">GetTrackLanguage</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#ac4da7875f9c54f817f1925d26e91034b" title="Get the internal name of the specified track.">GetTrackName</a> </dd></dl>
+
+</div>
+</div>
+<a id="a5ef66b74d7713ecf85164e7ac6464836" name="a5ef66b74d7713ecf85164e7ac6464836"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ef66b74d7713ecf85164e7ac6464836">&#9670;&#160;</a></span>GetTrackFormat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 IMediaTracks::GetTrackFormat </td>
+          <td>(</td>
+          <td class="paramtype">EMediaTrackType&#160;</td>
+          <td class="paramname"><em>TrackType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>TrackIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the index of the currently selected format of the given track type. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackType</td><td>The type of track. </td></tr>
+    <tr><td class="paramname">TrackIndex</td><td>The index of the track (must be valid). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The index of the selected format. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#ad2eb84cbd881b86aa21e25fb17ce62a0" title="Get the number of formats of the specified track.">GetNumTrackFormats</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a87fea546782fca466f91c9dcaa89ad90" title="Get the index of the currently selected track of the given type.">GetSelectedTrack</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a780be4bc30d7375cef11491fddd4a418" title="Select the active format on the specified track.">SetTrackFormat</a> </dd></dl>
+
+</div>
+</div>
+<a id="ae17a229219807b6bbbfa0b89e8834c90" name="ae17a229219807b6bbbfa0b89e8834c90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae17a229219807b6bbbfa0b89e8834c90">&#9670;&#160;</a></span>GetTrackLanguage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> IMediaTracks::GetTrackLanguage </td>
+          <td>(</td>
+          <td class="paramtype">EMediaTrackType&#160;</td>
+          <td class="paramname"><em>TrackType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>TrackIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the language tag of the specified track. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackType</td><td>The type of track. </td></tr>
+    <tr><td class="paramname">TrackIndex</td><td>The index of the track (must be valid). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Language tag, i.e. "en-US" for English, or "und" for undefined. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#a1ce2093b4fb536eeb24567c3dd4955a5" title="Get the human readable name of the specified track.">GetTrackDisplayName</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#ac4da7875f9c54f817f1925d26e91034b" title="Get the internal name of the specified track.">GetTrackName</a> </dd></dl>
+
+</div>
+</div>
+<a id="ac4da7875f9c54f817f1925d26e91034b" name="ac4da7875f9c54f817f1925d26e91034b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4da7875f9c54f817f1925d26e91034b">&#9670;&#160;</a></span>GetTrackName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> IMediaTracks::GetTrackName </td>
+          <td>(</td>
+          <td class="paramtype">EMediaTrackType&#160;</td>
+          <td class="paramname"><em>TrackType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>TrackIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the internal name of the specified track. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackType</td><td>The type of track. </td></tr>
+    <tr><td class="paramname">TrackIndex</td><td>The index of the track (must be valid). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Track name. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#a1ce2093b4fb536eeb24567c3dd4955a5" title="Get the human readable name of the specified track.">GetTrackDisplayName</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#ae17a229219807b6bbbfa0b89e8834c90" title="Get the language tag of the specified track.">GetTrackLanguage</a> </dd></dl>
+
+</div>
+</div>
+<a id="a2386d7e9391c25cea3030edd9b4e39c3" name="a2386d7e9391c25cea3030edd9b4e39c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2386d7e9391c25cea3030edd9b4e39c3">&#9670;&#160;</a></span>GetVideoTrackFormat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMediaTracks::GetVideoTrackFormat </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>TrackIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>FormatIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/de2/structFMediaVideoTrackFormat.html">FMediaVideoTrackFormat</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutFormat</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get details about the specified video track format. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackIndex</td><td>The index of the video track (must be valid). </td></tr>
+    <tr><td class="paramname">FormatIndex</td><td>The index of the track's format (must be valid). </td></tr>
+    <tr><td class="paramname">OutFormat</td><td>Will contain the format details. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true on success, false otherwise. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#a3699d8fba066037cfd41d6f255644f62" title="Get details about the specified audio track format.">GetAudioTrackFormat</a> </dd></dl>
+
+</div>
+</div>
+<a id="a8aef695961f5d33e70f1b1a50fbdb221" name="a8aef695961f5d33e70f1b1a50fbdb221"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8aef695961f5d33e70f1b1a50fbdb221">&#9670;&#160;</a></span>SelectTrack()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMediaTracks::SelectTrack </td>
+          <td>(</td>
+          <td class="paramtype">EMediaTrackType&#160;</td>
+          <td class="paramname"><em>TrackType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>TrackIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Select the active track of the given type. </p>
+<p >The selected track will use its currently active format. Active formats will be remembered on a per track basis. The first available format is active by default. To switch the track format, use SetTrackFormat instead.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackType</td><td>The type of track to select. </td></tr>
+    <tr><td class="paramname">TrackIndex</td><td>The index of the track to select, or INDEX_NONE to deselect. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the track was selected, false otherwise. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#a5e6c79405d54ec1a089dab3e00e39dac" title="Get the number of media tracks of the given type.">GetNumTracks</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a87fea546782fca466f91c9dcaa89ad90" title="Get the index of the currently selected track of the given type.">GetSelectedTrack</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a780be4bc30d7375cef11491fddd4a418" title="Select the active format on the specified track.">SetTrackFormat</a> </dd></dl>
+
+</div>
+</div>
+<a id="a780be4bc30d7375cef11491fddd4a418" name="a780be4bc30d7375cef11491fddd4a418"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a780be4bc30d7375cef11491fddd4a418">&#9670;&#160;</a></span>SetTrackFormat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMediaTracks::SetTrackFormat </td>
+          <td>(</td>
+          <td class="paramtype">EMediaTrackType&#160;</td>
+          <td class="paramname"><em>TrackType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>TrackIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>FormatIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Select the active format on the specified track. </p>
+<p >Selecting the format will not switch to the specified track. To switch tracks, use SelectTrack instead. If the track is already selected, the format change will be applied immediately.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackType</td><td>The type of track to update. </td></tr>
+    <tr><td class="paramname">TrackIndex</td><td>The index of the track to update (must be valid). </td></tr>
+    <tr><td class="paramname">FormatIndex</td><td>The index of the format to select (must be valid). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the format was selected, false otherwise. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#ad2eb84cbd881b86aa21e25fb17ce62a0" title="Get the number of formats of the specified track.">GetNumTrackFormats</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a5e6c79405d54ec1a089dab3e00e39dac" title="Get the number of media tracks of the given type.">GetNumTracks</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a5ef66b74d7713ecf85164e7ac6464836" title="Get the index of the currently selected format of the given track type.">GetTrackFormat</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a8aef695961f5d33e70f1b1a50fbdb221" title="Select the active track of the given type.">SelectTrack</a> </dd></dl>
+
+</div>
+</div>
+<a id="a7057a25f0a9b199b2f694dd15523cbb5" name="a7057a25f0a9b199b2f694dd15523cbb5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7057a25f0a9b199b2f694dd15523cbb5">&#9670;&#160;</a></span>SetVideoTrackFrameRate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMediaTracks::SetVideoTrackFrameRate </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>TrackIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>FormatIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>FrameRate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the frame rate of the specified video track. </p>
+<p >Note that most players may not support overriding the video frame rate. This feature is often only available on video capture media sources.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TrackIndex</td><td>The index of the track (must be valid). </td></tr>
+    <tr><td class="paramname">FormatIndex</td><td>Index of the track format (must be valid). </td></tr>
+    <tr><td class="paramname">FrameRate</td><td>The frame rate to set (must be in range of format's supported frame rates). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true on success, false otherwise. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d4d/classIMediaTracks.html#a5ef66b74d7713ecf85164e7ac6464836" title="Get the index of the currently selected format of the given track type.">GetTrackFormat</a>, <a class="el" href="../../d5/d4d/classIMediaTracks.html#a780be4bc30d7375cef11491fddd4a418" title="Select the active format on the specified track.">SetTrackFormat</a> </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IMediaTracks.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

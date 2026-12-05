@@ -1,0 +1,254 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IFileCacheHandle类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d5/d58/classIFileCacheHandle-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IFileCacheHandle类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>All methods may be safely called from multiple threads simultaneously, unless otherwise noted  
+ <a href="../../da/d8d/classIFileCacheHandle.html#details">更多...</a></p>
+
+<p><code>#include &lt;FileCache.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a103964cd0c83c454149ae5e1a7af2ccf"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../da/da2/classTRefCountPtr.html">IMemoryReadStreamRef</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d8d/classIFileCacheHandle.html#a103964cd0c83c454149ae5e1a7af2ccf">ReadData</a> (<a class="el" href="../../d4/d52/classTArray.html">FGraphEventArray</a> &amp;OutCompletionEvents, int64 Offset, int64 BytesToRead, EAsyncIOPriorityAndFlags Priority)=0</td></tr>
+<tr class="memdesc:a103964cd0c83c454149ae5e1a7af2ccf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read a byte range form the file.  <a href="../../da/d8d/classIFileCacheHandle.html#a103964cd0c83c454149ae5e1a7af2ccf">更多...</a><br /></td></tr>
+<tr class="separator:a103964cd0c83c454149ae5e1a7af2ccf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea3f25094f062ca72fdae4897aba4928"><td class="memItemLeft" align="right" valign="top"><a id="aea3f25094f062ca72fdae4897aba4928" name="aea3f25094f062ca72fdae4897aba4928"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>WaitAll</b> ()=0</td></tr>
+<tr class="memdesc:aea3f25094f062ca72fdae4897aba4928"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wait until all outstanding read requests complete. <br /></td></tr>
+<tr class="separator:aea3f25094f062ca72fdae4897aba4928"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:ade4aa4db370f2c0ab25deee41df51b40"><td class="memItemLeft" align="right" valign="top">static CORE_API <a class="el" href="../../da/d8d/classIFileCacheHandle.html">IFileCacheHandle</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d8d/classIFileCacheHandle.html#ade4aa4db370f2c0ab25deee41df51b40">CreateFileCacheHandle</a> (const TCHAR *InFileName)</td></tr>
+<tr class="memdesc:ade4aa4db370f2c0ab25deee41df51b40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a <a class="el" href="../../da/d8d/classIFileCacheHandle.html" title="All methods may be safely called from multiple threads simultaneously, unless otherwise noted">IFileCacheHandle</a> from a filename.  <a href="../../da/d8d/classIFileCacheHandle.html#ade4aa4db370f2c0ab25deee41df51b40">更多...</a><br /></td></tr>
+<tr class="separator:ade4aa4db370f2c0ab25deee41df51b40"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e038ea52afeb3f41ca30adcf2d4d757"><td class="memItemLeft" align="right" valign="top">static CORE_API <a class="el" href="../../da/d8d/classIFileCacheHandle.html">IFileCacheHandle</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d8d/classIFileCacheHandle.html#a5e038ea52afeb3f41ca30adcf2d4d757">CreateFileCacheHandle</a> (IAsyncReadFileHandle *FileHandle)</td></tr>
+<tr class="memdesc:a5e038ea52afeb3f41ca30adcf2d4d757"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a <a class="el" href="../../da/d8d/classIFileCacheHandle.html" title="All methods may be safely called from multiple threads simultaneously, unless otherwise noted">IFileCacheHandle</a> from a IAsyncReadFileHandle.  <a href="../../da/d8d/classIFileCacheHandle.html#a5e038ea52afeb3f41ca30adcf2d4d757">更多...</a><br /></td></tr>
+<tr class="separator:a5e038ea52afeb3f41ca30adcf2d4d757"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad099cac3d490265bfe9e9483689777b2"><td class="memItemLeft" align="right" valign="top"><a id="ad099cac3d490265bfe9e9483689777b2" name="ad099cac3d490265bfe9e9483689777b2"></a>
+static CORE_API uint32&#160;</td><td class="memItemRight" valign="bottom"><b>GetFileCacheSize</b> ()</td></tr>
+<tr class="memdesc:ad099cac3d490265bfe9e9483689777b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return size of underlying file cache in bytes. <br /></td></tr>
+<tr class="separator:ad099cac3d490265bfe9e9483689777b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >All methods may be safely called from multiple threads simultaneously, unless otherwise noted </p>
+<p >Also note, if you create several <a class="el" href="../../da/d8d/classIFileCacheHandle.html" title="All methods may be safely called from multiple threads simultaneously, unless otherwise noted">IFileCacheHandle</a>'s to the same file on separate threads these will be considered as individual separate files from the cache point of view and thus each will have their own cache data allocated. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ade4aa4db370f2c0ab25deee41df51b40" name="ade4aa4db370f2c0ab25deee41df51b40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade4aa4db370f2c0ab25deee41df51b40">&#9670;&#160;</a></span>CreateFileCacheHandle() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static CORE_API <a class="el" href="../../da/d8d/classIFileCacheHandle.html">IFileCacheHandle</a> * IFileCacheHandle::CreateFileCacheHandle </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>InFileName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a <a class="el" href="../../da/d8d/classIFileCacheHandle.html" title="All methods may be safely called from multiple threads simultaneously, unless otherwise noted">IFileCacheHandle</a> from a filename. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFileName</td><td>A path to a file. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A <a class="el" href="../../da/d8d/classIFileCacheHandle.html" title="All methods may be safely called from multiple threads simultaneously, unless otherwise noted">IFileCacheHandle</a> that can be used to make read requests. This will be a nullptr if the target file can not be accessed for any given reason. </dd></dl>
+
+</div>
+</div>
+<a id="a5e038ea52afeb3f41ca30adcf2d4d757" name="a5e038ea52afeb3f41ca30adcf2d4d757"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e038ea52afeb3f41ca30adcf2d4d757">&#9670;&#160;</a></span>CreateFileCacheHandle() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static CORE_API <a class="el" href="../../da/d8d/classIFileCacheHandle.html">IFileCacheHandle</a> * IFileCacheHandle::CreateFileCacheHandle </td>
+          <td>(</td>
+          <td class="paramtype">IAsyncReadFileHandle *&#160;</td>
+          <td class="paramname"><em>FileHandle</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a <a class="el" href="../../da/d8d/classIFileCacheHandle.html" title="All methods may be safely called from multiple threads simultaneously, unless otherwise noted">IFileCacheHandle</a> from a IAsyncReadFileHandle. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FileHandle</td><td>A valid IAsyncReadFileHandle that has already been created elsewhere. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A <a class="el" href="../../da/d8d/classIFileCacheHandle.html" title="All methods may be safely called from multiple threads simultaneously, unless otherwise noted">IFileCacheHandle</a> that can be used to make read requests. This will be a nullptr if the FileHandle was not valid. </dd></dl>
+
+</div>
+</div>
+<a id="a103964cd0c83c454149ae5e1a7af2ccf" name="a103964cd0c83c454149ae5e1a7af2ccf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a103964cd0c83c454149ae5e1a7af2ccf">&#9670;&#160;</a></span>ReadData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../da/da2/classTRefCountPtr.html">IMemoryReadStreamRef</a> IFileCacheHandle::ReadData </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">FGraphEventArray</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutCompletionEvents</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>Offset</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>BytesToRead</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EAsyncIOPriorityAndFlags&#160;</td>
+          <td class="paramname"><em>Priority</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Read a byte range form the file. </p>
+<p >This can be a high-throughput operation and done lots of times for small reads. The system will handle this efficiently. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutCompletionEvents</td><td>Must wait until these events are complete before returned data is valid </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Memory stream that contains the requested range. May return nullptr in rare cases if the request could not be serviced Data read from this stream will not be valid until all events returned in OutCompletionEvents are complete </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>FileCache.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

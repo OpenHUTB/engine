@@ -1,0 +1,168 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FStringTableRegistry类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d2/de9/classFStringTableRegistry-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FStringTableRegistry类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Singleton registry of known string table instances  
+ <a href="../../d0/d06/classFStringTableRegistry.html#details">更多...</a></p>
+
+<p><code>#include &lt;StringTableRegistry.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a40742d90595598e18351839a8f395f54"><td class="memItemLeft" align="right" valign="top"><a id="a40742d90595598e18351839a8f395f54" name="a40742d90595598e18351839a8f395f54"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>EnumerateStringTables</b> (const <a class="el" href="../../de/d23/classTFunctionRef.html">TFunctionRef</a>&lt; bool(const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;, const <a class="el" href="../../de/df2/classTSharedRef.html">FStringTableConstRef</a> &amp;)&gt; &amp;InEnumerator) const</td></tr>
+<tr class="memdesc:a40742d90595598e18351839a8f395f54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerate all registered string tables <br /></td></tr>
+<tr class="separator:a40742d90595598e18351839a8f395f54"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ee28ab027d0288b78b09e264d276adb"><td class="memItemLeft" align="right" valign="top"><a id="a7ee28ab027d0288b78b09e264d276adb" name="a7ee28ab027d0288b78b09e264d276adb"></a>
+<a class="el" href="../../d8/d2f/classTSharedPtr.html">FStringTablePtr</a>&#160;</td><td class="memItemRight" valign="bottom"><b>FindMutableStringTable</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTableId) const</td></tr>
+<tr class="memdesc:a7ee28ab027d0288b78b09e264d276adb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Try and find a string table with the given ID <br /></td></tr>
+<tr class="separator:a7ee28ab027d0288b78b09e264d276adb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16012b5571bc9b18eb8bfcc970375a21"><td class="memItemLeft" align="right" valign="top"><a id="a16012b5571bc9b18eb8bfcc970375a21" name="a16012b5571bc9b18eb8bfcc970375a21"></a>
+<a class="el" href="../../d8/d2f/classTSharedPtr.html">FStringTableConstPtr</a>&#160;</td><td class="memItemRight" valign="bottom"><b>FindStringTable</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTableId) const</td></tr>
+<tr class="memdesc:a16012b5571bc9b18eb8bfcc970375a21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Try and find a string table with the given ID <br /></td></tr>
+<tr class="separator:a16012b5571bc9b18eb8bfcc970375a21"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8382329bc940ed499729c2779d2906b4"><td class="memItemLeft" align="right" valign="top"><a id="a8382329bc940ed499729c2779d2906b4" name="a8382329bc940ed499729c2779d2906b4"></a>
+<a class="el" href="../../df/d1c/classUStringTable.html">UStringTable</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>FindStringTableAsset</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTableId) const</td></tr>
+<tr class="memdesc:a8382329bc940ed499729c2779d2906b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Try and find a string table asset with the given ID <br /></td></tr>
+<tr class="separator:a8382329bc940ed499729c2779d2906b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a391a50aede916bc5bbcd15de53ae1124"><td class="memItemLeft" align="right" valign="top"><a id="a391a50aede916bc5bbcd15de53ae1124" name="a391a50aede916bc5bbcd15de53ae1124"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>FindTableIdAndKey</b> (const FText &amp;InText, <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;OutTableId, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutKey) const</td></tr>
+<tr class="memdesc:a391a50aede916bc5bbcd15de53ae1124"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given an FText, try and find the table ID and key for it <br /></td></tr>
+<tr class="separator:a391a50aede916bc5bbcd15de53ae1124"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a586ee185092fe656ef8a2ddd70d3a8a2"><td class="memItemLeft" align="right" valign="top"><a id="a586ee185092fe656ef8a2ddd70d3a8a2" name="a586ee185092fe656ef8a2ddd70d3a8a2"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>FindTableIdAndKey</b> (const <a class="el" href="../../de/df2/classTSharedRef.html">FTextDisplayStringRef</a> &amp;InDisplayString, <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;OutTableId, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutKey) const</td></tr>
+<tr class="memdesc:a586ee185092fe656ef8a2ddd70d3a8a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given an FText display string, try and find the table ID and key for it <br /></td></tr>
+<tr class="separator:a586ee185092fe656ef8a2ddd70d3a8a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a289a9cffae230b5607f3fc31dd4567c2"><td class="memItemLeft" align="right" valign="top"><a id="a289a9cffae230b5607f3fc31dd4567c2" name="a289a9cffae230b5607f3fc31dd4567c2"></a>
+FText&#160;</td><td class="memItemRight" valign="bottom"><b>Internal_FindLocTableEntry</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTableId, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InKey, const EStringTableLoadingPolicy InLoadingPolicy) const</td></tr>
+<tr class="memdesc:a289a9cffae230b5607f3fc31dd4567c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Internal function called by LOCTABLE to find the entry with by the given key within the given string table (redirects, will load assets if needed, and returns a dummy FText if not found) <br /></td></tr>
+<tr class="separator:a289a9cffae230b5607f3fc31dd4567c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afaa30a336fc78475c52d931520547020"><td class="memItemLeft" align="right" valign="top"><a id="afaa30a336fc78475c52d931520547020" name="afaa30a336fc78475c52d931520547020"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Internal_LocTableFromFile</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTableId, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InNamespace, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InFilePath, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InRootPath)</td></tr>
+<tr class="memdesc:afaa30a336fc78475c52d931520547020"><td class="mdescLeft">&#160;</td><td class="mdescRight">Internal function called by LOCTABLE_FROMFILE_X to create and register a <a class="el" href="../../d3/d55/classFStringTable.html" title="String table implementation.">FStringTable</a> instance that has been populated from a file <br /></td></tr>
+<tr class="separator:afaa30a336fc78475c52d931520547020"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad98412a3a780c009be2165621b821915"><td class="memItemLeft" align="right" valign="top"><a id="ad98412a3a780c009be2165621b821915" name="ad98412a3a780c009be2165621b821915"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Internal_NewLocTable</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTableId, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InNamespace)</td></tr>
+<tr class="memdesc:ad98412a3a780c009be2165621b821915"><td class="mdescLeft">&#160;</td><td class="mdescRight">Internal function called by LOCTABLE_NEW to create and register a new <a class="el" href="../../d3/d55/classFStringTable.html" title="String table implementation.">FStringTable</a> instance <br /></td></tr>
+<tr class="separator:ad98412a3a780c009be2165621b821915"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67385c516fddaa400d333ba82a96dfc9"><td class="memItemLeft" align="right" valign="top"><a id="a67385c516fddaa400d333ba82a96dfc9" name="a67385c516fddaa400d333ba82a96dfc9"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Internal_SetLocTableEntry</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTableId, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InKey, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InSourceString)</td></tr>
+<tr class="memdesc:a67385c516fddaa400d333ba82a96dfc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Internal function called by LOCTABLE_SETSTRING to set the entry denoted by the given key to the given source string, within the given string table (table must have been registered already) <br /></td></tr>
+<tr class="separator:a67385c516fddaa400d333ba82a96dfc9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af382198ffcaa346a43826b67629167ec"><td class="memItemLeft" align="right" valign="top"><a id="af382198ffcaa346a43826b67629167ec" name="af382198ffcaa346a43826b67629167ec"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Internal_SetLocTableEntryMetaData</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTableId, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InKey, const <a class="el" href="../../d0/d53/classFName.html">FName</a> InMetaDataId, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InMetaData)</td></tr>
+<tr class="memdesc:af382198ffcaa346a43826b67629167ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Internal function called by LOCTABLE_SETMETA to set meta-data for the entry denoted by the given key, within the given string table (table must have been registered already) <br /></td></tr>
+<tr class="separator:af382198ffcaa346a43826b67629167ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab806052fa2466a57a8c20c0f0d5ee6cb"><td class="memItemLeft" align="right" valign="top"><a id="ab806052fa2466a57a8c20c0f0d5ee6cb" name="ab806052fa2466a57a8c20c0f0d5ee6cb"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>LogMissingStringTableEntry</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTableId, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InKey)</td></tr>
+<tr class="memdesc:ab806052fa2466a57a8c20c0f0d5ee6cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Log a missing string table entry (will only log each missing entry once to avoid spam) <br /></td></tr>
+<tr class="separator:ab806052fa2466a57a8c20c0f0d5ee6cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af59138f422804a2a6074f668e853938f"><td class="memItemLeft" align="right" valign="top"><a id="af59138f422804a2a6074f668e853938f" name="af59138f422804a2a6074f668e853938f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RegisterStringTable</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTableId, <a class="el" href="../../de/df2/classTSharedRef.html">FStringTableRef</a> InTable)</td></tr>
+<tr class="memdesc:af59138f422804a2a6074f668e853938f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a string table with the given ID <br /></td></tr>
+<tr class="separator:af59138f422804a2a6074f668e853938f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2838a3bcc289c763845ffbd18315a816"><td class="memItemLeft" align="right" valign="top"><a id="a2838a3bcc289c763845ffbd18315a816" name="a2838a3bcc289c763845ffbd18315a816"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UnregisterStringTable</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTableId)</td></tr>
+<tr class="memdesc:a2838a3bcc289c763845ffbd18315a816"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregister a string table with the given ID <br /></td></tr>
+<tr class="separator:a2838a3bcc289c763845ffbd18315a816"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a9ddadfb8fe1a88f8bdb9aeee95784ff2"><td class="memItemLeft" align="right" valign="top"><a id="a9ddadfb8fe1a88f8bdb9aeee95784ff2" name="a9ddadfb8fe1a88f8bdb9aeee95784ff2"></a>
+static <a class="el" href="../../d0/d06/classFStringTableRegistry.html">FStringTableRegistry</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>Get</b> ()</td></tr>
+<tr class="memdesc:a9ddadfb8fe1a88f8bdb9aeee95784ff2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Singleton accessor <br /></td></tr>
+<tr class="separator:a9ddadfb8fe1a88f8bdb9aeee95784ff2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Singleton registry of known string table instances </p>
+</div><hr/>该类的文档由以下文件生成:<ul>
+<li>StringTableRegistry.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

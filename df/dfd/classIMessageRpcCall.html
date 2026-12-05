@@ -1,0 +1,414 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IMessageRpcCall类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d8/d55/classIMessageRpcCall-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IMessageRpcCall类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for RPC calls.  
+ <a href="../../df/dfd/classIMessageRpcCall.html#details">更多...</a></p>
+
+<p><code>#include &lt;IMessageRpcCall.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a149876f2442a27d9b22c1fb3abee666d"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dfd/classIMessageRpcCall.html#a149876f2442a27d9b22c1fb3abee666d">Complete</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d85/classIMessageContext.html">IMessageContext</a>, ESPMode::ThreadSafe &gt; &amp;ResponseContext)=0</td></tr>
+<tr class="memdesc:a149876f2442a27d9b22c1fb3abee666d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Complete the request and set its result, if available.  <a href="../../df/dfd/classIMessageRpcCall.html#a149876f2442a27d9b22c1fb3abee666d">更多...</a><br /></td></tr>
+<tr class="separator:a149876f2442a27d9b22c1fb3abee666d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4cc935a1d6d351d3dfe1005e2013a0aa"><td class="memItemLeft" align="right" valign="top">virtual void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dfd/classIMessageRpcCall.html#a4cc935a1d6d351d3dfe1005e2013a0aa">ConstructMessage</a> () const =0</td></tr>
+<tr class="memdesc:a4cc935a1d6d351d3dfe1005e2013a0aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a new message based on the call message template.  <a href="../../df/dfd/classIMessageRpcCall.html#a4cc935a1d6d351d3dfe1005e2013a0aa">更多...</a><br /></td></tr>
+<tr class="separator:a4cc935a1d6d351d3dfe1005e2013a0aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a380b679c1d05d17400c67e7546ff34d9"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dfd/classIMessageRpcCall.html#a380b679c1d05d17400c67e7546ff34d9">GetId</a> () const =0</td></tr>
+<tr class="memdesc:a380b679c1d05d17400c67e7546ff34d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the call's unique identifier.  <a href="../../df/dfd/classIMessageRpcCall.html#a380b679c1d05d17400c67e7546ff34d9">更多...</a><br /></td></tr>
+<tr class="separator:a380b679c1d05d17400c67e7546ff34d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c064bd825f0dfcab9d9d606d6d09415"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dfd/classIMessageRpcCall.html#a6c064bd825f0dfcab9d9d606d6d09415">GetLastUpdated</a> () const =0</td></tr>
+<tr class="memdesc:a6c064bd825f0dfcab9d9d606d6d09415"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the time at which the request was last updated by the server.  <a href="../../df/dfd/classIMessageRpcCall.html#a6c064bd825f0dfcab9d9d606d6d09415">更多...</a><br /></td></tr>
+<tr class="separator:a6c064bd825f0dfcab9d9d606d6d09415"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8dd587c764f5f24eae5f66e0e03e41e1"><td class="memItemLeft" align="right" valign="top">virtual void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dfd/classIMessageRpcCall.html#a8dd587c764f5f24eae5f66e0e03e41e1">GetMessageTemplate</a> () const =0</td></tr>
+<tr class="memdesc:a8dd587c764f5f24eae5f66e0e03e41e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the request message template.  <a href="../../df/dfd/classIMessageRpcCall.html#a8dd587c764f5f24eae5f66e0e03e41e1">更多...</a><br /></td></tr>
+<tr class="separator:a8dd587c764f5f24eae5f66e0e03e41e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0446a44006e43fcf6b67081810fe227"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d51/classUScriptStruct.html">UScriptStruct</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dfd/classIMessageRpcCall.html#af0446a44006e43fcf6b67081810fe227">GetMessageType</a> () const =0</td></tr>
+<tr class="memdesc:af0446a44006e43fcf6b67081810fe227"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the type of the request message.  <a href="../../df/dfd/classIMessageRpcCall.html#af0446a44006e43fcf6b67081810fe227">更多...</a><br /></td></tr>
+<tr class="separator:af0446a44006e43fcf6b67081810fe227"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae066fa694e2ac80c32a039eae5130e67"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dfd/classIMessageRpcCall.html#ae066fa694e2ac80c32a039eae5130e67">GetTimeCreated</a> () const =0</td></tr>
+<tr class="memdesc:ae066fa694e2ac80c32a039eae5130e67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the time at which the request was created.  <a href="../../df/dfd/classIMessageRpcCall.html#ae066fa694e2ac80c32a039eae5130e67">更多...</a><br /></td></tr>
+<tr class="separator:ae066fa694e2ac80c32a039eae5130e67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a801f69400cb22ca79766a5b81f2f742d"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dfd/classIMessageRpcCall.html#a801f69400cb22ca79766a5b81f2f742d">TimeOut</a> ()=0</td></tr>
+<tr class="memdesc:a801f69400cb22ca79766a5b81f2f742d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Time out the request.  <a href="../../df/dfd/classIMessageRpcCall.html#a801f69400cb22ca79766a5b81f2f742d">更多...</a><br /></td></tr>
+<tr class="separator:a801f69400cb22ca79766a5b81f2f742d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1aed82c682d1c23c50274984d7c0606"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dfd/classIMessageRpcCall.html#aa1aed82c682d1c23c50274984d7c0606">UpdateProgress</a> (float InCompletion, const FText &amp;InStatusText)=0</td></tr>
+<tr class="memdesc:aa1aed82c682d1c23c50274984d7c0606"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the current progress.  <a href="../../df/dfd/classIMessageRpcCall.html#aa1aed82c682d1c23c50274984d7c0606">更多...</a><br /></td></tr>
+<tr class="separator:aa1aed82c682d1c23c50274984d7c0606"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a8617bcd2dfaecadd619f899b41c437"><td class="memItemLeft" align="right" valign="top"><a id="a2a8617bcd2dfaecadd619f899b41c437" name="a2a8617bcd2dfaecadd619f899b41c437"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IMessageRpcCall</b> ()</td></tr>
+<tr class="memdesc:a2a8617bcd2dfaecadd619f899b41c437"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:a2a8617bcd2dfaecadd619f899b41c437"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for RPC calls. </p>
+<p >Every time an RPC call is made, a request message containing the call parameters is sent to the remote endpoint. While the remote endpoint is executing the call, it may send back progress updates in regular intervals. Once the call is complete, the remote endpoint sends a response message containing the result. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a149876f2442a27d9b22c1fb3abee666d" name="a149876f2442a27d9b22c1fb3abee666d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a149876f2442a27d9b22c1fb3abee666d">&#9670;&#160;</a></span>Complete()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageRpcCall::Complete </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d85/classIMessageContext.html">IMessageContext</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>ResponseContext</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Complete the request and set its result, if available. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ResponseContext</td><td>The context of the response message. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../df/dfd/classIMessageRpcCall.html#a801f69400cb22ca79766a5b81f2f742d" title="Time out the request.">TimeOut</a> </dd></dl>
+
+</div>
+</div>
+<a id="a4cc935a1d6d351d3dfe1005e2013a0aa" name="a4cc935a1d6d351d3dfe1005e2013a0aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4cc935a1d6d351d3dfe1005e2013a0aa">&#9670;&#160;</a></span>ConstructMessage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void * IMessageRpcCall::ConstructMessage </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructs a new message based on the call message template. </p>
+<p >Ownership of the message belongs to the caller.</p>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the request message. </dd></dl>
+
+</div>
+</div>
+<a id="a380b679c1d05d17400c67e7546ff34d9" name="a380b679c1d05d17400c67e7546ff34d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a380b679c1d05d17400c67e7546ff34d9">&#9670;&#160;</a></span>GetId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &amp; IMessageRpcCall::GetId </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the call's unique identifier. </p>
+<dl class="section return"><dt>返回</dt><dd>Call identifier. </dd></dl>
+
+</div>
+</div>
+<a id="a6c064bd825f0dfcab9d9d606d6d09415" name="a6c064bd825f0dfcab9d9d606d6d09415"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c064bd825f0dfcab9d9d606d6d09415">&#9670;&#160;</a></span>GetLastUpdated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a> IMessageRpcCall::GetLastUpdated </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the time at which the request was last updated by the server. </p>
+<dl class="section return"><dt>返回</dt><dd>Update time. </dd></dl>
+
+</div>
+</div>
+<a id="a8dd587c764f5f24eae5f66e0e03e41e1" name="a8dd587c764f5f24eae5f66e0e03e41e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8dd587c764f5f24eae5f66e0e03e41e1">&#9670;&#160;</a></span>GetMessageTemplate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void * IMessageRpcCall::GetMessageTemplate </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the request message template. </p>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the request message template. </dd></dl>
+
+</div>
+</div>
+<a id="af0446a44006e43fcf6b67081810fe227" name="af0446a44006e43fcf6b67081810fe227"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0446a44006e43fcf6b67081810fe227">&#9670;&#160;</a></span>GetMessageType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d51/classUScriptStruct.html">UScriptStruct</a> * IMessageRpcCall::GetMessageType </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the type of the request message. </p>
+<dl class="section return"><dt>返回</dt><dd>Request message type. </dd></dl>
+
+</div>
+</div>
+<a id="ae066fa694e2ac80c32a039eae5130e67" name="ae066fa694e2ac80c32a039eae5130e67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae066fa694e2ac80c32a039eae5130e67">&#9670;&#160;</a></span>GetTimeCreated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a> IMessageRpcCall::GetTimeCreated </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the time at which the request was created. </p>
+<dl class="section return"><dt>返回</dt><dd>Creation time. </dd></dl>
+
+</div>
+</div>
+<a id="a801f69400cb22ca79766a5b81f2f742d" name="a801f69400cb22ca79766a5b81f2f742d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a801f69400cb22ca79766a5b81f2f742d">&#9670;&#160;</a></span>TimeOut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageRpcCall::TimeOut </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Time out the request. </p>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../df/dfd/classIMessageRpcCall.html#a149876f2442a27d9b22c1fb3abee666d" title="Complete the request and set its result, if available.">Complete</a> </dd></dl>
+
+</div>
+</div>
+<a id="aa1aed82c682d1c23c50274984d7c0606" name="aa1aed82c682d1c23c50274984d7c0606"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1aed82c682d1c23c50274984d7c0606">&#9670;&#160;</a></span>UpdateProgress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageRpcCall::UpdateProgress </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>InCompletion</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FText &amp;&#160;</td>
+          <td class="paramname"><em>InStatusText</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Update the current progress. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InCompletion</td><td>The new completion percentage. </td></tr>
+    <tr><td class="paramname">InStatusText</td><td>The new status text. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IMessageRpcCall.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

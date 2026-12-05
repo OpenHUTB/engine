@@ -1,0 +1,346 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IToolsContextTransactionsAPI类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d7/d86/classIToolsContextTransactionsAPI-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IToolsContextTransactionsAPI类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Users of the Tools Framework need to implement <a class="el" href="../../d9/d4a/classIToolsContextTransactionsAPI.html" title="Users of the Tools Framework need to implement IToolsContextTransactionsAPI so that the Tools have th...">IToolsContextTransactionsAPI</a> so that the Tools have the ability to create Transactions and emit Changes.  
+ <a href="../../d9/d4a/classIToolsContextTransactionsAPI.html#details">更多...</a></p>
+
+<p><code>#include &lt;ToolContextInterfaces.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a62e8514b0d67dcc3bd029202f46ad233"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d4a/classIToolsContextTransactionsAPI.html#a62e8514b0d67dcc3bd029202f46ad233">AppendChange</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *TargetObject, TUniquePtr&lt; <a class="el" href="../../df/de9/classFToolCommandChange.html">FToolCommandChange</a> &gt; Change, const FText &amp;Description)=0</td></tr>
+<tr class="memdesc:a62e8514b0d67dcc3bd029202f46ad233"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insert an <a class="el" href="../../d7/d95/classFChange.html" title="FChange modifies a UObject and is meant to be used to implement undo/redo.">FChange</a> into the transaction history in the current Context.  <a href="../../d9/d4a/classIToolsContextTransactionsAPI.html#a62e8514b0d67dcc3bd029202f46ad233">更多...</a><br /></td></tr>
+<tr class="separator:a62e8514b0d67dcc3bd029202f46ad233"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a304b0b81ab38143ccad762eaa84bdea3"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d4a/classIToolsContextTransactionsAPI.html#a304b0b81ab38143ccad762eaa84bdea3">BeginUndoTransaction</a> (const FText &amp;Description)=0</td></tr>
+<tr class="memdesc:a304b0b81ab38143ccad762eaa84bdea3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Begin a Transaction, whatever this means in the current Context.  <a href="../../d9/d4a/classIToolsContextTransactionsAPI.html#a304b0b81ab38143ccad762eaa84bdea3">更多...</a><br /></td></tr>
+<tr class="separator:a304b0b81ab38143ccad762eaa84bdea3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a91ccc9bc91dee1eaf5c5edc1fbb83032"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d4a/classIToolsContextTransactionsAPI.html#a91ccc9bc91dee1eaf5c5edc1fbb83032">DisplayMessage</a> (const FText &amp;Message, EToolMessageLevel Level)=0</td></tr>
+<tr class="memdesc:a91ccc9bc91dee1eaf5c5edc1fbb83032"><td class="mdescLeft">&#160;</td><td class="mdescRight">Request that context display message information.  <a href="../../d9/d4a/classIToolsContextTransactionsAPI.html#a91ccc9bc91dee1eaf5c5edc1fbb83032">更多...</a><br /></td></tr>
+<tr class="separator:a91ccc9bc91dee1eaf5c5edc1fbb83032"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58c36d565f50d590b60821932bcc228a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d4a/classIToolsContextTransactionsAPI.html#a58c36d565f50d590b60821932bcc228a">EndUndoTransaction</a> ()=0</td></tr>
+<tr class="memdesc:a58c36d565f50d590b60821932bcc228a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Complete the Transaction.  <a href="../../d9/d4a/classIToolsContextTransactionsAPI.html#a58c36d565f50d590b60821932bcc228a">更多...</a><br /></td></tr>
+<tr class="separator:a58c36d565f50d590b60821932bcc228a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a119f7873665b6b7451e25919c10adae7"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d4a/classIToolsContextTransactionsAPI.html#a119f7873665b6b7451e25919c10adae7">PostInvalidation</a> ()=0</td></tr>
+<tr class="memdesc:a119f7873665b6b7451e25919c10adae7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Forward an invalidation request from Tools framework, to cause repaint/etc.  <a href="../../d9/d4a/classIToolsContextTransactionsAPI.html#a119f7873665b6b7451e25919c10adae7">更多...</a><br /></td></tr>
+<tr class="separator:a119f7873665b6b7451e25919c10adae7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ada0ec75a519eae47f98409300a0b1591"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d4a/classIToolsContextTransactionsAPI.html#ada0ec75a519eae47f98409300a0b1591">RequestSelectionChange</a> (const <a class="el" href="../../dc/d77/structFSelectedOjectsChangeList.html">FSelectedOjectsChangeList</a> &amp;SelectionChange)=0</td></tr>
+<tr class="memdesc:ada0ec75a519eae47f98409300a0b1591"><td class="mdescLeft">&#160;</td><td class="mdescRight">Request a modification to the current selected objects  <a href="../../d9/d4a/classIToolsContextTransactionsAPI.html#ada0ec75a519eae47f98409300a0b1591">更多...</a><br /></td></tr>
+<tr class="separator:ada0ec75a519eae47f98409300a0b1591"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Users of the Tools Framework need to implement <a class="el" href="../../d9/d4a/classIToolsContextTransactionsAPI.html" title="Users of the Tools Framework need to implement IToolsContextTransactionsAPI so that the Tools have th...">IToolsContextTransactionsAPI</a> so that the Tools have the ability to create Transactions and emit Changes. </p>
+<p >Note that this is technically optional, but that undo/redo won't be supported without it. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a62e8514b0d67dcc3bd029202f46ad233" name="a62e8514b0d67dcc3bd029202f46ad233"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62e8514b0d67dcc3bd029202f46ad233">&#9670;&#160;</a></span>AppendChange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IToolsContextTransactionsAPI::AppendChange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>TargetObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TUniquePtr&lt; <a class="el" href="../../df/de9/classFToolCommandChange.html">FToolCommandChange</a> &gt;&#160;</td>
+          <td class="paramname"><em>Change</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FText &amp;&#160;</td>
+          <td class="paramname"><em>Description</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Insert an <a class="el" href="../../d7/d95/classFChange.html" title="FChange modifies a UObject and is meant to be used to implement undo/redo.">FChange</a> into the transaction history in the current Context. </p>
+<p >This cannot be called between Begin/EndUndoTransaction, the <a class="el" href="../../d7/d95/classFChange.html" title="FChange modifies a UObject and is meant to be used to implement undo/redo.">FChange</a> should be automatically inserted into a Transaction. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TargetObject</td><td>The <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> this Change is applied to </td></tr>
+    <tr><td class="paramname">Change</td><td>The Change implementation </td></tr>
+    <tr><td class="paramname">Description</td><td>text description of the transaction that could be shown to user </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a304b0b81ab38143ccad762eaa84bdea3" name="a304b0b81ab38143ccad762eaa84bdea3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a304b0b81ab38143ccad762eaa84bdea3">&#9670;&#160;</a></span>BeginUndoTransaction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IToolsContextTransactionsAPI::BeginUndoTransaction </td>
+          <td>(</td>
+          <td class="paramtype">const FText &amp;&#160;</td>
+          <td class="paramname"><em>Description</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Begin a Transaction, whatever this means in the current Context. </p>
+<p >For example in the Editor it means open a GEditor Transaction. You must call <a class="el" href="../../d9/d4a/classIToolsContextTransactionsAPI.html#a58c36d565f50d590b60821932bcc228a" title="Complete the Transaction.">EndUndoTransaction()</a> after calling this. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Description</td><td>text description of the transaction that could be shown to user </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a91ccc9bc91dee1eaf5c5edc1fbb83032" name="a91ccc9bc91dee1eaf5c5edc1fbb83032"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91ccc9bc91dee1eaf5c5edc1fbb83032">&#9670;&#160;</a></span>DisplayMessage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IToolsContextTransactionsAPI::DisplayMessage </td>
+          <td>(</td>
+          <td class="paramtype">const FText &amp;&#160;</td>
+          <td class="paramname"><em>Message</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EToolMessageLevel&#160;</td>
+          <td class="paramname"><em>Level</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Request that context display message information. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Message</td><td>text of message </td></tr>
+    <tr><td class="paramname">Level</td><td>severity level of message </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a58c36d565f50d590b60821932bcc228a" name="a58c36d565f50d590b60821932bcc228a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58c36d565f50d590b60821932bcc228a">&#9670;&#160;</a></span>EndUndoTransaction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IToolsContextTransactionsAPI::EndUndoTransaction </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Complete the Transaction. </p>
+<p >Assumption is that Begin/End are called in pairs. </p>
+
+</div>
+</div>
+<a id="a119f7873665b6b7451e25919c10adae7" name="a119f7873665b6b7451e25919c10adae7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a119f7873665b6b7451e25919c10adae7">&#9670;&#160;</a></span>PostInvalidation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IToolsContextTransactionsAPI::PostInvalidation </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Forward an invalidation request from Tools framework, to cause repaint/etc. </p>
+<p >This is not always necessary but in some situations (eg in Non-Realtime mode in Editor) a redraw will not happen every frame. See <a class="el" href="../../d6/d3c/classUInputRouter.html" title="UInputRouter mediates between a higher-level input event source (eg like an FEdMode) and a set of Inp...">UInputRouter</a> for options to enable auto-invalidation. </p>
+
+</div>
+</div>
+<a id="ada0ec75a519eae47f98409300a0b1591" name="ada0ec75a519eae47f98409300a0b1591"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada0ec75a519eae47f98409300a0b1591">&#9670;&#160;</a></span>RequestSelectionChange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IToolsContextTransactionsAPI::RequestSelectionChange </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dc/d77/structFSelectedOjectsChangeList.html">FSelectedOjectsChangeList</a> &amp;&#160;</td>
+          <td class="paramname"><em>SelectionChange</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Request a modification to the current selected objects </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SelectionChange</td><td>desired modification to current selection </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the selection change could be applied </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ToolContextInterfaces.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

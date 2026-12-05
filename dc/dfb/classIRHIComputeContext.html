@@ -1,0 +1,564 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IRHIComputeContext类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../da/d29/classIRHIComputeContext-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IRHIComputeContext类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Context that is capable of doing Compute work.  
+ <a href="../../dc/dfb/classIRHIComputeContext.html#details">更多...</a></p>
+
+<p><code>#include &lt;RHIContext.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 IRHIComputeContext 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../dc/dfb/classIRHIComputeContext.png" usemap="#IRHIComputeContext_map" alt=""/>
+  <map id="IRHIComputeContext_map" name="IRHIComputeContext_map">
+<area href="../../d1/d5a/classIRHICommandContext.html" title="The interface RHI command context." alt="IRHICommandContext" shape="rect" coords="89,56,257,80"/>
+<area href="../../dc/d0d/classFEmptyDynamicRHI.html" title="The interface which is implemented by the dynamically bound RHI." alt="FEmptyDynamicRHI" shape="rect" coords="0,112,168,136"/>
+<area href="../../d3/d0f/classFMetalRHICommandContext.html" title="The interface RHI command context." alt="FMetalRHICommandContext" shape="rect" coords="178,112,346,136"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a9aa77e370dd95e12b09acc2844be0cc6"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dfb/classIRHIComputeContext.html#a9aa77e370dd95e12b09acc2844be0cc6">RHIClearUAVFloat</a> (FRHIUnorderedAccessView *UnorderedAccessViewRHI, const FVector4 &amp;Values)=0</td></tr>
+<tr class="memdesc:a9aa77e370dd95e12b09acc2844be0cc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears a UAV to the multi-channel floating point value provided.  <a href="../../dc/dfb/classIRHIComputeContext.html#a9aa77e370dd95e12b09acc2844be0cc6">更多...</a><br /></td></tr>
+<tr class="separator:a9aa77e370dd95e12b09acc2844be0cc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:add802a4c3592da5518a85e3cfcc962a8"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dfb/classIRHIComputeContext.html#add802a4c3592da5518a85e3cfcc962a8">RHIClearUAVUint</a> (FRHIUnorderedAccessView *UnorderedAccessViewRHI, const FUintVector4 &amp;Values)=0</td></tr>
+<tr class="memdesc:add802a4c3592da5518a85e3cfcc962a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears a UAV to the multi-component unsigned integer value provided.  <a href="../../dc/dfb/classIRHIComputeContext.html#add802a4c3592da5518a85e3cfcc962a8">更多...</a><br /></td></tr>
+<tr class="separator:add802a4c3592da5518a85e3cfcc962a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb8de40258ecd6aaaff4ec542ef12c29"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dfb/classIRHIComputeContext.html#aeb8de40258ecd6aaaff4ec542ef12c29">RHICopyToStagingBuffer</a> (FRHIVertexBuffer *SourceBufferRHI, FRHIStagingBuffer *DestinationStagingBufferRHI, uint32 InOffset, uint32 InNumBytes)</td></tr>
+<tr class="memdesc:aeb8de40258ecd6aaaff4ec542ef12c29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs a copy of the data in 'SourceBuffer' to 'DestinationStagingBuffer.  <a href="../../dc/dfb/classIRHIComputeContext.html#aeb8de40258ecd6aaaff4ec542ef12c29">更多...</a><br /></td></tr>
+<tr class="separator:aeb8de40258ecd6aaaff4ec542ef12c29"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a19e5a6facbae4f4705d8e74eca759d08"><td class="memItemLeft" align="right" valign="top"><a id="a19e5a6facbae4f4705d8e74eca759d08" name="a19e5a6facbae4f4705d8e74eca759d08"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RHIInvalidateCachedState</b> ()</td></tr>
+<tr class="memdesc:a19e5a6facbae4f4705d8e74eca759d08"><td class="mdescLeft">&#160;</td><td class="mdescRight">Some RHI implementations (OpenGL) cache render state internally Signal to RHI that cached state is no longer valid <br /></td></tr>
+<tr class="separator:a19e5a6facbae4f4705d8e74eca759d08"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36c4bd6e1360b27595cfc8388d0daf4e"><td class="memItemLeft" align="right" valign="top"><a id="a36c4bd6e1360b27595cfc8388d0daf4e" name="a36c4bd6e1360b27595cfc8388d0daf4e"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RHISetComputeShader</b> (FRHIComputeShader *ComputeShader)=0</td></tr>
+<tr class="memdesc:a36c4bd6e1360b27595cfc8388d0daf4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the current compute shader. <br /></td></tr>
+<tr class="separator:a36c4bd6e1360b27595cfc8388d0daf4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a153dde37a6065896609eaf5e1ea5a3ad"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dfb/classIRHIComputeContext.html#a153dde37a6065896609eaf5e1ea5a3ad">RHISetShaderSampler</a> (FRHIComputeShader *ComputeShader, uint32 SamplerIndex, FRHISamplerState *NewState)=0</td></tr>
+<tr class="memdesc:a153dde37a6065896609eaf5e1ea5a3ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets sampler state.  <a href="../../dc/dfb/classIRHIComputeContext.html#a153dde37a6065896609eaf5e1ea5a3ad">更多...</a><br /></td></tr>
+<tr class="separator:a153dde37a6065896609eaf5e1ea5a3ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a494f23c3babc56f91c90395fc04ebe2e"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dfb/classIRHIComputeContext.html#a494f23c3babc56f91c90395fc04ebe2e">RHISetShaderTexture</a> (FRHIComputeShader *PixelShader, uint32 TextureIndex, FRHITexture *NewTexture)=0</td></tr>
+<tr class="memdesc:a494f23c3babc56f91c90395fc04ebe2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the shader resource view of a surface.  <a href="../../dc/dfb/classIRHIComputeContext.html#a494f23c3babc56f91c90395fc04ebe2e">更多...</a><br /></td></tr>
+<tr class="separator:a494f23c3babc56f91c90395fc04ebe2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7fd26b851b4cc1b6244303c126ef4706"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dfb/classIRHIComputeContext.html#a7fd26b851b4cc1b6244303c126ef4706">RHISetUAVParameter</a> (FRHIComputeShader *ComputeShader, uint32 UAVIndex, FRHIUnorderedAccessView *UAV)=0</td></tr>
+<tr class="memdesc:a7fd26b851b4cc1b6244303c126ef4706"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a compute shader UAV parameter.  <a href="../../dc/dfb/classIRHIComputeContext.html#a7fd26b851b4cc1b6244303c126ef4706">更多...</a><br /></td></tr>
+<tr class="separator:a7fd26b851b4cc1b6244303c126ef4706"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae947cc1dd610d3ec96f04da48b794b35"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dfb/classIRHIComputeContext.html#ae947cc1dd610d3ec96f04da48b794b35">RHISetUAVParameter</a> (FRHIComputeShader *ComputeShader, uint32 UAVIndex, FRHIUnorderedAccessView *UAV, uint32 InitialCount)=0</td></tr>
+<tr class="memdesc:ae947cc1dd610d3ec96f04da48b794b35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a compute shader counted UAV parameter and initial count  <a href="../../dc/dfb/classIRHIComputeContext.html#ae947cc1dd610d3ec96f04da48b794b35">更多...</a><br /></td></tr>
+<tr class="separator:ae947cc1dd610d3ec96f04da48b794b35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad16cc13135b7e5e50d5694b12625ca31"><td class="memItemLeft" align="right" valign="top"><a id="ad16cc13135b7e5e50d5694b12625ca31" name="ad16cc13135b7e5e50d5694b12625ca31"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RHISubmitCommandsHint</b> ()=0</td></tr>
+<tr class="memdesc:ad16cc13135b7e5e50d5694b12625ca31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Submit the current command buffer to the GPU if possible. <br /></td></tr>
+<tr class="separator:ad16cc13135b7e5e50d5694b12625ca31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad100aa1f0e1b60ff3d733392201b0826"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dfb/classIRHIComputeContext.html#ad100aa1f0e1b60ff3d733392201b0826">RHIWriteGPUFence</a> (FRHIGPUFence *FenceRHI)</td></tr>
+<tr class="memdesc:ad100aa1f0e1b60ff3d733392201b0826"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write the fence in the GPU timeline.  <a href="../../dc/dfb/classIRHIComputeContext.html#ad100aa1f0e1b60ff3d733392201b0826">更多...</a><br /></td></tr>
+<tr class="separator:ad100aa1f0e1b60ff3d733392201b0826"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Context that is capable of doing Compute work. </p>
+<p >Can be async or compute on the gfx pipe. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a9aa77e370dd95e12b09acc2844be0cc6" name="a9aa77e370dd95e12b09acc2844be0cc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9aa77e370dd95e12b09acc2844be0cc6">&#9670;&#160;</a></span>RHIClearUAVFloat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IRHIComputeContext::RHIClearUAVFloat </td>
+          <td>(</td>
+          <td class="paramtype">FRHIUnorderedAccessView *&#160;</td>
+          <td class="paramname"><em>UnorderedAccessViewRHI</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FVector4 &amp;&#160;</td>
+          <td class="paramname"><em>Values</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Clears a UAV to the multi-channel floating point value provided. </p>
+<p >Should only be called on UAVs with a floating point format, or on structured buffers. Structured buffers are treated as a regular R32_UINT buffer during the clear operation, and the Values.X component is copied directly into the buffer without any format conversion. (Y,Z,W) of Values is ignored. Typed floating point buffers undergo standard format conversion during the write operation. The conversion is determined by the format of the UAV.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">UnorderedAccessViewRHI</td><td>The UAV to clear. </td></tr>
+    <tr><td class="paramname">Values</td><td>The values to clear the UAV to, one component per channel (XYZW = RGBA). Channels not supported by the UAV are ignored. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../d3/d0f/classFMetalRHICommandContext.html#a04487cd0b455daa8c5346ac8e10c0f13">FMetalRHICommandContext</a>, <a class="el" href="../../dc/d0d/classFEmptyDynamicRHI.html#aed8aed5a19928da5355b83a90c8791fc">FEmptyDynamicRHI</a>, <a class="el" href="../../df/dae/classFNullDynamicRHI.html#ab14760bac3f01743444cbd2a2ec02a6f">FNullDynamicRHI</a> , 以及 <a class="el" href="../../de/deb/classFOpenGLDynamicRHI.html#ad28a0b59292bde9fea4263e19e2f9ddc">FOpenGLDynamicRHI</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="add802a4c3592da5518a85e3cfcc962a8" name="add802a4c3592da5518a85e3cfcc962a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add802a4c3592da5518a85e3cfcc962a8">&#9670;&#160;</a></span>RHIClearUAVUint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IRHIComputeContext::RHIClearUAVUint </td>
+          <td>(</td>
+          <td class="paramtype">FRHIUnorderedAccessView *&#160;</td>
+          <td class="paramname"><em>UnorderedAccessViewRHI</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FUintVector4 &amp;&#160;</td>
+          <td class="paramname"><em>Values</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Clears a UAV to the multi-component unsigned integer value provided. </p>
+<p >Should only be called on UAVs with an integer format, or on structured buffers. Structured buffers are treated as a regular R32_UINT buffer during the clear operation, and the Values.X component is copied directly into the buffer without any format conversion. (Y,Z,W) of Values is ignored. Typed integer buffers undergo standard format conversion during the write operation. The conversion is determined by the format of the UAV.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">UnorderedAccessViewRHI</td><td>The UAV to clear. </td></tr>
+    <tr><td class="paramname">Values</td><td>The values to clear the UAV to, one component per channel (XYZW = RGBA). Channels not supported by the UAV are ignored. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../d3/d0f/classFMetalRHICommandContext.html#a9c60c9bb534454bc49dded4203c69a46">FMetalRHICommandContext</a>, <a class="el" href="../../dc/d0d/classFEmptyDynamicRHI.html#a0980ca2956b1610ce8bee27a6fe7ab8a">FEmptyDynamicRHI</a>, <a class="el" href="../../df/dae/classFNullDynamicRHI.html#af6308d28479961cd0654eaa963f50f59">FNullDynamicRHI</a> , 以及 <a class="el" href="../../de/deb/classFOpenGLDynamicRHI.html#a0bd9d93b6558a67ef87299d206696d3c">FOpenGLDynamicRHI</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="aeb8de40258ecd6aaaff4ec542ef12c29" name="aeb8de40258ecd6aaaff4ec542ef12c29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb8de40258ecd6aaaff4ec542ef12c29">&#9670;&#160;</a></span>RHICopyToStagingBuffer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IRHIComputeContext::RHICopyToStagingBuffer </td>
+          <td>(</td>
+          <td class="paramtype">FRHIVertexBuffer *&#160;</td>
+          <td class="paramname"><em>SourceBufferRHI</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FRHIStagingBuffer *&#160;</td>
+          <td class="paramname"><em>DestinationStagingBufferRHI</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InOffset</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InNumBytes</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Performs a copy of the data in 'SourceBuffer' to 'DestinationStagingBuffer. </p>
+<p >' This will occur inline on the GPU timeline. This is a mechanism to perform nonblocking readback of a buffer at a point in time. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SourceBuffer</td><td>The source vertex buffer that will be inlined copied. </td></tr>
+    <tr><td class="paramname">DestinationStagingBuffer</td><td>The the host-visible destination buffer </td></tr>
+    <tr><td class="paramname">Offset</td><td>The start of the data in 'SourceBuffer' </td></tr>
+    <tr><td class="paramname">NumBytes</td><td>The number of bytes to copy out of 'SourceBuffer' </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../de/deb/classFOpenGLDynamicRHI.html#a7fab36373e522ae09f8c71650fcb80b5">FOpenGLDynamicRHI</a> , 以及 <a class="el" href="../../d3/d0f/classFMetalRHICommandContext.html#a24f05f02cb6bccb039af227db818ab81">FMetalRHICommandContext</a> 重载.</p>
+
+</div>
+</div>
+<a id="a153dde37a6065896609eaf5e1ea5a3ad" name="a153dde37a6065896609eaf5e1ea5a3ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a153dde37a6065896609eaf5e1ea5a3ad">&#9670;&#160;</a></span>RHISetShaderSampler()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IRHIComputeContext::RHISetShaderSampler </td>
+          <td>(</td>
+          <td class="paramtype">FRHIComputeShader *&#160;</td>
+          <td class="paramname"><em>ComputeShader</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>SamplerIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FRHISamplerState *&#160;</td>
+          <td class="paramname"><em>NewState</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets sampler state. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ComputeShader</td><td>The compute shader to set the sampler for. </td></tr>
+    <tr><td class="paramname">SamplerIndex</td><td>The index of the sampler. </td></tr>
+    <tr><td class="paramname">NewState</td><td>The new sampler state. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../d3/d0f/classFMetalRHICommandContext.html#a1feecdda0ac9dac6ca5fcbb1108306b9">FMetalRHICommandContext</a>, <a class="el" href="../../dc/d0d/classFEmptyDynamicRHI.html#adb87fc5608bac408d984c632828ce6eb">FEmptyDynamicRHI</a>, <a class="el" href="../../df/dae/classFNullDynamicRHI.html#ae91668d8c9898f8da968164130362852">FNullDynamicRHI</a>, <a class="el" href="../../de/deb/classFOpenGLDynamicRHI.html#a81231e0a076e3e91a1978c92460b4a59">FOpenGLDynamicRHI</a> , 以及 <a class="el" href="../../d1/d5a/classIRHICommandContext.html#a3cdd499e153702cc18997ebc3f2d992a">IRHICommandContext</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a494f23c3babc56f91c90395fc04ebe2e" name="a494f23c3babc56f91c90395fc04ebe2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a494f23c3babc56f91c90395fc04ebe2e">&#9670;&#160;</a></span>RHISetShaderTexture()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IRHIComputeContext::RHISetShaderTexture </td>
+          <td>(</td>
+          <td class="paramtype">FRHIComputeShader *&#160;</td>
+          <td class="paramname"><em>PixelShader</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>TextureIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FRHITexture *&#160;</td>
+          <td class="paramname"><em>NewTexture</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the shader resource view of a surface. </p>
+<p >This is used for binding TextureMS parameter types that need a multi sampled view. </p>
+
+<p>在 <a class="el" href="../../d3/d0f/classFMetalRHICommandContext.html#a7e0390f87b211cdfc95cd0297c88df93">FMetalRHICommandContext</a>, <a class="el" href="../../dc/d0d/classFEmptyDynamicRHI.html#ad7756b2619b5c1f4845efe404cab5c9d">FEmptyDynamicRHI</a>, <a class="el" href="../../df/dae/classFNullDynamicRHI.html#a7676d88fedb46e7973a790028ea3b35a">FNullDynamicRHI</a>, <a class="el" href="../../de/deb/classFOpenGLDynamicRHI.html#a27bb57c9ccbacaa50bb2fb5b3b86abc9">FOpenGLDynamicRHI</a> , 以及 <a class="el" href="../../d1/d5a/classIRHICommandContext.html#a77119ae18a2937852b90899f615130d5">IRHICommandContext</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a7fd26b851b4cc1b6244303c126ef4706" name="a7fd26b851b4cc1b6244303c126ef4706"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fd26b851b4cc1b6244303c126ef4706">&#9670;&#160;</a></span>RHISetUAVParameter() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IRHIComputeContext::RHISetUAVParameter </td>
+          <td>(</td>
+          <td class="paramtype">FRHIComputeShader *&#160;</td>
+          <td class="paramname"><em>ComputeShader</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>UAVIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FRHIUnorderedAccessView *&#160;</td>
+          <td class="paramname"><em>UAV</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets a compute shader UAV parameter. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ComputeShader</td><td>The compute shader to set the UAV for. </td></tr>
+    <tr><td class="paramname">UAVIndex</td><td>The index of the UAVIndex. </td></tr>
+    <tr><td class="paramname">UAV</td><td>The new UAV. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../d3/d0f/classFMetalRHICommandContext.html#ae2f669084d50749ad7514ef5c0868a51">FMetalRHICommandContext</a>, <a class="el" href="../../dc/d0d/classFEmptyDynamicRHI.html#a0fcc48af8c5129a1eccd8d01c461aa80">FEmptyDynamicRHI</a>, <a class="el" href="../../df/dae/classFNullDynamicRHI.html#aff4271b3a45b46c04c1385c598ed9a07">FNullDynamicRHI</a>, <a class="el" href="../../de/deb/classFOpenGLDynamicRHI.html#acb17c1471114caa4a3c45345a1b6e4bc">FOpenGLDynamicRHI</a> , 以及 <a class="el" href="../../d1/d5a/classIRHICommandContext.html#a29df9787b8e1e5c42cc0fd3d803b3a5c">IRHICommandContext</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="ae947cc1dd610d3ec96f04da48b794b35" name="ae947cc1dd610d3ec96f04da48b794b35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae947cc1dd610d3ec96f04da48b794b35">&#9670;&#160;</a></span>RHISetUAVParameter() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IRHIComputeContext::RHISetUAVParameter </td>
+          <td>(</td>
+          <td class="paramtype">FRHIComputeShader *&#160;</td>
+          <td class="paramname"><em>ComputeShader</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>UAVIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FRHIUnorderedAccessView *&#160;</td>
+          <td class="paramname"><em>UAV</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InitialCount</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets a compute shader counted UAV parameter and initial count </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ComputeShader</td><td>The compute shader to set the UAV for. </td></tr>
+    <tr><td class="paramname">UAVIndex</td><td>The index of the UAVIndex. </td></tr>
+    <tr><td class="paramname">UAV</td><td>The new UAV. </td></tr>
+    <tr><td class="paramname">InitialCount</td><td>The initial number of items in the UAV. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../d3/d0f/classFMetalRHICommandContext.html#ad59d8b8dedf67f2b767271649c7dbf46">FMetalRHICommandContext</a>, <a class="el" href="../../dc/d0d/classFEmptyDynamicRHI.html#ae73f906ea363df290d50a080c3ca1cd2">FEmptyDynamicRHI</a>, <a class="el" href="../../df/dae/classFNullDynamicRHI.html#a21e0b8cf432a7d707e7f4d38f86b6353">FNullDynamicRHI</a>, <a class="el" href="../../de/deb/classFOpenGLDynamicRHI.html#aba18afbb27442227c982c5c6e8d5be41">FOpenGLDynamicRHI</a> , 以及 <a class="el" href="../../d1/d5a/classIRHICommandContext.html#a18d3a13bc256fe49ffa8e734b754eae1">IRHICommandContext</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="ad100aa1f0e1b60ff3d733392201b0826" name="ad100aa1f0e1b60ff3d733392201b0826"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad100aa1f0e1b60ff3d733392201b0826">&#9670;&#160;</a></span>RHIWriteGPUFence()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IRHIComputeContext::RHIWriteGPUFence </td>
+          <td>(</td>
+          <td class="paramtype">FRHIGPUFence *&#160;</td>
+          <td class="paramname"><em>FenceRHI</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write the fence in the GPU timeline. </p>
+<p >The fence can then be tested on the CPU to know if the previous GPU commands are completed. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Fence</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d3/d0f/classFMetalRHICommandContext.html#ae8f58be47d13dc8909aad3cc02040f1c">FMetalRHICommandContext</a> , 以及 <a class="el" href="../../de/deb/classFOpenGLDynamicRHI.html#a3612c2cf772dd50c31d423d5980966ca">FOpenGLDynamicRHI</a> 重载.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>RHIContext.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

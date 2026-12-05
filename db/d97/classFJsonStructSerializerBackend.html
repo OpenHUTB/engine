@@ -1,0 +1,483 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FJsonStructSerializerBackend类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../dd/de6/classFJsonStructSerializerBackend-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FJsonStructSerializerBackend类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implements a writer for <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> serialization using Json.  
+ <a href="../../db/d97/classFJsonStructSerializerBackend.html#details">更多...</a></p>
+
+<p><code>#include &lt;JsonStructSerializerBackend.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FJsonStructSerializerBackend 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../db/d97/classFJsonStructSerializerBackend.png" usemap="#FJsonStructSerializerBackend_map" alt=""/>
+  <map id="FJsonStructSerializerBackend_map" name="FJsonStructSerializerBackend_map">
+<area href="../../de/d8d/classIStructSerializerBackend.html" title="Interface for UStruct serializer backends." alt="IStructSerializerBackend" shape="rect" coords="0,0,183,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aa97bb573ecee9bb0212e412dd1b87f09"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#aa97bb573ecee9bb0212e412dd1b87f09">BeginArray</a> (const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;State) override</td></tr>
+<tr class="memdesc:aa97bb573ecee9bb0212e412dd1b87f09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Signals the beginning of an array.  <a href="../../db/d97/classFJsonStructSerializerBackend.html#aa97bb573ecee9bb0212e412dd1b87f09">更多...</a><br /></td></tr>
+<tr class="separator:aa97bb573ecee9bb0212e412dd1b87f09"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb0c9cdd677b11ce279534577cca93c2"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#afb0c9cdd677b11ce279534577cca93c2">BeginStructure</a> (const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;State) override</td></tr>
+<tr class="memdesc:afb0c9cdd677b11ce279534577cca93c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Signals the beginning of a child structure.  <a href="../../db/d97/classFJsonStructSerializerBackend.html#afb0c9cdd677b11ce279534577cca93c2">更多...</a><br /></td></tr>
+<tr class="separator:afb0c9cdd677b11ce279534577cca93c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c034cde24fb15050cce1ab2231418c0"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a5c034cde24fb15050cce1ab2231418c0">EndArray</a> (const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;State) override</td></tr>
+<tr class="memdesc:a5c034cde24fb15050cce1ab2231418c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Signals the end of an array.  <a href="../../db/d97/classFJsonStructSerializerBackend.html#a5c034cde24fb15050cce1ab2231418c0">更多...</a><br /></td></tr>
+<tr class="separator:a5c034cde24fb15050cce1ab2231418c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85d445ae34ca6052ffc7e6a1659d8f93"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a85d445ae34ca6052ffc7e6a1659d8f93">EndStructure</a> (const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;State) override</td></tr>
+<tr class="memdesc:a85d445ae34ca6052ffc7e6a1659d8f93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Signals the end of an object.  <a href="../../db/d97/classFJsonStructSerializerBackend.html#a85d445ae34ca6052ffc7e6a1659d8f93">更多...</a><br /></td></tr>
+<tr class="separator:a85d445ae34ca6052ffc7e6a1659d8f93"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b184304664d7b86f8aa877fe4ed5305"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a7b184304664d7b86f8aa877fe4ed5305">FJsonStructSerializerBackend</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;InArchive)</td></tr>
+<tr class="memdesc:a7b184304664d7b86f8aa877fe4ed5305"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates and initializes a new legacy instance.  <a href="../../db/d97/classFJsonStructSerializerBackend.html#a7b184304664d7b86f8aa877fe4ed5305">更多...</a><br /></td></tr>
+<tr class="separator:a7b184304664d7b86f8aa877fe4ed5305"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1dce9a2f2586d766ea9f1b7609da7357"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a1dce9a2f2586d766ea9f1b7609da7357">FJsonStructSerializerBackend</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;InArchive, const EStructSerializerBackendFlags InFlags)</td></tr>
+<tr class="memdesc:a1dce9a2f2586d766ea9f1b7609da7357"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates and initializes a new instance with the given flags.  <a href="../../db/d97/classFJsonStructSerializerBackend.html#a1dce9a2f2586d766ea9f1b7609da7357">更多...</a><br /></td></tr>
+<tr class="separator:a1dce9a2f2586d766ea9f1b7609da7357"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aecf7ec32edc1365f409af99b24b8a904"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#aecf7ec32edc1365f409af99b24b8a904">WriteComment</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Comment) override</td></tr>
+<tr class="memdesc:aecf7ec32edc1365f409af99b24b8a904"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a comment to the output stream.  <a href="../../db/d97/classFJsonStructSerializerBackend.html#aecf7ec32edc1365f409af99b24b8a904">更多...</a><br /></td></tr>
+<tr class="separator:aecf7ec32edc1365f409af99b24b8a904"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a441bf70f48a9e8d95854ab175d01ec63"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a441bf70f48a9e8d95854ab175d01ec63">WriteProperty</a> (const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;State, int32 ArrayIndex=0) override</td></tr>
+<tr class="memdesc:a441bf70f48a9e8d95854ab175d01ec63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a property to the output stream.  <a href="../../db/d97/classFJsonStructSerializerBackend.html#a441bf70f48a9e8d95854ab175d01ec63">更多...</a><br /></td></tr>
+<tr class="separator:a441bf70f48a9e8d95854ab175d01ec63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classIStructSerializerBackend"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classIStructSerializerBackend')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../de/d8d/classIStructSerializerBackend.html">IStructSerializerBackend</a></td></tr>
+<tr class="memitem:a287f02c6a5144a68a7c1a56b2a0041a9 inherit pub_methods_classIStructSerializerBackend"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d8d/classIStructSerializerBackend.html#a287f02c6a5144a68a7c1a56b2a0041a9">BeginArray</a> (const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;State)=0</td></tr>
+<tr class="memdesc:a287f02c6a5144a68a7c1a56b2a0041a9 inherit pub_methods_classIStructSerializerBackend"><td class="mdescLeft">&#160;</td><td class="mdescRight">Signals the beginning of an array.  <a href="../../de/d8d/classIStructSerializerBackend.html#a287f02c6a5144a68a7c1a56b2a0041a9">更多...</a><br /></td></tr>
+<tr class="separator:a287f02c6a5144a68a7c1a56b2a0041a9 inherit pub_methods_classIStructSerializerBackend"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a315b6de1d59e9a9fc1d747dddf5fdc93 inherit pub_methods_classIStructSerializerBackend"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d8d/classIStructSerializerBackend.html#a315b6de1d59e9a9fc1d747dddf5fdc93">BeginStructure</a> (const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;State)=0</td></tr>
+<tr class="memdesc:a315b6de1d59e9a9fc1d747dddf5fdc93 inherit pub_methods_classIStructSerializerBackend"><td class="mdescLeft">&#160;</td><td class="mdescRight">Signals the beginning of a child structure.  <a href="../../de/d8d/classIStructSerializerBackend.html#a315b6de1d59e9a9fc1d747dddf5fdc93">更多...</a><br /></td></tr>
+<tr class="separator:a315b6de1d59e9a9fc1d747dddf5fdc93 inherit pub_methods_classIStructSerializerBackend"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aac289e8dc02b8c0c8e4a4fada19a827c inherit pub_methods_classIStructSerializerBackend"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d8d/classIStructSerializerBackend.html#aac289e8dc02b8c0c8e4a4fada19a827c">EndArray</a> (const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;State)=0</td></tr>
+<tr class="memdesc:aac289e8dc02b8c0c8e4a4fada19a827c inherit pub_methods_classIStructSerializerBackend"><td class="mdescLeft">&#160;</td><td class="mdescRight">Signals the end of an array.  <a href="../../de/d8d/classIStructSerializerBackend.html#aac289e8dc02b8c0c8e4a4fada19a827c">更多...</a><br /></td></tr>
+<tr class="separator:aac289e8dc02b8c0c8e4a4fada19a827c inherit pub_methods_classIStructSerializerBackend"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a170e219d88229b3bc4faa20f0159922e inherit pub_methods_classIStructSerializerBackend"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d8d/classIStructSerializerBackend.html#a170e219d88229b3bc4faa20f0159922e">EndStructure</a> (const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;State)=0</td></tr>
+<tr class="memdesc:a170e219d88229b3bc4faa20f0159922e inherit pub_methods_classIStructSerializerBackend"><td class="mdescLeft">&#160;</td><td class="mdescRight">Signals the end of an object.  <a href="../../de/d8d/classIStructSerializerBackend.html#a170e219d88229b3bc4faa20f0159922e">更多...</a><br /></td></tr>
+<tr class="separator:a170e219d88229b3bc4faa20f0159922e inherit pub_methods_classIStructSerializerBackend"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e4e891e0484152619bd712bb64df200 inherit pub_methods_classIStructSerializerBackend"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d8d/classIStructSerializerBackend.html#a5e4e891e0484152619bd712bb64df200">WriteComment</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Comment)=0</td></tr>
+<tr class="memdesc:a5e4e891e0484152619bd712bb64df200 inherit pub_methods_classIStructSerializerBackend"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a comment to the output stream.  <a href="../../de/d8d/classIStructSerializerBackend.html#a5e4e891e0484152619bd712bb64df200">更多...</a><br /></td></tr>
+<tr class="separator:a5e4e891e0484152619bd712bb64df200 inherit pub_methods_classIStructSerializerBackend"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adead97d6d00c0f261b84f9c0e7ff9315 inherit pub_methods_classIStructSerializerBackend"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d8d/classIStructSerializerBackend.html#adead97d6d00c0f261b84f9c0e7ff9315">WriteProperty</a> (const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;State, int32 ArrayIndex=0)=0</td></tr>
+<tr class="memdesc:adead97d6d00c0f261b84f9c0e7ff9315 inherit pub_methods_classIStructSerializerBackend"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a property to the output stream.  <a href="../../de/d8d/classIStructSerializerBackend.html#adead97d6d00c0f261b84f9c0e7ff9315">更多...</a><br /></td></tr>
+<tr class="separator:adead97d6d00c0f261b84f9c0e7ff9315 inherit pub_methods_classIStructSerializerBackend"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a56d4a0ec1256115a4b9e1f32e0b4e8d8 inherit pub_methods_classIStructSerializerBackend"><td class="memItemLeft" align="right" valign="top"><a id="a56d4a0ec1256115a4b9e1f32e0b4e8d8" name="a56d4a0ec1256115a4b9e1f32e0b4e8d8"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IStructSerializerBackend</b> ()</td></tr>
+<tr class="memdesc:a56d4a0ec1256115a4b9e1f32e0b4e8d8 inherit pub_methods_classIStructSerializerBackend"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:a56d4a0ec1256115a4b9e1f32e0b4e8d8 inherit pub_methods_classIStructSerializerBackend"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Implements a writer for <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> serialization using Json. </p>
+<p >Note: The underlying Json serializer is currently hard-coded to use UCS2CHAR and pretty-print. This is because the current JsonWriter API does not allow writers to be substituted since it's all based on templates. At some point we will refactor the low-level Json API to provide more flexibility for serialization. </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a7b184304664d7b86f8aa877fe4ed5305" name="a7b184304664d7b86f8aa877fe4ed5305"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b184304664d7b86f8aa877fe4ed5305">&#9670;&#160;</a></span>FJsonStructSerializerBackend() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FJsonStructSerializerBackend::FJsonStructSerializerBackend </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>InArchive</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates and initializes a new legacy instance. </p>
+<dl class="section note"><dt>注解</dt><dd>Deprecated, use the two-parameter constructor with EStructSerializerBackendFlags::Legacy if you need backwards compatibility with code compiled prior to 4.22.</dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InArchive</td><td>The archive to serialize into. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1dce9a2f2586d766ea9f1b7609da7357" name="a1dce9a2f2586d766ea9f1b7609da7357"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1dce9a2f2586d766ea9f1b7609da7357">&#9670;&#160;</a></span>FJsonStructSerializerBackend() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FJsonStructSerializerBackend::FJsonStructSerializerBackend </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>InArchive</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const EStructSerializerBackendFlags&#160;</td>
+          <td class="paramname"><em>InFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates and initializes a new instance with the given flags. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InArchive</td><td>The archive to serialize into. </td></tr>
+    <tr><td class="paramname">InFlags</td><td>The flags that control the serialization behavior (typically EStructSerializerBackendFlags::Default). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="aa97bb573ecee9bb0212e412dd1b87f09" name="aa97bb573ecee9bb0212e412dd1b87f09"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa97bb573ecee9bb0212e412dd1b87f09">&#9670;&#160;</a></span>BeginArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FJsonStructSerializerBackend::BeginArray </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;&#160;</td>
+          <td class="paramname"><em>State</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Signals the beginning of an array. </p>
+<p >State.ValueProperty points to the property that holds the array.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">State</td><td>The serializer's current state. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#afb0c9cdd677b11ce279534577cca93c2" title="Signals the beginning of a child structure.">BeginStructure</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a5c034cde24fb15050cce1ab2231418c0" title="Signals the end of an array.">EndArray</a> </dd></dl>
+
+<p>实现了 <a class="el" href="../../de/d8d/classIStructSerializerBackend.html#a287f02c6a5144a68a7c1a56b2a0041a9">IStructSerializerBackend</a>.</p>
+
+</div>
+</div>
+<a id="afb0c9cdd677b11ce279534577cca93c2" name="afb0c9cdd677b11ce279534577cca93c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb0c9cdd677b11ce279534577cca93c2">&#9670;&#160;</a></span>BeginStructure()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FJsonStructSerializerBackend::BeginStructure </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;&#160;</td>
+          <td class="paramname"><em>State</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Signals the beginning of a child structure. </p>
+<p >State.ValueProperty points to the property that holds the struct.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">State</td><td>The serializer's current state. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#aa97bb573ecee9bb0212e412dd1b87f09" title="Signals the beginning of an array.">BeginArray</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a85d445ae34ca6052ffc7e6a1659d8f93" title="Signals the end of an object.">EndStructure</a> </dd></dl>
+
+<p>实现了 <a class="el" href="../../de/d8d/classIStructSerializerBackend.html#a315b6de1d59e9a9fc1d747dddf5fdc93">IStructSerializerBackend</a>.</p>
+
+</div>
+</div>
+<a id="a5c034cde24fb15050cce1ab2231418c0" name="a5c034cde24fb15050cce1ab2231418c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c034cde24fb15050cce1ab2231418c0">&#9670;&#160;</a></span>EndArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FJsonStructSerializerBackend::EndArray </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;&#160;</td>
+          <td class="paramname"><em>State</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Signals the end of an array. </p>
+<p >State.ValueProperty points to the property that holds the array.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">State</td><td>The serializer's current state. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#aa97bb573ecee9bb0212e412dd1b87f09" title="Signals the beginning of an array.">BeginArray</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a85d445ae34ca6052ffc7e6a1659d8f93" title="Signals the end of an object.">EndStructure</a> </dd></dl>
+
+<p>实现了 <a class="el" href="../../de/d8d/classIStructSerializerBackend.html#aac289e8dc02b8c0c8e4a4fada19a827c">IStructSerializerBackend</a>.</p>
+
+</div>
+</div>
+<a id="a85d445ae34ca6052ffc7e6a1659d8f93" name="a85d445ae34ca6052ffc7e6a1659d8f93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85d445ae34ca6052ffc7e6a1659d8f93">&#9670;&#160;</a></span>EndStructure()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FJsonStructSerializerBackend::EndStructure </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;&#160;</td>
+          <td class="paramname"><em>State</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Signals the end of an object. </p>
+<p >State.ValueProperty points to the property that holds the struct.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">State</td><td>The serializer's current state. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#afb0c9cdd677b11ce279534577cca93c2" title="Signals the beginning of a child structure.">BeginStructure</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a5c034cde24fb15050cce1ab2231418c0" title="Signals the end of an array.">EndArray</a> </dd></dl>
+
+<p>实现了 <a class="el" href="../../de/d8d/classIStructSerializerBackend.html#a170e219d88229b3bc4faa20f0159922e">IStructSerializerBackend</a>.</p>
+
+</div>
+</div>
+<a id="aecf7ec32edc1365f409af99b24b8a904" name="aecf7ec32edc1365f409af99b24b8a904"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecf7ec32edc1365f409af99b24b8a904">&#9670;&#160;</a></span>WriteComment()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FJsonStructSerializerBackend::WriteComment </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>Comment</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Writes a comment to the output stream. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Comment</td><td>The comment text. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#aa97bb573ecee9bb0212e412dd1b87f09" title="Signals the beginning of an array.">BeginArray</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#afb0c9cdd677b11ce279534577cca93c2" title="Signals the beginning of a child structure.">BeginStructure</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a5c034cde24fb15050cce1ab2231418c0" title="Signals the end of an array.">EndArray</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a85d445ae34ca6052ffc7e6a1659d8f93" title="Signals the end of an object.">EndStructure</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a441bf70f48a9e8d95854ab175d01ec63" title="Writes a property to the output stream.">WriteProperty</a> </dd></dl>
+
+<p>实现了 <a class="el" href="../../de/d8d/classIStructSerializerBackend.html#a5e4e891e0484152619bd712bb64df200">IStructSerializerBackend</a>.</p>
+
+</div>
+</div>
+<a id="a441bf70f48a9e8d95854ab175d01ec63" name="a441bf70f48a9e8d95854ab175d01ec63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a441bf70f48a9e8d95854ab175d01ec63">&#9670;&#160;</a></span>WriteProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FJsonStructSerializerBackend::WriteProperty </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/dc3/structFStructSerializerState.html">FStructSerializerState</a> &amp;&#160;</td>
+          <td class="paramname"><em>State</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>ArrayIndex</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Writes a property to the output stream. </p>
+<p >Depending on the context, properties to be written can be either object properties or array elements.</p>
+<p >State.KeyProperty points to the key property that holds the data to write. State.KeyData points to the key property's data. State.ValueProperty points to the property that holds the value to write. State.ValueData points to the actual data to write. State.TypeInfo contains the data's type information State.ArrayIndex is the optional index if the data is a value in an array.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">State</td><td>The serializer's current state. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#aa97bb573ecee9bb0212e412dd1b87f09" title="Signals the beginning of an array.">BeginArray</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#afb0c9cdd677b11ce279534577cca93c2" title="Signals the beginning of a child structure.">BeginStructure</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a5c034cde24fb15050cce1ab2231418c0" title="Signals the end of an array.">EndArray</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#a85d445ae34ca6052ffc7e6a1659d8f93" title="Signals the end of an object.">EndStructure</a>, <a class="el" href="../../db/d97/classFJsonStructSerializerBackend.html#aecf7ec32edc1365f409af99b24b8a904" title="Writes a comment to the output stream.">WriteComment</a> </dd></dl>
+
+<p>实现了 <a class="el" href="../../de/d8d/classIStructSerializerBackend.html#adead97d6d00c0f261b84f9c0e7ff9315">IStructSerializerBackend</a>.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>JsonStructSerializerBackend.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

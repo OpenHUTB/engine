@@ -1,0 +1,158 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FFrameTime结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d1/dec/structFFrameTime-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FFrameTime结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Structure representing a time by a context-free frame number, plus a sub frame value in the range [0:1) Conversion to and from time in seconds is achieved in combination with <a class="el" href="../../df/d97/structFFrameRate.html" title="A frame rate represented as a fraction comprising 2 integers: a numerator (number of frames),...">FFrameRate</a>.  
+ <a href="../../df/d8e/structFFrameTime.html#details">更多...</a></p>
+
+<p><code>#include &lt;FrameTime.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a4b95183f0fa5d79b37321a0780ae17b8"><td class="memItemLeft" align="right" valign="top"><a id="a4b95183f0fa5d79b37321a0780ae17b8" name="a4b95183f0fa5d79b37321a0780ae17b8"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>AsDecimal</b> () const</td></tr>
+<tr class="memdesc:a4b95183f0fa5d79b37321a0780ae17b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve a decimal representation of this frame time Sub frames are always added to the current frame number, so for negative frame times, a time of -10 [sub frame 0.25] will yield a decimal value of -9.75. <br /></td></tr>
+<tr class="separator:a4b95183f0fa5d79b37321a0780ae17b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1b7a70519ec26390a6ed84854dbf8ad"><td class="memItemLeft" align="right" valign="top"><a id="ad1b7a70519ec26390a6ed84854dbf8ad" name="ad1b7a70519ec26390a6ed84854dbf8ad"></a>
+<a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CeilToFrame</b> () const</td></tr>
+<tr class="memdesc:ad1b7a70519ec26390a6ed84854dbf8ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the next frame number greater than or equal to this frame time <br /></td></tr>
+<tr class="separator:ad1b7a70519ec26390a6ed84854dbf8ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a903e2d7e1524ff9a0cf8158a33b535f4"><td class="memItemLeft" align="right" valign="top"><a id="a903e2d7e1524ff9a0cf8158a33b535f4" name="a903e2d7e1524ff9a0cf8158a33b535f4"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FFrameTime</b> ()</td></tr>
+<tr class="memdesc:a903e2d7e1524ff9a0cf8158a33b535f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor initializing to zero <br /></td></tr>
+<tr class="separator:a903e2d7e1524ff9a0cf8158a33b535f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac0241c98d9f51a480053172314b14421"><td class="memItemLeft" align="right" valign="top"><a id="ac0241c98d9f51a480053172314b14421" name="ac0241c98d9f51a480053172314b14421"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FFrameTime</b> (<a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a> InFrameNumber)</td></tr>
+<tr class="memdesc:ac0241c98d9f51a480053172314b14421"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implicit construction from a type-safe frame number <br /></td></tr>
+<tr class="separator:ac0241c98d9f51a480053172314b14421"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45b478f023d0b28dab61b0a3616874b9"><td class="memItemLeft" align="right" valign="top"><a id="a45b478f023d0b28dab61b0a3616874b9" name="a45b478f023d0b28dab61b0a3616874b9"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FFrameTime</b> (<a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a> InFrameNumber, float InSubFrame)</td></tr>
+<tr class="memdesc:a45b478f023d0b28dab61b0a3616874b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construction from a frame number and a sub frame <br /></td></tr>
+<tr class="separator:a45b478f023d0b28dab61b0a3616874b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae25bd2cf6b56e80e496a9e9f240c9b01"><td class="memTemplParams" colspan="2"><a id="ae25bd2cf6b56e80e496a9e9f240c9b01" name="ae25bd2cf6b56e80e496a9e9f240c9b01"></a>
+template&lt;typename T , typename  = typename TEnableIf&lt;TIsSame&lt;T, int32&gt;::Value&gt;::Type&gt; </td></tr>
+<tr class="memitem:ae25bd2cf6b56e80e496a9e9f240c9b01"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>FFrameTime</b> (T InFrameNumber)</td></tr>
+<tr class="memdesc:ae25bd2cf6b56e80e496a9e9f240c9b01"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implicit construction from a single integer, while disallowing implicit conversion from any other numeric type <br /></td></tr>
+<tr class="separator:ae25bd2cf6b56e80e496a9e9f240c9b01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad3c7772adaa4ff7210a406f828e06663"><td class="memItemLeft" align="right" valign="top"><a id="ad3c7772adaa4ff7210a406f828e06663" name="ad3c7772adaa4ff7210a406f828e06663"></a>
+<a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a>&#160;</td><td class="memItemRight" valign="bottom"><b>FloorToFrame</b> () const</td></tr>
+<tr class="memdesc:ad3c7772adaa4ff7210a406f828e06663"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the first frame number less than or equal to this frame time <br /></td></tr>
+<tr class="separator:ad3c7772adaa4ff7210a406f828e06663"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c0ade8bc32907ebd0599146050f50aa"><td class="memItemLeft" align="right" valign="top"><a id="a9c0ade8bc32907ebd0599146050f50aa" name="a9c0ade8bc32907ebd0599146050f50aa"></a>
+FORCEINLINE <a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetFrame</b> () const</td></tr>
+<tr class="memdesc:a9c0ade8bc32907ebd0599146050f50aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access this time's frame number <br /></td></tr>
+<tr class="separator:a9c0ade8bc32907ebd0599146050f50aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe04028be2226dc957dc0ec844d070ab"><td class="memItemLeft" align="right" valign="top"><a id="abe04028be2226dc957dc0ec844d070ab" name="abe04028be2226dc957dc0ec844d070ab"></a>
+FORCEINLINE float&#160;</td><td class="memItemRight" valign="bottom"><b>GetSubFrame</b> () const</td></tr>
+<tr class="memdesc:abe04028be2226dc957dc0ec844d070ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access this time's sub frame <br /></td></tr>
+<tr class="separator:abe04028be2226dc957dc0ec844d070ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc35d25beb8a381ad67a4f103dc52f0a"><td class="memItemLeft" align="right" valign="top"><a id="acc35d25beb8a381ad67a4f103dc52f0a" name="acc35d25beb8a381ad67a4f103dc52f0a"></a>
+<a class="el" href="../../df/d8e/structFFrameTime.html">FFrameTime</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (<a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a> InFrameNumber)</td></tr>
+<tr class="memdesc:acc35d25beb8a381ad67a4f103dc52f0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assignment from a type-safe frame number <br /></td></tr>
+<tr class="separator:acc35d25beb8a381ad67a4f103dc52f0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a924557789edd861d112ab8adba5a5a0e"><td class="memItemLeft" align="right" valign="top"><a id="a924557789edd861d112ab8adba5a5a0e" name="a924557789edd861d112ab8adba5a5a0e"></a>
+<a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a>&#160;</td><td class="memItemRight" valign="bottom"><b>RoundToFrame</b> () const</td></tr>
+<tr class="memdesc:a924557789edd861d112ab8adba5a5a0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Round to the nearest frame number <br /></td></tr>
+<tr class="separator:a924557789edd861d112ab8adba5a5a0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:af7aca34caf669abadbccd7eb10dcda62"><td class="memItemLeft" align="right" valign="top"><a id="af7aca34caf669abadbccd7eb10dcda62" name="af7aca34caf669abadbccd7eb10dcda62"></a>
+static <a class="el" href="../../df/d8e/structFFrameTime.html">FFrameTime</a>&#160;</td><td class="memItemRight" valign="bottom"><b>FromDecimal</b> (double InDecimalFrame)</td></tr>
+<tr class="memdesc:af7aca34caf669abadbccd7eb10dcda62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a decimal representation to a frame time Note that sub frames are always positive, so negative decimal representations result in an inverted sub frame and floored frame number <br /></td></tr>
+<tr class="separator:af7aca34caf669abadbccd7eb10dcda62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Structure representing a time by a context-free frame number, plus a sub frame value in the range [0:1) Conversion to and from time in seconds is achieved in combination with <a class="el" href="../../df/d97/structFFrameRate.html" title="A frame rate represented as a fraction comprising 2 integers: a numerator (number of frames),...">FFrameRate</a>. </p>
+<p >Only the frame number part of this representation can be negative, sub frames are always a positive value between the frame number and its next logical frame </p>
+</div><hr/>该结构体的文档由以下文件生成:<ul>
+<li>FrameTime.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

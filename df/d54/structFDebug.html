@@ -1,0 +1,197 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FDebug结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d1/dd0/structFDebug-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FDebug结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><a class="el" href="../../df/d54/structFDebug.html" title="FDebug These functions offer debugging and diagnostic functionality and its presence depends on compi...">FDebug</a> These functions offer debugging and diagnostic functionality and its presence depends on compiler switches.  
+ <a href="../../df/d54/structFDebug.html#details">更多...</a></p>
+
+<p><code>#include &lt;AssertionMacros.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:af01f203ae4c1a6c955681825acc54c60"><td class="memItemLeft" align="right" valign="top"><a id="af01f203ae4c1a6c955681825acc54c60" name="af01f203ae4c1a6c955681825acc54c60"></a>
+static void VARARGS&#160;</td><td class="memItemRight" valign="bottom"><b>AssertFailed</b> (const ANSICHAR *Expr, const ANSICHAR *File, int32 Line, const TCHAR *Format=TEXT(&quot;&quot;),...)</td></tr>
+<tr class="memdesc:af01f203ae4c1a6c955681825acc54c60"><td class="mdescLeft">&#160;</td><td class="mdescRight">Logs final assert message and exits the program. <br /></td></tr>
+<tr class="separator:af01f203ae4c1a6c955681825acc54c60"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a119235736bea9f64323b7c7ad0225365"><td class="memItemLeft" align="right" valign="top"><a id="a119235736bea9f64323b7c7ad0225365" name="a119235736bea9f64323b7c7ad0225365"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>DumpStackTraceToLog</b> (const <a class="el" href="../../da/d2e/namespaceELogVerbosity.html#ab6bab2e0ab6887ab14ba3dda79944252">ELogVerbosity::Type</a> LogVerbosity)</td></tr>
+<tr class="memdesc:a119235736bea9f64323b7c7ad0225365"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dumps the stack trace into the log, meant to be used for debugging purposes. <br /></td></tr>
+<tr class="separator:a119235736bea9f64323b7c7ad0225365"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a42f659f0c50997d692068ff5e2832d96"><td class="memItemLeft" align="right" valign="top"><a id="a42f659f0c50997d692068ff5e2832d96" name="a42f659f0c50997d692068ff5e2832d96"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>DumpStackTraceToLog</b> (const TCHAR *Heading, const <a class="el" href="../../da/d2e/namespaceELogVerbosity.html#ab6bab2e0ab6887ab14ba3dda79944252">ELogVerbosity::Type</a> LogVerbosity)</td></tr>
+<tr class="memdesc:a42f659f0c50997d692068ff5e2832d96"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dumps the stack trace into the log with a custom heading, meant to be used for debugging purposes. <br /></td></tr>
+<tr class="separator:a42f659f0c50997d692068ff5e2832d96"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ada8d46742ded1581ad6d33c5a9456b7a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d54/structFDebug.html#ada8d46742ded1581ad6d33c5a9456b7a">LogFormattedMessageWithCallstack</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;LogName, const ANSICHAR *File, int32 Line, const TCHAR *Heading, const TCHAR *Message, <a class="el" href="../../da/d2e/namespaceELogVerbosity.html#ab6bab2e0ab6887ab14ba3dda79944252">ELogVerbosity::Type</a> Verbosity)</td></tr>
+<tr class="memdesc:ada8d46742ded1581ad6d33c5a9456b7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Logs an a message to the provided log channel.  <a href="../../df/d54/structFDebug.html#ada8d46742ded1581ad6d33c5a9456b7a">更多...</a><br /></td></tr>
+<tr class="separator:ada8d46742ded1581ad6d33c5a9456b7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f0a656b437773a8037dd29e01e69c90"><td class="memItemLeft" align="right" valign="top"><a id="a2f0a656b437773a8037dd29e01e69c90" name="a2f0a656b437773a8037dd29e01e69c90"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>ProcessFatalError</b> ()</td></tr>
+<tr class="memdesc:a2f0a656b437773a8037dd29e01e69c90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triggers a fatal error, using the error formatted to GErrorHist via a previous call to <a class="el" href="../../df/d05/structFMsg.html" title="FMsg This struct contains functions for messaging with tools or debug logs.">FMsg</a> <br /></td></tr>
+<tr class="separator:a2f0a656b437773a8037dd29e01e69c90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p ><a class="el" href="../../df/d54/structFDebug.html" title="FDebug These functions offer debugging and diagnostic functionality and its presence depends on compi...">FDebug</a> These functions offer debugging and diagnostic functionality and its presence depends on compiler switches. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ada8d46742ded1581ad6d33c5a9456b7a" name="ada8d46742ded1581ad6d33c5a9456b7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada8d46742ded1581ad6d33c5a9456b7a">&#9670;&#160;</a></span>LogFormattedMessageWithCallstack()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FDebug::LogFormattedMessageWithCallstack </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>LogName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const ANSICHAR *&#160;</td>
+          <td class="paramname"><em>File</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Line</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Heading</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Message</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d2e/namespaceELogVerbosity.html#ab6bab2e0ab6887ab14ba3dda79944252">ELogVerbosity::Type</a>&#160;</td>
+          <td class="paramname"><em>Verbosity</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Logs an a message to the provided log channel. </p>
+<p >If a callstack is included (detected by lines starting with 0x) if will be logged in the standard Unreal format of [Callstack] Address FunctionInfo [File]</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">LogName</td><td>Log channel. If NAME_None then LowLevelOutputDebugStringf is used </td></tr>
+    <tr><td class="paramname">File</td><td>File name ANSI string (<b>FILE</b>) </td></tr>
+    <tr><td class="paramname">Line</td><td>Line number (<b>LINE</b>) </td></tr>
+    <tr><td class="paramname">Heading</td><td>Informative heading displayed above the message callstack </td></tr>
+    <tr><td class="paramname">Message</td><td>Multi-line message with a callstack </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>AssertionMacros.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

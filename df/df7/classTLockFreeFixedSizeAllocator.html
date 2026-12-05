@@ -1,0 +1,268 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: TLockFreeFixedSizeAllocator&lt; SIZE, TPaddingForCacheContention, TTrackingCounter, AllowDisablingOfTrim &gt; 模板类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../de/d30/classTLockFreeFixedSizeAllocator-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">TLockFreeFixedSizeAllocator&lt; SIZE, TPaddingForCacheContention, TTrackingCounter, AllowDisablingOfTrim &gt; 模板类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Thread safe, lock free pooling allocator of fixed size blocks that never returns free space until program shutdown.  
+ <a href="../../df/df7/classTLockFreeFixedSizeAllocator.html#details">更多...</a></p>
+
+<p><code>#include &lt;LockFreeFixedSizeAllocator.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 TLockFreeFixedSizeAllocator&lt; SIZE, TPaddingForCacheContention, TTrackingCounter, AllowDisablingOfTrim &gt; 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../df/df7/classTLockFreeFixedSizeAllocator.png" usemap="#TLockFreeFixedSizeAllocator_3C_20SIZE_2C_20TPaddingForCacheContention_2C_20TTrackingCounter_2C_20AllowDisablingOfTrim_20_3E_map" alt=""/>
+  <map id="TLockFreeFixedSizeAllocator_3C_20SIZE_2C_20TPaddingForCacheContention_2C_20TTrackingCounter_2C_20AllowDisablingOfTrim_20_3E_map" name="TLockFreeFixedSizeAllocator_3C_20SIZE_2C_20TPaddingForCacheContention_2C_20TTrackingCounter_2C_20AllowDisablingOfTrim_20_3E_map">
+<area href="../../d1/df5/classTLockFreeClassAllocator.html" title="Thread safe, lock free pooling allocator of memory for instances of T." alt="TLockFreeClassAllocator&lt; T, TPaddingForCacheContention, AllowDisablingOfTrim &gt;" shape="rect" coords="0,56,650,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:acd2651ee05007986f9be96ce028d50f4"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html#acd2651ee05007986f9be96ce028d50f4">Allocate</a> ()</td></tr>
+<tr class="memdesc:acd2651ee05007986f9be96ce028d50f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocates a memory block of size SIZE.  <a href="../../df/df7/classTLockFreeFixedSizeAllocator.html#acd2651ee05007986f9be96ce028d50f4">更多...</a><br /></td></tr>
+<tr class="separator:acd2651ee05007986f9be96ce028d50f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9467bad2c2f881861f19456fbaee67a9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html#a9467bad2c2f881861f19456fbaee67a9">Free</a> (void *Item)</td></tr>
+<tr class="memdesc:a9467bad2c2f881861f19456fbaee67a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Puts a memory block previously obtained from <a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html#acd2651ee05007986f9be96ce028d50f4" title="Allocates a memory block of size SIZE.">Allocate()</a> back on the free list for future use.  <a href="../../df/df7/classTLockFreeFixedSizeAllocator.html#a9467bad2c2f881861f19456fbaee67a9">更多...</a><br /></td></tr>
+<tr class="separator:a9467bad2c2f881861f19456fbaee67a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa4784612060a107377f0ecc1b79b523c"><td class="memItemLeft" align="right" valign="top">const TTrackingCounter &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html#aa4784612060a107377f0ecc1b79b523c">GetNumFree</a> () const</td></tr>
+<tr class="memdesc:aa4784612060a107377f0ecc1b79b523c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the number of allocated memory blocks that are currently unused.  <a href="../../df/df7/classTLockFreeFixedSizeAllocator.html#aa4784612060a107377f0ecc1b79b523c">更多...</a><br /></td></tr>
+<tr class="separator:aa4784612060a107377f0ecc1b79b523c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b2ac6e60407981a79dec472778b5b61"><td class="memItemLeft" align="right" valign="top">const TTrackingCounter &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html#a5b2ac6e60407981a79dec472778b5b61">GetNumUsed</a> () const</td></tr>
+<tr class="memdesc:a5b2ac6e60407981a79dec472778b5b61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the number of allocated memory blocks that are currently in use.  <a href="../../df/df7/classTLockFreeFixedSizeAllocator.html#a5b2ac6e60407981a79dec472778b5b61">更多...</a><br /></td></tr>
+<tr class="separator:a5b2ac6e60407981a79dec472778b5b61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4875724a484a1a9a1fac3f2adeb43537"><td class="memItemLeft" align="right" valign="top"><a id="a4875724a484a1a9a1fac3f2adeb43537" name="a4875724a484a1a9a1fac3f2adeb43537"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Trim</b> ()</td></tr>
+<tr class="memdesc:a4875724a484a1a9a1fac3f2adeb43537"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns all free memory to the heap <br /></td></tr>
+<tr class="separator:a4875724a484a1a9a1fac3f2adeb43537"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c13cb7dc9a121b64d0b27f8349acfba"><td class="memItemLeft" align="right" valign="top"><a id="a0c13cb7dc9a121b64d0b27f8349acfba" name="a0c13cb7dc9a121b64d0b27f8349acfba"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>~TLockFreeFixedSizeAllocator</b> ()</td></tr>
+<tr class="memdesc:a0c13cb7dc9a121b64d0b27f8349acfba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor, returns all memory via FMemory::Free <br /></td></tr>
+<tr class="separator:a0c13cb7dc9a121b64d0b27f8349acfba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;int32 SIZE, int TPaddingForCacheContention, typename TTrackingCounter = FNoopCounter, bool AllowDisablingOfTrim = false&gt;<br />
+class TLockFreeFixedSizeAllocator&lt; SIZE, TPaddingForCacheContention, TTrackingCounter, AllowDisablingOfTrim &gt;</div><p >Thread safe, lock free pooling allocator of fixed size blocks that never returns free space until program shutdown. </p>
+<p >alignment isn't handled, assumes FMemory::Malloc will work </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="acd2651ee05007986f9be96ce028d50f4" name="acd2651ee05007986f9be96ce028d50f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd2651ee05007986f9be96ce028d50f4">&#9670;&#160;</a></span>Allocate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;int32 SIZE, int TPaddingForCacheContention, typename TTrackingCounter  = FNoopCounter, bool AllowDisablingOfTrim = false&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * <a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html">TLockFreeFixedSizeAllocator</a>&lt; SIZE, TPaddingForCacheContention, TTrackingCounter, AllowDisablingOfTrim &gt;::Allocate </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Allocates a memory block of size SIZE. </p>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the allocated memory. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html#a9467bad2c2f881861f19456fbaee67a9" title="Puts a memory block previously obtained from Allocate() back on the free list for future use.">Free</a> </dd></dl>
+
+</div>
+</div>
+<a id="a9467bad2c2f881861f19456fbaee67a9" name="a9467bad2c2f881861f19456fbaee67a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9467bad2c2f881861f19456fbaee67a9">&#9670;&#160;</a></span>Free()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;int32 SIZE, int TPaddingForCacheContention, typename TTrackingCounter  = FNoopCounter, bool AllowDisablingOfTrim = false&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html">TLockFreeFixedSizeAllocator</a>&lt; SIZE, TPaddingForCacheContention, TTrackingCounter, AllowDisablingOfTrim &gt;::Free </td>
+          <td>(</td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>Item</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Puts a memory block previously obtained from <a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html#acd2651ee05007986f9be96ce028d50f4" title="Allocates a memory block of size SIZE.">Allocate()</a> back on the free list for future use. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Item</td><td>The item to free. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html#acd2651ee05007986f9be96ce028d50f4" title="Allocates a memory block of size SIZE.">Allocate</a> </dd></dl>
+
+</div>
+</div>
+<a id="aa4784612060a107377f0ecc1b79b523c" name="aa4784612060a107377f0ecc1b79b523c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4784612060a107377f0ecc1b79b523c">&#9670;&#160;</a></span>GetNumFree()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;int32 SIZE, int TPaddingForCacheContention, typename TTrackingCounter  = FNoopCounter, bool AllowDisablingOfTrim = false&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const TTrackingCounter &amp; <a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html">TLockFreeFixedSizeAllocator</a>&lt; SIZE, TPaddingForCacheContention, TTrackingCounter, AllowDisablingOfTrim &gt;::GetNumFree </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the number of allocated memory blocks that are currently unused. </p>
+<dl class="section return"><dt>返回</dt><dd>Number of unused memory blocks. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html#a5b2ac6e60407981a79dec472778b5b61" title="Gets the number of allocated memory blocks that are currently in use.">GetNumUsed</a> </dd></dl>
+
+</div>
+</div>
+<a id="a5b2ac6e60407981a79dec472778b5b61" name="a5b2ac6e60407981a79dec472778b5b61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b2ac6e60407981a79dec472778b5b61">&#9670;&#160;</a></span>GetNumUsed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;int32 SIZE, int TPaddingForCacheContention, typename TTrackingCounter  = FNoopCounter, bool AllowDisablingOfTrim = false&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const TTrackingCounter &amp; <a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html">TLockFreeFixedSizeAllocator</a>&lt; SIZE, TPaddingForCacheContention, TTrackingCounter, AllowDisablingOfTrim &gt;::GetNumUsed </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the number of allocated memory blocks that are currently in use. </p>
+<dl class="section return"><dt>返回</dt><dd>Number of used memory blocks. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../df/df7/classTLockFreeFixedSizeAllocator.html#aa4784612060a107377f0ecc1b79b523c" title="Gets the number of allocated memory blocks that are currently unused.">GetNumFree</a> </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>LockFreeFixedSizeAllocator.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FVertexBuffer类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d9/d8f/classFVertexBuffer-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FVertexBuffer类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A vertex buffer resource  
+ <a href="../../d6/dfc/classFVertexBuffer.html#details">更多...</a></p>
+
+<p><code>#include &lt;RenderResource.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FVertexBuffer 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d6/dfc/classFVertexBuffer.png" usemap="#FVertexBuffer_map" alt=""/>
+  <map id="FVertexBuffer_map" name="FVertexBuffer_map">
+<area href="../../d8/ddf/classFRenderResource.html" title="A rendering resource which is owned by the rendering thread." alt="FRenderResource" shape="rect" coords="0,0,196,24"/>
+<area href="../../d9/de0/classFColorVertexBuffer.html" title="A vertex buffer of colors." alt="FColorVertexBuffer" shape="rect" coords="206,112,402,136"/>
+<area href="../../d5/d11/classFNullColorVertexBuffer.html" title="A vertex buffer with a single color component." alt="FNullColorVertexBuffer" shape="rect" coords="206,168,402,192"/>
+<area href="../../d7/d84/classFNullVertexBuffer.html" title="A vertex buffer with a single zero float3 component." alt="FNullVertexBuffer" shape="rect" coords="206,224,402,248"/>
+<area href="../../d0/d1d/classFParticleScratchVertexBuffer.html" title="Scratch vertex buffer available for dynamic draw calls." alt="FParticleScratchVertexBuffer" shape="rect" coords="206,280,402,304"/>
+<area href="../../d0/d19/classFParticleTexCoordVertexBuffer.html" title="Vertex buffer containing texture coordinates for the four corners of a sprite." alt="FParticleTexCoordVertexBuffer" shape="rect" coords="206,336,402,360"/>
+<area href="../../db/db9/classFPositionVertexBuffer.html" title="A vertex buffer of positions." alt="FPositionVertexBuffer" shape="rect" coords="206,392,402,416"/>
+<area href="../../d1/dd5/classFPrimitiveIdDummyBuffer.html" title="Default PrimitiveId vertex buffer." alt="FPrimitiveIdDummyBuffer" shape="rect" coords="206,448,402,472"/>
+<area href="../../d2/d0d/classFScreenRectangleVertexBuffer.html" title="Static vertex and index buffer used for 2D screen rectangles." alt="FScreenRectangleVertexBuffer" shape="rect" coords="206,504,402,528"/>
+<area href="../../d4/d2b/classFSkeletalMeshVertexClothBuffer.html" title="A vertex buffer for holding skeletal mesh clothing information only." alt="FSkeletalMeshVertexClothBuffer" shape="rect" coords="206,560,402,584"/>
+<area href="../../df/d6b/classFSkinWeightDataVertexBuffer.html" title="A vertex buffer storing bone index/weight data." alt="FSkinWeightDataVertexBuffer" shape="rect" coords="206,616,402,640"/>
+<area href="../../dd/d4c/classFSkinWeightLookupVertexBuffer.html" title="A lookup vertex buffer storing skin weight stream offset / influence count." alt="FSkinWeightLookupVertexBuffer" shape="rect" coords="206,672,402,696"/>
+<area href="../../da/db4/classFVolumeRasterizeVertexBuffer.html" title="Vertex buffer used for rendering into a volume texture." alt="FVolumeRasterizeVertexBuffer" shape="rect" coords="206,728,402,752"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ae80bd9472e414ee6b9bafbe9e6d115b7"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dfc/classFVertexBuffer.html#ae80bd9472e414ee6b9bafbe9e6d115b7">GetFriendlyName</a> () const override</td></tr>
+<tr class="separator:ae80bd9472e414ee6b9bafbe9e6d115b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf03de5080b76d828f1056cdb7407f65"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dfc/classFVertexBuffer.html#abf03de5080b76d828f1056cdb7407f65">ReleaseRHI</a> () override</td></tr>
+<tr class="memdesc:abf03de5080b76d828f1056cdb7407f65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the RHI resources used by this resource.  <a href="../../d6/dfc/classFVertexBuffer.html#abf03de5080b76d828f1056cdb7407f65">更多...</a><br /></td></tr>
+<tr class="separator:abf03de5080b76d828f1056cdb7407f65"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5bb851cc36d70ecfcbe6196ff9e75086"><td class="memItemLeft" align="right" valign="top"><a id="a5bb851cc36d70ecfcbe6196ff9e75086" name="a5bb851cc36d70ecfcbe6196ff9e75086"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FVertexBuffer</b> ()</td></tr>
+<tr class="memdesc:a5bb851cc36d70ecfcbe6196ff9e75086"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor. <br /></td></tr>
+<tr class="separator:a5bb851cc36d70ecfcbe6196ff9e75086"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classFRenderResource"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classFRenderResource')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d8/ddf/classFRenderResource.html">FRenderResource</a></td></tr>
+<tr class="memitem:a2f8dd346195acd06727072ab37cb8d81 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a2f8dd346195acd06727072ab37cb8d81" name="a2f8dd346195acd06727072ab37cb8d81"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FRenderResource</b> ()</td></tr>
+<tr class="memdesc:a2f8dd346195acd06727072ab37cb8d81 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor. <br /></td></tr>
+<tr class="separator:a2f8dd346195acd06727072ab37cb8d81 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75dc6adce1c568b15eb46b8c7cf13ac5 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a75dc6adce1c568b15eb46b8c7cf13ac5" name="a75dc6adce1c568b15eb46b8c7cf13ac5"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FRenderResource</b> (<a class="el" href="../../da/d95/namespaceERHIFeatureLevel.html#a75c8c7d7a8fd491c611674d80a3304f6">ERHIFeatureLevel::Type</a> InFeatureLevel)</td></tr>
+<tr class="memdesc:a75dc6adce1c568b15eb46b8c7cf13ac5 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor when we know what feature level this resource should support <br /></td></tr>
+<tr class="separator:a75dc6adce1c568b15eb46b8c7cf13ac5 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a117dbe7196924b049e962f44d5c12cd0 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a117dbe7196924b049e962f44d5c12cd0">GetFriendlyName</a> () const</td></tr>
+<tr class="separator:a117dbe7196924b049e962f44d5c12cd0 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5577e9ab70e6e88deced467b51492585 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a5577e9ab70e6e88deced467b51492585">InitDynamicRHI</a> ()</td></tr>
+<tr class="memdesc:a5577e9ab70e6e88deced467b51492585 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the dynamic RHI resource and/or RHI render target used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a5577e9ab70e6e88deced467b51492585">更多...</a><br /></td></tr>
+<tr class="separator:a5577e9ab70e6e88deced467b51492585 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13c65cfc58ea3fc5c9252906d11f6d1c inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a13c65cfc58ea3fc5c9252906d11f6d1c">InitResource</a> ()</td></tr>
+<tr class="memdesc:a13c65cfc58ea3fc5c9252906d11f6d1c inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the resource.  <a href="../../d8/ddf/classFRenderResource.html#a13c65cfc58ea3fc5c9252906d11f6d1c">更多...</a><br /></td></tr>
+<tr class="separator:a13c65cfc58ea3fc5c9252906d11f6d1c inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75f14b7bba009cd28d78c47f38d50547 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a75f14b7bba009cd28d78c47f38d50547">InitRHI</a> ()</td></tr>
+<tr class="memdesc:a75f14b7bba009cd28d78c47f38d50547 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the RHI resources used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a75f14b7bba009cd28d78c47f38d50547">更多...</a><br /></td></tr>
+<tr class="separator:a75f14b7bba009cd28d78c47f38d50547 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a397ce9f5d93590dde2e2c929aaae2e22 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a397ce9f5d93590dde2e2c929aaae2e22">ReleaseDynamicRHI</a> ()</td></tr>
+<tr class="memdesc:a397ce9f5d93590dde2e2c929aaae2e22 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the dynamic RHI resource and/or RHI render target resources used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a397ce9f5d93590dde2e2c929aaae2e22">更多...</a><br /></td></tr>
+<tr class="separator:a397ce9f5d93590dde2e2c929aaae2e22 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d0ecea08e71628da16f8f6f2b69fa96 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a1d0ecea08e71628da16f8f6f2b69fa96">ReleaseResource</a> ()</td></tr>
+<tr class="memdesc:a1d0ecea08e71628da16f8f6f2b69fa96 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prepares the resource for deletion.  <a href="../../d8/ddf/classFRenderResource.html#a1d0ecea08e71628da16f8f6f2b69fa96">更多...</a><br /></td></tr>
+<tr class="separator:a1d0ecea08e71628da16f8f6f2b69fa96 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23e1456223078c8515f0f2c08353d9e4 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a23e1456223078c8515f0f2c08353d9e4">ReleaseRHI</a> ()</td></tr>
+<tr class="memdesc:a23e1456223078c8515f0f2c08353d9e4 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the RHI resources used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a23e1456223078c8515f0f2c08353d9e4">更多...</a><br /></td></tr>
+<tr class="separator:a23e1456223078c8515f0f2c08353d9e4 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2fc06a280f8e9cdd987fbf2108fcdfb9 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a2fc06a280f8e9cdd987fbf2108fcdfb9">UpdateRHI</a> ()</td></tr>
+<tr class="memdesc:a2fc06a280f8e9cdd987fbf2108fcdfb9 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">If the resource's RHI resources have been initialized, then release and reinitialize it.  <a href="../../d8/ddf/classFRenderResource.html#a2fc06a280f8e9cdd987fbf2108fcdfb9">更多...</a><br /></td></tr>
+<tr class="separator:a2fc06a280f8e9cdd987fbf2108fcdfb9 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a554d7a3a59aa99c796477c8964880336 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a554d7a3a59aa99c796477c8964880336" name="a554d7a3a59aa99c796477c8964880336"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FRenderResource</b> ()</td></tr>
+<tr class="memdesc:a554d7a3a59aa99c796477c8964880336 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor used to catch unreleased resources. <br /></td></tr>
+<tr class="separator:a554d7a3a59aa99c796477c8964880336 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+额外继承的成员函数</h2></td></tr>
+<tr class="inherit_header pub_static_methods_classFRenderResource"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classFRenderResource')"><img src="../../closed.png" alt="-"/>&#160;静态 Public 成员函数 继承自 <a class="el" href="../../d8/ddf/classFRenderResource.html">FRenderResource</a></td></tr>
+<tr class="memitem:a5c47c5260b1a697b41e2a6ad438228d6 inherit pub_static_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a5c47c5260b1a697b41e2a6ad438228d6" name="a5c47c5260b1a697b41e2a6ad438228d6"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>InitPreRHIResources</b> ()</td></tr>
+<tr class="memdesc:a5c47c5260b1a697b41e2a6ad438228d6 inherit pub_static_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize all resources initialized before the RHI was initialized <br /></td></tr>
+<tr class="separator:a5c47c5260b1a697b41e2a6ad438228d6 inherit pub_static_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A vertex buffer resource </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ae80bd9472e414ee6b9bafbe9e6d115b7" name="ae80bd9472e414ee6b9bafbe9e6d115b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae80bd9472e414ee6b9bafbe9e6d115b7">&#9670;&#160;</a></span>GetFriendlyName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> FVertexBuffer::GetFriendlyName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>The resource's friendly name. Typically a <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> name. </dd></dl>
+
+<p>重载 <a class="el" href="../../d8/ddf/classFRenderResource.html#a117dbe7196924b049e962f44d5c12cd0">FRenderResource</a> .</p>
+
+<p>被 <a class="el" href="../../d9/de0/classFColorVertexBuffer.html#aef47477eba35b96be9ca30435a29ccb7">FColorVertexBuffer</a>, <a class="el" href="../../db/db9/classFPositionVertexBuffer.html#a95372554056dd8318f7639a4a0851abb">FPositionVertexBuffer</a>, <a class="el" href="../../d4/d2b/classFSkeletalMeshVertexClothBuffer.html#a1509175276cde09330d69d1f0cfaf7cc">FSkeletalMeshVertexClothBuffer</a>, <a class="el" href="../../dd/d4c/classFSkinWeightLookupVertexBuffer.html#a60230274ada05c161d6b63f9f7fbc5d7">FSkinWeightLookupVertexBuffer</a> , 以及 <a class="el" href="../../df/d6b/classFSkinWeightDataVertexBuffer.html#aeaa50f693c6c3ccff8993194e674b18f">FSkinWeightDataVertexBuffer</a> 重载.</p>
+
+</div>
+</div>
+<a id="abf03de5080b76d828f1056cdb7407f65" name="abf03de5080b76d828f1056cdb7407f65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf03de5080b76d828f1056cdb7407f65">&#9670;&#160;</a></span>ReleaseRHI()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FVertexBuffer::ReleaseRHI </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Releases the RHI resources used by this resource. </p>
+<p >Called when leaving the state where both the resource and the RHI have been initialized. This is only called by the rendering thread. </p>
+
+<p>重载 <a class="el" href="../../d8/ddf/classFRenderResource.html#a23e1456223078c8515f0f2c08353d9e4">FRenderResource</a> .</p>
+
+<p>被 <a class="el" href="../../d0/d1d/classFParticleScratchVertexBuffer.html#acc97079f915c25d99c51b554567e4f13">FParticleScratchVertexBuffer</a>, <a class="el" href="../../d9/de0/classFColorVertexBuffer.html#a92dab633cc2a4a29d3bad3f105acb6ad">FColorVertexBuffer</a>, <a class="el" href="../../db/db9/classFPositionVertexBuffer.html#a6af35c63d60f44f01536ab17623b3008">FPositionVertexBuffer</a>, <a class="el" href="../../d4/d2b/classFSkeletalMeshVertexClothBuffer.html#a776bed3095cdc9b9762ca9a671ea0fd7">FSkeletalMeshVertexClothBuffer</a>, <a class="el" href="../../dd/d4c/classFSkinWeightLookupVertexBuffer.html#a7499ea8a5867519a4dd791173bb98b5f">FSkinWeightLookupVertexBuffer</a>, <a class="el" href="../../df/d6b/classFSkinWeightDataVertexBuffer.html#a3f28aeee9db254301783894ea2f70fa8">FSkinWeightDataVertexBuffer</a>, <a class="el" href="../../d5/d11/classFNullColorVertexBuffer.html#a9e3f970bf0d09763955c24d5600bd850">FNullColorVertexBuffer</a>, <a class="el" href="../../d7/d84/classFNullVertexBuffer.html#a7dffc4799766efca481cf3b3533c0fb8">FNullVertexBuffer</a> , 以及 <a class="el" href="../../d1/dd5/classFPrimitiveIdDummyBuffer.html#a02b152930f74a9d3791fe98358249ac7">FPrimitiveIdDummyBuffer</a> 重载.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>RenderResource.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

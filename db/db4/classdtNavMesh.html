@@ -1,0 +1,1580 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: dtNavMesh类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="../../d8/dec/classdtNavMesh-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">dtNavMesh类 参考<div class="ingroups"><a class="el" href="../../d5/d7a/group__detour.html">Detour</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A navigation mesh based on tiles of convex polygons.  
+ <a href="../../db/db4/classdtNavMesh.html#details">更多...</a></p>
+
+<p><code>#include &lt;DetourNavMesh.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr><td colspan="2"><div class="groupHeader">Initialization and Tile Management</div></td></tr>
+<tr class="memitem:a020702938951249972b955a65967234a"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a020702938951249972b955a65967234a">init</a> (const <a class="el" href="../../de/de0/structdtNavMeshParams.html">dtNavMeshParams</a> *params)</td></tr>
+<tr class="memdesc:a020702938951249972b955a65967234a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the navigation mesh for tiled use.  <a href="../../db/db4/classdtNavMesh.html#a020702938951249972b955a65967234a">更多...</a><br /></td></tr>
+<tr class="separator:a020702938951249972b955a65967234a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3cbc598755db0d1e9541b15f0f464318"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a3cbc598755db0d1e9541b15f0f464318">init</a> (unsigned char *data, const int dataSize, const int flags)</td></tr>
+<tr class="memdesc:a3cbc598755db0d1e9541b15f0f464318"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the navigation mesh for single tile use.  <a href="../../db/db4/classdtNavMesh.html#a3cbc598755db0d1e9541b15f0f464318">更多...</a><br /></td></tr>
+<tr class="separator:a3cbc598755db0d1e9541b15f0f464318"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9202ff1b571f26d948c0ee2f07c9bce8"><td class="memItemLeft" align="right" valign="top"><a id="a9202ff1b571f26d948c0ee2f07c9bce8" name="a9202ff1b571f26d948c0ee2f07c9bce8"></a>
+const <a class="el" href="../../de/de0/structdtNavMeshParams.html">dtNavMeshParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>getParams</b> () const</td></tr>
+<tr class="memdesc:a9202ff1b571f26d948c0ee2f07c9bce8"><td class="mdescLeft">&#160;</td><td class="mdescRight">The navigation mesh initialization params. <br /></td></tr>
+<tr class="separator:a9202ff1b571f26d948c0ee2f07c9bce8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b5a7c4fa72c08d9a6d4cc4d8cd3bb89"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a5b5a7c4fa72c08d9a6d4cc4d8cd3bb89">addTile</a> (unsigned char *data, int dataSize, int flags, <a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a> lastRef, <a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a> *result)</td></tr>
+<tr class="memdesc:a5b5a7c4fa72c08d9a6d4cc4d8cd3bb89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a tile to the navigation mesh.  <a href="../../db/db4/classdtNavMesh.html#a5b5a7c4fa72c08d9a6d4cc4d8cd3bb89">更多...</a><br /></td></tr>
+<tr class="separator:a5b5a7c4fa72c08d9a6d4cc4d8cd3bb89"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ca09946d00f1cee4987ed5e2f999fdb"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a5ca09946d00f1cee4987ed5e2f999fdb">removeTile</a> (<a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a> ref, unsigned char **data, int *dataSize)</td></tr>
+<tr class="memdesc:a5ca09946d00f1cee4987ed5e2f999fdb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the specified tile from the navigation mesh.  <a href="../../db/db4/classdtNavMesh.html#a5ca09946d00f1cee4987ed5e2f999fdb">更多...</a><br /></td></tr>
+<tr class="separator:a5ca09946d00f1cee4987ed5e2f999fdb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr><td colspan="2"><div class="groupHeader">Query Functions</div></td></tr>
+<tr class="memitem:a609d55c59062910ff645dbbd4c72fed1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a609d55c59062910ff645dbbd4c72fed1">calcTileLoc</a> (const float *pos, int *tx, int *ty) const</td></tr>
+<tr class="memdesc:a609d55c59062910ff645dbbd4c72fed1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the tile grid location for the specified world position.  <a href="../../db/db4/classdtNavMesh.html#a609d55c59062910ff645dbbd4c72fed1">更多...</a><br /></td></tr>
+<tr class="separator:a609d55c59062910ff645dbbd4c72fed1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aecd08fb7ce20324cd18de51a834ff2ef"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#aecd08fb7ce20324cd18de51a834ff2ef">getTileAt</a> (const int x, const int y, const int layer) const</td></tr>
+<tr class="memdesc:aecd08fb7ce20324cd18de51a834ff2ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the tile at the specified grid location.  <a href="../../db/db4/classdtNavMesh.html#aecd08fb7ce20324cd18de51a834ff2ef">更多...</a><br /></td></tr>
+<tr class="separator:aecd08fb7ce20324cd18de51a834ff2ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfc83156f3251004b59eb9279687eea0"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#acfc83156f3251004b59eb9279687eea0">getTileCountAt</a> (const int x, const int y) const</td></tr>
+<tr class="memdesc:acfc83156f3251004b59eb9279687eea0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets number of tiles at the specified grid location.  <a href="../../db/db4/classdtNavMesh.html#acfc83156f3251004b59eb9279687eea0">更多...</a><br /></td></tr>
+<tr class="separator:acfc83156f3251004b59eb9279687eea0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a89053de47c9ed459d598fc7f739670"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a1a89053de47c9ed459d598fc7f739670">getTilesAt</a> (const int x, const int y, <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> const **tiles, const int maxTiles) const</td></tr>
+<tr class="memdesc:a1a89053de47c9ed459d598fc7f739670"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets all tiles at the specified grid location.  <a href="../../db/db4/classdtNavMesh.html#a1a89053de47c9ed459d598fc7f739670">更多...</a><br /></td></tr>
+<tr class="separator:a1a89053de47c9ed459d598fc7f739670"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88f53f80fa95524b1e7197dface10948"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a88f53f80fa95524b1e7197dface10948">getTileRefAt</a> (int x, int y, int layer) const</td></tr>
+<tr class="memdesc:a88f53f80fa95524b1e7197dface10948"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the tile reference for the tile at specified grid location.  <a href="../../db/db4/classdtNavMesh.html#a88f53f80fa95524b1e7197dface10948">更多...</a><br /></td></tr>
+<tr class="separator:a88f53f80fa95524b1e7197dface10948"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6027a9a6f032dfd6a3b72563f17d80d7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a6027a9a6f032dfd6a3b72563f17d80d7">getTileRef</a> (const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *tile) const</td></tr>
+<tr class="memdesc:a6027a9a6f032dfd6a3b72563f17d80d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the tile reference for the specified tile.  <a href="../../db/db4/classdtNavMesh.html#a6027a9a6f032dfd6a3b72563f17d80d7">更多...</a><br /></td></tr>
+<tr class="separator:a6027a9a6f032dfd6a3b72563f17d80d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac7924d8eeed5c67b04d2d23d0cc766ad"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#ac7924d8eeed5c67b04d2d23d0cc766ad">getTileByRef</a> (<a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a> ref) const</td></tr>
+<tr class="memdesc:ac7924d8eeed5c67b04d2d23d0cc766ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the tile for the specified tile reference.  <a href="../../db/db4/classdtNavMesh.html#ac7924d8eeed5c67b04d2d23d0cc766ad">更多...</a><br /></td></tr>
+<tr class="separator:ac7924d8eeed5c67b04d2d23d0cc766ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17672fe19464d55eb66dc69f5f2f2b3f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a17672fe19464d55eb66dc69f5f2f2b3f">getMaxTiles</a> () const</td></tr>
+<tr class="memdesc:a17672fe19464d55eb66dc69f5f2f2b3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The maximum number of tiles supported by the navigation mesh.  <a href="../../db/db4/classdtNavMesh.html#a17672fe19464d55eb66dc69f5f2f2b3f">更多...</a><br /></td></tr>
+<tr class="separator:a17672fe19464d55eb66dc69f5f2f2b3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52bb4f57b24a139600cfb6aeec1d9bcd"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a52bb4f57b24a139600cfb6aeec1d9bcd">getTile</a> (int i) const</td></tr>
+<tr class="memdesc:a52bb4f57b24a139600cfb6aeec1d9bcd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the tile at the specified index.  <a href="../../db/db4/classdtNavMesh.html#a52bb4f57b24a139600cfb6aeec1d9bcd">更多...</a><br /></td></tr>
+<tr class="separator:a52bb4f57b24a139600cfb6aeec1d9bcd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36a84aa7296d5cc257eb3ddc38181253"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a36a84aa7296d5cc257eb3ddc38181253">getTileAndPolyByRef</a> (const <a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref, const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> **tile, const <a class="el" href="../../d9/dee/structdtPoly.html">dtPoly</a> **poly) const</td></tr>
+<tr class="memdesc:a36a84aa7296d5cc257eb3ddc38181253"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the tile and polygon for the specified polygon reference.  <a href="../../db/db4/classdtNavMesh.html#a36a84aa7296d5cc257eb3ddc38181253">更多...</a><br /></td></tr>
+<tr class="separator:a36a84aa7296d5cc257eb3ddc38181253"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac5c5b89a6af63b7de29089ae83091e0f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#ac5c5b89a6af63b7de29089ae83091e0f">getTileAndPolyByRefUnsafe</a> (const <a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref, const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> **tile, const <a class="el" href="../../d9/dee/structdtPoly.html">dtPoly</a> **poly) const</td></tr>
+<tr class="memdesc:ac5c5b89a6af63b7de29089ae83091e0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the tile and polygon for the specified polygon reference.  <a href="../../db/db4/classdtNavMesh.html#ac5c5b89a6af63b7de29089ae83091e0f">更多...</a><br /></td></tr>
+<tr class="separator:ac5c5b89a6af63b7de29089ae83091e0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a84ce3e44a2a97c5377b3b308825fcd37"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a84ce3e44a2a97c5377b3b308825fcd37">isValidPolyRef</a> (<a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref) const</td></tr>
+<tr class="memdesc:a84ce3e44a2a97c5377b3b308825fcd37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks the validity of a polygon reference.  <a href="../../db/db4/classdtNavMesh.html#a84ce3e44a2a97c5377b3b308825fcd37">更多...</a><br /></td></tr>
+<tr class="separator:a84ce3e44a2a97c5377b3b308825fcd37"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0741871ed1357c51e3847f22673fcc9c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a0741871ed1357c51e3847f22673fcc9c">getPolyRefBase</a> (const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *tile) const</td></tr>
+<tr class="memdesc:a0741871ed1357c51e3847f22673fcc9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the polygon reference for the tile's base polygon.  <a href="../../db/db4/classdtNavMesh.html#a0741871ed1357c51e3847f22673fcc9c">更多...</a><br /></td></tr>
+<tr class="separator:a0741871ed1357c51e3847f22673fcc9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad3040bd58ee504179e048bd7bd37feac"><td class="memItemLeft" align="right" valign="top">dtClusterRef&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#ad3040bd58ee504179e048bd7bd37feac">getClusterRefBase</a> (const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *tile) const</td></tr>
+<tr class="memdesc:ad3040bd58ee504179e048bd7bd37feac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the cluster reference for the tile's base cluster.  <a href="../../db/db4/classdtNavMesh.html#ad3040bd58ee504179e048bd7bd37feac">更多...</a><br /></td></tr>
+<tr class="separator:ad3040bd58ee504179e048bd7bd37feac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1552c45ddf6da801173daf6a3963f49e"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a1552c45ddf6da801173daf6a3963f49e">getOffMeshConnectionPolyEndPoints</a> (<a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> prevRef, <a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> polyRef, const float *currentPos, float *startPos, float *endPos) const</td></tr>
+<tr class="memdesc:a1552c45ddf6da801173daf6a3963f49e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the endpoints for an off-mesh connection, ordered by "direction of travel".  <a href="../../db/db4/classdtNavMesh.html#a1552c45ddf6da801173daf6a3963f49e">更多...</a><br /></td></tr>
+<tr class="separator:a1552c45ddf6da801173daf6a3963f49e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1db2c979241da0b6e0fda278206678de"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../dd/dcc/structdtOffMeshConnection.html">dtOffMeshConnection</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a1db2c979241da0b6e0fda278206678de">getOffMeshConnectionByRef</a> (<a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref) const</td></tr>
+<tr class="memdesc:a1db2c979241da0b6e0fda278206678de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the specified off-mesh connection: point type.  <a href="../../db/db4/classdtNavMesh.html#a1db2c979241da0b6e0fda278206678de">更多...</a><br /></td></tr>
+<tr class="separator:a1db2c979241da0b6e0fda278206678de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aefc7faf35dde9b3f929416926292cc90"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#aefc7faf35dde9b3f929416926292cc90">updateOffMeshConnectionByUserId</a> (unsigned int userId, unsigned char newArea, unsigned short newFlags)</td></tr>
+<tr class="memdesc:aefc7faf35dde9b3f929416926292cc90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates area and flags for specified off-mesh connection: point type  <a href="../../db/db4/classdtNavMesh.html#aefc7faf35dde9b3f929416926292cc90">更多...</a><br /></td></tr>
+<tr class="separator:aefc7faf35dde9b3f929416926292cc90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr><td colspan="2"><div class="groupHeader">State Management</div></td></tr>
+<tr><td colspan="2"><div class="groupText"><p >These functions do not effect <a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5" title="A handle to a tile within a navigation mesh.">dtTileRef</a> or <a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466" title="A handle to a polygon within a navigation mesh tile.">dtPolyRef</a>'s. <br  />
+ </p>
+</div></td></tr>
+<tr class="memitem:af11a9e69fa88b6d5cf66c376d46b8889"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#af11a9e69fa88b6d5cf66c376d46b8889">setPolyFlags</a> (<a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref, unsigned short flags)</td></tr>
+<tr class="memdesc:af11a9e69fa88b6d5cf66c376d46b8889"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the user defined flags for the specified polygon.  <a href="../../db/db4/classdtNavMesh.html#af11a9e69fa88b6d5cf66c376d46b8889">更多...</a><br /></td></tr>
+<tr class="separator:af11a9e69fa88b6d5cf66c376d46b8889"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8d5d33030fc21afa6b1be3c80689f9b7"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a8d5d33030fc21afa6b1be3c80689f9b7">getPolyFlags</a> (<a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref, unsigned short *resultFlags) const</td></tr>
+<tr class="memdesc:a8d5d33030fc21afa6b1be3c80689f9b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the user defined flags for the specified polygon.  <a href="../../db/db4/classdtNavMesh.html#a8d5d33030fc21afa6b1be3c80689f9b7">更多...</a><br /></td></tr>
+<tr class="separator:a8d5d33030fc21afa6b1be3c80689f9b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74a6e65e04a87a1b6abf837349f214fb"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a74a6e65e04a87a1b6abf837349f214fb">setPolyArea</a> (<a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref, unsigned char area)</td></tr>
+<tr class="memdesc:a74a6e65e04a87a1b6abf837349f214fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the user defined area for the specified polygon.  <a href="../../db/db4/classdtNavMesh.html#a74a6e65e04a87a1b6abf837349f214fb">更多...</a><br /></td></tr>
+<tr class="separator:a74a6e65e04a87a1b6abf837349f214fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aac53c07a2ab699b15228c91a17b3bafd"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#aac53c07a2ab699b15228c91a17b3bafd">getPolyArea</a> (<a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref, unsigned char *resultArea) const</td></tr>
+<tr class="memdesc:aac53c07a2ab699b15228c91a17b3bafd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the user defined area for the specified polygon.  <a href="../../db/db4/classdtNavMesh.html#aac53c07a2ab699b15228c91a17b3bafd">更多...</a><br /></td></tr>
+<tr class="separator:aac53c07a2ab699b15228c91a17b3bafd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf6f0b0ce2bd81c5e6cd8ac67f6a8638"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#aaf6f0b0ce2bd81c5e6cd8ac67f6a8638">getTileStateSize</a> (const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *tile) const</td></tr>
+<tr class="memdesc:aaf6f0b0ce2bd81c5e6cd8ac67f6a8638"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the size of the buffer required by <a class="el" href="../../db/db4/classdtNavMesh.html#a141e01263950382365468ea265f48758" title="Stores the non-structural state of the tile in the specified buffer.">storeTileState</a> to store the specified tile's state.  <a href="../../db/db4/classdtNavMesh.html#aaf6f0b0ce2bd81c5e6cd8ac67f6a8638">更多...</a><br /></td></tr>
+<tr class="separator:aaf6f0b0ce2bd81c5e6cd8ac67f6a8638"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a141e01263950382365468ea265f48758"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a141e01263950382365468ea265f48758">storeTileState</a> (const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *tile, unsigned char *data, const int maxDataSize) const</td></tr>
+<tr class="memdesc:a141e01263950382365468ea265f48758"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores the non-structural state of the tile in the specified buffer.  <a href="../../db/db4/classdtNavMesh.html#a141e01263950382365468ea265f48758">更多...</a><br /></td></tr>
+<tr class="separator:a141e01263950382365468ea265f48758"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aef336a67e552a9d031d669ec84029fb8"><td class="memItemLeft" align="right" valign="top">dtStatus&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#aef336a67e552a9d031d669ec84029fb8">restoreTileState</a> (<a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *tile, const unsigned char *data, const int maxDataSize)</td></tr>
+<tr class="memdesc:aef336a67e552a9d031d669ec84029fb8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Restores the state of the tile.  <a href="../../db/db4/classdtNavMesh.html#aef336a67e552a9d031d669ec84029fb8">更多...</a><br /></td></tr>
+<tr class="separator:aef336a67e552a9d031d669ec84029fb8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr><td colspan="2"><div class="groupHeader">Encoding and Decoding</div></td></tr>
+<tr><td colspan="2"><div class="groupText"><p >These functions are generally meant for internal use only. </p>
+</div></td></tr>
+<tr class="memitem:a168a479840e7e32613f4b68ee4662d78"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a168a479840e7e32613f4b68ee4662d78">encodePolyId</a> (unsigned int salt, unsigned int it, unsigned int ip) const</td></tr>
+<tr class="memdesc:a168a479840e7e32613f4b68ee4662d78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Derives a standard polygon reference.  <a href="../../db/db4/classdtNavMesh.html#a168a479840e7e32613f4b68ee4662d78">更多...</a><br /></td></tr>
+<tr class="separator:a168a479840e7e32613f4b68ee4662d78"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afaaf5c22864cdf4a61d5e40a4efce43f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#afaaf5c22864cdf4a61d5e40a4efce43f">decodePolyId</a> (<a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref, unsigned int &amp;salt, unsigned int &amp;it, unsigned int &amp;ip) const</td></tr>
+<tr class="memdesc:afaaf5c22864cdf4a61d5e40a4efce43f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decodes a standard polygon reference.  <a href="../../db/db4/classdtNavMesh.html#afaaf5c22864cdf4a61d5e40a4efce43f">更多...</a><br /></td></tr>
+<tr class="separator:afaaf5c22864cdf4a61d5e40a4efce43f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a588b6f839fd249430cff02cea71f347c"><td class="memItemLeft" align="right" valign="top">unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a588b6f839fd249430cff02cea71f347c">decodePolyIdSalt</a> (<a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref) const</td></tr>
+<tr class="memdesc:a588b6f839fd249430cff02cea71f347c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts a tile's salt value from the specified polygon reference.  <a href="../../db/db4/classdtNavMesh.html#a588b6f839fd249430cff02cea71f347c">更多...</a><br /></td></tr>
+<tr class="separator:a588b6f839fd249430cff02cea71f347c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94cfcf0015d7d6d856acaf96126cd349"><td class="memItemLeft" align="right" valign="top">unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a94cfcf0015d7d6d856acaf96126cd349">decodePolyIdTile</a> (<a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref) const</td></tr>
+<tr class="memdesc:a94cfcf0015d7d6d856acaf96126cd349"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the tile's index from the specified polygon reference.  <a href="../../db/db4/classdtNavMesh.html#a94cfcf0015d7d6d856acaf96126cd349">更多...</a><br /></td></tr>
+<tr class="separator:a94cfcf0015d7d6d856acaf96126cd349"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a936c3779e6cb7484e57dd106911eccc2"><td class="memItemLeft" align="right" valign="top">unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a936c3779e6cb7484e57dd106911eccc2">decodePolyIdPoly</a> (<a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> ref) const</td></tr>
+<tr class="memdesc:a936c3779e6cb7484e57dd106911eccc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the polygon's index (within its tile) from the specified polygon reference.  <a href="../../db/db4/classdtNavMesh.html#a936c3779e6cb7484e57dd106911eccc2">更多...</a><br /></td></tr>
+<tr class="separator:a936c3779e6cb7484e57dd106911eccc2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16dad400b38106879ffd6e15d8ef346a"><td class="memItemLeft" align="right" valign="top">unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/db4/classdtNavMesh.html#a16dad400b38106879ffd6e15d8ef346a">decodeClusterIdTile</a> (dtClusterRef ref) const</td></tr>
+<tr class="memdesc:a16dad400b38106879ffd6e15d8ef346a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the tile's index from the specified cluster reference.  <a href="../../db/db4/classdtNavMesh.html#a16dad400b38106879ffd6e15d8ef346a">更多...</a><br /></td></tr>
+<tr class="separator:a16dad400b38106879ffd6e15d8ef346a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a02cd80caee2f2711c836ce1deda2e84f"><td class="memItemLeft" align="right" valign="top"><a id="a02cd80caee2f2711c836ce1deda2e84f" name="a02cd80caee2f2711c836ce1deda2e84f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>applyWorldOffset</b> (const float *offset)</td></tr>
+<tr class="memdesc:a02cd80caee2f2711c836ce1deda2e84f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shift navigation mesh by provided offset <br /></td></tr>
+<tr class="separator:a02cd80caee2f2711c836ce1deda2e84f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97fa1b95610e5f08eaed4797d66e8095"><td class="memItemLeft" align="right" valign="top"><a id="a97fa1b95610e5f08eaed4797d66e8095" name="a97fa1b95610e5f08eaed4797d66e8095"></a>
+<a class="el" href="../../d1/d53/structdtLink.html">dtLink</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>getLink</b> (<a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *tile, unsigned int linkIdx)</td></tr>
+<tr class="memdesc:a97fa1b95610e5f08eaed4797d66e8095"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper for accessing links <br /></td></tr>
+<tr class="separator:a97fa1b95610e5f08eaed4797d66e8095"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac757f52a4ecbaaef26f6c87a81af2c9e"><td class="memItemLeft" align="right" valign="top"><a id="ac757f52a4ecbaaef26f6c87a81af2c9e" name="ac757f52a4ecbaaef26f6c87a81af2c9e"></a>
+const <a class="el" href="../../d1/d53/structdtLink.html">dtLink</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>getLink</b> (const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *tile, unsigned int linkIdx) const</td></tr>
+<tr class="separator:ac757f52a4ecbaaef26f6c87a81af2c9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a112331f0b081fb400d992eacca21396c"><td class="memItemLeft" align="right" valign="top"><a id="a112331f0b081fb400d992eacca21396c" name="a112331f0b081fb400d992eacca21396c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>linkOffMeshHelper</b> (<a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *tile0, unsigned int polyIdx0, <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *tile1, unsigned int polyIdx1, unsigned char side, unsigned char edge)</td></tr>
+<tr class="memdesc:a112331f0b081fb400d992eacca21396c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper for creating links in off-mesh connections <br /></td></tr>
+<tr class="separator:a112331f0b081fb400d992eacca21396c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c5597b99a7be25220397a73c3d30363"><td class="memItemLeft" align="right" valign="top"><a id="a4c5597b99a7be25220397a73c3d30363" name="a4c5597b99a7be25220397a73c3d30363"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>isEmpty</b> () const</td></tr>
+<tr class="separator:a4c5597b99a7be25220397a73c3d30363"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af855bf64d182a26a9299f3b301076968"><td class="memItemLeft" align="right" valign="top"><a id="af855bf64d182a26a9299f3b301076968" name="af855bf64d182a26a9299f3b301076968"></a>
+unsigned int&#160;</td><td class="memItemRight" valign="bottom"><b>getSaltBits</b> () const</td></tr>
+<tr class="separator:af855bf64d182a26a9299f3b301076968"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb131825aa085fead10c1ba960edc547"><td class="memItemLeft" align="right" valign="top"><a id="afb131825aa085fead10c1ba960edc547" name="afb131825aa085fead10c1ba960edc547"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>applyAreaCostOrder</b> (unsigned char *costOrder)</td></tr>
+<tr class="separator:afb131825aa085fead10c1ba960edc547"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5cb990ba98d3d2eb883916b1d965d204"><td class="memItemLeft" align="right" valign="top"><a id="a5cb990ba98d3d2eb883916b1d965d204" name="a5cb990ba98d3d2eb883916b1d965d204"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>getNeighbourTilesCountAt</b> (const int x, const int y, const int side) const</td></tr>
+<tr class="memdesc:a5cb990ba98d3d2eb883916b1d965d204"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns neighbour tile count based on side of given tile. <br /></td></tr>
+<tr class="separator:a5cb990ba98d3d2eb883916b1d965d204"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4712e3c2cd039340c919cbede8c72e6e"><td class="memItemLeft" align="right" valign="top"><a id="a4712e3c2cd039340c919cbede8c72e6e" name="a4712e3c2cd039340c919cbede8c72e6e"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>getNeighbourCoords</b> (const int x, const int y, const int side, int &amp;outX, int &amp;outY) const</td></tr>
+<tr class="separator:a4712e3c2cd039340c919cbede8c72e6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaaf4a0aba2afc393567832cf9bce0928"><td class="memItemLeft" align="right" valign="top"><a id="aaaf4a0aba2afc393567832cf9bce0928" name="aaaf4a0aba2afc393567832cf9bce0928"></a>
+unsigned int&#160;</td><td class="memItemRight" valign="bottom"><b>getTileIndex</b> (const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *tile) const</td></tr>
+<tr class="separator:aaaf4a0aba2afc393567832cf9bce0928"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A navigation mesh based on tiles of convex polygons. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a5b5a7c4fa72c08d9a6d4cc4d8cd3bb89" name="a5b5a7c4fa72c08d9a6d4cc4d8cd3bb89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b5a7c4fa72c08d9a6d4cc4d8cd3bb89">&#9670;&#160;</a></span>addTile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::addTile </td>
+          <td>(</td>
+          <td class="paramtype">unsigned char *&#160;</td>
+          <td class="paramname"><em>data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>dataSize</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>flags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a>&#160;</td>
+          <td class="paramname"><em>lastRef</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a> *&#160;</td>
+          <td class="paramname"><em>result</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds a tile to the navigation mesh. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>Data for the new tile mesh. (See: <a class="el" href="../../d5/d7a/group__detour.html#ga2bba770ad411797236e36325ad76f10d" title="Builds navigation mesh tile data from the provided tile creation data.">dtCreateNavMeshData</a>) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dataSize</td><td>Data size of the new tile mesh. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">flags</td><td>Tile flags. (See: dtTileFlags) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lastRef</td><td>The desired reference for the tile. (When reloading a tile.) [opt] [Default: 0] </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">result</td><td>The tile reference. (If the tile was succesfully added.) [opt] </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+
+</div>
+</div>
+<a id="a609d55c59062910ff645dbbd4c72fed1" name="a609d55c59062910ff645dbbd4c72fed1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a609d55c59062910ff645dbbd4c72fed1">&#9670;&#160;</a></span>calcTileLoc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void dtNavMesh::calcTileLoc </td>
+          <td>(</td>
+          <td class="paramtype">const float *&#160;</td>
+          <td class="paramname"><em>pos</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>tx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>ty</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calculates the tile grid location for the specified world position. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">pos</td><td>The world position for the query. [(x, y, z)] </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">tx</td><td>The tile's x-location. (x, y) </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">ty</td><td>The tile's y-location. (x, y) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a16dad400b38106879ffd6e15d8ef346a" name="a16dad400b38106879ffd6e15d8ef346a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16dad400b38106879ffd6e15d8ef346a">&#9670;&#160;</a></span>decodeClusterIdTile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned int dtNavMesh::decodeClusterIdTile </td>
+          <td>(</td>
+          <td class="paramtype">dtClusterRef&#160;</td>
+          <td class="paramname"><em>ref</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Extracts the tile's index from the specified cluster reference. </p>
+<dl class="section note"><dt>注解</dt><dd>This function is generally meant for internal use only. </dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The cluster reference. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afaaf5c22864cdf4a61d5e40a4efce43f" name="afaaf5c22864cdf4a61d5e40a4efce43f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afaaf5c22864cdf4a61d5e40a4efce43f">&#9670;&#160;</a></span>decodePolyId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void dtNavMesh::decodePolyId </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned int &amp;&#160;</td>
+          <td class="paramname"><em>salt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned int &amp;&#160;</td>
+          <td class="paramname"><em>it</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned int &amp;&#160;</td>
+          <td class="paramname"><em>ip</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Decodes a standard polygon reference. </p>
+<dl class="section note"><dt>注解</dt><dd>This function is generally meant for internal use only. </dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The polygon reference to decode. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">salt</td><td>The tile's salt value. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">it</td><td>The index of the tile. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">ip</td><td>The index of the polygon within the tile. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/db4/classdtNavMesh.html#a168a479840e7e32613f4b68ee4662d78" title="Derives a standard polygon reference.">encodePolyId</a> </dd></dl>
+
+</div>
+</div>
+<a id="a936c3779e6cb7484e57dd106911eccc2" name="a936c3779e6cb7484e57dd106911eccc2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a936c3779e6cb7484e57dd106911eccc2">&#9670;&#160;</a></span>decodePolyIdPoly()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned int dtNavMesh::decodePolyIdPoly </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Extracts the polygon's index (within its tile) from the specified polygon reference. </p>
+<dl class="section note"><dt>注解</dt><dd>This function is generally meant for internal use only. </dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The polygon reference. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/db4/classdtNavMesh.html#a168a479840e7e32613f4b68ee4662d78" title="Derives a standard polygon reference.">encodePolyId</a> </dd></dl>
+
+</div>
+</div>
+<a id="a588b6f839fd249430cff02cea71f347c" name="a588b6f839fd249430cff02cea71f347c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a588b6f839fd249430cff02cea71f347c">&#9670;&#160;</a></span>decodePolyIdSalt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned int dtNavMesh::decodePolyIdSalt </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Extracts a tile's salt value from the specified polygon reference. </p>
+<dl class="section note"><dt>注解</dt><dd>This function is generally meant for internal use only. </dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The polygon reference. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/db4/classdtNavMesh.html#a168a479840e7e32613f4b68ee4662d78" title="Derives a standard polygon reference.">encodePolyId</a> </dd></dl>
+
+</div>
+</div>
+<a id="a94cfcf0015d7d6d856acaf96126cd349" name="a94cfcf0015d7d6d856acaf96126cd349"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94cfcf0015d7d6d856acaf96126cd349">&#9670;&#160;</a></span>decodePolyIdTile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned int dtNavMesh::decodePolyIdTile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Extracts the tile's index from the specified polygon reference. </p>
+<dl class="section note"><dt>注解</dt><dd>This function is generally meant for internal use only. </dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The polygon reference. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/db4/classdtNavMesh.html#a168a479840e7e32613f4b68ee4662d78" title="Derives a standard polygon reference.">encodePolyId</a> </dd></dl>
+
+</div>
+</div>
+<a id="a168a479840e7e32613f4b68ee4662d78" name="a168a479840e7e32613f4b68ee4662d78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a168a479840e7e32613f4b68ee4662d78">&#9670;&#160;</a></span>encodePolyId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> dtNavMesh::encodePolyId </td>
+          <td>(</td>
+          <td class="paramtype">unsigned int&#160;</td>
+          <td class="paramname"><em>salt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned int&#160;</td>
+          <td class="paramname"><em>it</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned int&#160;</td>
+          <td class="paramname"><em>ip</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Derives a standard polygon reference. </p>
+<dl class="section note"><dt>注解</dt><dd>This function is generally meant for internal use only. </dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">salt</td><td>The tile's salt value. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">it</td><td>The index of the tile. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">ip</td><td>The index of the polygon within the tile. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad3040bd58ee504179e048bd7bd37feac" name="ad3040bd58ee504179e048bd7bd37feac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3040bd58ee504179e048bd7bd37feac">&#9670;&#160;</a></span>getClusterRefBase()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtClusterRef dtNavMesh::getClusterRefBase </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *&#160;</td>
+          <td class="paramname"><em>tile</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the cluster reference for the tile's base cluster. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">tile</td><td>The tile. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The cluster reference for the base cluster in the specified tile. </dd></dl>
+
+</div>
+</div>
+<a id="a17672fe19464d55eb66dc69f5f2f2b3f" name="a17672fe19464d55eb66dc69f5f2f2b3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17672fe19464d55eb66dc69f5f2f2b3f">&#9670;&#160;</a></span>getMaxTiles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int dtNavMesh::getMaxTiles </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The maximum number of tiles supported by the navigation mesh. </p>
+<dl class="section return"><dt>返回</dt><dd>The maximum number of tiles supported by the navigation mesh. </dd></dl>
+
+</div>
+</div>
+<a id="a1db2c979241da0b6e0fda278206678de" name="a1db2c979241da0b6e0fda278206678de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1db2c979241da0b6e0fda278206678de">&#9670;&#160;</a></span>getOffMeshConnectionByRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../dd/dcc/structdtOffMeshConnection.html">dtOffMeshConnection</a> * dtNavMesh::getOffMeshConnectionByRef </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the specified off-mesh connection: point type. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The polygon reference of the off-mesh connection. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The specified off-mesh connection, or null if the polygon reference is not valid. </dd></dl>
+
+</div>
+</div>
+<a id="a1552c45ddf6da801173daf6a3963f49e" name="a1552c45ddf6da801173daf6a3963f49e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1552c45ddf6da801173daf6a3963f49e">&#9670;&#160;</a></span>getOffMeshConnectionPolyEndPoints()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::getOffMeshConnectionPolyEndPoints </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>prevRef</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>polyRef</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float *&#160;</td>
+          <td class="paramname"><em>currentPos</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float *&#160;</td>
+          <td class="paramname"><em>startPos</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float *&#160;</td>
+          <td class="paramname"><em>endPos</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the endpoints for an off-mesh connection, ordered by "direction of travel". </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">prevRef</td><td>The reference of the polygon before the connection. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">polyRef</td><td>The reference of the off-mesh connection polygon. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">currentPos</td><td>Position before entering off-mesh connection [(x, y, z)] </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">startPos</td><td>The start position of the off-mesh connection. [(x, y, z)] </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">endPos</td><td>The end position of the off-mesh connection. [(x, y, z)] </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+
+</div>
+</div>
+<a id="aac53c07a2ab699b15228c91a17b3bafd" name="aac53c07a2ab699b15228c91a17b3bafd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac53c07a2ab699b15228c91a17b3bafd">&#9670;&#160;</a></span>getPolyArea()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::getPolyArea </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned char *&#160;</td>
+          <td class="paramname"><em>resultArea</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the user defined area for the specified polygon. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The polygon reference. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">resultArea</td><td>The area id for the polygon. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+
+</div>
+</div>
+<a id="a8d5d33030fc21afa6b1be3c80689f9b7" name="a8d5d33030fc21afa6b1be3c80689f9b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d5d33030fc21afa6b1be3c80689f9b7">&#9670;&#160;</a></span>getPolyFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::getPolyFlags </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned short *&#160;</td>
+          <td class="paramname"><em>resultFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the user defined flags for the specified polygon. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The polygon reference. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">resultFlags</td><td>The polygon flags. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+
+</div>
+</div>
+<a id="a0741871ed1357c51e3847f22673fcc9c" name="a0741871ed1357c51e3847f22673fcc9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0741871ed1357c51e3847f22673fcc9c">&#9670;&#160;</a></span>getPolyRefBase()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a> dtNavMesh::getPolyRefBase </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *&#160;</td>
+          <td class="paramname"><em>tile</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the polygon reference for the tile's base polygon. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">tile</td><td>The tile. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The polygon reference for the base polygon in the specified tile. </dd></dl>
+
+</div>
+</div>
+<a id="a52bb4f57b24a139600cfb6aeec1d9bcd" name="a52bb4f57b24a139600cfb6aeec1d9bcd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52bb4f57b24a139600cfb6aeec1d9bcd">&#9670;&#160;</a></span>getTile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> * dtNavMesh::getTile </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>i</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the tile at the specified index. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">i</td><td>The tile index. [Limit: 0 &gt;= index &lt; <a class="el" href="../../db/db4/classdtNavMesh.html#a17672fe19464d55eb66dc69f5f2f2b3f" title="The maximum number of tiles supported by the navigation mesh.">getMaxTiles()</a>] </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The tile at the specified index. </dd></dl>
+
+</div>
+</div>
+<a id="a36a84aa7296d5cc257eb3ddc38181253" name="a36a84aa7296d5cc257eb3ddc38181253"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36a84aa7296d5cc257eb3ddc38181253">&#9670;&#160;</a></span>getTileAndPolyByRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::getTileAndPolyByRef </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> **&#160;</td>
+          <td class="paramname"><em>tile</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/dee/structdtPoly.html">dtPoly</a> **&#160;</td>
+          <td class="paramname"><em>poly</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the tile and polygon for the specified polygon reference. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The reference for the a polygon. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">tile</td><td>The tile containing the polygon. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">poly</td><td>The polygon. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+
+</div>
+</div>
+<a id="ac5c5b89a6af63b7de29089ae83091e0f" name="ac5c5b89a6af63b7de29089ae83091e0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5c5b89a6af63b7de29089ae83091e0f">&#9670;&#160;</a></span>getTileAndPolyByRefUnsafe()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void dtNavMesh::getTileAndPolyByRefUnsafe </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> **&#160;</td>
+          <td class="paramname"><em>tile</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/dee/structdtPoly.html">dtPoly</a> **&#160;</td>
+          <td class="paramname"><em>poly</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the tile and polygon for the specified polygon reference. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>A known valid reference for a polygon. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">tile</td><td>The tile containing the polygon. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">poly</td><td>The polygon. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aecd08fb7ce20324cd18de51a834ff2ef" name="aecd08fb7ce20324cd18de51a834ff2ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecd08fb7ce20324cd18de51a834ff2ef">&#9670;&#160;</a></span>getTileAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> * dtNavMesh::getTileAt </td>
+          <td>(</td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>y</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>layer</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the tile at the specified grid location. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>The tile's x-location. (x, y, layer) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>The tile's y-location. (x, y, layer) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">layer</td><td>The tile's layer. (x, y, layer) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The tile, or null if the tile does not exist. </dd></dl>
+
+</div>
+</div>
+<a id="ac7924d8eeed5c67b04d2d23d0cc766ad" name="ac7924d8eeed5c67b04d2d23d0cc766ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7924d8eeed5c67b04d2d23d0cc766ad">&#9670;&#160;</a></span>getTileByRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> * dtNavMesh::getTileByRef </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the tile for the specified tile reference. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The tile reference of the tile to retrieve. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The tile for the specified reference, or null if the reference is invalid. </dd></dl>
+
+</div>
+</div>
+<a id="acfc83156f3251004b59eb9279687eea0" name="acfc83156f3251004b59eb9279687eea0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfc83156f3251004b59eb9279687eea0">&#9670;&#160;</a></span>getTileCountAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int dtNavMesh::getTileCountAt </td>
+          <td>(</td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>y</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets number of tiles at the specified grid location. </p>
+<p >(All layers.) </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>The tile's x-location. (x, y) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>The tile's y-location. (x, y) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The number of tiles in grid. </dd></dl>
+
+</div>
+</div>
+<a id="a6027a9a6f032dfd6a3b72563f17d80d7" name="a6027a9a6f032dfd6a3b72563f17d80d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6027a9a6f032dfd6a3b72563f17d80d7">&#9670;&#160;</a></span>getTileRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a> dtNavMesh::getTileRef </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *&#160;</td>
+          <td class="paramname"><em>tile</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the tile reference for the specified tile. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">tile</td><td>The tile. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The tile reference of the tile. </dd></dl>
+
+</div>
+</div>
+<a id="a88f53f80fa95524b1e7197dface10948" name="a88f53f80fa95524b1e7197dface10948"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88f53f80fa95524b1e7197dface10948">&#9670;&#160;</a></span>getTileRefAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a> dtNavMesh::getTileRefAt </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>y</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>layer</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the tile reference for the tile at specified grid location. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>The tile's x-location. (x, y, layer) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>The tile's y-location. (x, y, layer) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">layer</td><td>The tile's layer. (x, y, layer) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The tile reference of the tile, or 0 if there is none. </dd></dl>
+
+</div>
+</div>
+<a id="a1a89053de47c9ed459d598fc7f739670" name="a1a89053de47c9ed459d598fc7f739670"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a89053de47c9ed459d598fc7f739670">&#9670;&#160;</a></span>getTilesAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int dtNavMesh::getTilesAt </td>
+          <td>(</td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>y</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> const **&#160;</td>
+          <td class="paramname"><em>tiles</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>maxTiles</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets all tiles at the specified grid location. </p>
+<p >(All layers.) </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>The tile's x-location. (x, y) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>The tile's y-location. (x, y) </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">tiles</td><td>A pointer to an array of tiles that will hold the result. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">maxTiles</td><td>The maximum tiles the tiles parameter can hold. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The number of tiles returned in the tiles array. </dd></dl>
+
+</div>
+</div>
+<a id="aaf6f0b0ce2bd81c5e6cd8ac67f6a8638" name="aaf6f0b0ce2bd81c5e6cd8ac67f6a8638"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf6f0b0ce2bd81c5e6cd8ac67f6a8638">&#9670;&#160;</a></span>getTileStateSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int dtNavMesh::getTileStateSize </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *&#160;</td>
+          <td class="paramname"><em>tile</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the size of the buffer required by <a class="el" href="../../db/db4/classdtNavMesh.html#a141e01263950382365468ea265f48758" title="Stores the non-structural state of the tile in the specified buffer.">storeTileState</a> to store the specified tile's state. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">tile</td><td>The tile. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The size of the buffer required to store the state. </dd></dl>
+
+</div>
+</div>
+<a id="a020702938951249972b955a65967234a" name="a020702938951249972b955a65967234a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a020702938951249972b955a65967234a">&#9670;&#160;</a></span>init() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::init </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/de0/structdtNavMeshParams.html">dtNavMeshParams</a> *&#160;</td>
+          <td class="paramname"><em>params</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Initializes the navigation mesh for tiled use. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">params</td><td>Initialization parameters. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+
+</div>
+</div>
+<a id="a3cbc598755db0d1e9541b15f0f464318" name="a3cbc598755db0d1e9541b15f0f464318"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cbc598755db0d1e9541b15f0f464318">&#9670;&#160;</a></span>init() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::init </td>
+          <td>(</td>
+          <td class="paramtype">unsigned char *&#160;</td>
+          <td class="paramname"><em>data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>dataSize</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>flags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Initializes the navigation mesh for single tile use. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>Data of the new tile. (See: <a class="el" href="../../d5/d7a/group__detour.html#ga2bba770ad411797236e36325ad76f10d" title="Builds navigation mesh tile data from the provided tile creation data.">dtCreateNavMeshData</a>) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dataSize</td><td>The data size of the new tile. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">flags</td><td>The tile flags. (See: dtTileFlags) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d5/d7a/group__detour.html#ga2bba770ad411797236e36325ad76f10d" title="Builds navigation mesh tile data from the provided tile creation data.">dtCreateNavMeshData</a> </dd></dl>
+
+</div>
+</div>
+<a id="a84ce3e44a2a97c5377b3b308825fcd37" name="a84ce3e44a2a97c5377b3b308825fcd37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84ce3e44a2a97c5377b3b308825fcd37">&#9670;&#160;</a></span>isValidPolyRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool dtNavMesh::isValidPolyRef </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks the validity of a polygon reference. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The polygon reference to check. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if polygon reference is valid for the navigation mesh. </dd></dl>
+
+</div>
+</div>
+<a id="a5ca09946d00f1cee4987ed5e2f999fdb" name="a5ca09946d00f1cee4987ed5e2f999fdb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ca09946d00f1cee4987ed5e2f999fdb">&#9670;&#160;</a></span>removeTile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::removeTile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#ga7ea56cfe01bd7c34a81d821d94cbeea5">dtTileRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned char **&#160;</td>
+          <td class="paramname"><em>data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>dataSize</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes the specified tile from the navigation mesh. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The reference of the tile to remove. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">data</td><td>Data associated with deleted tile. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">dataSize</td><td>Size of the data associated with deleted tile. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+
+</div>
+</div>
+<a id="aef336a67e552a9d031d669ec84029fb8" name="aef336a67e552a9d031d669ec84029fb8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef336a67e552a9d031d669ec84029fb8">&#9670;&#160;</a></span>restoreTileState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::restoreTileState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *&#160;</td>
+          <td class="paramname"><em>tile</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const unsigned char *&#160;</td>
+          <td class="paramname"><em>data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>maxDataSize</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Restores the state of the tile. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">tile</td><td>The tile. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>The new state. (Obtained from <a class="el" href="../../db/db4/classdtNavMesh.html#a141e01263950382365468ea265f48758" title="Stores the non-structural state of the tile in the specified buffer.">storeTileState</a>.) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">maxDataSize</td><td>The size of the state within the data buffer. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+
+</div>
+</div>
+<a id="a74a6e65e04a87a1b6abf837349f214fb" name="a74a6e65e04a87a1b6abf837349f214fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74a6e65e04a87a1b6abf837349f214fb">&#9670;&#160;</a></span>setPolyArea()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::setPolyArea </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned char&#160;</td>
+          <td class="paramname"><em>area</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets the user defined area for the specified polygon. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The polygon reference. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">area</td><td>The new area id for the polygon. [Limit: &lt; <a class="el" href="../../d5/d7a/group__detour.html#ga954dc85eacf41248ee76968957484a9e" title="The maximum number of user defined area ids.">DT_MAX_AREAS</a>] </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+
+</div>
+</div>
+<a id="af11a9e69fa88b6d5cf66c376d46b8889" name="af11a9e69fa88b6d5cf66c376d46b8889"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af11a9e69fa88b6d5cf66c376d46b8889">&#9670;&#160;</a></span>setPolyFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::setPolyFlags </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7a/group__detour.html#gab4e0b2257a670c1a800057999612b466">dtPolyRef</a>&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned short&#160;</td>
+          <td class="paramname"><em>flags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets the user defined flags for the specified polygon. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ref</td><td>The polygon reference. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">flags</td><td>The new flags for the polygon. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+
+</div>
+</div>
+<a id="a141e01263950382365468ea265f48758" name="a141e01263950382365468ea265f48758"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a141e01263950382365468ea265f48758">&#9670;&#160;</a></span>storeTileState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtStatus dtNavMesh::storeTileState </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/d35/structdtMeshTile.html">dtMeshTile</a> *&#160;</td>
+          <td class="paramname"><em>tile</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned char *&#160;</td>
+          <td class="paramname"><em>data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>maxDataSize</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Stores the non-structural state of the tile in the specified buffer. </p>
+<p >(Flags, area ids, etc.) </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">tile</td><td>The tile. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">data</td><td>The buffer to store the tile's state in. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">maxDataSize</td><td>The size of the data buffer. [Limit: &gt;= <a class="el" href="../../db/db4/classdtNavMesh.html#aaf6f0b0ce2bd81c5e6cd8ac67f6a8638" title="Gets the size of the buffer required by storeTileState to store the specified tile&#39;s state.">getTileStateSize</a>] </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The status flags for the operation. </dd></dl>
+
+</div>
+</div>
+<a id="aefc7faf35dde9b3f929416926292cc90" name="aefc7faf35dde9b3f929416926292cc90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefc7faf35dde9b3f929416926292cc90">&#9670;&#160;</a></span>updateOffMeshConnectionByUserId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void dtNavMesh::updateOffMeshConnectionByUserId </td>
+          <td>(</td>
+          <td class="paramtype">unsigned int&#160;</td>
+          <td class="paramname"><em>userId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned char&#160;</td>
+          <td class="paramname"><em>newArea</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned short&#160;</td>
+          <td class="paramname"><em>newFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Updates area and flags for specified off-mesh connection: point type </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">userId</td><td>User Id of connection </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">newArea</td><td>Area code to apply </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>DetourNavMesh.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

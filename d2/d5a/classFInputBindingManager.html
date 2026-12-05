@@ -1,0 +1,653 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FInputBindingManager类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../dd/d7d/classFInputBindingManager-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FInputBindingManager类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Manager responsible for creating and processing input bindings.  
+ <a href="../../d2/d5a/classFInputBindingManager.html#details">更多...</a></p>
+
+<p><code>#include &lt;InputBindingManager.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a5f989822de4184d3ec8bc98ef7e5d1f6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#a5f989822de4184d3ec8bc98ef7e5d1f6">AddCommandFilter</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InOwnerName, const <a class="el" href="../../d0/d53/classFName.html">FName</a> InBindingContext, const <a class="el" href="../../d0/d53/classFName.html">FName</a> InCommandName, const ECommandFilterType FilterType)</td></tr>
+<tr class="memdesc:a5f989822de4184d3ec8bc98ef7e5d1f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filters a command by name  <a href="../../d2/d5a/classFInputBindingManager.html#a5f989822de4184d3ec8bc98ef7e5d1f6">更多...</a><br /></td></tr>
+<tr class="separator:a5f989822de4184d3ec8bc98ef7e5d1f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad24b2809ad5ef1ecb74aeef8a8c0e847"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#ad24b2809ad5ef1ecb74aeef8a8c0e847">CommandPassesFilter</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InBindingContext, const <a class="el" href="../../d0/d53/classFName.html">FName</a> InCommandName) const</td></tr>
+<tr class="memdesc:ad24b2809ad5ef1ecb74aeef8a8c0e847"><td class="mdescLeft">&#160;</td><td class="mdescRight">Command passes blacklist and whitelist filters  <a href="../../d2/d5a/classFInputBindingManager.html#ad24b2809ad5ef1ecb74aeef8a8c0e847">更多...</a><br /></td></tr>
+<tr class="separator:ad24b2809ad5ef1ecb74aeef8a8c0e847"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81a267cb77bfe57e15c833c00617bc57"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#a81a267cb77bfe57e15c833c00617bc57">CreateInputCommand</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/d12/classFBindingContext.html">FBindingContext</a> &gt; &amp;InBindingContext, <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; FUICommandInfo &gt; InUICommandInfo)</td></tr>
+<tr class="memdesc:a81a267cb77bfe57e15c833c00617bc57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an input command from the specified user interface action  <a href="../../d2/d5a/classFInputBindingManager.html#a81a267cb77bfe57e15c833c00617bc57">更多...</a><br /></td></tr>
+<tr class="separator:a81a267cb77bfe57e15c833c00617bc57"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67114e1d513e5f0812bedd01b8159004"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; FUICommandInfo &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#a67114e1d513e5f0812bedd01b8159004">FindCommandInContext</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InBindingContext, const <a class="el" href="../../da/d14/structFInputChord.html">FInputChord</a> &amp;InChord, bool bCheckDefault) const</td></tr>
+<tr class="memdesc:a67114e1d513e5f0812bedd01b8159004"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the command in the provided context which uses the provided input chord  <a href="../../d2/d5a/classFInputBindingManager.html#a67114e1d513e5f0812bedd01b8159004">更多...</a><br /></td></tr>
+<tr class="separator:a67114e1d513e5f0812bedd01b8159004"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9c9ed0bb4157387a9a2e8224b1ef2dc"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; FUICommandInfo &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#aa9c9ed0bb4157387a9a2e8224b1ef2dc">FindCommandInContext</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InBindingContext, const <a class="el" href="../../d0/d53/classFName.html">FName</a> CommandName) const</td></tr>
+<tr class="memdesc:aa9c9ed0bb4157387a9a2e8224b1ef2dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the command in the provided context which has the provided name  <a href="../../d2/d5a/classFInputBindingManager.html#aa9c9ed0bb4157387a9a2e8224b1ef2dc">更多...</a><br /></td></tr>
+<tr class="separator:aa9c9ed0bb4157387a9a2e8224b1ef2dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a08160b69bfa5d9cb3c49d820a0ef8033"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; FUICommandInfo &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#a08160b69bfa5d9cb3c49d820a0ef8033">GetCommandInfoFromInputChord</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InBindingContext, const <a class="el" href="../../da/d14/structFInputChord.html">FInputChord</a> &amp;InChord, bool bCheckDefault) const</td></tr>
+<tr class="memdesc:a08160b69bfa5d9cb3c49d820a0ef8033"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a command info that is has the same active chord as the provided chord and is in the same binding context or parent context  <a href="../../d2/d5a/classFInputBindingManager.html#a08160b69bfa5d9cb3c49d820a0ef8033">更多...</a><br /></td></tr>
+<tr class="separator:a08160b69bfa5d9cb3c49d820a0ef8033"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a03083bceba00dc0aa25ed0616bef8895"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#a03083bceba00dc0aa25ed0616bef8895">GetCommandInfosFromContext</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InBindingContext, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; FUICommandInfo &gt; &gt; &amp;OutCommandInfos) const</td></tr>
+<tr class="memdesc:a03083bceba00dc0aa25ed0616bef8895"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns all known command infos for a given binding context  <a href="../../d2/d5a/classFInputBindingManager.html#a03083bceba00dc0aa25ed0616bef8895">更多...</a><br /></td></tr>
+<tr class="separator:a03083bceba00dc0aa25ed0616bef8895"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae1d373476a2463ee97e8b1a2e33d66c9"><td class="memItemLeft" align="right" valign="top"><a id="ae1d373476a2463ee97e8b1a2e33d66c9" name="ae1d373476a2463ee97e8b1a2e33d66c9"></a>
+<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d8/d12/classFBindingContext.html">FBindingContext</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetContextByName</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;InContextName)</td></tr>
+<tr class="memdesc:ae1d373476a2463ee97e8b1a2e33d66c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Look up a binding context by name. <br /></td></tr>
+<tr class="separator:ae1d373476a2463ee97e8b1a2e33d66c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb4e3d60583069f90cf07b46c94059af"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#aeb4e3d60583069f90cf07b46c94059af">GetKnownInputContexts</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d8/d12/classFBindingContext.html">FBindingContext</a> &gt; &gt; &amp;OutInputContexts) const</td></tr>
+<tr class="memdesc:aeb4e3d60583069f90cf07b46c94059af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a list of all known input contexts  <a href="../../d2/d5a/classFInputBindingManager.html#aeb4e3d60583069f90cf07b46c94059af">更多...</a><br /></td></tr>
+<tr class="separator:aeb4e3d60583069f90cf07b46c94059af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92055fc4239585aa5b28918d504a47e9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#a92055fc4239585aa5b28918d504a47e9">GetUserDefinedChord</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InBindingContext, const <a class="el" href="../../d0/d53/classFName.html">FName</a> InCommandName, const EMultipleKeyBindingIndex InChordIndex, <a class="el" href="../../da/d14/structFInputChord.html">FInputChord</a> &amp;OutUserDefinedChord)</td></tr>
+<tr class="memdesc:a92055fc4239585aa5b28918d504a47e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the user defined chord (if any) from the provided command name  <a href="../../d2/d5a/classFInputBindingManager.html#a92055fc4239585aa5b28918d504a47e9">更多...</a><br /></td></tr>
+<tr class="separator:a92055fc4239585aa5b28918d504a47e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa578e7ea71721e35a792e199614b2244"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#aa578e7ea71721e35a792e199614b2244">NotifyActiveChordChanged</a> (const FUICommandInfo &amp;CommandInfo, const EMultipleKeyBindingIndex InChordIndex)</td></tr>
+<tr class="memdesc:aa578e7ea71721e35a792e199614b2244"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the active chord is changed on a command  <a href="../../d2/d5a/classFInputBindingManager.html#aa578e7ea71721e35a792e199614b2244">更多...</a><br /></td></tr>
+<tr class="separator:aa578e7ea71721e35a792e199614b2244"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab360821fb41bd9c78a6ca407d938d5a9"><td class="memItemLeft" align="right" valign="top"><a id="ab360821fb41bd9c78a6ca407d938d5a9" name="ab360821fb41bd9c78a6ca407d938d5a9"></a>
+<a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><b>RegisterUserDefinedChordChanged</b> (const FOnUserDefinedChordChanged::FDelegate &amp;Delegate)</td></tr>
+<tr class="memdesc:ab360821fb41bd9c78a6ca407d938d5a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers a delegate to be called when a user-defined chord is edited <br /></td></tr>
+<tr class="separator:ab360821fb41bd9c78a6ca407d938d5a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3395f60a7f527d4ab23b880d36b00ff7"><td class="memItemLeft" align="right" valign="top"><a id="a3395f60a7f527d4ab23b880d36b00ff7" name="a3395f60a7f527d4ab23b880d36b00ff7"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveContextByName</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;InContextName)</td></tr>
+<tr class="memdesc:a3395f60a7f527d4ab23b880d36b00ff7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the context with this name <br /></td></tr>
+<tr class="separator:a3395f60a7f527d4ab23b880d36b00ff7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1be30c9c598bc4334544da45d9880716"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#a1be30c9c598bc4334544da45d9880716">RemoveInputCommand</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/d12/classFBindingContext.html">FBindingContext</a> &gt; &amp;InBindingContext, <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; FUICommandInfo &gt; InUICommandInfo)</td></tr>
+<tr class="memdesc:a1be30c9c598bc4334544da45d9880716"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes an input command, allowing a new one to take its place  <a href="../../d2/d5a/classFInputBindingManager.html#a1be30c9c598bc4334544da45d9880716">更多...</a><br /></td></tr>
+<tr class="separator:a1be30c9c598bc4334544da45d9880716"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e9d804ab78e0eed213d14b0a12f2d14"><td class="memItemLeft" align="right" valign="top"><a id="a8e9d804ab78e0eed213d14b0a12f2d14" name="a8e9d804ab78e0eed213d14b0a12f2d14"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveUserDefinedChords</b> ()</td></tr>
+<tr class="memdesc:a8e9d804ab78e0eed213d14b0a12f2d14"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes any user defined chords <br /></td></tr>
+<tr class="separator:a8e9d804ab78e0eed213d14b0a12f2d14"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e5330fe0444984d45f91703fa4230dd"><td class="memItemLeft" align="right" valign="top"><a id="a7e5330fe0444984d45f91703fa4230dd" name="a7e5330fe0444984d45f91703fa4230dd"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SaveInputBindings</b> ()</td></tr>
+<tr class="memdesc:a7e5330fe0444984d45f91703fa4230dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Saves the user defined chords to a json file <br /></td></tr>
+<tr class="separator:a7e5330fe0444984d45f91703fa4230dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a12b44598575eb111f79083656200d0c2"><td class="memItemLeft" align="right" valign="top"><a id="a12b44598575eb111f79083656200d0c2" name="a12b44598575eb111f79083656200d0c2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UnregisterCommandFilterOwner</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InOwnerName)</td></tr>
+<tr class="memdesc:a12b44598575eb111f79083656200d0c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all filters associated with an owner <br /></td></tr>
+<tr class="separator:a12b44598575eb111f79083656200d0c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af535be6c9df86cbb5ee88aeb119e66a5"><td class="memItemLeft" align="right" valign="top"><a id="af535be6c9df86cbb5ee88aeb119e66a5" name="af535be6c9df86cbb5ee88aeb119e66a5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UnregisterUserDefinedChordChanged</b> (<a class="el" href="../../df/d7e/classFDelegateHandle.html">FDelegateHandle</a> DelegateHandle)</td></tr>
+<tr class="memdesc:af535be6c9df86cbb5ee88aeb119e66a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregisters a delegate to be called when a user-defined chord is edited <br /></td></tr>
+<tr class="separator:af535be6c9df86cbb5ee88aeb119e66a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a98ea515e8cccdc9a457d126d97664f66"><td class="memItemLeft" align="right" valign="top"><a id="a98ea515e8cccdc9a457d126d97664f66" name="a98ea515e8cccdc9a457d126d97664f66"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FInputBindingManager</b> ()</td></tr>
+<tr class="memdesc:a98ea515e8cccdc9a457d126d97664f66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor <br /></td></tr>
+<tr class="separator:a98ea515e8cccdc9a457d126d97664f66"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a75b2eb49a8ba6711266fdb7f316290f2"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d2/d5a/classFInputBindingManager.html">FInputBindingManager</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d5a/classFInputBindingManager.html#a75b2eb49a8ba6711266fdb7f316290f2">Get</a> ()</td></tr>
+<tr class="separator:a75b2eb49a8ba6711266fdb7f316290f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Manager responsible for creating and processing input bindings. </p>
+<p ><br  />
+ </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a5f989822de4184d3ec8bc98ef7e5d1f6" name="a5f989822de4184d3ec8bc98ef7e5d1f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f989822de4184d3ec8bc98ef7e5d1f6">&#9670;&#160;</a></span>AddCommandFilter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FInputBindingManager::AddCommandFilter </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InOwnerName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InBindingContext</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InCommandName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const ECommandFilterType&#160;</td>
+          <td class="paramname"><em>FilterType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Filters a command by name </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InOwnerName</td><td>The name of the owner adding filter so it can be unregistered later </td></tr>
+    <tr><td class="paramname">InBindingContext</td><td>The context in which the command is active </td></tr>
+    <tr><td class="paramname">InCommandName</td><td>The name of the command </td></tr>
+    <tr><td class="paramname">FilterType</td><td>Type of filter to apply </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad24b2809ad5ef1ecb74aeef8a8c0e847" name="ad24b2809ad5ef1ecb74aeef8a8c0e847"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad24b2809ad5ef1ecb74aeef8a8c0e847">&#9670;&#160;</a></span>CommandPassesFilter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FInputBindingManager::CommandPassesFilter </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InBindingContext</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InCommandName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Command passes blacklist and whitelist filters </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBindingContext</td><td>The context in which the command is active </td></tr>
+    <tr><td class="paramname">InCommandName</td><td>The name of the command </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a81a267cb77bfe57e15c833c00617bc57" name="a81a267cb77bfe57e15c833c00617bc57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a81a267cb77bfe57e15c833c00617bc57">&#9670;&#160;</a></span>CreateInputCommand()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FInputBindingManager::CreateInputCommand </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/d12/classFBindingContext.html">FBindingContext</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InBindingContext</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; FUICommandInfo &gt;&#160;</td>
+          <td class="paramname"><em>InUICommandInfo</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates an input command from the specified user interface action </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBindingContext</td><td>The context where the command is valid </td></tr>
+    <tr><td class="paramname">InUICommandInfo</td><td>The user interface action to create the input command from Will automatically bind the user interface action to the command specified by the action so when the command's chord is pressed, the action is executed </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a67114e1d513e5f0812bedd01b8159004" name="a67114e1d513e5f0812bedd01b8159004"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67114e1d513e5f0812bedd01b8159004">&#9670;&#160;</a></span>FindCommandInContext() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; FUICommandInfo &gt; FInputBindingManager::FindCommandInContext </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InBindingContext</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../da/d14/structFInputChord.html">FInputChord</a> &amp;&#160;</td>
+          <td class="paramname"><em>InChord</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bCheckDefault</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Finds the command in the provided context which uses the provided input chord </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBindingContext</td><td>The binding context name </td></tr>
+    <tr><td class="paramname">InChord</td><td>The chord to check against when looking for commands </td></tr>
+    <tr><td class="paramname">bCheckDefault</td><td>Whether or not to check the default chord of commands instead of active chords </td></tr>
+    <tr><td class="paramname">OutActiveChordIndex</td><td>The index into the commands active chord array where the passed in chord was matched. INDEX_NONE if bCheckDefault is true or nothing was found. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa9c9ed0bb4157387a9a2e8224b1ef2dc" name="aa9c9ed0bb4157387a9a2e8224b1ef2dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9c9ed0bb4157387a9a2e8224b1ef2dc">&#9670;&#160;</a></span>FindCommandInContext() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; FUICommandInfo &gt; FInputBindingManager::FindCommandInContext </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InBindingContext</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>CommandName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Finds the command in the provided context which has the provided name </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBindingContext</td><td>The binding context name </td></tr>
+    <tr><td class="paramname">CommandName</td><td>The name of the command to find </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a75b2eb49a8ba6711266fdb7f316290f2" name="a75b2eb49a8ba6711266fdb7f316290f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75b2eb49a8ba6711266fdb7f316290f2">&#9670;&#160;</a></span>Get()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d2/d5a/classFInputBindingManager.html">FInputBindingManager</a> &amp; FInputBindingManager::Get </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>The instance of this manager <br  />
+ </dd></dl>
+
+</div>
+</div>
+<a id="a08160b69bfa5d9cb3c49d820a0ef8033" name="a08160b69bfa5d9cb3c49d820a0ef8033"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08160b69bfa5d9cb3c49d820a0ef8033">&#9670;&#160;</a></span>GetCommandInfoFromInputChord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; FUICommandInfo &gt; FInputBindingManager::GetCommandInfoFromInputChord </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InBindingContext</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../da/d14/structFInputChord.html">FInputChord</a> &amp;&#160;</td>
+          <td class="paramname"><em>InChord</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bCheckDefault</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a command info that is has the same active chord as the provided chord and is in the same binding context or parent context </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBindingContext</td><td>The context in which the command is valid </td></tr>
+    <tr><td class="paramname">InChord</td><td>The chord to match against commands </td></tr>
+    <tr><td class="paramname">bCheckDefault</td><td>Whether or not to check the default chord. Will check the active chord if false </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A pointer to the command info which has the InChord as its active chord or null if one cannot be found </dd></dl>
+
+</div>
+</div>
+<a id="a03083bceba00dc0aa25ed0616bef8895" name="a03083bceba00dc0aa25ed0616bef8895"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03083bceba00dc0aa25ed0616bef8895">&#9670;&#160;</a></span>GetCommandInfosFromContext()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FInputBindingManager::GetCommandInfosFromContext </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InBindingContext</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; FUICommandInfo &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutCommandInfos</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns all known command infos for a given binding context </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBindingContext</td><td>The binding context to get command infos from </td></tr>
+    <tr><td class="paramname">OutCommandInfos</td><td>The list of command infos for the binding context </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aeb4e3d60583069f90cf07b46c94059af" name="aeb4e3d60583069f90cf07b46c94059af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb4e3d60583069f90cf07b46c94059af">&#9670;&#160;</a></span>GetKnownInputContexts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FInputBindingManager::GetKnownInputContexts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d8/d12/classFBindingContext.html">FBindingContext</a> &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutInputContexts</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a list of all known input contexts </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutInputContexts</td><td>The generated list of contexts </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A list of all known input contexts <br  />
+ </dd></dl>
+
+</div>
+</div>
+<a id="a92055fc4239585aa5b28918d504a47e9" name="a92055fc4239585aa5b28918d504a47e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92055fc4239585aa5b28918d504a47e9">&#9670;&#160;</a></span>GetUserDefinedChord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FInputBindingManager::GetUserDefinedChord </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InBindingContext</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InCommandName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const EMultipleKeyBindingIndex&#160;</td>
+          <td class="paramname"><em>InChordIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d14/structFInputChord.html">FInputChord</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutUserDefinedChord</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the user defined chord (if any) from the provided command name </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBindingContext</td><td>The context in which the command is active </td></tr>
+    <tr><td class="paramname">InCommandName</td><td>The name of the command to get the chord from </td></tr>
+    <tr><td class="paramname">ChordIndex</td><td>The index of the key binding (in the multiple key bindings array) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa578e7ea71721e35a792e199614b2244" name="aa578e7ea71721e35a792e199614b2244"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa578e7ea71721e35a792e199614b2244">&#9670;&#160;</a></span>NotifyActiveChordChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FInputBindingManager::NotifyActiveChordChanged </td>
+          <td>(</td>
+          <td class="paramtype">const FUICommandInfo &amp;&#160;</td>
+          <td class="paramname"><em>CommandInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const EMultipleKeyBindingIndex&#160;</td>
+          <td class="paramname"><em>InChordIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when the active chord is changed on a command </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">CommandInfo</td><td>The command that had the active chord changed. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1be30c9c598bc4334544da45d9880716" name="a1be30c9c598bc4334544da45d9880716"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1be30c9c598bc4334544da45d9880716">&#9670;&#160;</a></span>RemoveInputCommand()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FInputBindingManager::RemoveInputCommand </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d8/d12/classFBindingContext.html">FBindingContext</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InBindingContext</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; FUICommandInfo &gt;&#160;</td>
+          <td class="paramname"><em>InUICommandInfo</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes an input command, allowing a new one to take its place </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBindingContext</td><td>The context where the command is valid </td></tr>
+    <tr><td class="paramname">InUICommandInfo</td><td>The user interface action to remove </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>InputBindingManager.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

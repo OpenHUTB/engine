@@ -1,0 +1,231 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IDynamicResolutionState类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../db/dba/classIDynamicResolutionState-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IDynamicResolutionState类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface between the engine and state of dynamic resolution that can be overriden to implement a custom heurstic.  
+ <a href="../../d2/d32/classIDynamicResolutionState.html#details">更多...</a></p>
+
+<p><code>#include &lt;DynamicResolutionState.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:abaa72fe57ffee850b777bf6a96071ef6"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d32/classIDynamicResolutionState.html#abaa72fe57ffee850b777bf6a96071ef6">IsSupported</a> () const =0</td></tr>
+<tr class="memdesc:abaa72fe57ffee850b777bf6a96071ef6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether dynamic resolution is supported on this platform.  <a href="../../d2/d32/classIDynamicResolutionState.html#abaa72fe57ffee850b777bf6a96071ef6">更多...</a><br /></td></tr>
+<tr class="separator:abaa72fe57ffee850b777bf6a96071ef6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adf1c71e53f278182f390cdced84eb499"><td class="memItemLeft" align="right" valign="top"><a id="adf1c71e53f278182f390cdced84eb499" name="adf1c71e53f278182f390cdced84eb499"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ResetHistory</b> ()=0</td></tr>
+<tr class="memdesc:adf1c71e53f278182f390cdced84eb499"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset dynamic resolution's history. <br /></td></tr>
+<tr class="separator:adf1c71e53f278182f390cdced84eb499"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4f0cba3a0b8f4baf5e50db83efaf6fbc"><td class="memItemLeft" align="right" valign="top"><a id="a4f0cba3a0b8f4baf5e50db83efaf6fbc" name="a4f0cba3a0b8f4baf5e50db83efaf6fbc"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetupMainViewFamily</b> (class <a class="el" href="../../d5/d09/classFSceneViewFamily.html">FSceneViewFamily</a> &amp;ViewFamily)=0</td></tr>
+<tr class="memdesc:a4f0cba3a0b8f4baf5e50db83efaf6fbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Setup a screen percentage driver for a given view family. <br /></td></tr>
+<tr class="separator:a4f0cba3a0b8f4baf5e50db83efaf6fbc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:ac921ec2e769f8b773f72a7b7c4dd19c6"><td class="memItemLeft" align="right" valign="top"><a id="ac921ec2e769f8b773f72a7b7c4dd19c6" name="ac921ec2e769f8b773f72a7b7c4dd19c6"></a>
+virtual float&#160;</td><td class="memItemRight" valign="bottom"><b>GetResolutionFractionApproximation</b> () const =0</td></tr>
+<tr class="memdesc:ac921ec2e769f8b773f72a7b7c4dd19c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a non thread safe aproximation of the current resolution fraction applied on render thread, mostly used for stats and analytic. <br /></td></tr>
+<tr class="separator:ac921ec2e769f8b773f72a7b7c4dd19c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85be498f1982657ab798f82a7aa8edd4"><td class="memItemLeft" align="right" valign="top"><a id="a85be498f1982657ab798f82a7aa8edd4" name="a85be498f1982657ab798f82a7aa8edd4"></a>
+virtual float&#160;</td><td class="memItemRight" valign="bottom"><b>GetResolutionFractionUpperBound</b> () const =0</td></tr>
+<tr class="memdesc:a85be498f1982657ab798f82a7aa8edd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the max resolution resolution fraction. <br /></td></tr>
+<tr class="separator:a85be498f1982657ab798f82a7aa8edd4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab95fecba162bdce78fdeaecfdeea170d"><td class="memItemLeft" align="right" valign="top"><a id="ab95fecba162bdce78fdeaecfdeea170d" name="ab95fecba162bdce78fdeaecfdeea170d"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsEnabled</b> () const =0</td></tr>
+<tr class="memdesc:ab95fecba162bdce78fdeaecfdeea170d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether dynamic resolution is enabled for GEngine to know the EDynamicResolutionStatus. <br /></td></tr>
+<tr class="separator:ab95fecba162bdce78fdeaecfdeea170d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad916b3b1980f3b1d651c1c2f0265e321"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d32/classIDynamicResolutionState.html#ad916b3b1980f3b1d651c1c2f0265e321">ProcessEvent</a> (EDynamicResolutionStateEvent Event)=0</td></tr>
+<tr class="memdesc:ad916b3b1980f3b1d651c1c2f0265e321"><td class="mdescLeft">&#160;</td><td class="mdescRight">Process dynamic resolution events.  <a href="../../d2/d32/classIDynamicResolutionState.html#ad916b3b1980f3b1d651c1c2f0265e321">更多...</a><br /></td></tr>
+<tr class="separator:ad916b3b1980f3b1d651c1c2f0265e321"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2faebe6b13bf708636bc64f735b33783"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d32/classIDynamicResolutionState.html#a2faebe6b13bf708636bc64f735b33783">SetEnabled</a> (bool bEnable)=0</td></tr>
+<tr class="memdesc:a2faebe6b13bf708636bc64f735b33783"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enables/Disables dynamic resolution.  <a href="../../d2/d32/classIDynamicResolutionState.html#a2faebe6b13bf708636bc64f735b33783">更多...</a><br /></td></tr>
+<tr class="separator:a2faebe6b13bf708636bc64f735b33783"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:ae62667d76f7275032aad77896c5f23db"><td class="memItemLeft" align="right" valign="top"><a id="ae62667d76f7275032aad77896c5f23db" name="ae62667d76f7275032aad77896c5f23db"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>UEngine</b></td></tr>
+<tr class="separator:ae62667d76f7275032aad77896c5f23db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface between the engine and state of dynamic resolution that can be overriden to implement a custom heurstic. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="abaa72fe57ffee850b777bf6a96071ef6" name="abaa72fe57ffee850b777bf6a96071ef6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abaa72fe57ffee850b777bf6a96071ef6">&#9670;&#160;</a></span>IsSupported()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IDynamicResolutionState::IsSupported </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns whether dynamic resolution is supported on this platform. </p>
+<p >Using dynamic resolution on unsupported platforms is extremely dangerous for gameplay experience, since it may have a bug dropping resolution or frame rate more than it should. </p>
+
+</div>
+</div>
+<a id="ad916b3b1980f3b1d651c1c2f0265e321" name="ad916b3b1980f3b1d651c1c2f0265e321"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad916b3b1980f3b1d651c1c2f0265e321">&#9670;&#160;</a></span>ProcessEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IDynamicResolutionState::ProcessEvent </td>
+          <td>(</td>
+          <td class="paramtype">EDynamicResolutionStateEvent&#160;</td>
+          <td class="paramname"><em>Event</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Process dynamic resolution events. </p>
+<p ><a class="el" href="../../d4/d34/classUEngine.html#a405e1d1a4f735c6a92db959b34319c6f" title="Emit an event for dynamic resolution if not already done.">UEngine::EmitDynamicResolutionEvent()</a> guareentee to have all events being ordered. </p>
+
+</div>
+</div>
+<a id="a2faebe6b13bf708636bc64f735b33783" name="a2faebe6b13bf708636bc64f735b33783"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2faebe6b13bf708636bc64f735b33783">&#9670;&#160;</a></span>SetEnabled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IDynamicResolutionState::SetEnabled </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bEnable</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Enables/Disables dynamic resolution. </p>
+<p >This is only called by GEngine automatically. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>DynamicResolutionState.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

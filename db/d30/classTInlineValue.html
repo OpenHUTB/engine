@@ -1,0 +1,295 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: TInlineValue&lt; BaseType, DesiredMaxInlineSize, DefaultAlignment &gt; 模板类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../db/d6d/classTInlineValue-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">TInlineValue&lt; BaseType, DesiredMaxInlineSize, DefaultAlignment &gt; 模板类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A container type that houses an instance of BaseType in inline memory where it is &lt;= MaxInlineSize, or in a separate heap allocation where it's &gt; MaxInlineSize.  
+ <a href="../../db/d30/classTInlineValue.html#details">更多...</a></p>
+
+<p><code>#include &lt;InlineValue.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a123965d867ef8731befbfa30da2af15b"><td class="memTemplParams" colspan="2"><a id="a123965d867ef8731befbfa30da2af15b" name="a123965d867ef8731befbfa30da2af15b"></a>
+template&lt;typename T , typename... ArgsType&gt; </td></tr>
+<tr class="memitem:a123965d867ef8731befbfa30da2af15b"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>Emplace</b> (ArgsType &amp;&amp;... Args)</td></tr>
+<tr class="memdesc:a123965d867ef8731befbfa30da2af15b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emplace a new type (deriving from BaseType) into this inline value <br /></td></tr>
+<tr class="separator:a123965d867ef8731befbfa30da2af15b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1bd05e9830071bc4146f28d91975551a"><td class="memItemLeft" align="right" valign="top">FORCEINLINE const BaseType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d30/classTInlineValue.html#a1bd05e9830071bc4146f28d91975551a">Get</a> (const BaseType &amp;Default) const</td></tr>
+<tr class="memdesc:a1bd05e9830071bc4146f28d91975551a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the wrapped object, or a user-specified default  <a href="../../db/d30/classTInlineValue.html#a1bd05e9830071bc4146f28d91975551a">更多...</a><br /></td></tr>
+<tr class="separator:a1bd05e9830071bc4146f28d91975551a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae0114b17eafa42fd3c437dd56a933ca1"><td class="memItemLeft" align="right" valign="top">FORCEINLINE BaseType *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d30/classTInlineValue.html#ae0114b17eafa42fd3c437dd56a933ca1">GetPtr</a> (BaseType *Default=nullptr) const</td></tr>
+<tr class="memdesc:ae0114b17eafa42fd3c437dd56a933ca1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a pointer the wrapped object, or a user-specified default  <a href="../../db/d30/classTInlineValue.html#ae0114b17eafa42fd3c437dd56a933ca1">更多...</a><br /></td></tr>
+<tr class="separator:ae0114b17eafa42fd3c437dd56a933ca1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16ce27c5cf91dd27e654a0c79fc8661d"><td class="memItemLeft" align="right" valign="top">FORCEINLINE BaseType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d30/classTInlineValue.html#a16ce27c5cf91dd27e654a0c79fc8661d">GetValue</a> () const</td></tr>
+<tr class="memdesc:a16ce27c5cf91dd27e654a0c79fc8661d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access the wrapped object's base type  <a href="../../db/d30/classTInlineValue.html#a16ce27c5cf91dd27e654a0c79fc8661d">更多...</a><br /></td></tr>
+<tr class="separator:a16ce27c5cf91dd27e654a0c79fc8661d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa97186e5d69dfa04a9c41bf4bf1f9033"><td class="memItemLeft" align="right" valign="top"><a id="aa97186e5d69dfa04a9c41bf4bf1f9033" name="aa97186e5d69dfa04a9c41bf4bf1f9033"></a>
+FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsValid</b> () const</td></tr>
+<tr class="memdesc:aa97186e5d69dfa04a9c41bf4bf1f9033"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if this container is wrapping a valid object <br /></td></tr>
+<tr class="separator:aa97186e5d69dfa04a9c41bf4bf1f9033"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d3de9851b86ffe55b8e54606b85eb84"><td class="memTemplParams" colspan="2"><a id="a9d3de9851b86ffe55b8e54606b85eb84" name="a9d3de9851b86ffe55b8e54606b85eb84"></a>
+template&lt;typename T &gt; </td></tr>
+<tr class="memitem:a9d3de9851b86ffe55b8e54606b85eb84"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d4/d5a/classTEnableIf.html">TEnableIf</a>&lt; <a class="el" href="../../dd/de9/structTPointerIsConvertibleFromTo.html">TPointerIsConvertibleFromTo</a>&lt; typenameTDecay&lt; T &gt;::Type, BaseType &gt;::Value, <a class="el" href="../../db/d30/classTInlineValue.html">TInlineValue</a> &amp; &gt;::Type&#160;</td><td class="memTemplItemRight" valign="bottom"><b>operator=</b> (T &amp;&amp;In)</td></tr>
+<tr class="memdesc:a9d3de9851b86ffe55b8e54606b85eb84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move assignment from any type relating to BaseType. <br /></td></tr>
+<tr class="separator:a9d3de9851b86ffe55b8e54606b85eb84"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a711b00d24be4bf4e8be0eb22a75ce6df"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d30/classTInlineValue.html#a711b00d24be4bf4e8be0eb22a75ce6df">Reserve</a> (uint32 InSize, uint32 InAlignment)</td></tr>
+<tr class="memdesc:a711b00d24be4bf4e8be0eb22a75ce6df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reserve space for a structure derived from BaseType, of the size and alignment specified .  <a href="../../db/d30/classTInlineValue.html#a711b00d24be4bf4e8be0eb22a75ce6df">更多...</a><br /></td></tr>
+<tr class="separator:a711b00d24be4bf4e8be0eb22a75ce6df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a05aa624031598e2b86dcccab586fbe8a"><td class="memItemLeft" align="right" valign="top"><a id="a05aa624031598e2b86dcccab586fbe8a" name="a05aa624031598e2b86dcccab586fbe8a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Reset</b> ()</td></tr>
+<tr class="memdesc:a05aa624031598e2b86dcccab586fbe8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset this container back to its empty state <br /></td></tr>
+<tr class="separator:a05aa624031598e2b86dcccab586fbe8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8932b91b3280600e34fe0462d18bbc40"><td class="memItemLeft" align="right" valign="top"><a id="a8932b91b3280600e34fe0462d18bbc40" name="a8932b91b3280600e34fe0462d18bbc40"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Reset</b> (<a class="el" href="../../db/d30/classTInlineValue.html">TInlineValue</a> &amp;&amp;In)</td></tr>
+<tr class="memdesc:a8932b91b3280600e34fe0462d18bbc40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset this container to wrap a new type <br /></td></tr>
+<tr class="separator:a8932b91b3280600e34fe0462d18bbc40"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a525a23a680fa5baa0b02052512c1069e"><td class="memItemLeft" align="right" valign="top"><a id="a525a23a680fa5baa0b02052512c1069e" name="a525a23a680fa5baa0b02052512c1069e"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TInlineValue</b> ()</td></tr>
+<tr class="memdesc:a525a23a680fa5baa0b02052512c1069e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default construction to an empty container <br /></td></tr>
+<tr class="separator:a525a23a680fa5baa0b02052512c1069e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a550c33ed19a028e8681bf7aba7e5e36d"><td class="memItemLeft" align="right" valign="top"><a id="a550c33ed19a028e8681bf7aba7e5e36d" name="a550c33ed19a028e8681bf7aba7e5e36d"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TInlineValue</b> (const <a class="el" href="../../db/d30/classTInlineValue.html">TInlineValue</a> &amp;In)=delete</td></tr>
+<tr class="memdesc:a550c33ed19a028e8681bf7aba7e5e36d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy construction/assignment is disabled <br /></td></tr>
+<tr class="separator:a550c33ed19a028e8681bf7aba7e5e36d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10b83e960fef974b4ae6321402cfc7a7"><td class="memTemplParams" colspan="2"><a id="a10b83e960fef974b4ae6321402cfc7a7" name="a10b83e960fef974b4ae6321402cfc7a7"></a>
+template&lt;typename T , typename  = typename TEnableIf&lt;TPointerIsConvertibleFromTo&lt;typename TDecay&lt;T&gt;::Type, BaseType&gt;::Value&gt;::Type&gt; </td></tr>
+<tr class="memitem:a10b83e960fef974b4ae6321402cfc7a7"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>TInlineValue</b> (T &amp;&amp;In)</td></tr>
+<tr class="memdesc:a10b83e960fef974b4ae6321402cfc7a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construction from any type relating to BaseType. <br /></td></tr>
+<tr class="separator:a10b83e960fef974b4ae6321402cfc7a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8f16432623f6b35b7a085b88b9c9c12b"><td class="memItemLeft" align="right" valign="top"><a id="a8f16432623f6b35b7a085b88b9c9c12b" name="a8f16432623f6b35b7a085b88b9c9c12b"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TInlineValue</b> (<a class="el" href="../../db/d30/classTInlineValue.html">TInlineValue</a> &amp;&amp;In)</td></tr>
+<tr class="memdesc:a8f16432623f6b35b7a085b88b9c9c12b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move construction/assignment <br /></td></tr>
+<tr class="separator:a8f16432623f6b35b7a085b88b9c9c12b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9a0d94037dc2432a71968e9273d69c2"><td class="memItemLeft" align="right" valign="top"><a id="ac9a0d94037dc2432a71968e9273d69c2" name="ac9a0d94037dc2432a71968e9273d69c2"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>~TInlineValue</b> ()</td></tr>
+<tr class="memdesc:ac9a0d94037dc2432a71968e9273d69c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor <br /></td></tr>
+<tr class="separator:ac9a0d94037dc2432a71968e9273d69c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename BaseType, uint8 DesiredMaxInlineSize = 64, uint8 DefaultAlignment = 8&gt;<br />
+class TInlineValue&lt; BaseType, DesiredMaxInlineSize, DefaultAlignment &gt;</div><p >A container type that houses an instance of BaseType in inline memory where it is &lt;= MaxInlineSize, or in a separate heap allocation where it's &gt; MaxInlineSize. </p>
+<p >Can be viewed as a TUniquePtr with a small allocation optimization. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a1bd05e9830071bc4146f28d91975551a" name="a1bd05e9830071bc4146f28d91975551a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1bd05e9830071bc4146f28d91975551a">&#9670;&#160;</a></span>Get()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename BaseType , uint8 DesiredMaxInlineSize = 64, uint8 DefaultAlignment = 8&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE const BaseType &amp; <a class="el" href="../../db/d30/classTInlineValue.html">TInlineValue</a>&lt; BaseType, DesiredMaxInlineSize, DefaultAlignment &gt;::Get </td>
+          <td>(</td>
+          <td class="paramtype">const BaseType &amp;&#160;</td>
+          <td class="paramname"><em>Default</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the wrapped object, or a user-specified default </p>
+<dl class="section return"><dt>返回</dt><dd>The object, or the user-specified default </dd></dl>
+
+</div>
+</div>
+<a id="ae0114b17eafa42fd3c437dd56a933ca1" name="ae0114b17eafa42fd3c437dd56a933ca1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0114b17eafa42fd3c437dd56a933ca1">&#9670;&#160;</a></span>GetPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename BaseType , uint8 DesiredMaxInlineSize = 64, uint8 DefaultAlignment = 8&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE BaseType * <a class="el" href="../../db/d30/classTInlineValue.html">TInlineValue</a>&lt; BaseType, DesiredMaxInlineSize, DefaultAlignment &gt;::GetPtr </td>
+          <td>(</td>
+          <td class="paramtype">BaseType *&#160;</td>
+          <td class="paramname"><em>Default</em> = <code>nullptr</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get a pointer the wrapped object, or a user-specified default </p>
+<dl class="section return"><dt>返回</dt><dd>A pointer to the object, or the user-specified default </dd></dl>
+
+</div>
+</div>
+<a id="a16ce27c5cf91dd27e654a0c79fc8661d" name="a16ce27c5cf91dd27e654a0c79fc8661d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16ce27c5cf91dd27e654a0c79fc8661d">&#9670;&#160;</a></span>GetValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename BaseType , uint8 DesiredMaxInlineSize = 64, uint8 DefaultAlignment = 8&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE BaseType &amp; <a class="el" href="../../db/d30/classTInlineValue.html">TInlineValue</a>&lt; BaseType, DesiredMaxInlineSize, DefaultAlignment &gt;::GetValue </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Access the wrapped object's base type </p>
+<dl class="section return"><dt>返回</dt><dd>A reference to the object. Will assert where <a class="el" href="../../db/d30/classTInlineValue.html#aa97186e5d69dfa04a9c41bf4bf1f9033" title="Check if this container is wrapping a valid object">IsValid()</a> is false. </dd></dl>
+
+</div>
+</div>
+<a id="a711b00d24be4bf4e8be0eb22a75ce6df" name="a711b00d24be4bf4e8be0eb22a75ce6df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a711b00d24be4bf4e8be0eb22a75ce6df">&#9670;&#160;</a></span>Reserve()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename BaseType , uint8 DesiredMaxInlineSize = 64, uint8 DefaultAlignment = 8&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * <a class="el" href="../../db/d30/classTInlineValue.html">TInlineValue</a>&lt; BaseType, DesiredMaxInlineSize, DefaultAlignment &gt;::Reserve </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InSize</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InAlignment</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reserve space for a structure derived from BaseType, of the size and alignment specified . </p>
+<dl class="section note"><dt>注解</dt><dd>Does not initialize the memory in anyway </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>InlineValue.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

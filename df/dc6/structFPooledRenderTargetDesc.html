@@ -1,0 +1,658 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FPooledRenderTargetDesc结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../d3/d8c/structFPooledRenderTargetDesc-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FPooledRenderTargetDesc结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>All necessary data to create a render target from the pooled render targets.  
+ <a href="../../df/dc6/structFPooledRenderTargetDesc.html#details">更多...</a></p>
+
+<p><code>#include &lt;RendererInterface.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ad72567f6a89cd399c1dfa2c470936387"><td class="memItemLeft" align="right" valign="top"><a id="ad72567f6a89cd399c1dfa2c470936387" name="ad72567f6a89cd399c1dfa2c470936387"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>Compare</b> (const <a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html">FPooledRenderTargetDesc</a> &amp;rhs, bool bExact) const</td></tr>
+<tr class="memdesc:ad72567f6a89cd399c1dfa2c470936387"><td class="mdescLeft">&#160;</td><td class="mdescRight">Comparison operator to test if a render target can be reused <br /></td></tr>
+<tr class="separator:ad72567f6a89cd399c1dfa2c470936387"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad6e233ee21c3a3103d941ee92cf7f945"><td class="memItemLeft" align="right" valign="top"><a id="ad6e233ee21c3a3103d941ee92cf7f945" name="ad6e233ee21c3a3103d941ee92cf7f945"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FPooledRenderTargetDesc</b> ()</td></tr>
+<tr class="memdesc:ad6e233ee21c3a3103d941ee92cf7f945"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor, use one of the factory functions below to make a valid description <br /></td></tr>
+<tr class="separator:ad6e233ee21c3a3103d941ee92cf7f945"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad83935089cf53ee226cc119065c76868"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html#ad83935089cf53ee226cc119065c76868">GenerateInfoString</a> () const</td></tr>
+<tr class="memdesc:ad83935089cf53ee226cc119065c76868"><td class="mdescLeft">&#160;</td><td class="mdescRight">for debugging purpose  <a href="../../df/dc6/structFPooledRenderTargetDesc.html#ad83935089cf53ee226cc119065c76868">更多...</a><br /></td></tr>
+<tr class="separator:ad83935089cf53ee226cc119065c76868"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a501ae209fa6b2889c21ba25035079a0f"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html">FPooledRenderTargetDesc</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html#a501ae209fa6b2889c21ba25035079a0f">Create2DDesc</a> (<a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a> InExtent, EPixelFormat InFormat, const FClearValueBinding &amp;InClearValue, ETextureCreateFlags InFlags, ETextureCreateFlags InTargetableFlags, bool bInForceSeparateTargetAndShaderResource, uint16 InNumMips=1, bool InAutowritable=true, bool InCreateRTWriteMask=false, bool InCreateFmask=false)</td></tr>
+<tr class="memdesc:a501ae209fa6b2889c21ba25035079a0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Factory function to create 2D texture description  <a href="../../df/dc6/structFPooledRenderTargetDesc.html#a501ae209fa6b2889c21ba25035079a0f">更多...</a><br /></td></tr>
+<tr class="separator:a501ae209fa6b2889c21ba25035079a0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac08931c25b5f772c6ed966658037bb34"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html">FPooledRenderTargetDesc</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html#ac08931c25b5f772c6ed966658037bb34">CreateCubemapArrayDesc</a> (uint32 InExtent, EPixelFormat InFormat, const FClearValueBinding &amp;InClearValue, ETextureCreateFlags InFlags, ETextureCreateFlags InTargetableFlags, bool bInForceSeparateTargetAndShaderResource, uint32 InArraySize, uint16 InNumMips=1, bool InAutowritable=true)</td></tr>
+<tr class="memdesc:ac08931c25b5f772c6ed966658037bb34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Factory function to create cube map array texture description  <a href="../../df/dc6/structFPooledRenderTargetDesc.html#ac08931c25b5f772c6ed966658037bb34">更多...</a><br /></td></tr>
+<tr class="separator:ac08931c25b5f772c6ed966658037bb34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab1d0f53f25f241a556df823c0252080"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html">FPooledRenderTargetDesc</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html#aab1d0f53f25f241a556df823c0252080">CreateCubemapDesc</a> (uint32 InExtent, EPixelFormat InFormat, const FClearValueBinding &amp;InClearValue, ETextureCreateFlags InFlags, ETextureCreateFlags InTargetableFlags, bool bInForceSeparateTargetAndShaderResource, uint32 InArraySize=1, uint16 InNumMips=1, bool InAutowritable=true)</td></tr>
+<tr class="memdesc:aab1d0f53f25f241a556df823c0252080"><td class="mdescLeft">&#160;</td><td class="mdescRight">Factory function to create cube map texture description  <a href="../../df/dc6/structFPooledRenderTargetDesc.html#aab1d0f53f25f241a556df823c0252080">更多...</a><br /></td></tr>
+<tr class="separator:aab1d0f53f25f241a556df823c0252080"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b5684c4668e40c0889561d4a04b6877"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html">FPooledRenderTargetDesc</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html#a8b5684c4668e40c0889561d4a04b6877">CreateVolumeDesc</a> (uint32 InSizeX, uint32 InSizeY, uint32 InSizeZ, EPixelFormat InFormat, const FClearValueBinding &amp;InClearValue, ETextureCreateFlags InFlags, ETextureCreateFlags InTargetableFlags, bool bInForceSeparateTargetAndShaderResource, uint16 InNumMips=1, bool InAutowritable=true)</td></tr>
+<tr class="memdesc:a8b5684c4668e40c0889561d4a04b6877"><td class="mdescLeft">&#160;</td><td class="mdescRight">Factory function to create 3D texture description  <a href="../../df/dc6/structFPooledRenderTargetDesc.html#a8b5684c4668e40c0889561d4a04b6877">更多...</a><br /></td></tr>
+<tr class="separator:a8b5684c4668e40c0889561d4a04b6877"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:a553583686e915b8aa26cbf10d8a8e62f"><td class="memItemLeft" align="right" valign="top"><a id="a553583686e915b8aa26cbf10d8a8e62f" name="a553583686e915b8aa26cbf10d8a8e62f"></a>
+uint16&#160;</td><td class="memItemRight" valign="bottom"><b>ArraySize</b> = 1</td></tr>
+<tr class="memdesc:a553583686e915b8aa26cbf10d8a8e62f"><td class="mdescLeft">&#160;</td><td class="mdescRight">&gt;1 if a texture array should be used (not supported on DX9) <br /></td></tr>
+<tr class="separator:a553583686e915b8aa26cbf10d8a8e62f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ff27edc3faa8fc18559cff3d7d858cc"><td class="memItemLeft" align="right" valign="top"><a id="a1ff27edc3faa8fc18559cff3d7d858cc" name="a1ff27edc3faa8fc18559cff3d7d858cc"></a>
+FClearValueBinding&#160;</td><td class="memItemRight" valign="bottom"><b>ClearValue</b></td></tr>
+<tr class="memdesc:a1ff27edc3faa8fc18559cff3d7d858cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Value allowed for fast clears for this target. <br /></td></tr>
+<tr class="separator:a1ff27edc3faa8fc18559cff3d7d858cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29c96ff3da5f02a184eb663a5bebcbb8"><td class="memItemLeft" align="right" valign="top"><a id="a29c96ff3da5f02a184eb663a5bebcbb8" name="a29c96ff3da5f02a184eb663a5bebcbb8"></a>
+const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><b>DebugName</b> = TEXT(&quot;UnknownTexture&quot;)</td></tr>
+<tr class="memdesc:a29c96ff3da5f02a184eb663a5bebcbb8"><td class="mdescLeft">&#160;</td><td class="mdescRight">only set a pointer to memory that never gets released <br /></td></tr>
+<tr class="separator:a29c96ff3da5f02a184eb663a5bebcbb8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af3647e99abe448d09b75b22ce21b83f0"><td class="memItemLeft" align="right" valign="top"><a id="af3647e99abe448d09b75b22ce21b83f0" name="af3647e99abe448d09b75b22ce21b83f0"></a>
+uint16&#160;</td><td class="memItemRight" valign="bottom"><b>Depth</b> = 0</td></tr>
+<tr class="memdesc:af3647e99abe448d09b75b22ce21b83f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">0, unless it's texture array or volume texture <br /></td></tr>
+<tr class="separator:af3647e99abe448d09b75b22ce21b83f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5157b505ff6d49c7f73595ef17232ae8"><td class="memItemLeft" align="right" valign="top"><a id="a5157b505ff6d49c7f73595ef17232ae8" name="a5157b505ff6d49c7f73595ef17232ae8"></a>
+<a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Extent</b> = <a class="el" href="../../d5/dc4/structFIntPoint.html#a552d79511ed80373fdbdf4c429c841b4">FIntPoint::ZeroValue</a></td></tr>
+<tr class="memdesc:a5157b505ff6d49c7f73595ef17232ae8"><td class="mdescLeft">&#160;</td><td class="mdescRight">In pixels, (0,0) if not set, (x,0) for cube maps, todo: make 3d int vector for volume textures <br /></td></tr>
+<tr class="separator:a5157b505ff6d49c7f73595ef17232ae8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a3cdba10e5007ab44dc1f1806cf2f0a"><td class="memItemLeft" align="right" valign="top">ETextureCreateFlags&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html#a2a3cdba10e5007ab44dc1f1806cf2f0a">Flags</a> = TexCreate_None</td></tr>
+<tr class="memdesc:a2a3cdba10e5007ab44dc1f1806cf2f0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The flags that must be set on both the shader-resource and the targetable texture.  <a href="../../df/dc6/structFPooledRenderTargetDesc.html#a2a3cdba10e5007ab44dc1f1806cf2f0a">更多...</a><br /></td></tr>
+<tr class="separator:a2a3cdba10e5007ab44dc1f1806cf2f0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94816745e17a99167956aa78cd5042e0"><td class="memItemLeft" align="right" valign="top">EPixelFormat&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html#a94816745e17a99167956aa78cd5042e0">Format</a> = PF_Unknown</td></tr>
+<tr class="memdesc:a94816745e17a99167956aa78cd5042e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texture format e.g.  <a href="../../df/dc6/structFPooledRenderTargetDesc.html#a94816745e17a99167956aa78cd5042e0">更多...</a><br /></td></tr>
+<tr class="separator:a94816745e17a99167956aa78cd5042e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b81a60befb4191c71d4531deee5dbca"><td class="memItemLeft" align="right" valign="top"><a id="a3b81a60befb4191c71d4531deee5dbca" name="a3b81a60befb4191c71d4531deee5dbca"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>NumMips</b> = 0</td></tr>
+<tr class="memdesc:a3b81a60befb4191c71d4531deee5dbca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of mips <br /></td></tr>
+<tr class="separator:a3b81a60befb4191c71d4531deee5dbca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3231441d4b2989adf048758121c1b19e"><td class="memItemLeft" align="right" valign="top"><a id="a3231441d4b2989adf048758121c1b19e" name="a3231441d4b2989adf048758121c1b19e"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>NumSamples</b> = 1</td></tr>
+<tr class="memdesc:a3231441d4b2989adf048758121c1b19e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of MSAA samples, default: 1 <br  />
+ <br /></td></tr>
+<tr class="separator:a3231441d4b2989adf048758121c1b19e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae116f2ce8cf69569a0d47d4b53caa7a0"><td class="memItemLeft" align="right" valign="top">ETextureCreateFlags&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html#ae116f2ce8cf69569a0d47d4b53caa7a0">TargetableFlags</a> = TexCreate_None</td></tr>
+<tr class="memdesc:ae116f2ce8cf69569a0d47d4b53caa7a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">The flags that must be set on the targetable texture.  <a href="../../df/dc6/structFPooledRenderTargetDesc.html#ae116f2ce8cf69569a0d47d4b53caa7a0">更多...</a><br /></td></tr>
+<tr class="separator:ae116f2ce8cf69569a0d47d4b53caa7a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4b9968dca0fa531270e29b0914f494e2"><td class="memItemLeft" align="right" valign="top"><a id="a4b9968dca0fa531270e29b0914f494e2" name="a4b9968dca0fa531270e29b0914f494e2"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>AutoWritable</b>: 1</td></tr>
+<tr class="memdesc:a4b9968dca0fa531270e29b0914f494e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">automatically set to writable via barrier during <br /></td></tr>
+<tr class="separator:a4b9968dca0fa531270e29b0914f494e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8e2b2fa180edcec2f1a1f610b90de7d"><td class="memItemLeft" align="right" valign="top"><a id="ad8e2b2fa180edcec2f1a1f610b90de7d" name="ad8e2b2fa180edcec2f1a1f610b90de7d"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bCreateRenderTargetFmask</b>: 1</td></tr>
+<tr class="memdesc:ad8e2b2fa180edcec2f1a1f610b90de7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">create render target fmask (supported only on specific platforms) <br /></td></tr>
+<tr class="separator:ad8e2b2fa180edcec2f1a1f610b90de7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e96373f51f40f14c4870f8a56903d44"><td class="memItemLeft" align="right" valign="top"><a id="a2e96373f51f40f14c4870f8a56903d44" name="a2e96373f51f40f14c4870f8a56903d44"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bCreateRenderTargetWriteMask</b>: 1</td></tr>
+<tr class="memdesc:a2e96373f51f40f14c4870f8a56903d44"><td class="mdescLeft">&#160;</td><td class="mdescRight">create render target write mask (supported only on specific platforms) <br /></td></tr>
+<tr class="separator:a2e96373f51f40f14c4870f8a56903d44"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7fbc535fd3962a6ab6afc833fd6b6c32"><td class="memItemLeft" align="right" valign="top"><a id="a7fbc535fd3962a6ab6afc833fd6b6c32" name="a7fbc535fd3962a6ab6afc833fd6b6c32"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bForceSeparateTargetAndShaderResource</b>: 1</td></tr>
+<tr class="memdesc:a7fbc535fd3962a6ab6afc833fd6b6c32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the shader-resource and targetable texture must be separate textures. <br /></td></tr>
+<tr class="separator:a7fbc535fd3962a6ab6afc833fd6b6c32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5aa40e4995f3e36395bfc499bc7ee906"><td class="memItemLeft" align="right" valign="top"><a id="a5aa40e4995f3e36395bfc499bc7ee906" name="a5aa40e4995f3e36395bfc499bc7ee906"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bForceSharedTargetAndShaderResource</b>: 1</td></tr>
+<tr class="memdesc:a5aa40e4995f3e36395bfc499bc7ee906"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the shader-resource and targetable texture must be the same resource. <br /></td></tr>
+<tr class="separator:a5aa40e4995f3e36395bfc499bc7ee906"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a115bf2b03497cddb285c2874d687e59e"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html#a115bf2b03497cddb285c2874d687e59e">bIsArray</a>: 1</td></tr>
+<tr class="memdesc:a115bf2b03497cddb285c2874d687e59e"><td class="mdescLeft">&#160;</td><td class="mdescRight">true if an array texture.  <a href="../../df/dc6/structFPooledRenderTargetDesc.html#a115bf2b03497cddb285c2874d687e59e">更多...</a><br /></td></tr>
+<tr class="separator:a115bf2b03497cddb285c2874d687e59e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af93afc661cd21eec574fb1fd2cedff10"><td class="memItemLeft" align="right" valign="top"><a id="af93afc661cd21eec574fb1fd2cedff10" name="af93afc661cd21eec574fb1fd2cedff10"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bIsCubemap</b>: 1</td></tr>
+<tr class="memdesc:af93afc661cd21eec574fb1fd2cedff10"><td class="mdescLeft">&#160;</td><td class="mdescRight">true if a cubemap texture <br /></td></tr>
+<tr class="separator:af93afc661cd21eec574fb1fd2cedff10"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67304dd16896725ff659fb398c581147"><td class="memItemLeft" align="right" valign="top"><a id="a67304dd16896725ff659fb398c581147" name="a67304dd16896725ff659fb398c581147"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bReserved0</b>: 1</td></tr>
+<tr class="memdesc:a67304dd16896725ff659fb398c581147"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unused flag. <br /></td></tr>
+<tr class="separator:a67304dd16896725ff659fb398c581147"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >All necessary data to create a render target from the pooled render targets. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a501ae209fa6b2889c21ba25035079a0f" name="a501ae209fa6b2889c21ba25035079a0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a501ae209fa6b2889c21ba25035079a0f">&#9670;&#160;</a></span>Create2DDesc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html">FPooledRenderTargetDesc</a> FPooledRenderTargetDesc::Create2DDesc </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a>&#160;</td>
+          <td class="paramname"><em>InExtent</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EPixelFormat&#160;</td>
+          <td class="paramname"><em>InFormat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FClearValueBinding &amp;&#160;</td>
+          <td class="paramname"><em>InClearValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ETextureCreateFlags&#160;</td>
+          <td class="paramname"><em>InFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ETextureCreateFlags&#160;</td>
+          <td class="paramname"><em>InTargetableFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bInForceSeparateTargetAndShaderResource</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16&#160;</td>
+          <td class="paramname"><em>InNumMips</em> = <code>1</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InAutowritable</em> = <code>true</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InCreateRTWriteMask</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InCreateFmask</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Factory function to create 2D texture description </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFlags</td><td>bit mask combined from elements of ETextureCreateFlags e.g. TexCreate_UAV </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ac08931c25b5f772c6ed966658037bb34" name="ac08931c25b5f772c6ed966658037bb34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac08931c25b5f772c6ed966658037bb34">&#9670;&#160;</a></span>CreateCubemapArrayDesc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html">FPooledRenderTargetDesc</a> FPooledRenderTargetDesc::CreateCubemapArrayDesc </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InExtent</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EPixelFormat&#160;</td>
+          <td class="paramname"><em>InFormat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FClearValueBinding &amp;&#160;</td>
+          <td class="paramname"><em>InClearValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ETextureCreateFlags&#160;</td>
+          <td class="paramname"><em>InFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ETextureCreateFlags&#160;</td>
+          <td class="paramname"><em>InTargetableFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bInForceSeparateTargetAndShaderResource</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InArraySize</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16&#160;</td>
+          <td class="paramname"><em>InNumMips</em> = <code>1</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InAutowritable</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Factory function to create cube map array texture description </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFlags</td><td>bit mask combined from elements of ETextureCreateFlags e.g. TexCreate_UAV </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aab1d0f53f25f241a556df823c0252080" name="aab1d0f53f25f241a556df823c0252080"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab1d0f53f25f241a556df823c0252080">&#9670;&#160;</a></span>CreateCubemapDesc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html">FPooledRenderTargetDesc</a> FPooledRenderTargetDesc::CreateCubemapDesc </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InExtent</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EPixelFormat&#160;</td>
+          <td class="paramname"><em>InFormat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FClearValueBinding &amp;&#160;</td>
+          <td class="paramname"><em>InClearValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ETextureCreateFlags&#160;</td>
+          <td class="paramname"><em>InFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ETextureCreateFlags&#160;</td>
+          <td class="paramname"><em>InTargetableFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bInForceSeparateTargetAndShaderResource</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InArraySize</em> = <code>1</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16&#160;</td>
+          <td class="paramname"><em>InNumMips</em> = <code>1</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InAutowritable</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Factory function to create cube map texture description </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFlags</td><td>bit mask combined from elements of ETextureCreateFlags e.g. TexCreate_UAV </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8b5684c4668e40c0889561d4a04b6877" name="a8b5684c4668e40c0889561d4a04b6877"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b5684c4668e40c0889561d4a04b6877">&#9670;&#160;</a></span>CreateVolumeDesc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../df/dc6/structFPooledRenderTargetDesc.html">FPooledRenderTargetDesc</a> FPooledRenderTargetDesc::CreateVolumeDesc </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InSizeX</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InSizeY</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InSizeZ</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EPixelFormat&#160;</td>
+          <td class="paramname"><em>InFormat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FClearValueBinding &amp;&#160;</td>
+          <td class="paramname"><em>InClearValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ETextureCreateFlags&#160;</td>
+          <td class="paramname"><em>InFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ETextureCreateFlags&#160;</td>
+          <td class="paramname"><em>InTargetableFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bInForceSeparateTargetAndShaderResource</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16&#160;</td>
+          <td class="paramname"><em>InNumMips</em> = <code>1</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InAutowritable</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Factory function to create 3D texture description </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFlags</td><td>bit mask combined from elements of ETextureCreateFlags e.g. TexCreate_UAV </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad83935089cf53ee226cc119065c76868" name="ad83935089cf53ee226cc119065c76868"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad83935089cf53ee226cc119065c76868">&#9670;&#160;</a></span>GenerateInfoString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/dc0/classFString.html">FString</a> FPooledRenderTargetDesc::GenerateInfoString </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>for debugging purpose </p>
+<dl class="section return"><dt>返回</dt><dd>e.g. (2D 128x64 PF_R8) </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a115bf2b03497cddb285c2874d687e59e" name="a115bf2b03497cddb285c2874d687e59e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a115bf2b03497cddb285c2874d687e59e">&#9670;&#160;</a></span>bIsArray</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8 FPooledRenderTargetDesc::bIsArray</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true if an array texture. </p>
+<p >Note that ArraySize still can be 1 </p>
+
+</div>
+</div>
+<a id="a2a3cdba10e5007ab44dc1f1806cf2f0a" name="a2a3cdba10e5007ab44dc1f1806cf2f0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a3cdba10e5007ab44dc1f1806cf2f0a">&#9670;&#160;</a></span>Flags</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ETextureCreateFlags FPooledRenderTargetDesc::Flags = TexCreate_None</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The flags that must be set on both the shader-resource and the targetable texture. </p>
+<p >bit mask combined from elements of ETextureCreateFlags e.g. TexCreate_UAV </p>
+
+</div>
+</div>
+<a id="a94816745e17a99167956aa78cd5042e0" name="a94816745e17a99167956aa78cd5042e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94816745e17a99167956aa78cd5042e0">&#9670;&#160;</a></span>Format</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">EPixelFormat FPooledRenderTargetDesc::Format = PF_Unknown</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Texture format e.g. </p>
+<p >PF_B8G8R8A8 </p>
+
+</div>
+</div>
+<a id="ae116f2ce8cf69569a0d47d4b53caa7a0" name="ae116f2ce8cf69569a0d47d4b53caa7a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae116f2ce8cf69569a0d47d4b53caa7a0">&#9670;&#160;</a></span>TargetableFlags</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ETextureCreateFlags FPooledRenderTargetDesc::TargetableFlags = TexCreate_None</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The flags that must be set on the targetable texture. </p>
+<p >bit mask combined from elements of ETextureCreateFlags e.g. TexCreate_UAV </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>RendererInterface.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

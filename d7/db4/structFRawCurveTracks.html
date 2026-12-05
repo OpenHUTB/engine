@@ -1,0 +1,211 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FRawCurveTracks结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../dd/d09/structFRawCurveTracks-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FRawCurveTracks结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Raw Curve data for serialization  
+ <a href="../../d7/db4/structFRawCurveTracks.html#details">更多...</a></p>
+
+<p><code>#include &lt;AnimCurveTypes.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a1cd86a0a6ae823feba643070cafb5036"><td class="memItemLeft" align="right" valign="top"><a id="a1cd86a0a6ae823feba643070cafb5036" name="a1cd86a0a6ae823feba643070cafb5036"></a>
+ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><b>AddCurveData</b> (const FSmartName &amp;NewCurve, int32 CurveFlags=AACF_DefaultCurve, ERawCurveTrackTypes SupportedCurveType=ERawCurveTrackTypes::RCT_Float)</td></tr>
+<tr class="memdesc:a1cd86a0a6ae823feba643070cafb5036"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add new curve from the provided UID and return true if success bVectorInterpCurve == true, then it will create FVectorCuve, otherwise, FFloatCurve <br /></td></tr>
+<tr class="separator:a1cd86a0a6ae823feba643070cafb5036"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ac63a0f2af97072fc256ccb0fb022d5"><td class="memItemLeft" align="right" valign="top"><a id="a3ac63a0f2af97072fc256ccb0fb022d5" name="a3ac63a0f2af97072fc256ccb0fb022d5"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>DeleteAllCurveData</b> (ERawCurveTrackTypes SupportedCurveType=ERawCurveTrackTypes::RCT_Float)</td></tr>
+<tr class="memdesc:a3ac63a0f2af97072fc256ccb0fb022d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Delete all curve data <br /></td></tr>
+<tr class="separator:a3ac63a0f2af97072fc256ccb0fb022d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc44ccee325f8311ea07f88c601c3460"><td class="memItemLeft" align="right" valign="top"><a id="abc44ccee325f8311ea07f88c601c3460" name="abc44ccee325f8311ea07f88c601c3460"></a>
+ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><b>DeleteCurveData</b> (const FSmartName &amp;CurveToDelete, ERawCurveTrackTypes SupportedCurveType=ERawCurveTrackTypes::RCT_Float)</td></tr>
+<tr class="memdesc:abc44ccee325f8311ea07f88c601c3460"><td class="mdescLeft">&#160;</td><td class="mdescRight">Delete curve data <br /></td></tr>
+<tr class="separator:abc44ccee325f8311ea07f88c601c3460"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3aea2b155156ba73bd7126b9754b92c6"><td class="memItemLeft" align="right" valign="top">ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db4/structFRawCurveTracks.html#a3aea2b155156ba73bd7126b9754b92c6">DuplicateCurveData</a> (const FSmartName &amp;CurveToCopy, const FSmartName &amp;NewCurve, ERawCurveTrackTypes SupportedCurveType=ERawCurveTrackTypes::RCT_Float)</td></tr>
+<tr class="memdesc:a3aea2b155156ba73bd7126b9754b92c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Duplicate curve data  <a href="../../d7/db4/structFRawCurveTracks.html#a3aea2b155156ba73bd7126b9754b92c6">更多...</a><br /></td></tr>
+<tr class="separator:a3aea2b155156ba73bd7126b9754b92c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a704a1698af8481885f0fadb3d1d95cbf"><td class="memItemLeft" align="right" valign="top"><a id="a704a1698af8481885f0fadb3d1d95cbf" name="a704a1698af8481885f0fadb3d1d95cbf"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Empty</b> ()</td></tr>
+<tr class="memdesc:a704a1698af8481885f0fadb3d1d95cbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear all keys <br /></td></tr>
+<tr class="separator:a704a1698af8481885f0fadb3d1d95cbf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20c298277c812e49aad6c4f99e648d31"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db4/structFRawCurveTracks.html#a20c298277c812e49aad6c4f99e648d31">EvaluateCurveData</a> (FBlendedCurve &amp;Curves, float CurrentTime) const</td></tr>
+<tr class="memdesc:a20c298277c812e49aad6c4f99e648d31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate curve data at the time CurrentTime, and add to Instance.  <a href="../../d7/db4/structFRawCurveTracks.html#a20c298277c812e49aad6c4f99e648d31">更多...</a><br /></td></tr>
+<tr class="separator:a20c298277c812e49aad6c4f99e648d31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f05941994b1cd6e6aa360050934978c"><td class="memItemLeft" align="right" valign="top"><a id="a6f05941994b1cd6e6aa360050934978c" name="a6f05941994b1cd6e6aa360050934978c"></a>
+ENGINE_API <a class="el" href="../../d2/db0/structFAnimCurveBase.html">FAnimCurveBase</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetCurveData</b> (USkeleton::AnimCurveUID Uid, ERawCurveTrackTypes SupportedCurveType=ERawCurveTrackTypes::RCT_Float)</td></tr>
+<tr class="memdesc:a6f05941994b1cd6e6aa360050934978c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find curve data based on the curve UID <br /></td></tr>
+<tr class="separator:a6f05941994b1cd6e6aa360050934978c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85e4cc4b2b4fdb0a570bdd447f971d53"><td class="memItemLeft" align="right" valign="top"><a id="a85e4cc4b2b4fdb0a570bdd447f971d53" name="a85e4cc4b2b4fdb0a570bdd447f971d53"></a>
+ENGINE_API const <a class="el" href="../../d2/db0/structFAnimCurveBase.html">FAnimCurveBase</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetCurveData</b> (USkeleton::AnimCurveUID Uid, ERawCurveTrackTypes SupportedCurveType=ERawCurveTrackTypes::RCT_Float) const</td></tr>
+<tr class="memdesc:a85e4cc4b2b4fdb0a570bdd447f971d53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find curve data based on the curve UID <br /></td></tr>
+<tr class="separator:a85e4cc4b2b4fdb0a570bdd447f971d53"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aed695fbca48e08491fa62cc631d89993"><td class="memItemLeft" align="right" valign="top"><a id="aed695fbca48e08491fa62cc631d89993" name="aed695fbca48e08491fa62cc631d89993"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>PostSerialize</b> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar)</td></tr>
+<tr class="memdesc:aed695fbca48e08491fa62cc631d89993"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serialize <br /></td></tr>
+<tr class="separator:aed695fbca48e08491fa62cc631d89993"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9341dc4432d30ea053d66770636d2cae"><td class="memItemLeft" align="right" valign="top"><a id="a9341dc4432d30ea053d66770636d2cae" name="a9341dc4432d30ea053d66770636d2cae"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>RefreshName</b> (const FSmartNameMapping *NameMapping, ERawCurveTrackTypes SupportedCurveType=ERawCurveTrackTypes::RCT_Float)</td></tr>
+<tr class="memdesc:a9341dc4432d30ea053d66770636d2cae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the DisplayName field of the curves from the provided name container <br /></td></tr>
+<tr class="separator:a9341dc4432d30ea053d66770636d2cae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Raw Curve data for serialization </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a3aea2b155156ba73bd7126b9754b92c6" name="a3aea2b155156ba73bd7126b9754b92c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3aea2b155156ba73bd7126b9754b92c6">&#9670;&#160;</a></span>DuplicateCurveData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API bool FRawCurveTracks::DuplicateCurveData </td>
+          <td>(</td>
+          <td class="paramtype">const FSmartName &amp;&#160;</td>
+          <td class="paramname"><em>CurveToCopy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FSmartName &amp;&#160;</td>
+          <td class="paramname"><em>NewCurve</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ERawCurveTrackTypes&#160;</td>
+          <td class="paramname"><em>SupportedCurveType</em> = <code>ERawCurveTrackTypes::RCT_Float</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Duplicate curve data </p>
+
+</div>
+</div>
+<a id="a20c298277c812e49aad6c4f99e648d31" name="a20c298277c812e49aad6c4f99e648d31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20c298277c812e49aad6c4f99e648d31">&#9670;&#160;</a></span>EvaluateCurveData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FRawCurveTracks::EvaluateCurveData </td>
+          <td>(</td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>Curves</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>CurrentTime</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Evaluate curve data at the time CurrentTime, and add to Instance. </p>
+<p >It only evaluates Float Curve for now</p>
+<p >return true if curve exists, false otherwise </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>AnimCurveTypes.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

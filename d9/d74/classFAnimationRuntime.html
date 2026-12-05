@@ -1,0 +1,1777 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FAnimationRuntime类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../dd/dfc/classFAnimationRuntime-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FAnimationRuntime类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>In AnimationRunTime Library, we extract animation data based on Skeleton hierarchy, not ref pose hierarchy.  
+ <a href="../../d9/d74/classFAnimationRuntime.html#details">更多...</a></p>
+
+<p><code>#include &lt;AnimationRuntime.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:aa4eea429ff1ddb7204c407a3e8f64527"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#aa4eea429ff1ddb7204c407a3e8f64527">EBlendPosesPerBoneFilterFlags</a> : uint32 {  }</td></tr>
+<tr class="memdesc:aa4eea429ff1ddb7204c407a3e8f64527"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blending flags for BlendPosesPerBoneFilter  <a href="../../d9/d74/classFAnimationRuntime.html#aa4eea429ff1ddb7204c407a3e8f64527">更多...</a><br /></td></tr>
+<tr class="separator:aa4eea429ff1ddb7204c407a3e8f64527"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:ac03049dd1ddd7d7388a071df371320e0"><td class="memItemLeft" align="right" valign="top"><a id="ac03049dd1ddd7d7388a071df371320e0" name="ac03049dd1ddd7d7388a071df371320e0"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>AccumulateAdditivePose</b> (FCompactPose &amp;BasePose, const FCompactPose &amp;AdditivePose, FBlendedCurve &amp;BaseCurve, const FBlendedCurve &amp;AdditiveCurve, float Weight, enum EAdditiveAnimationType AdditiveType)</td></tr>
+<tr class="memdesc:ac03049dd1ddd7d7388a071df371320e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accumulate Additive Pose based on AdditiveType <br /></td></tr>
+<tr class="separator:ac03049dd1ddd7d7388a071df371320e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a039439a58dcd2a6f344c093cdd8c6b7a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a039439a58dcd2a6f344c093cdd8c6b7a">AccumulateLocalSpaceAdditivePose</a> (FCompactPose &amp;BasePose, const FCompactPose &amp;AdditivePose, FBlendedCurve &amp;BaseCurve, const FBlendedCurve &amp;AdditiveCurve, float Weight)</td></tr>
+<tr class="memdesc:a039439a58dcd2a6f344c093cdd8c6b7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accumulates weighted AdditivePose to BasePose.  <a href="../../d9/d74/classFAnimationRuntime.html#a039439a58dcd2a6f344c093cdd8c6b7a">更多...</a><br /></td></tr>
+<tr class="separator:a039439a58dcd2a6f344c093cdd8c6b7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a68ac8802535ff0e493857acc6826899f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a68ac8802535ff0e493857acc6826899f">AccumulateMeshSpaceRotationAdditiveToLocalPose</a> (FCompactPose &amp;BasePose, const FCompactPose &amp;MeshSpaceRotationAdditive, FBlendedCurve &amp;BaseCurve, const FBlendedCurve &amp;AdditiveCurve, float Weight)</td></tr>
+<tr class="memdesc:a68ac8802535ff0e493857acc6826899f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accumulate a MeshSpaceRotation Additive pose to a local pose.  <a href="../../d9/d74/classFAnimationRuntime.html#a68ac8802535ff0e493857acc6826899f">更多...</a><br /></td></tr>
+<tr class="separator:a68ac8802535ff0e493857acc6826899f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a5378a4519354cc1ea166bebff5b0b5"><td class="memItemLeft" align="right" valign="top">static ETypeAdvanceAnim&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a7a5378a4519354cc1ea166bebff5b0b5">AdvanceTime</a> (const bool &amp;bAllowLooping, const float &amp;MoveDelta, float &amp;InOutTime, const float &amp;EndTime)</td></tr>
+<tr class="memdesc:a7a5378a4519354cc1ea166bebff5b0b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advance CurrentTime to CurrentTime + MoveDelta.  <a href="../../d9/d74/classFAnimationRuntime.html#a7a5378a4519354cc1ea166bebff5b0b5">更多...</a><br /></td></tr>
+<tr class="separator:a7a5378a4519354cc1ea166bebff5b0b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3a5e3cc41769205f3513084e35d3303"><td class="memItemLeft" align="right" valign="top"><a id="ae3a5e3cc41769205f3513084e35d3303" name="ae3a5e3cc41769205f3513084e35d3303"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>AppendActiveMorphTargets</b> (const <a class="el" href="../../db/d22/classUSkeletalMesh.html">USkeletalMesh</a> *InSkeletalMesh, const <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../d0/d53/classFName.html">FName</a>, float &gt; &amp;InMorphCurveAnims, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d7/d32/structFActiveMorphTarget.html">FActiveMorphTarget</a> &gt; &amp;InOutActiveMorphTargets, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; float &gt; &amp;InOutMorphTargetWeights)</td></tr>
+<tr class="memdesc:ae3a5e3cc41769205f3513084e35d3303"><td class="mdescLeft">&#160;</td><td class="mdescRight">Combine CurveKeys (that reference morph targets by name) and ActiveAnims (that reference morphs by reference) into the ActiveMorphTargets array. <br /></td></tr>
+<tr class="separator:ae3a5e3cc41769205f3513084e35d3303"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac00d09d8fd0d453b89f3e94ba98694aa"><td class="memItemLeft" align="right" valign="top"><a id="ac00d09d8fd0d453b89f3e94ba98694aa" name="ac00d09d8fd0d453b89f3e94ba98694aa"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>ApplyWeightToTransform</b> (const <a class="el" href="../../d2/d4f/structFBoneContainer.html">FBoneContainer</a> &amp;RequiredBones, <a class="el" href="../../d4/d52/classTArray.html">FTransformArrayA2</a> &amp;Atoms, float Weight)</td></tr>
+<tr class="memdesc:ac00d09d8fd0d453b89f3e94ba98694aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply Weight to the Transform Atoms = Weight * Atoms at the end <br /></td></tr>
+<tr class="separator:ac00d09d8fd0d453b89f3e94ba98694aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac0dac4c5cfdb94e57118bf936793bdf4"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#ac0dac4c5cfdb94e57118bf936793bdf4">BlendPosesPerBoneFilter</a> (FCompactPose &amp;BasePose, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FCompactPose &gt; &amp;BlendPoses, FBlendedCurve &amp;BaseCurve, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FBlendedCurve &gt; &amp;BlendCurves, FCompactPose &amp;OutPose, FBlendedCurve &amp;OutCurve, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FPerBoneBlendWeight &gt; &amp;BoneBlendWeights, <a class="el" href="../../d9/d74/classFAnimationRuntime.html#aa4eea429ff1ddb7204c407a3e8f64527">EBlendPosesPerBoneFilterFlags</a> blendFlags, enum ECurveBlendOption::Type CurveBlendOption)</td></tr>
+<tr class="memdesc:ac0dac4c5cfdb94e57118bf936793bdf4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blend Poses per bone weights : The BasePoses + BlendPoses(SourceIndex) * Blend Weights(BoneIndex) Please note BlendWeights are array, so you can define per bone base This supports multi per bone blending, but only one pose as blend at a time per track PerBoneBlendWeights.Num() == Atoms.Num()  <a href="../../d9/d74/classFAnimationRuntime.html#ac0dac4c5cfdb94e57118bf936793bdf4">更多...</a><br /></td></tr>
+<tr class="separator:ac0dac4c5cfdb94e57118bf936793bdf4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a12f092d63c43cd7a30a9bdc07bc412db"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a12f092d63c43cd7a30a9bdc07bc412db">BlendPosesTogether</a> (<a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FCompactPose &gt; SourcePoses, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve &gt; SourceCurves, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const float &gt; SourceWeights, FCompactPose &amp;ResultPose, FBlendedCurve &amp;ResultCurve)</td></tr>
+<tr class="memdesc:a12f092d63c43cd7a30a9bdc07bc412db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blends together a set of poses, each with a given weight.  <a href="../../d9/d74/classFAnimationRuntime.html#a12f092d63c43cd7a30a9bdc07bc412db">更多...</a><br /></td></tr>
+<tr class="separator:a12f092d63c43cd7a30a9bdc07bc412db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a0d0d1d2a9494d537c18824c660b19e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a2a0d0d1d2a9494d537c18824c660b19e">BlendPosesTogether</a> (<a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FCompactPose &gt; SourcePoses, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve &gt; SourceCurves, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const float &gt; SourceWeights, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const int32 &gt; SourceWeightsIndices, FCompactPose &amp;ResultPose, FBlendedCurve &amp;ResultCurve)</td></tr>
+<tr class="memdesc:a2a0d0d1d2a9494d537c18824c660b19e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blends together a set of poses, each with a given weight.  <a href="../../d9/d74/classFAnimationRuntime.html#a2a0d0d1d2a9494d537c18824c660b19e">更多...</a><br /></td></tr>
+<tr class="separator:a2a0d0d1d2a9494d537c18824c660b19e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a042e943293d548684f9cc6f3163861a5"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a042e943293d548684f9cc6f3163861a5">BlendPosesTogetherIndirect</a> (<a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FCompactPose *const &gt; SourcePoses, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve *const &gt; SourceCurves, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const float &gt; SourceWeights, FCompactPose &amp;ResultPose, FBlendedCurve &amp;ResultCurve)</td></tr>
+<tr class="memdesc:a042e943293d548684f9cc6f3163861a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blends together a set of poses, each with a given weight.  <a href="../../d9/d74/classFAnimationRuntime.html#a042e943293d548684f9cc6f3163861a5">更多...</a><br /></td></tr>
+<tr class="separator:a042e943293d548684f9cc6f3163861a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afbb40d2912e385ba9ce5285bb34cabcc"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#afbb40d2912e385ba9ce5285bb34cabcc">BlendPosesTogetherPerBone</a> (<a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FCompactPose &gt; SourcePoses, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve &gt; SourceCurves, const <a class="el" href="../../dc/d56/classIInterpolationIndexProvider.html">IInterpolationIndexProvider</a> *InterpolationIndexProvider, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../de/d7e/structFBlendSampleData.html">FBlendSampleData</a> &gt; BlendSampleDataCache, FCompactPose &amp;ResultPose, FBlendedCurve &amp;ResultCurve)</td></tr>
+<tr class="memdesc:afbb40d2912e385ba9ce5285bb34cabcc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blends together a set of poses, each with a given weight.  <a href="../../d9/d74/classFAnimationRuntime.html#afbb40d2912e385ba9ce5285bb34cabcc">更多...</a><br /></td></tr>
+<tr class="separator:afbb40d2912e385ba9ce5285bb34cabcc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af34c223f4fb659f3d315c0625aec6c26"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#af34c223f4fb659f3d315c0625aec6c26">BlendPosesTogetherPerBone</a> (<a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FCompactPose &gt; SourcePoses, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve &gt; SourceCurves, const <a class="el" href="../../dc/d56/classIInterpolationIndexProvider.html">IInterpolationIndexProvider</a> *InterpolationIndexProvider, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../de/d7e/structFBlendSampleData.html">FBlendSampleData</a> &gt; BlendSampleDataCache, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const int32 &gt; BlendSampleDataCacheIndices, FCompactPose &amp;ResultPose, FBlendedCurve &amp;ResultCurve)</td></tr>
+<tr class="memdesc:af34c223f4fb659f3d315c0625aec6c26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blends together a set of poses, each with a given weight.  <a href="../../d9/d74/classFAnimationRuntime.html#af34c223f4fb659f3d315c0625aec6c26">更多...</a><br /></td></tr>
+<tr class="separator:af34c223f4fb659f3d315c0625aec6c26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b9d3e8535f88620f042f12ff2b758ad"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a5b9d3e8535f88620f042f12ff2b758ad">BlendPosesTogetherPerBoneInMeshSpace</a> (<a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; FCompactPose &gt; SourcePoses, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve &gt; SourceCurves, const <a class="el" href="../../d0/dc6/classUBlendSpaceBase.html">UBlendSpaceBase</a> *BlendSpace, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../de/d7e/structFBlendSampleData.html">FBlendSampleData</a> &gt; BlendSampleDataCache, FCompactPose &amp;ResultPose, FBlendedCurve &amp;ResultCurve)</td></tr>
+<tr class="memdesc:a5b9d3e8535f88620f042f12ff2b758ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blends together a set of poses, each with a given weight.  <a href="../../d9/d74/classFAnimationRuntime.html#a5b9d3e8535f88620f042f12ff2b758ad">更多...</a><br /></td></tr>
+<tr class="separator:a5b9d3e8535f88620f042f12ff2b758ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad365bf0a5ded32771c2c122bb2222808"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#ad365bf0a5ded32771c2c122bb2222808">BlendTransformsByWeight</a> (<a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;OutTransform, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;Transforms, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; float &gt; &amp;Weights)</td></tr>
+<tr class="memdesc:ad365bf0a5ded32771c2c122bb2222808"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blend Array of Transforms by weight  <a href="../../d9/d74/classFAnimationRuntime.html#ad365bf0a5ded32771c2c122bb2222808">更多...</a><br /></td></tr>
+<tr class="separator:ad365bf0a5ded32771c2c122bb2222808"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a98706a0672cfcd9b45839efba4aea557"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a98706a0672cfcd9b45839efba4aea557">BlendTwoPosesTogether</a> (const FCompactPose &amp;SourcePose1, const FCompactPose &amp;SourcePose2, const FBlendedCurve &amp;SourceCurve1, const FBlendedCurve &amp;SourceCurve2, const float WeightOfPose1, FCompactPose &amp;ResultPose, FBlendedCurve &amp;ResultCurve)</td></tr>
+<tr class="memdesc:a98706a0672cfcd9b45839efba4aea557"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blends together two poses.  <a href="../../d9/d74/classFAnimationRuntime.html#a98706a0672cfcd9b45839efba4aea557">更多...</a><br /></td></tr>
+<tr class="separator:a98706a0672cfcd9b45839efba4aea557"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c537f4a657c628bf2ccb027f3474a53"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a5c537f4a657c628bf2ccb027f3474a53">BlendTwoPosesTogetherPerBone</a> (const FCompactPose &amp;SourcePose1, const FCompactPose &amp;SourcePose2, const FBlendedCurve &amp;SourceCurve1, const FBlendedCurve &amp;SourceCurve2, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; float &gt; &amp;WeightsOfSource2, FCompactPose &amp;ResultPose, FBlendedCurve &amp;ResultCurve)</td></tr>
+<tr class="memdesc:a5c537f4a657c628bf2ccb027f3474a53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blends together a set of poses, each with a given weight.  <a href="../../d9/d74/classFAnimationRuntime.html#a5c537f4a657c628bf2ccb027f3474a53">更多...</a><br /></td></tr>
+<tr class="separator:a5c537f4a657c628bf2ccb027f3474a53"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af548824cc7f5c8761e03b277f29967b8"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#af548824cc7f5c8761e03b277f29967b8">ConvertBoneSpaceTransformToCS</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;ComponentTransform, FCSPose&lt; FCompactPose &gt; &amp;MeshBases, <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;InOutBoneSpaceTM, FCompactPoseBoneIndex BoneIndex, EBoneControlSpace Space)</td></tr>
+<tr class="memdesc:af548824cc7f5c8761e03b277f29967b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a <a class="el" href="../../d9/da4/structFTransform.html" title="Transform composed of Scale, Rotation (as a quaternion), and Translation.">FTransform</a> in a specified bone space to ComponentSpace.  <a href="../../d9/d74/classFAnimationRuntime.html#af548824cc7f5c8761e03b277f29967b8">更多...</a><br /></td></tr>
+<tr class="separator:af548824cc7f5c8761e03b277f29967b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b52a1ddf74fdca4e8eb50249a42f485"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a9b52a1ddf74fdca4e8eb50249a42f485">ConvertCSTransformToBoneSpace</a> (const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;ComponentTransform, FCSPose&lt; FCompactPose &gt; &amp;MeshBases, <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;InOutCSBoneTM, FCompactPoseBoneIndex BoneIndex, EBoneControlSpace Space)</td></tr>
+<tr class="memdesc:a9b52a1ddf74fdca4e8eb50249a42f485"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a ComponentSpace <a class="el" href="../../d9/da4/structFTransform.html" title="Transform composed of Scale, Rotation (as a quaternion), and Translation.">FTransform</a> to specified bone space.  <a href="../../d9/d74/classFAnimationRuntime.html#a9b52a1ddf74fdca4e8eb50249a42f485">更多...</a><br /></td></tr>
+<tr class="separator:a9b52a1ddf74fdca4e8eb50249a42f485"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c7b31b8534945016a205c61e6d8463b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a4c7b31b8534945016a205c61e6d8463b">ConvertMeshRotationPoseToLocalSpace</a> (FCompactPose &amp;Pose)</td></tr>
+<tr class="memdesc:a4c7b31b8534945016a205c61e6d8463b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a MeshSpaceRotation pose to Local Space.  <a href="../../d9/d74/classFAnimationRuntime.html#a4c7b31b8534945016a205c61e6d8463b">更多...</a><br /></td></tr>
+<tr class="separator:a4c7b31b8534945016a205c61e6d8463b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1183ad28d978ab8891f070381b065f7a"><td class="memItemLeft" align="right" valign="top"><a id="a1183ad28d978ab8891f070381b065f7a" name="a1183ad28d978ab8891f070381b065f7a"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>ConvertPoseToAdditive</b> (FCompactPose &amp;TargetPose, const FCompactPose &amp;BasePose)</td></tr>
+<tr class="memdesc:a1183ad28d978ab8891f070381b065f7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert TargetPose into an AdditivePose, by doing TargetPose = TargetPose - BasePose <br /></td></tr>
+<tr class="separator:a1183ad28d978ab8891f070381b065f7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87ad34a851e7618f196cef4c7cba0301"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a87ad34a851e7618f196cef4c7cba0301">ConvertPoseToMeshRotation</a> (FCompactPose &amp;LocalPose)</td></tr>
+<tr class="memdesc:a87ad34a851e7618f196cef4c7cba0301"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert LocalPose into MeshSpaceRotations.  <a href="../../d9/d74/classFAnimationRuntime.html#a87ad34a851e7618f196cef4c7cba0301">更多...</a><br /></td></tr>
+<tr class="separator:a87ad34a851e7618f196cef4c7cba0301"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9dba92a43c731aa7b6783ed49d75a4fe"><td class="memItemLeft" align="right" valign="top"><a id="a9dba92a43c731aa7b6783ed49d75a4fe" name="a9dba92a43c731aa7b6783ed49d75a4fe"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>ConvertPoseToMeshSpace</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;LocalTransforms, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;MeshSpaceTransforms, const <a class="el" href="../../d2/d4f/structFBoneContainer.html">FBoneContainer</a> &amp;RequiredBones)</td></tr>
+<tr class="memdesc:a9dba92a43c731aa7b6783ed49d75a4fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert LocalTransforms into MeshSpaceTransforms over RequiredBones. <br /></td></tr>
+<tr class="separator:a9dba92a43c731aa7b6783ed49d75a4fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d51a9aa4efc2fbecb5dab279bb79658"><td class="memItemLeft" align="right" valign="top"><a id="a7d51a9aa4efc2fbecb5dab279bb79658" name="a7d51a9aa4efc2fbecb5dab279bb79658"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>ConvertTransformToAdditive</b> (<a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;TargetTrasnform, const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;BaseTransform)</td></tr>
+<tr class="memdesc:a7d51a9aa4efc2fbecb5dab279bb79658"><td class="mdescLeft">&#160;</td><td class="mdescRight">convert transform to additive <br /></td></tr>
+<tr class="separator:a7d51a9aa4efc2fbecb5dab279bb79658"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a371ecafae41a42145730774e2748359a"><td class="memItemLeft" align="right" valign="top"><a id="a371ecafae41a42145730774e2748359a" name="a371ecafae41a42145730774e2748359a"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>CreateMaskWeights</b> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FPerBoneBlendWeight &gt; &amp;BoneBlendWeights, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FInputBlendPose &gt; &amp;BlendFilters, const <a class="el" href="../../d2/df8/classUSkeleton.html">USkeleton</a> *Skeleton)</td></tr>
+<tr class="memdesc:a371ecafae41a42145730774e2748359a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create Mast Weight for skeleton joints, not per mesh or per required bones You'll have to filter properly with correct mesh joint or required boens The depth should not change based on LOD or mesh or skeleton They still should contain same depth <br /></td></tr>
+<tr class="separator:a371ecafae41a42145730774e2748359a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2797f1d9d36f565ddf98dbac6644ea32"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a2797f1d9d36f565ddf98dbac6644ea32">EnsureParentsPresent</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FBoneIndexType &gt; &amp;BoneIndices, const <a class="el" href="../../d4/d8d/structFReferenceSkeleton.html">FReferenceSkeleton</a> &amp;RefSkeleton)</td></tr>
+<tr class="memdesc:a2797f1d9d36f565ddf98dbac6644ea32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Utility for taking an array of bone indices and ensuring that all parents are present (ie.  <a href="../../d9/d74/classFAnimationRuntime.html#a2797f1d9d36f565ddf98dbac6644ea32">更多...</a><br /></td></tr>
+<tr class="separator:a2797f1d9d36f565ddf98dbac6644ea32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a836785dbb8f0f640fb4d7ed5e0b1d37b"><td class="memItemLeft" align="right" valign="top"><a id="a836785dbb8f0f640fb4d7ed5e0b1d37b" name="a836785dbb8f0f640fb4d7ed5e0b1d37b"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>FillWithRefPose</b> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;OutAtoms, const <a class="el" href="../../d2/d4f/structFBoneContainer.html">FBoneContainer</a> &amp;RequiredBones)</td></tr>
+<tr class="memdesc:a836785dbb8f0f640fb4d7ed5e0b1d37b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fill ref pose <br /></td></tr>
+<tr class="separator:a836785dbb8f0f640fb4d7ed5e0b1d37b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b3e8684bb04da1d25d3c656c3abfedf"><td class="memItemLeft" align="right" valign="top"><a id="a3b3e8684bb04da1d25d3c656c3abfedf" name="a3b3e8684bb04da1d25d3c656c3abfedf"></a>
+static <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetComponentSpaceRefPose</b> (const FCompactPoseBoneIndex &amp;CompactPoseBoneIndex, const <a class="el" href="../../d2/d4f/structFBoneContainer.html">FBoneContainer</a> &amp;BoneContainer)</td></tr>
+<tr class="memdesc:a3b3e8684bb04da1d25d3c656c3abfedf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get Reference Component Space Transform <br /></td></tr>
+<tr class="separator:a3b3e8684bb04da1d25d3c656c3abfedf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb01bed5751c4233a22d6c2d87c1f8d4"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#afb01bed5751c4233a22d6c2d87c1f8d4">GetComponentSpaceTransformWithCache</a> (const <a class="el" href="../../d4/d8d/structFReferenceSkeleton.html">FReferenceSkeleton</a> &amp;InRefSkeleton, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;InBoneSpaceTransforms, int32 BoneIndex, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;CachedTransforms, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; bool &gt; &amp;CachedTransformReady)</td></tr>
+<tr class="memdesc:afb01bed5751c4233a22d6c2d87c1f8d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the component-space bone transform for the specified bone.  <a href="../../d9/d74/classFAnimationRuntime.html#afb01bed5751c4233a22d6c2d87c1f8d4">更多...</a><br /></td></tr>
+<tr class="separator:afb01bed5751c4233a22d6c2d87c1f8d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab63b3aa52dbb999134a0f8d347d889ed"><td class="memItemLeft" align="right" valign="top"><a id="ab63b3aa52dbb999134a0f8d347d889ed" name="ab63b3aa52dbb999134a0f8d347d889ed"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>GetKeyIndicesFromTime</b> (int32 &amp;OutKeyIndex1, int32 &amp;OutKeyIndex2, float &amp;OutAlpha, const float Time, const int32 NumFrames, const float SequenceLength)</td></tr>
+<tr class="memdesc:ab63b3aa52dbb999134a0f8d347d889ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get Key Indices (start/end with alpha from start) with input parameter Time, NumFrames from % from StartKeyIndex, meaning (CurrentKeyIndex(float)-StartKeyIndex)/(EndKeyIndex-StartKeyIndex) by this Start-End, it will be between 0-(NumFrames-1), not number of Pos/Rot key tracks <br /></td></tr>
+<tr class="separator:ab63b3aa52dbb999134a0f8d347d889ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4415428b292fe9db8ba09ae03d77a476"><td class="memItemLeft" align="right" valign="top">static int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a4415428b292fe9db8ba09ae03d77a476">GetStringDistance</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;First, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Second)</td></tr>
+<tr class="memdesc:a4415428b292fe9db8ba09ae03d77a476"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate distance how close two strings are.  <a href="../../d9/d74/classFAnimationRuntime.html#a4415428b292fe9db8ba09ae03d77a476">更多...</a><br /></td></tr>
+<tr class="separator:a4415428b292fe9db8ba09ae03d77a476"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb825bc969be40ef1663a10c6a7b02af"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#afb825bc969be40ef1663a10c6a7b02af">LerpBoneTransforms</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;A, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;B, float Alpha, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FBoneIndexType &gt; &amp;RequiredBonesArray)</td></tr>
+<tr class="memdesc:afb825bc969be40ef1663a10c6a7b02af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lerp for BoneTransforms.  <a href="../../d9/d74/classFAnimationRuntime.html#afb825bc969be40ef1663a10c6a7b02af">更多...</a><br /></td></tr>
+<tr class="separator:afb825bc969be40ef1663a10c6a7b02af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a6df9c1878e06b4f45e3a4cfb1d6e0d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a8a6df9c1878e06b4f45e3a4cfb1d6e0d">LerpPoses</a> (FCompactPose &amp;PoseA, const FCompactPose &amp;PoseB, FBlendedCurve &amp;CurveA, const FBlendedCurve &amp;CurveB, float Alpha)</td></tr>
+<tr class="memdesc:a8a6df9c1878e06b4f45e3a4cfb1d6e0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lerp for FCompactPose.  <a href="../../d9/d74/classFAnimationRuntime.html#a8a6df9c1878e06b4f45e3a4cfb1d6e0d">更多...</a><br /></td></tr>
+<tr class="separator:a8a6df9c1878e06b4f45e3a4cfb1d6e0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a02ca3bd47bdf474e4584bf77140dc109"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a02ca3bd47bdf474e4584bf77140dc109">LerpPosesPerBone</a> (FCompactPose &amp;PoseA, const FCompactPose &amp;PoseB, FBlendedCurve &amp;CurveA, const FBlendedCurve &amp;CurveB, float Alpha, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; float &gt; &amp;PerBoneWeights)</td></tr>
+<tr class="memdesc:a02ca3bd47bdf474e4584bf77140dc109"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lerp for FCompactPose.  <a href="../../d9/d74/classFAnimationRuntime.html#a02ca3bd47bdf474e4584bf77140dc109">更多...</a><br /></td></tr>
+<tr class="separator:a02ca3bd47bdf474e4584bf77140dc109"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4c5859fd4d927ae5003a84c87ddde09"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#af4c5859fd4d927ae5003a84c87ddde09">LerpPosesWithBoneIndexList</a> (FCompactPose &amp;PoseA, const FCompactPose &amp;PoseB, FBlendedCurve &amp;CurveA, const FBlendedCurve &amp;CurveB, float Alpha, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FCompactPoseBoneIndex &gt; &amp;BoneIndices)</td></tr>
+<tr class="memdesc:af4c5859fd4d927ae5003a84c87ddde09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lerp for FCompactPose.  <a href="../../d9/d74/classFAnimationRuntime.html#af4c5859fd4d927ae5003a84c87ddde09">更多...</a><br /></td></tr>
+<tr class="separator:af4c5859fd4d927ae5003a84c87ddde09"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2bc39338c59135999fc24740cf668e00"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#a2bc39338c59135999fc24740cf668e00">RetargetBoneTransform</a> (const <a class="el" href="../../d2/df8/classUSkeleton.html">USkeleton</a> *MySkeleton, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;RetargetSource, <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;BoneTransform, const int32 SkeletonBoneIndex, const FCompactPoseBoneIndex &amp;BoneIndex, const <a class="el" href="../../d2/d4f/structFBoneContainer.html">FBoneContainer</a> &amp;RequiredBones, const bool bIsBakedAdditive)</td></tr>
+<tr class="memdesc:a2bc39338c59135999fc24740cf668e00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retarget a single bone transform, to apply right after extraction.  <a href="../../d9/d74/classFAnimationRuntime.html#a2bc39338c59135999fc24740cf668e00">更多...</a><br /></td></tr>
+<tr class="separator:a2bc39338c59135999fc24740cf668e00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >In AnimationRunTime Library, we extract animation data based on Skeleton hierarchy, not ref pose hierarchy. </p>
+<p >Ref pose will need to be re-mapped later </p>
+</div><h2 class="groupheader">成员枚举类型说明</h2>
+<a id="aa4eea429ff1ddb7204c407a3e8f64527" name="aa4eea429ff1ddb7204c407a3e8f64527"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4eea429ff1ddb7204c407a3e8f64527">&#9670;&#160;</a></span>EBlendPosesPerBoneFilterFlags</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="../../d9/d74/classFAnimationRuntime.html#aa4eea429ff1ddb7204c407a3e8f64527">FAnimationRuntime::EBlendPosesPerBoneFilterFlags</a> : uint32</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blending flags for BlendPosesPerBoneFilter </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="aa4eea429ff1ddb7204c407a3e8f64527add07f309a5e566a6f9322f0a5adc9c62" name="aa4eea429ff1ddb7204c407a3e8f64527add07f309a5e566a6f9322f0a5adc9c62"></a>MeshSpaceScale&#160;</td><td class="fielddoc"><p >Blend bone rotations in mesh space instead of local space </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a039439a58dcd2a6f344c093cdd8c6b7a" name="a039439a58dcd2a6f344c093cdd8c6b7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a039439a58dcd2a6f344c093cdd8c6b7a">&#9670;&#160;</a></span>AccumulateLocalSpaceAdditivePose()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::AccumulateLocalSpaceAdditivePose </td>
+          <td>(</td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>BasePose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>AdditivePose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>BaseCurve</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>AdditiveCurve</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>Weight</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Accumulates weighted AdditivePose to BasePose. </p>
+<p >Rotations are NOT normalized. </p>
+
+</div>
+</div>
+<a id="a68ac8802535ff0e493857acc6826899f" name="a68ac8802535ff0e493857acc6826899f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68ac8802535ff0e493857acc6826899f">&#9670;&#160;</a></span>AccumulateMeshSpaceRotationAdditiveToLocalPose()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::AccumulateMeshSpaceRotationAdditiveToLocalPose </td>
+          <td>(</td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>BasePose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>MeshSpaceRotationAdditive</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>BaseCurve</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>AdditiveCurve</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>Weight</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Accumulate a MeshSpaceRotation Additive pose to a local pose. </p>
+<p >Rotations are NOT normalized </p>
+
+</div>
+</div>
+<a id="a7a5378a4519354cc1ea166bebff5b0b5" name="a7a5378a4519354cc1ea166bebff5b0b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a5378a4519354cc1ea166bebff5b0b5">&#9670;&#160;</a></span>AdvanceTime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ETypeAdvanceAnim FAnimationRuntime::AdvanceTime </td>
+          <td>(</td>
+          <td class="paramtype">const bool &amp;&#160;</td>
+          <td class="paramname"><em>bAllowLooping</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float &amp;&#160;</td>
+          <td class="paramname"><em>MoveDelta</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;&#160;</td>
+          <td class="paramname"><em>InOutTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float &amp;&#160;</td>
+          <td class="paramname"><em>EndTime</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Advance CurrentTime to CurrentTime + MoveDelta. </p>
+<p >It will handle wrapping if bAllowLooping is true</p>
+<p >return ETypeAdvanceAnim type </p>
+
+</div>
+</div>
+<a id="ac0dac4c5cfdb94e57118bf936793bdf4" name="ac0dac4c5cfdb94e57118bf936793bdf4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0dac4c5cfdb94e57118bf936793bdf4">&#9670;&#160;</a></span>BlendPosesPerBoneFilter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::BlendPosesPerBoneFilter </td>
+          <td>(</td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>BasePose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FCompactPose &gt; &amp;&#160;</td>
+          <td class="paramname"><em>BlendPoses</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>BaseCurve</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FBlendedCurve &gt; &amp;&#160;</td>
+          <td class="paramname"><em>BlendCurves</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>OutPose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>OutCurve</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FPerBoneBlendWeight &gt; &amp;&#160;</td>
+          <td class="paramname"><em>BoneBlendWeights</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/d74/classFAnimationRuntime.html#aa4eea429ff1ddb7204c407a3e8f64527">EBlendPosesPerBoneFilterFlags</a>&#160;</td>
+          <td class="paramname"><em>blendFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">enum ECurveBlendOption::Type&#160;</td>
+          <td class="paramname"><em>CurveBlendOption</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blend Poses per bone weights : The BasePoses + BlendPoses(SourceIndex) * Blend Weights(BoneIndex) Please note BlendWeights are array, so you can define per bone base This supports multi per bone blending, but only one pose as blend at a time per track PerBoneBlendWeights.Num() == Atoms.Num() </p>
+<dl class="section note"><dt>注解</dt><dd>: This optionally blends rotation and/or scale in mesh space. Translation is always in local space.</dd></dl>
+<p>I had multiple debates about having PerBoneBlendWeights array(for memory reasons), but it so much simplifies multiple purpose for this function instead of searching bonenames or having multiple bone names with multiple weights, and filtering through which one is correct one I assume all those things should be determined before coming here and this only cares about weights </p>
+
+</div>
+</div>
+<a id="a12f092d63c43cd7a30a9bdc07bc412db" name="a12f092d63c43cd7a30a9bdc07bc412db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12f092d63c43cd7a30a9bdc07bc412db">&#9670;&#160;</a></span>BlendPosesTogether() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::BlendPosesTogether </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FCompactPose &gt;&#160;</td>
+          <td class="paramname"><em>SourcePoses</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve &gt;&#160;</td>
+          <td class="paramname"><em>SourceCurves</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const float &gt;&#160;</td>
+          <td class="paramname"><em>SourceWeights</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>ResultPose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>ResultCurve</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blends together a set of poses, each with a given weight. </p>
+<p >This function is lightweight, it does not cull out nearly zero weights or check to make sure weights sum to 1.0, the caller should take care of that if needed.</p>
+<p >The blend is done by taking a weighted sum of each atom, and re-normalizing the quaternion part at the end, not using SLERP. This allows n-way blends, and makes the code much faster, though the angular velocity will not be constant across the blend.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ResultPose</td><td>Output pose of relative bone transforms. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2a0d0d1d2a9494d537c18824c660b19e" name="a2a0d0d1d2a9494d537c18824c660b19e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a0d0d1d2a9494d537c18824c660b19e">&#9670;&#160;</a></span>BlendPosesTogether() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::BlendPosesTogether </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FCompactPose &gt;&#160;</td>
+          <td class="paramname"><em>SourcePoses</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve &gt;&#160;</td>
+          <td class="paramname"><em>SourceCurves</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const float &gt;&#160;</td>
+          <td class="paramname"><em>SourceWeights</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const int32 &gt;&#160;</td>
+          <td class="paramname"><em>SourceWeightsIndices</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>ResultPose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>ResultCurve</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blends together a set of poses, each with a given weight. </p>
+<p >This function is lightweight, it does not cull out nearly zero weights or check to make sure weights sum to 1.0, the caller should take care of that if needed.</p>
+<p >The blend is done by taking a weighted sum of each atom, and re-normalizing the quaternion part at the end, not using SLERP. This allows n-way blends, and makes the code much faster, though the angular velocity will not be constant across the blend.</p>
+<p >SourceWeightsIndices is used to index SourceWeights, to prevent caller having to supply an ordered weights array</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ResultPose</td><td>Output pose of relative bone transforms. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a042e943293d548684f9cc6f3163861a5" name="a042e943293d548684f9cc6f3163861a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a042e943293d548684f9cc6f3163861a5">&#9670;&#160;</a></span>BlendPosesTogetherIndirect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::BlendPosesTogetherIndirect </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FCompactPose *const &gt;&#160;</td>
+          <td class="paramname"><em>SourcePoses</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve *const &gt;&#160;</td>
+          <td class="paramname"><em>SourceCurves</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const float &gt;&#160;</td>
+          <td class="paramname"><em>SourceWeights</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>ResultPose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>ResultCurve</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blends together a set of poses, each with a given weight. </p>
+<p >This function is lightweight, it does not cull out nearly zero weights or check to make sure weights sum to 1.0, the caller should take care of that if needed.</p>
+<p >The blend is done by taking a weighted sum of each atom, and re-normalizing the quaternion part at the end, not using SLERP. This allows n-way blends, and makes the code much faster, though the angular velocity will not be constant across the blend.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ResultPose</td><td>Output pose of relative bone transforms. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afbb40d2912e385ba9ce5285bb34cabcc" name="afbb40d2912e385ba9ce5285bb34cabcc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbb40d2912e385ba9ce5285bb34cabcc">&#9670;&#160;</a></span>BlendPosesTogetherPerBone() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::BlendPosesTogetherPerBone </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FCompactPose &gt;&#160;</td>
+          <td class="paramname"><em>SourcePoses</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve &gt;&#160;</td>
+          <td class="paramname"><em>SourceCurves</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dc/d56/classIInterpolationIndexProvider.html">IInterpolationIndexProvider</a> *&#160;</td>
+          <td class="paramname"><em>InterpolationIndexProvider</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../de/d7e/structFBlendSampleData.html">FBlendSampleData</a> &gt;&#160;</td>
+          <td class="paramname"><em>BlendSampleDataCache</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>ResultPose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>ResultCurve</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blends together a set of poses, each with a given weight. </p>
+<p >This function is for BlendSpace per bone blending. BlendSampleDataCache contains the weight information</p>
+<p >This blends in local space</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ResultPose</td><td>Output pose of relative bone transforms. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af34c223f4fb659f3d315c0625aec6c26" name="af34c223f4fb659f3d315c0625aec6c26"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af34c223f4fb659f3d315c0625aec6c26">&#9670;&#160;</a></span>BlendPosesTogetherPerBone() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::BlendPosesTogetherPerBone </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FCompactPose &gt;&#160;</td>
+          <td class="paramname"><em>SourcePoses</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve &gt;&#160;</td>
+          <td class="paramname"><em>SourceCurves</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dc/d56/classIInterpolationIndexProvider.html">IInterpolationIndexProvider</a> *&#160;</td>
+          <td class="paramname"><em>InterpolationIndexProvider</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../de/d7e/structFBlendSampleData.html">FBlendSampleData</a> &gt;&#160;</td>
+          <td class="paramname"><em>BlendSampleDataCache</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const int32 &gt;&#160;</td>
+          <td class="paramname"><em>BlendSampleDataCacheIndices</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>ResultPose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>ResultCurve</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blends together a set of poses, each with a given weight. </p>
+<p >This function is for BlendSpace per bone blending. BlendSampleDataCache contains the weight information and is indexed using BlendSampleDataCacheIndices, to prevent caller having to supply an ordered array</p>
+<p >This blends in local space</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ResultPose</td><td>Output pose of relative bone transforms. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5b9d3e8535f88620f042f12ff2b758ad" name="a5b9d3e8535f88620f042f12ff2b758ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b9d3e8535f88620f042f12ff2b758ad">&#9670;&#160;</a></span>BlendPosesTogetherPerBoneInMeshSpace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::BlendPosesTogetherPerBoneInMeshSpace </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; FCompactPose &gt;&#160;</td>
+          <td class="paramname"><em>SourcePoses</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FBlendedCurve &gt;&#160;</td>
+          <td class="paramname"><em>SourceCurves</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/dc6/classUBlendSpaceBase.html">UBlendSpaceBase</a> *&#160;</td>
+          <td class="paramname"><em>BlendSpace</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../de/d7e/structFBlendSampleData.html">FBlendSampleData</a> &gt;&#160;</td>
+          <td class="paramname"><em>BlendSampleDataCache</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>ResultPose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>ResultCurve</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blends together a set of poses, each with a given weight. </p>
+<p >This function is for BlendSpace per bone blending. BlendSampleDataCache contains the weight information</p>
+<p >This blends rotation in mesh space, so performance intensive.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ResultPose</td><td>Output pose of relative bone transforms. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad365bf0a5ded32771c2c122bb2222808" name="ad365bf0a5ded32771c2c122bb2222808"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad365bf0a5ded32771c2c122bb2222808">&#9670;&#160;</a></span>BlendTransformsByWeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::BlendTransformsByWeight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutTransform</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Transforms</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; float &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Weights</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blend Array of Transforms by weight </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutTransform</td><td>: result </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a98706a0672cfcd9b45839efba4aea557" name="a98706a0672cfcd9b45839efba4aea557"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98706a0672cfcd9b45839efba4aea557">&#9670;&#160;</a></span>BlendTwoPosesTogether()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::BlendTwoPosesTogether </td>
+          <td>(</td>
+          <td class="paramtype">const FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>SourcePose1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>SourcePose2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>SourceCurve1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>SourceCurve2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>WeightOfPose1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>ResultPose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>ResultCurve</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blends together two poses. </p>
+<p >This function is lightweight</p>
+<p >The blend is done by taking a weighted sum of each atom, and re-normalizing the quaternion part at the end, not using SLERP.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ResultPose</td><td>Output pose of relative bone transforms. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5c537f4a657c628bf2ccb027f3474a53" name="a5c537f4a657c628bf2ccb027f3474a53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c537f4a657c628bf2ccb027f3474a53">&#9670;&#160;</a></span>BlendTwoPosesTogetherPerBone()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::BlendTwoPosesTogetherPerBone </td>
+          <td>(</td>
+          <td class="paramtype">const FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>SourcePose1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>SourcePose2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>SourceCurve1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>SourceCurve2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; float &gt; &amp;&#160;</td>
+          <td class="paramname"><em>WeightsOfSource2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>ResultPose</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>ResultCurve</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blends together a set of poses, each with a given weight. </p>
+<p >This function is for BlendSpace per bone blending. BlendSampleDataCache contains the weight information</p>
+<p >This blends in local space</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ResultPose</td><td>Output pose of relative bone transforms. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af548824cc7f5c8761e03b277f29967b8" name="af548824cc7f5c8761e03b277f29967b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af548824cc7f5c8761e03b277f29967b8">&#9670;&#160;</a></span>ConvertBoneSpaceTransformToCS()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::ConvertBoneSpaceTransformToCS </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>ComponentTransform</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCSPose&lt; FCompactPose &gt; &amp;&#160;</td>
+          <td class="paramname"><em>MeshBases</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>InOutBoneSpaceTM</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCompactPoseBoneIndex&#160;</td>
+          <td class="paramname"><em>BoneIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EBoneControlSpace&#160;</td>
+          <td class="paramname"><em>Space</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert a <a class="el" href="../../d9/da4/structFTransform.html" title="Transform composed of Scale, Rotation (as a quaternion), and Translation.">FTransform</a> in a specified bone space to ComponentSpace. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ComponentTransform</td><td>The transform of the component. Only used if Space == BCS_WorldSpace </td></tr>
+    <tr><td class="paramname">MeshBases</td><td>The pose to use when transforming </td></tr>
+    <tr><td class="paramname">InOutBoneSpaceTM</td><td>The bone transform to convert </td></tr>
+    <tr><td class="paramname">BoneIndex</td><td>The bone index of the transform </td></tr>
+    <tr><td class="paramname">Space</td><td>The space that the transform is in. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9b52a1ddf74fdca4e8eb50249a42f485" name="a9b52a1ddf74fdca4e8eb50249a42f485"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b52a1ddf74fdca4e8eb50249a42f485">&#9670;&#160;</a></span>ConvertCSTransformToBoneSpace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::ConvertCSTransformToBoneSpace </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>ComponentTransform</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCSPose&lt; FCompactPose &gt; &amp;&#160;</td>
+          <td class="paramname"><em>MeshBases</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>InOutCSBoneTM</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCompactPoseBoneIndex&#160;</td>
+          <td class="paramname"><em>BoneIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EBoneControlSpace&#160;</td>
+          <td class="paramname"><em>Space</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert a ComponentSpace <a class="el" href="../../d9/da4/structFTransform.html" title="Transform composed of Scale, Rotation (as a quaternion), and Translation.">FTransform</a> to specified bone space. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ComponentTransform</td><td>The transform of the component. Only used if Space == BCS_WorldSpace </td></tr>
+    <tr><td class="paramname">MeshBases</td><td>The pose to use when transforming </td></tr>
+    <tr><td class="paramname">InOutCSBoneTM</td><td>The component space transform to convert </td></tr>
+    <tr><td class="paramname">BoneIndex</td><td>The bone index of the transform </td></tr>
+    <tr><td class="paramname">Space</td><td>The space to convert the input transform into. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4c7b31b8534945016a205c61e6d8463b" name="a4c7b31b8534945016a205c61e6d8463b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c7b31b8534945016a205c61e6d8463b">&#9670;&#160;</a></span>ConvertMeshRotationPoseToLocalSpace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::ConvertMeshRotationPoseToLocalSpace </td>
+          <td>(</td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>Pose</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert a MeshSpaceRotation pose to Local Space. </p>
+<p >Rotations are NOT normalized. </p>
+
+</div>
+</div>
+<a id="a87ad34a851e7618f196cef4c7cba0301" name="a87ad34a851e7618f196cef4c7cba0301"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87ad34a851e7618f196cef4c7cba0301">&#9670;&#160;</a></span>ConvertPoseToMeshRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::ConvertPoseToMeshRotation </td>
+          <td>(</td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>LocalPose</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert LocalPose into MeshSpaceRotations. </p>
+<p >Rotations are NOT normalized. </p>
+
+</div>
+</div>
+<a id="a2797f1d9d36f565ddf98dbac6644ea32" name="a2797f1d9d36f565ddf98dbac6644ea32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2797f1d9d36f565ddf98dbac6644ea32">&#9670;&#160;</a></span>EnsureParentsPresent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::EnsureParentsPresent </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FBoneIndexType &gt; &amp;&#160;</td>
+          <td class="paramname"><em>BoneIndices</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d8d/structFReferenceSkeleton.html">FReferenceSkeleton</a> &amp;&#160;</td>
+          <td class="paramname"><em>RefSkeleton</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Utility for taking an array of bone indices and ensuring that all parents are present (ie. </p>
+<p >all bones between those in the array and the root are present). Note that this must ensure the invariant that parent occur before children in BoneIndices. </p>
+
+</div>
+</div>
+<a id="afb01bed5751c4233a22d6c2d87c1f8d4" name="afb01bed5751c4233a22d6c2d87c1f8d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb01bed5751c4233a22d6c2d87c1f8d4">&#9670;&#160;</a></span>GetComponentSpaceTransformWithCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp; FAnimationRuntime::GetComponentSpaceTransformWithCache </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d8d/structFReferenceSkeleton.html">FReferenceSkeleton</a> &amp;&#160;</td>
+          <td class="paramname"><em>InRefSkeleton</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InBoneSpaceTransforms</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>BoneIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>CachedTransforms</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; bool &gt; &amp;&#160;</td>
+          <td class="paramname"><em>CachedTransformReady</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculate the component-space bone transform for the specified bone. </p>
+<p >This is similar to GetComponentSpaceTransform(), but uses a cached array of transforms to prevent re-calculations when requesting transforms for multiple bones with shared parents. This is only likely to be more efficient than FillUpComponentSpaceTransforms if you only need a relatively small number of bone transforms. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InRefSkeleton</td><td>The bone hierarchy </td></tr>
+    <tr><td class="paramname">InBoneSpaceTransforms</td><td>Bone-space transforms for all bones in the hierarchy </td></tr>
+    <tr><td class="paramname">BoneIndex</td><td>We calculate the component-space transform of this bone </td></tr>
+    <tr><td class="paramname">CachedTransforms</td><td>An array of transforms which holds the transforms of any bones whose transforms have been previously calculated. Should be initialized with CachedTransforms.SetNumUninitialized(BoneSpaceTransforms.Num()) before first use. </td></tr>
+    <tr><td class="paramname">CachedTransformReady</td><td>An array of flags indicating which bone transforms have been cached. Should be initialized with CachedTransformReady.SetNumZeroed(BoneSpaceTransforms.Num()) before first use. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4415428b292fe9db8ba09ae03d77a476" name="a4415428b292fe9db8ba09ae03d77a476"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4415428b292fe9db8ba09ae03d77a476">&#9670;&#160;</a></span>GetStringDistance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static int32 FAnimationRuntime::GetStringDistance </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>First</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>Second</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculate distance how close two strings are. </p>
+<p >By close, it calculates how many operations to transform First to Second The return value is [0-MaxLengthString(First, Second)] 0 means it's identical, Max means it's completely different </p>
+
+</div>
+</div>
+<a id="afb825bc969be40ef1663a10c6a7b02af" name="afb825bc969be40ef1663a10c6a7b02af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb825bc969be40ef1663a10c6a7b02af">&#9670;&#160;</a></span>LerpBoneTransforms()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::LerpBoneTransforms </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>A</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>B</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>Alpha</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FBoneIndexType &gt; &amp;&#160;</td>
+          <td class="paramname"><em>RequiredBonesArray</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Lerp for BoneTransforms. </p>
+<p >Stores results in A. Performs A = Lerp(A, B, Alpha); </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">A</td><td>: In/Out transform array. </td></tr>
+    <tr><td class="paramname">B</td><td>: B In transform array. </td></tr>
+    <tr><td class="paramname">Alpha</td><td>: Alpha. </td></tr>
+    <tr><td class="paramname">RequiredBonesArray</td><td>: Array of bone indices. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8a6df9c1878e06b4f45e3a4cfb1d6e0d" name="a8a6df9c1878e06b4f45e3a4cfb1d6e0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a6df9c1878e06b4f45e3a4cfb1d6e0d">&#9670;&#160;</a></span>LerpPoses()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::LerpPoses </td>
+          <td>(</td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>PoseA</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>PoseB</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>CurveA</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>CurveB</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>Alpha</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Lerp for FCompactPose. </p>
+<p >Stores results in PoseA. Performs PoseA = Lerp(PoseA, PoseB, Alpha); </p>
+
+</div>
+</div>
+<a id="a02ca3bd47bdf474e4584bf77140dc109" name="a02ca3bd47bdf474e4584bf77140dc109"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02ca3bd47bdf474e4584bf77140dc109">&#9670;&#160;</a></span>LerpPosesPerBone()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::LerpPosesPerBone </td>
+          <td>(</td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>PoseA</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>PoseB</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>CurveA</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>CurveB</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>Alpha</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; float &gt; &amp;&#160;</td>
+          <td class="paramname"><em>PerBoneWeights</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Lerp for FCompactPose. </p>
+<p >Stores results in PoseA. For each bone performs BoneA[i] = Lerp(BoneA[i], BoneB[i], Alpha * PerBoneWeights[i]); </p>
+
+</div>
+</div>
+<a id="af4c5859fd4d927ae5003a84c87ddde09" name="af4c5859fd4d927ae5003a84c87ddde09"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4c5859fd4d927ae5003a84c87ddde09">&#9670;&#160;</a></span>LerpPosesWithBoneIndexList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::LerpPosesWithBoneIndexList </td>
+          <td>(</td>
+          <td class="paramtype">FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>PoseA</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FCompactPose &amp;&#160;</td>
+          <td class="paramname"><em>PoseB</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>CurveA</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FBlendedCurve &amp;&#160;</td>
+          <td class="paramname"><em>CurveB</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>Alpha</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FCompactPoseBoneIndex &gt; &amp;&#160;</td>
+          <td class="paramname"><em>BoneIndices</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Lerp for FCompactPose. </p>
+<p >Stores results in PoseA. Performs PoseA = Lerp(PoseA, PoseB, Alpha); on reduced set of bones defined in BoneIndices list. </p>
+
+</div>
+</div>
+<a id="a2bc39338c59135999fc24740cf668e00" name="a2bc39338c59135999fc24740cf668e00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2bc39338c59135999fc24740cf668e00">&#9670;&#160;</a></span>RetargetBoneTransform()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationRuntime::RetargetBoneTransform </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/df8/classUSkeleton.html">USkeleton</a> *&#160;</td>
+          <td class="paramname"><em>MySkeleton</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>RetargetSource</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>BoneTransform</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int32&#160;</td>
+          <td class="paramname"><em>SkeletonBoneIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FCompactPoseBoneIndex &amp;&#160;</td>
+          <td class="paramname"><em>BoneIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d2/d4f/structFBoneContainer.html">FBoneContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>RequiredBones</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>bIsBakedAdditive</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Retarget a single bone transform, to apply right after extraction. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MySkeleton</td><td>Skeleton this is retargeting </td></tr>
+    <tr><td class="paramname">RetargetSource</td><td>Retarget Source for the retargeting </td></tr>
+    <tr><td class="paramname">BoneTransform</td><td>BoneTransform to read/write from. </td></tr>
+    <tr><td class="paramname">SkeletonBoneIndex</td><td>Bone Index in <a class="el" href="../../d2/df8/classUSkeleton.html" title="USkeleton : that links between mesh and animation">USkeleton</a>. </td></tr>
+    <tr><td class="paramname">BoneIndex</td><td>Bone Index in Bone Transform array. </td></tr>
+    <tr><td class="paramname">RequiredBones</td><td>BoneContainer </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>AnimationRuntime.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

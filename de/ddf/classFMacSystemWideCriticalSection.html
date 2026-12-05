@@ -1,0 +1,141 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FMacSystemWideCriticalSection类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d2/d98/classFMacSystemWideCriticalSection-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FMacSystemWideCriticalSection类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Mac implementation of the FSystemWideCriticalSection.  
+ <a href="../../de/ddf/classFMacSystemWideCriticalSection.html#details">更多...</a></p>
+
+<p><code>#include &lt;MacCriticalSection.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a720b5eb7a15427bbce9093a003cb842a"><td class="memItemLeft" align="right" valign="top"><a id="a720b5eb7a15427bbce9093a003cb842a" name="a720b5eb7a15427bbce9093a003cb842a"></a>
+CORE_API&#160;</td><td class="memItemRight" valign="bottom"><b>FMacSystemWideCriticalSection</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InName, <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> InTimeout=<a class="el" href="../../d0/d12/structFTimespan.html#ae0ab55625f8df944a7746079f0e0cb4f">FTimespan::Zero</a>())</td></tr>
+<tr class="memdesc:a720b5eb7a15427bbce9093a003cb842a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a named, system-wide critical section and attempt to get access/ownership of it <br /></td></tr>
+<tr class="separator:a720b5eb7a15427bbce9093a003cb842a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac92715a23b66584424b961092d2da3e0"><td class="memItemLeft" align="right" valign="top">CORE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/ddf/classFMacSystemWideCriticalSection.html#ac92715a23b66584424b961092d2da3e0">IsValid</a> () const</td></tr>
+<tr class="memdesc:ac92715a23b66584424b961092d2da3e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does the calling thread have ownership of the system-wide critical section?  <a href="../../de/ddf/classFMacSystemWideCriticalSection.html#ac92715a23b66584424b961092d2da3e0">更多...</a><br /></td></tr>
+<tr class="separator:ac92715a23b66584424b961092d2da3e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac74d4e54beaccdd25e0c29a6a5b41037"><td class="memItemLeft" align="right" valign="top"><a id="ac74d4e54beaccdd25e0c29a6a5b41037" name="ac74d4e54beaccdd25e0c29a6a5b41037"></a>
+CORE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>Release</b> ()</td></tr>
+<tr class="memdesc:ac74d4e54beaccdd25e0c29a6a5b41037"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases system-wide critical section if it is currently owned <br /></td></tr>
+<tr class="separator:ac74d4e54beaccdd25e0c29a6a5b41037"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac73f97ab8ed04cec4f191a477d0910ad"><td class="memItemLeft" align="right" valign="top"><a id="ac73f97ab8ed04cec4f191a477d0910ad" name="ac73f97ab8ed04cec4f191a477d0910ad"></a>
+CORE_API&#160;</td><td class="memItemRight" valign="bottom"><b>~FMacSystemWideCriticalSection</b> ()</td></tr>
+<tr class="memdesc:ac73f97ab8ed04cec4f191a477d0910ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor releases system-wide critical section if it is currently owned <br /></td></tr>
+<tr class="separator:ac73f97ab8ed04cec4f191a477d0910ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Mac implementation of the FSystemWideCriticalSection. </p>
+<p >Uses exclusive file locking. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ac92715a23b66584424b961092d2da3e0" name="ac92715a23b66584424b961092d2da3e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac92715a23b66584424b961092d2da3e0">&#9670;&#160;</a></span>IsValid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">CORE_API bool FMacSystemWideCriticalSection::IsValid </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Does the calling thread have ownership of the system-wide critical section? </p>
+<dl class="section return"><dt>返回</dt><dd>True if the system-wide lock is obtained. WARNING: Returns true for abandoned locks so shared resources can be in undetermined states. </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>MacCriticalSection.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

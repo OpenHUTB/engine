@@ -1,0 +1,454 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: ITransaction类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../dc/d0a/classITransaction-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">ITransaction类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for transactions.  
+ <a href="../../d6/d92/classITransaction.html#details">更多...</a></p>
+
+<p><code>#include &lt;ITransaction.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a8258a0c9097a1b596f27ef978d3aabba"><td class="memItemLeft" align="right" valign="top"><a id="a8258a0c9097a1b596f27ef978d3aabba" name="a8258a0c9097a1b596f27ef978d3aabba"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Apply</b> ()=0</td></tr>
+<tr class="memdesc:a8258a0c9097a1b596f27ef978d3aabba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies the transaction. <br /></td></tr>
+<tr class="separator:a8258a0c9097a1b596f27ef978d3aabba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8c3b74a631e1dfa1c71b84b1322259b5"><td class="memItemLeft" align="right" valign="top"><a id="a8c3b74a631e1dfa1c71b84b1322259b5" name="a8c3b74a631e1dfa1c71b84b1322259b5"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>BeginOperation</b> ()=0</td></tr>
+<tr class="memdesc:a8c3b74a631e1dfa1c71b84b1322259b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">BeginOperation should be called when a transaction or undo/redo starts <br /></td></tr>
+<tr class="separator:a8c3b74a631e1dfa1c71b84b1322259b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a91f2399b3bf88eef6bbca6202ad7035f"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d92/classITransaction.html#a91f2399b3bf88eef6bbca6202ad7035f">ContainsPieObjects</a> () const =0</td></tr>
+<tr class="separator:a91f2399b3bf88eef6bbca6202ad7035f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d94ce29cdc4312a772e5f7f80b8e0a7"><td class="memItemLeft" align="right" valign="top"><a id="a3d94ce29cdc4312a772e5f7f80b8e0a7" name="a3d94ce29cdc4312a772e5f7f80b8e0a7"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>EndOperation</b> ()=0</td></tr>
+<tr class="memdesc:a3d94ce29cdc4312a772e5f7f80b8e0a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">EndOperation should be called when a transaction is finalized or canceled or undo/redo ends <br /></td></tr>
+<tr class="separator:a3d94ce29cdc4312a772e5f7f80b8e0a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3bcd82828359e8eb292c6d208b959477"><td class="memItemLeft" align="right" valign="top"><a id="a3bcd82828359e8eb292c6d208b959477" name="a3bcd82828359e8eb292c6d208b959477"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Finalize</b> ()=0</td></tr>
+<tr class="memdesc:a3bcd82828359e8eb292c6d208b959477"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when this transaction is completed to finalize the transaction <br /></td></tr>
+<tr class="separator:a3bcd82828359e8eb292c6d208b959477"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab81dddcc2d0b7b1eb962669ca5eecfcb"><td class="memItemLeft" align="right" valign="top"><a id="ab81dddcc2d0b7b1eb962669ca5eecfcb" name="ab81dddcc2d0b7b1eb962669ca5eecfcb"></a>
+virtual <a class="el" href="../../d6/dde/structFTransactionContext.html">FTransactionContext</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetContext</b> () const =0</td></tr>
+<tr class="memdesc:ab81dddcc2d0b7b1eb962669ca5eecfcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the full context for the transaction <br /></td></tr>
+<tr class="separator:ab81dddcc2d0b7b1eb962669ca5eecfcb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a639918c1d1ff98b9108facc4a1582f67"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d92/classITransaction.html#a639918c1d1ff98b9108facc4a1582f67">IsTransient</a> () const =0</td></tr>
+<tr class="memdesc:a639918c1d1ff98b9108facc4a1582f67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Report if a transaction should be put in the undo buffer.  <a href="../../d6/d92/classITransaction.html#a639918c1d1ff98b9108facc4a1582f67">更多...</a><br /></td></tr>
+<tr class="separator:a639918c1d1ff98b9108facc4a1582f67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17fab088310bf6aac6b22ddd5d31f9e6"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d92/classITransaction.html#a17fab088310bf6aac6b22ddd5d31f9e6">SaveArray</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object, class FScriptArray *Array, int32 Index, int32 Count, int32 Oper, int32 ElementSize, STRUCT_DC DefaultConstructor, STRUCT_AR Serializer, STRUCT_DTOR Destructor)=0</td></tr>
+<tr class="memdesc:a17fab088310bf6aac6b22ddd5d31f9e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Saves an array to the transaction.  <a href="../../d6/d92/classITransaction.html#a17fab088310bf6aac6b22ddd5d31f9e6">更多...</a><br /></td></tr>
+<tr class="separator:a17fab088310bf6aac6b22ddd5d31f9e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20464a3fdaaec715b074c6dd1353f3a0"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d92/classITransaction.html#a20464a3fdaaec715b074c6dd1353f3a0">SaveObject</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object)=0</td></tr>
+<tr class="memdesc:a20464a3fdaaec715b074c6dd1353f3a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Saves an <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> to the transaction.  <a href="../../d6/d92/classITransaction.html#a20464a3fdaaec715b074c6dd1353f3a0">更多...</a><br /></td></tr>
+<tr class="separator:a20464a3fdaaec715b074c6dd1353f3a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09e33c1eefdb47f5513949044b8a47cb"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d92/classITransaction.html#a09e33c1eefdb47f5513949044b8a47cb">SetPrimaryObject</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object)=0</td></tr>
+<tr class="memdesc:a09e33c1eefdb47f5513949044b8a47cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the transaction's primary object.  <a href="../../d6/d92/classITransaction.html#a09e33c1eefdb47f5513949044b8a47cb">更多...</a><br /></td></tr>
+<tr class="separator:a09e33c1eefdb47f5513949044b8a47cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3625fffb0aba02ba74686385d1ca8e51"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d92/classITransaction.html#a3625fffb0aba02ba74686385d1ca8e51">SnapshotObject</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FProperty * &gt; Properties)=0</td></tr>
+<tr class="memdesc:a3625fffb0aba02ba74686385d1ca8e51"><td class="mdescLeft">&#160;</td><td class="mdescRight">Snapshots a <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> within the transaction.  <a href="../../d6/d92/classITransaction.html#a3625fffb0aba02ba74686385d1ca8e51">更多...</a><br /></td></tr>
+<tr class="separator:a3625fffb0aba02ba74686385d1ca8e51"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa90461b3c6ea756e0a0fcb246940a3dd"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d92/classITransaction.html#aa90461b3c6ea756e0a0fcb246940a3dd">StoreUndo</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object, TUniquePtr&lt; <a class="el" href="../../d7/d95/classFChange.html">FChange</a> &gt; CustomChange)=0</td></tr>
+<tr class="memdesc:aa90461b3c6ea756e0a0fcb246940a3dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores a command that can be used to undo a change to the specified object.  <a href="../../d6/d92/classITransaction.html#aa90461b3c6ea756e0a0fcb246940a3dd">更多...</a><br /></td></tr>
+<tr class="separator:aa90461b3c6ea756e0a0fcb246940a3dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for transactions. </p>
+<p >Transactions are created each time an <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> is modified, for example in the Editor. The data stored inside a transaction object can then be used to provide undo/redo functionality. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a91f2399b3bf88eef6bbca6202ad7035f" name="a91f2399b3bf88eef6bbca6202ad7035f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91f2399b3bf88eef6bbca6202ad7035f">&#9670;&#160;</a></span>ContainsPieObjects()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ITransaction::ContainsPieObjects </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>if this transaction tracks PIE objects </dd></dl>
+
+</div>
+</div>
+<a id="a639918c1d1ff98b9108facc4a1582f67" name="a639918c1d1ff98b9108facc4a1582f67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a639918c1d1ff98b9108facc4a1582f67">&#9670;&#160;</a></span>IsTransient()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ITransaction::IsTransient </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Report if a transaction should be put in the undo buffer. </p>
+<p >A transaction will be transient if it contains PIE objects or result in a no-op. If this returns true the transaction won't be put in the transaction buffer. </p><dl class="section return"><dt>返回</dt><dd>true if the transaction is transient. </dd></dl>
+
+</div>
+</div>
+<a id="a17fab088310bf6aac6b22ddd5d31f9e6" name="a17fab088310bf6aac6b22ddd5d31f9e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17fab088310bf6aac6b22ddd5d31f9e6">&#9670;&#160;</a></span>SaveArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ITransaction::SaveArray </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Object</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">class FScriptArray *&#160;</td>
+          <td class="paramname"><em>Array</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Count</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Oper</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>ElementSize</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">STRUCT_DC&#160;</td>
+          <td class="paramname"><em>DefaultConstructor</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">STRUCT_AR&#160;</td>
+          <td class="paramname"><em>Serializer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">STRUCT_DTOR&#160;</td>
+          <td class="paramname"><em>Destructor</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Saves an array to the transaction. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Object</td><td>The object that owns the array. </td></tr>
+    <tr><td class="paramname">Array</td><td>The array to save. </td></tr>
+    <tr><td class="paramname">Index</td><td></td></tr>
+    <tr><td class="paramname">Count</td><td></td></tr>
+    <tr><td class="paramname">Oper</td><td></td></tr>
+    <tr><td class="paramname">ElementSize</td><td></td></tr>
+    <tr><td class="paramname">Serializer</td><td></td></tr>
+    <tr><td class="paramname">Destructor</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/d92/classITransaction.html#a20464a3fdaaec715b074c6dd1353f3a0" title="Saves an UObject to the transaction.">SaveObject</a> </dd></dl>
+
+</div>
+</div>
+<a id="a20464a3fdaaec715b074c6dd1353f3a0" name="a20464a3fdaaec715b074c6dd1353f3a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20464a3fdaaec715b074c6dd1353f3a0">&#9670;&#160;</a></span>SaveObject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ITransaction::SaveObject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Object</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Saves an <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> to the transaction. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Object</td><td>The object to save.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/d92/classITransaction.html#a17fab088310bf6aac6b22ddd5d31f9e6" title="Saves an array to the transaction.">SaveArray</a> </dd></dl>
+
+</div>
+</div>
+<a id="a09e33c1eefdb47f5513949044b8a47cb" name="a09e33c1eefdb47f5513949044b8a47cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09e33c1eefdb47f5513949044b8a47cb">&#9670;&#160;</a></span>SetPrimaryObject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ITransaction::SetPrimaryObject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Object</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the transaction's primary object. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Object</td><td>The primary object to set. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a3625fffb0aba02ba74686385d1ca8e51" name="a3625fffb0aba02ba74686385d1ca8e51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3625fffb0aba02ba74686385d1ca8e51">&#9670;&#160;</a></span>SnapshotObject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ITransaction::SnapshotObject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Object</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FProperty * &gt;&#160;</td>
+          <td class="paramname"><em>Properties</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Snapshots a <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> within the transaction. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Object</td><td>The object to snapshot. </td></tr>
+    <tr><td class="paramname">Property</td><td>The optional list of properties that have potentially changed on the object (to avoid snapshotting the entire object). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa90461b3c6ea756e0a0fcb246940a3dd" name="aa90461b3c6ea756e0a0fcb246940a3dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa90461b3c6ea756e0a0fcb246940a3dd">&#9670;&#160;</a></span>StoreUndo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ITransaction::StoreUndo </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Object</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TUniquePtr&lt; <a class="el" href="../../d7/d95/classFChange.html">FChange</a> &gt;&#160;</td>
+          <td class="paramname"><em>CustomChange</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Stores a command that can be used to undo a change to the specified object. </p>
+<p >This may be called multiple times in the same transaction to stack up changes that will be rolled back in reverse order. No copy of the object itself is stored.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Object</td><td>The object the undo change will apply to </td></tr>
+    <tr><td class="paramname">CustomChange</td><td>The change that can be used to undo the changes to this object. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ITransaction.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

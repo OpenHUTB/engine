@@ -1,0 +1,951 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FScriptMapHelper类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d5/d0d/classFScriptMapHelper-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FScriptMapHelper类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><a class="el" href="../../d4/d21/classFScriptMapHelper.html" title="FScriptMapHelper: Pseudo dynamic map.">FScriptMapHelper</a>: Pseudo dynamic map.  
+ <a href="../../d4/d21/classFScriptMapHelper.html#details">更多...</a></p>
+
+<p><code>#include &lt;UnrealType.h&gt;</code></p>
+
+<p>被 FScriptMapHelper_InContainer 继承.</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aa70786af61739b07157523f223591025"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#aa70786af61739b07157523f223591025">AddDefaultValue_Invalid_NeedsRehash</a> ()</td></tr>
+<tr class="memdesc:aa70786af61739b07157523f223591025"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a blank, constructed value to a given size.  <a href="../../d4/d21/classFScriptMapHelper.html#aa70786af61739b07157523f223591025">更多...</a><br /></td></tr>
+<tr class="separator:aa70786af61739b07157523f223591025"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aff7fa49c31ebd5006b01aa2443fced6e"><td class="memItemLeft" align="right" valign="top"><a id="aff7fa49c31ebd5006b01aa2443fced6e" name="aff7fa49c31ebd5006b01aa2443fced6e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddPair</b> (const void *KeyPtr, const void *ValuePtr)</td></tr>
+<tr class="memdesc:aff7fa49c31ebd5006b01aa2443fced6e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the (key, value) pair to the map, returning true if the element was added, or false if the element was already present and has been overwritten <br /></td></tr>
+<tr class="separator:aff7fa49c31ebd5006b01aa2443fced6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a27ce7afbbc4e013fd5b5ceae2dab0119"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a27ce7afbbc4e013fd5b5ceae2dab0119">AddUninitializedValue</a> ()</td></tr>
+<tr class="memdesc:a27ce7afbbc4e013fd5b5ceae2dab0119"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add an uninitialized value to the end of the map.  <a href="../../d4/d21/classFScriptMapHelper.html#a27ce7afbbc4e013fd5b5ceae2dab0119">更多...</a><br /></td></tr>
+<tr class="separator:a27ce7afbbc4e013fd5b5ceae2dab0119"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca141f413c750c57f807e611d08c5219"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#aca141f413c750c57f807e611d08c5219">EmptyValues</a> (int32 Slack=0)</td></tr>
+<tr class="memdesc:aca141f413c750c57f807e611d08c5219"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all values from the map, calling destructors, etc as appropriate.  <a href="../../d4/d21/classFScriptMapHelper.html#aca141f413c750c57f807e611d08c5219">更多...</a><br /></td></tr>
+<tr class="separator:aca141f413c750c57f807e611d08c5219"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c5f56f64e33e8590147ed9767c273ac"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a9c5f56f64e33e8590147ed9767c273ac">FindInternalIndex</a> (int32 LogicalIdx) const</td></tr>
+<tr class="memdesc:a9c5f56f64e33e8590147ed9767c273ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maps have gaps in their indices, so this function translates a logical index (ie.  <a href="../../d4/d21/classFScriptMapHelper.html#a9c5f56f64e33e8590147ed9767c273ac">更多...</a><br /></td></tr>
+<tr class="separator:a9c5f56f64e33e8590147ed9767c273ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a528d801f5969b888c1f6e3be45c0e9dd"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a528d801f5969b888c1f6e3be45c0e9dd">FindMapIndexWithKey</a> (const void *PairWithKeyToFind, int32 IndexHint=0) const</td></tr>
+<tr class="memdesc:a528d801f5969b888c1f6e3be45c0e9dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the index of an element in a map which matches the key in another pair.  <a href="../../d4/d21/classFScriptMapHelper.html#a528d801f5969b888c1f6e3be45c0e9dd">更多...</a><br /></td></tr>
+<tr class="separator:a528d801f5969b888c1f6e3be45c0e9dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a804bb6b48e8635a7a8c18f40257ce0a2"><td class="memItemLeft" align="right" valign="top"><a id="a804bb6b48e8635a7a8c18f40257ce0a2" name="a804bb6b48e8635a7a8c18f40257ce0a2"></a>
+uint8 *&#160;</td><td class="memItemRight" valign="bottom"><b>FindMapPairPtrFromHash</b> (const void *KeyPtr)</td></tr>
+<tr class="memdesc:a804bb6b48e8635a7a8c18f40257ce0a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the associated pair from hash, rather than linearly searching <br /></td></tr>
+<tr class="separator:a804bb6b48e8635a7a8c18f40257ce0a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1fcb501ec2183a892f70c980760e3552"><td class="memItemLeft" align="right" valign="top">FORCEINLINE uint8 *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a1fcb501ec2183a892f70c980760e3552">FindMapPairPtrWithKey</a> (const void *PairWithKeyToFind, int32 IndexHint=0)</td></tr>
+<tr class="memdesc:a1fcb501ec2183a892f70c980760e3552"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the pair in a map which matches the key in another pair.  <a href="../../d4/d21/classFScriptMapHelper.html#a1fcb501ec2183a892f70c980760e3552">更多...</a><br /></td></tr>
+<tr class="separator:a1fcb501ec2183a892f70c980760e3552"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e9f96b626995e75b974a34af131bc0c"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a9e9f96b626995e75b974a34af131bc0c">FindOrAdd</a> (const void *KeyPtr)</td></tr>
+<tr class="memdesc:a9e9f96b626995e75b974a34af131bc0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds or adds a new default-constructed value  <a href="../../d4/d21/classFScriptMapHelper.html#a9e9f96b626995e75b974a34af131bc0c">更多...</a><br /></td></tr>
+<tr class="separator:a9e9f96b626995e75b974a34af131bc0c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4b6c75b7c299efc9a9d30da2920a134f"><td class="memItemLeft" align="right" valign="top"><a id="a4b6c75b7c299efc9a9d30da2920a134f" name="a4b6c75b7c299efc9a9d30da2920a134f"></a>
+uint8 *&#160;</td><td class="memItemRight" valign="bottom"><b>FindValueFromHash</b> (const void *KeyPtr)</td></tr>
+<tr class="memdesc:a4b6c75b7c299efc9a9d30da2920a134f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the associated value from hash, rather than linearly searching <br /></td></tr>
+<tr class="separator:a4b6c75b7c299efc9a9d30da2920a134f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8dfe290f91badb5ec71ad6efb4ec3db2"><td class="memItemLeft" align="right" valign="top">FORCEINLINE&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a8dfe290f91badb5ec71ad6efb4ec3db2">FScriptMapHelper</a> (const FMapProperty *InProperty, const void *InMap)</td></tr>
+<tr class="memdesc:a8dfe290f91badb5ec71ad6efb4ec3db2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor, brings together a property and an instance of the property located in memory  <a href="../../d4/d21/classFScriptMapHelper.html#a8dfe290f91badb5ec71ad6efb4ec3db2">更多...</a><br /></td></tr>
+<tr class="separator:a8dfe290f91badb5ec71ad6efb4ec3db2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab3f0609f0e63af44fc6ddf812685ca97"><td class="memItemLeft" align="right" valign="top">FProperty *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#ab3f0609f0e63af44fc6ddf812685ca97">GetKeyProperty</a> () const</td></tr>
+<tr class="memdesc:ab3f0609f0e63af44fc6ddf812685ca97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the property representing the key of the map pair.  <a href="../../d4/d21/classFScriptMapHelper.html#ab3f0609f0e63af44fc6ddf812685ca97">更多...</a><br /></td></tr>
+<tr class="separator:ab3f0609f0e63af44fc6ddf812685ca97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae9671c940c8c149a90e6f074189612b7"><td class="memItemLeft" align="right" valign="top">FORCEINLINE uint8 *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#ae9671c940c8c149a90e6f074189612b7">GetKeyPtr</a> (int32 Index)</td></tr>
+<tr class="memdesc:ae9671c940c8c149a90e6f074189612b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a uint8 pointer to the Key (first element) in the map.  <a href="../../d4/d21/classFScriptMapHelper.html#ae9671c940c8c149a90e6f074189612b7">更多...</a><br /></td></tr>
+<tr class="separator:ae9671c940c8c149a90e6f074189612b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a98a65ef7bdd810ad7159c9384c220c99"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a98a65ef7bdd810ad7159c9384c220c99">GetMaxIndex</a> () const</td></tr>
+<tr class="memdesc:a98a65ef7bdd810ad7159c9384c220c99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the (non-inclusive) maximum index of elements in the map.  <a href="../../d4/d21/classFScriptMapHelper.html#a98a65ef7bdd810ad7159c9384c220c99">更多...</a><br /></td></tr>
+<tr class="separator:a98a65ef7bdd810ad7159c9384c220c99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31d61873873e8688d9eae32fef5a7bbd"><td class="memItemLeft" align="right" valign="top">FORCEINLINE uint8 *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a31d61873873e8688d9eae32fef5a7bbd">GetPairPtr</a> (int32 Index)</td></tr>
+<tr class="memdesc:a31d61873873e8688d9eae32fef5a7bbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a uint8 pointer to the pair in the map  <a href="../../d4/d21/classFScriptMapHelper.html#a31d61873873e8688d9eae32fef5a7bbd">更多...</a><br /></td></tr>
+<tr class="separator:a31d61873873e8688d9eae32fef5a7bbd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9e2a44eff06e242f80a401b36c5f917"><td class="memItemLeft" align="right" valign="top">FORCEINLINE const uint8 *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#aa9e2a44eff06e242f80a401b36c5f917">GetPairPtr</a> (int32 Index) const</td></tr>
+<tr class="memdesc:aa9e2a44eff06e242f80a401b36c5f917"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a uint8 pointer to the pair in the map.  <a href="../../d4/d21/classFScriptMapHelper.html#aa9e2a44eff06e242f80a401b36c5f917">更多...</a><br /></td></tr>
+<tr class="separator:aa9e2a44eff06e242f80a401b36c5f917"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acaed4c2d805ff60e83572f0025f46a14"><td class="memItemLeft" align="right" valign="top">FProperty *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#acaed4c2d805ff60e83572f0025f46a14">GetValueProperty</a> () const</td></tr>
+<tr class="memdesc:acaed4c2d805ff60e83572f0025f46a14"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the property representing the value of the map pair.  <a href="../../d4/d21/classFScriptMapHelper.html#acaed4c2d805ff60e83572f0025f46a14">更多...</a><br /></td></tr>
+<tr class="separator:acaed4c2d805ff60e83572f0025f46a14"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a490621e2c4f70e80e8c989888a3025c7"><td class="memItemLeft" align="right" valign="top">FORCEINLINE uint8 *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a490621e2c4f70e80e8c989888a3025c7">GetValuePtr</a> (int32 Index)</td></tr>
+<tr class="memdesc:a490621e2c4f70e80e8c989888a3025c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a uint8 pointer to the Value (second element) in the map.  <a href="../../d4/d21/classFScriptMapHelper.html#a490621e2c4f70e80e8c989888a3025c7">更多...</a><br /></td></tr>
+<tr class="separator:a490621e2c4f70e80e8c989888a3025c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37206a71ab49d60e761da14a7a1a1e6c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a37206a71ab49d60e761da14a7a1a1e6c">HasKey</a> (const void *InBaseAddress, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InKeyValue) const</td></tr>
+<tr class="memdesc:a37206a71ab49d60e761da14a7a1a1e6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if a key in the map matches the specified key  <a href="../../d4/d21/classFScriptMapHelper.html#a37206a71ab49d60e761da14a7a1a1e6c">更多...</a><br /></td></tr>
+<tr class="separator:a37206a71ab49d60e761da14a7a1a1e6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ecac44d3e761a8ea44d3510d7b9d57d"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a5ecac44d3e761a8ea44d3510d7b9d57d">IsValidIndex</a> (int32 Index) const</td></tr>
+<tr class="memdesc:a5ecac44d3e761a8ea44d3510d7b9d57d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Index range check  <a href="../../d4/d21/classFScriptMapHelper.html#a5ecac44d3e761a8ea44d3510d7b9d57d">更多...</a><br /></td></tr>
+<tr class="separator:a5ecac44d3e761a8ea44d3510d7b9d57d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49b65ffc20c02aa75f3d7301e8f8246d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a49b65ffc20c02aa75f3d7301e8f8246d">MoveAssign</a> (void *InOtherMap)</td></tr>
+<tr class="memdesc:a49b65ffc20c02aa75f3d7301e8f8246d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move the allocation from another map and make it our own.  <a href="../../d4/d21/classFScriptMapHelper.html#a49b65ffc20c02aa75f3d7301e8f8246d">更多...</a><br /></td></tr>
+<tr class="separator:a49b65ffc20c02aa75f3d7301e8f8246d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa192bdbaa63fd3c2a9a8177ac3c99d6f"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#aa192bdbaa63fd3c2a9a8177ac3c99d6f">Num</a> () const</td></tr>
+<tr class="memdesc:aa192bdbaa63fd3c2a9a8177ac3c99d6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of elements in the map.  <a href="../../d4/d21/classFScriptMapHelper.html#aa192bdbaa63fd3c2a9a8177ac3c99d6f">更多...</a><br /></td></tr>
+<tr class="separator:aa192bdbaa63fd3c2a9a8177ac3c99d6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d4c6de4dbd4320da0ff188520c1fb84"><td class="memItemLeft" align="right" valign="top">COREUOBJECT_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a5d4c6de4dbd4320da0ff188520c1fb84">Rehash</a> ()</td></tr>
+<tr class="memdesc:a5d4c6de4dbd4320da0ff188520c1fb84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rehashes the keys in the map.  <a href="../../d4/d21/classFScriptMapHelper.html#a5d4c6de4dbd4320da0ff188520c1fb84">更多...</a><br /></td></tr>
+<tr class="separator:a5d4c6de4dbd4320da0ff188520c1fb84"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8317af98861b1e370e60e5faf28491bc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a8317af98861b1e370e60e5faf28491bc">RemoveAt</a> (int32 Index, int32 Count=1)</td></tr>
+<tr class="memdesc:a8317af98861b1e370e60e5faf28491bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes an element at the specified index, destroying it.  <a href="../../d4/d21/classFScriptMapHelper.html#a8317af98861b1e370e60e5faf28491bc">更多...</a><br /></td></tr>
+<tr class="separator:a8317af98861b1e370e60e5faf28491bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf0e0a528f447943a1c19342484c9563"><td class="memItemLeft" align="right" valign="top"><a id="aaf0e0a528f447943a1c19342484c9563" name="aaf0e0a528f447943a1c19342484c9563"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>RemovePair</b> (const void *KeyPtr)</td></tr>
+<tr class="memdesc:aaf0e0a528f447943a1c19342484c9563"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the key and its associated value from the map <br /></td></tr>
+<tr class="separator:aaf0e0a528f447943a1c19342484c9563"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a51b9d875a74cc78196ef4f15d8867f99"><td class="memItemLeft" align="right" valign="top">static FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d21/classFScriptMapHelper.html#a51b9d875a74cc78196ef4f15d8867f99">Num</a> (const void *Target)</td></tr>
+<tr class="memdesc:a51b9d875a74cc78196ef4f15d8867f99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Static version of Num() used when you don't need to bother to construct a <a class="el" href="../../d4/d21/classFScriptMapHelper.html" title="FScriptMapHelper: Pseudo dynamic map.">FScriptMapHelper</a>.  <a href="../../d4/d21/classFScriptMapHelper.html#a51b9d875a74cc78196ef4f15d8867f99">更多...</a><br /></td></tr>
+<tr class="separator:a51b9d875a74cc78196ef4f15d8867f99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p ><a class="el" href="../../d4/d21/classFScriptMapHelper.html" title="FScriptMapHelper: Pseudo dynamic map.">FScriptMapHelper</a>: Pseudo dynamic map. </p>
+<p >Used to work with map properties in a sensible way. </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a8dfe290f91badb5ec71ad6efb4ec3db2" name="a8dfe290f91badb5ec71ad6efb4ec3db2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8dfe290f91badb5ec71ad6efb4ec3db2">&#9670;&#160;</a></span>FScriptMapHelper()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE FScriptMapHelper::FScriptMapHelper </td>
+          <td>(</td>
+          <td class="paramtype">const FMapProperty *&#160;</td>
+          <td class="paramname"><em>InProperty</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>InMap</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructor, brings together a property and an instance of the property located in memory </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InProperty</td><td>The property associated with this memory </td></tr>
+    <tr><td class="paramname">InMap</td><td>Pointer to raw memory that corresponds to this map. This can be NULL, and sometimes is, but in that case almost all operations will crash. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="aa70786af61739b07157523f223591025" name="aa70786af61739b07157523f223591025"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa70786af61739b07157523f223591025">&#9670;&#160;</a></span>AddDefaultValue_Invalid_NeedsRehash()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 FScriptMapHelper::AddDefaultValue_Invalid_NeedsRehash </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adds a blank, constructed value to a given size. </p>
+<p >Note that this will create an invalid map because all the keys will be default constructed, and the map needs rehashing.</p>
+<dl class="section return"><dt>返回</dt><dd>The index of the first element added. </dd></dl>
+
+</div>
+</div>
+<a id="a27ce7afbbc4e013fd5b5ceae2dab0119" name="a27ce7afbbc4e013fd5b5ceae2dab0119"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27ce7afbbc4e013fd5b5ceae2dab0119">&#9670;&#160;</a></span>AddUninitializedValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int32 FScriptMapHelper::AddUninitializedValue </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add an uninitialized value to the end of the map. </p>
+<dl class="section return"><dt>返回</dt><dd>The index of the added element. </dd></dl>
+
+</div>
+</div>
+<a id="aca141f413c750c57f807e611d08c5219" name="aca141f413c750c57f807e611d08c5219"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca141f413c750c57f807e611d08c5219">&#9670;&#160;</a></span>EmptyValues()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FScriptMapHelper::EmptyValues </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Slack</em> = <code>0</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove all values from the map, calling destructors, etc as appropriate. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Slack</td><td>used to presize the set for a subsequent add, to avoid reallocation. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9c5f56f64e33e8590147ed9767c273ac" name="a9c5f56f64e33e8590147ed9767c273ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c5f56f64e33e8590147ed9767c273ac">&#9670;&#160;</a></span>FindInternalIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 FScriptMapHelper::FindInternalIndex </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>LogicalIdx</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Maps have gaps in their indices, so this function translates a logical index (ie. </p>
+<p >Nth element) to an internal index that can be used for the other functions in this class. NOTE: This is slow, do not use this for iteration! </p>
+
+</div>
+</div>
+<a id="a528d801f5969b888c1f6e3be45c0e9dd" name="a528d801f5969b888c1f6e3be45c0e9dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a528d801f5969b888c1f6e3be45c0e9dd">&#9670;&#160;</a></span>FindMapIndexWithKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 FScriptMapHelper::FindMapIndexWithKey </td>
+          <td>(</td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>PairWithKeyToFind</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>IndexHint</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds the index of an element in a map which matches the key in another pair. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PairWithKeyToFind</td><td>The address of a map pair which contains the key to search for. </td></tr>
+    <tr><td class="paramname">IndexHint</td><td>The index to start searching from.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The index of an element found in MapHelper, or -1 if none was found. </dd></dl>
+
+</div>
+</div>
+<a id="a1fcb501ec2183a892f70c980760e3552" name="a1fcb501ec2183a892f70c980760e3552"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fcb501ec2183a892f70c980760e3552">&#9670;&#160;</a></span>FindMapPairPtrWithKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE uint8 * FScriptMapHelper::FindMapPairPtrWithKey </td>
+          <td>(</td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>PairWithKeyToFind</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>IndexHint</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds the pair in a map which matches the key in another pair. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PairWithKeyToFind</td><td>The address of a map pair which contains the key to search for. </td></tr>
+    <tr><td class="paramname">IndexHint</td><td>The index to start searching from.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A pointer to the found pair, or nullptr if none was found. </dd></dl>
+
+</div>
+</div>
+<a id="a9e9f96b626995e75b974a34af131bc0c" name="a9e9f96b626995e75b974a34af131bc0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e9f96b626995e75b974a34af131bc0c">&#9670;&#160;</a></span>FindOrAdd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * FScriptMapHelper::FindOrAdd </td>
+          <td>(</td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>KeyPtr</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds or adds a new default-constructed value </p>
+<p >No need to rehash after calling. The hash table must be properly hashed before calling.</p>
+<dl class="section return"><dt>返回</dt><dd>The address to the value, not the pair </dd></dl>
+
+</div>
+</div>
+<a id="ab3f0609f0e63af44fc6ddf812685ca97" name="ab3f0609f0e63af44fc6ddf812685ca97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3f0609f0e63af44fc6ddf812685ca97">&#9670;&#160;</a></span>GetKeyProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FProperty * FScriptMapHelper::GetKeyProperty </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the property representing the key of the map pair. </p>
+<dl class="section return"><dt>返回</dt><dd>The property representing the key of the map pair. </dd></dl>
+
+</div>
+</div>
+<a id="ae9671c940c8c149a90e6f074189612b7" name="ae9671c940c8c149a90e6f074189612b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9671c940c8c149a90e6f074189612b7">&#9670;&#160;</a></span>GetKeyPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE uint8 * FScriptMapHelper::GetKeyPtr </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a uint8 pointer to the Key (first element) in the map. </p>
+<p >Currently identical to GetPairPtr, but provides clarity of purpose and avoids exposing implementation details of <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a>.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>index of the item to return a pointer to.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the key, or nullptr if the map is empty. </dd></dl>
+
+</div>
+</div>
+<a id="a98a65ef7bdd810ad7159c9384c220c99" name="a98a65ef7bdd810ad7159c9384c220c99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98a65ef7bdd810ad7159c9384c220c99">&#9670;&#160;</a></span>GetMaxIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int32 FScriptMapHelper::GetMaxIndex </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the (non-inclusive) maximum index of elements in the map. </p>
+<dl class="section return"><dt>返回</dt><dd>The (non-inclusive) maximum index of elements in the map. </dd></dl>
+
+</div>
+</div>
+<a id="a31d61873873e8688d9eae32fef5a7bbd" name="a31d61873873e8688d9eae32fef5a7bbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31d61873873e8688d9eae32fef5a7bbd">&#9670;&#160;</a></span>GetPairPtr() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE uint8 * FScriptMapHelper::GetPairPtr </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a uint8 pointer to the pair in the map </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>index of the item to return a pointer to.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the pair, or nullptr if the map is empty. </dd></dl>
+
+</div>
+</div>
+<a id="aa9e2a44eff06e242f80a401b36c5f917" name="aa9e2a44eff06e242f80a401b36c5f917"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9e2a44eff06e242f80a401b36c5f917">&#9670;&#160;</a></span>GetPairPtr() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE const uint8 * FScriptMapHelper::GetPairPtr </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a uint8 pointer to the pair in the map. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>index of the item to return a pointer to.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the pair, or nullptr if the map is empty. </dd></dl>
+
+</div>
+</div>
+<a id="acaed4c2d805ff60e83572f0025f46a14" name="acaed4c2d805ff60e83572f0025f46a14"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acaed4c2d805ff60e83572f0025f46a14">&#9670;&#160;</a></span>GetValueProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FProperty * FScriptMapHelper::GetValueProperty </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the property representing the value of the map pair. </p>
+<dl class="section return"><dt>返回</dt><dd>The property representing the value of the map pair. </dd></dl>
+
+</div>
+</div>
+<a id="a490621e2c4f70e80e8c989888a3025c7" name="a490621e2c4f70e80e8c989888a3025c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a490621e2c4f70e80e8c989888a3025c7">&#9670;&#160;</a></span>GetValuePtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE uint8 * FScriptMapHelper::GetValuePtr </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a uint8 pointer to the Value (second element) in the map. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>index of the item to return a pointer to.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the value, or nullptr if the map is empty. </dd></dl>
+
+</div>
+</div>
+<a id="a37206a71ab49d60e761da14a7a1a1e6c" name="a37206a71ab49d60e761da14a7a1a1e6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37206a71ab49d60e761da14a7a1a1e6c">&#9670;&#160;</a></span>HasKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FScriptMapHelper::HasKey </td>
+          <td>(</td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>InBaseAddress</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InKeyValue</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if a key in the map matches the specified key </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InBaseAddress</td><td>The base address of the map </td></tr>
+    <tr><td class="paramname">InKeyValue</td><td>The key to find within the map</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the key is found, false otherwise </dd></dl>
+
+</div>
+</div>
+<a id="a5ecac44d3e761a8ea44d3510d7b9d57d" name="a5ecac44d3e761a8ea44d3510d7b9d57d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ecac44d3e761a8ea44d3510d7b9d57d">&#9670;&#160;</a></span>IsValidIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool FScriptMapHelper::IsValidIndex </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Index range check </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>Index to check</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if accessing this element is legal. </dd></dl>
+
+</div>
+</div>
+<a id="a49b65ffc20c02aa75f3d7301e8f8246d" name="a49b65ffc20c02aa75f3d7301e8f8246d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49b65ffc20c02aa75f3d7301e8f8246d">&#9670;&#160;</a></span>MoveAssign()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FScriptMapHelper::MoveAssign </td>
+          <td>(</td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>InOtherMap</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Move the allocation from another map and make it our own. </p>
+<dl class="section note"><dt>注解</dt><dd>The maps MUST be of the same type, and this function will NOT validate that!</dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InOtherMap</td><td>The map to move the allocation from. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa192bdbaa63fd3c2a9a8177ac3c99d6f" name="aa192bdbaa63fd3c2a9a8177ac3c99d6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa192bdbaa63fd3c2a9a8177ac3c99d6f">&#9670;&#160;</a></span>Num() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int32 FScriptMapHelper::Num </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the number of elements in the map. </p>
+<dl class="section return"><dt>返回</dt><dd>The number of elements in the map. </dd></dl>
+
+</div>
+</div>
+<a id="a51b9d875a74cc78196ef4f15d8867f99" name="a51b9d875a74cc78196ef4f15d8867f99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51b9d875a74cc78196ef4f15d8867f99">&#9670;&#160;</a></span>Num() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static FORCEINLINE int32 FScriptMapHelper::Num </td>
+          <td>(</td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>Target</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Static version of Num() used when you don't need to bother to construct a <a class="el" href="../../d4/d21/classFScriptMapHelper.html" title="FScriptMapHelper: Pseudo dynamic map.">FScriptMapHelper</a>. </p>
+<p >Returns the number of elements in the map.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Target</td><td>Pointer to the raw memory associated with a FScriptMap</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The number of elements in the map. </dd></dl>
+
+</div>
+</div>
+<a id="a5d4c6de4dbd4320da0ff188520c1fb84" name="a5d4c6de4dbd4320da0ff188520c1fb84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d4c6de4dbd4320da0ff188520c1fb84">&#9670;&#160;</a></span>Rehash()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">COREUOBJECT_API void FScriptMapHelper::Rehash </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Rehashes the keys in the map. </p>
+<p >This function must be called to create a valid map. </p>
+
+</div>
+</div>
+<a id="a8317af98861b1e370e60e5faf28491bc" name="a8317af98861b1e370e60e5faf28491bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8317af98861b1e370e60e5faf28491bc">&#9670;&#160;</a></span>RemoveAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FScriptMapHelper::RemoveAt </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Count</em> = <code>1</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes an element at the specified index, destroying it. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>The index of the element to remove. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>UnrealType.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

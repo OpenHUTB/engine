@@ -1,0 +1,1077 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FJsonObjectConverter类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../dd/d71/classFJsonObjectConverter-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FJsonObjectConverter类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Class that handles converting Json objects to and from UStructs  
+ <a href="../../d4/ded/classFJsonObjectConverter.html#details">更多...</a></p>
+
+<p><code>#include &lt;JsonObjectConverter.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a24d858ace461a389f45178635057bae4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a24d858ace461a389f45178635057bae4">DECLARE_DELEGATE_RetVal_TwoParams</a> (<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt;, CustomExportCallback, FProperty *, const void *)</td></tr>
+<tr class="memdesc:a24d858ace461a389f45178635057bae4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optional callback that will be run when exporting a single property to Json.  <a href="../../d4/ded/classFJsonObjectConverter.html#a24d858ace461a389f45178635057bae4">更多...</a><br /></td></tr>
+<tr class="separator:a24d858ace461a389f45178635057bae4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a07e62b4c358957d3b529916afa81eca4"><td class="memItemLeft" align="right" valign="top"><a id="a07e62b4c358957d3b529916afa81eca4" name="a07e62b4c358957d3b529916afa81eca4"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetTextFromField</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;FieldName, const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt; &amp;FieldValue, FText &amp;TextOut)</td></tr>
+<tr class="memdesc:a07e62b4c358957d3b529916afa81eca4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a Json value to text (takes some hints from the value name) <br /></td></tr>
+<tr class="separator:a07e62b4c358957d3b529916afa81eca4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a44a9e2249e1ab71595fa9f452071ea55"><td class="memItemLeft" align="right" valign="top"><a id="a44a9e2249e1ab71595fa9f452071ea55" name="a44a9e2249e1ab71595fa9f452071ea55"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetTextFromObject</b> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/d11/classFJsonObject.html">FJsonObject</a> &gt; &amp;Obj, FText &amp;TextOut)</td></tr>
+<tr class="memdesc:a44a9e2249e1ab71595fa9f452071ea55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parse an FText from a json object (assumed to be of the form where keys are culture codes and values are strings) <br /></td></tr>
+<tr class="separator:a44a9e2249e1ab71595fa9f452071ea55"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30b9b96627e02abb486f63913c4b9b7e"><td class="memTemplParams" colspan="2">template&lt;typename OutStructType &gt; </td></tr>
+<tr class="memitem:a30b9b96627e02abb486f63913c4b9b7e"><td class="memTemplItemLeft" align="right" valign="top">static bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a30b9b96627e02abb486f63913c4b9b7e">JsonArrayStringToUStruct</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;JsonString, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; OutStructType &gt; *OutStructArray, int64 CheckFlags, int64 SkipFlags)</td></tr>
+<tr class="memdesc:a30b9b96627e02abb486f63913c4b9b7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts from a json string containing an array to an array of UStructs  <a href="../../d4/ded/classFJsonObjectConverter.html#a30b9b96627e02abb486f63913c4b9b7e">更多...</a><br /></td></tr>
+<tr class="separator:a30b9b96627e02abb486f63913c4b9b7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3effafe7d40a78effa00bf5aa0881499"><td class="memTemplParams" colspan="2">template&lt;typename OutStructType &gt; </td></tr>
+<tr class="memitem:a3effafe7d40a78effa00bf5aa0881499"><td class="memTemplItemLeft" align="right" valign="top">static bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a3effafe7d40a78effa00bf5aa0881499">JsonArrayToUStruct</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt; &gt; &amp;JsonArray, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; OutStructType &gt; *OutStructArray, int64 CheckFlags, int64 SkipFlags)</td></tr>
+<tr class="memdesc:a3effafe7d40a78effa00bf5aa0881499"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts from an array of json values to an array of UStructs.  <a href="../../d4/ded/classFJsonObjectConverter.html#a3effafe7d40a78effa00bf5aa0881499">更多...</a><br /></td></tr>
+<tr class="separator:a3effafe7d40a78effa00bf5aa0881499"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6775305dcbaa894060710559b0c61a22"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a6775305dcbaa894060710559b0c61a22">JsonAttributesToUStruct</a> (const <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a>, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt; &gt; &amp;JsonAttributes, const <a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *StructDefinition, void *OutStruct, int64 CheckFlags, int64 SkipFlags)</td></tr>
+<tr class="memdesc:a6775305dcbaa894060710559b0c61a22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts a set of json attributes (possibly from within a JsonObject) to a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a>, using importText  <a href="../../d4/ded/classFJsonObjectConverter.html#a6775305dcbaa894060710559b0c61a22">更多...</a><br /></td></tr>
+<tr class="separator:a6775305dcbaa894060710559b0c61a22"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81ffaf708c2ffb6626a1927022e6a1f6"><td class="memTemplParams" colspan="2">template&lt;typename OutStructType &gt; </td></tr>
+<tr class="memitem:a81ffaf708c2ffb6626a1927022e6a1f6"><td class="memTemplItemLeft" align="right" valign="top">static bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a81ffaf708c2ffb6626a1927022e6a1f6">JsonObjectStringToUStruct</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;JsonString, OutStructType *OutStruct, int64 CheckFlags, int64 SkipFlags)</td></tr>
+<tr class="memdesc:a81ffaf708c2ffb6626a1927022e6a1f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts from a json string containing an object to a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a>  <a href="../../d4/ded/classFJsonObjectConverter.html#a81ffaf708c2ffb6626a1927022e6a1f6">更多...</a><br /></td></tr>
+<tr class="separator:a81ffaf708c2ffb6626a1927022e6a1f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0bcb84588519aa0054e5cfffd84d1c73"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a0bcb84588519aa0054e5cfffd84d1c73">JsonObjectToUStruct</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/d11/classFJsonObject.html">FJsonObject</a> &gt; &amp;JsonObject, const <a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *StructDefinition, void *OutStruct, int64 CheckFlags=0, int64 SkipFlags=0)</td></tr>
+<tr class="memdesc:a0bcb84588519aa0054e5cfffd84d1c73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts from a Json Object to a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a>, using importText  <a href="../../d4/ded/classFJsonObjectConverter.html#a0bcb84588519aa0054e5cfffd84d1c73">更多...</a><br /></td></tr>
+<tr class="separator:a0bcb84588519aa0054e5cfffd84d1c73"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa768d53c1344bc39552ea1cdc8e764a3"><td class="memTemplParams" colspan="2">template&lt;typename OutStructType &gt; </td></tr>
+<tr class="memitem:aa768d53c1344bc39552ea1cdc8e764a3"><td class="memTemplItemLeft" align="right" valign="top">static bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#aa768d53c1344bc39552ea1cdc8e764a3">JsonObjectToUStruct</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/d11/classFJsonObject.html">FJsonObject</a> &gt; &amp;JsonObject, OutStructType *OutStruct, int64 CheckFlags=0, int64 SkipFlags=0)</td></tr>
+<tr class="memdesc:aa768d53c1344bc39552ea1cdc8e764a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Templated version of JsonObjectToUStruct  <a href="../../d4/ded/classFJsonObjectConverter.html#aa768d53c1344bc39552ea1cdc8e764a3">更多...</a><br /></td></tr>
+<tr class="separator:aa768d53c1344bc39552ea1cdc8e764a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac2674ec4ac98a24576bd3192e8583d75"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#ac2674ec4ac98a24576bd3192e8583d75">JsonValueToUProperty</a> (const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt; &amp;JsonValue, FProperty *Property, void *OutValue, int64 CheckFlags, int64 SkipFlags)</td></tr>
+<tr class="memdesc:ac2674ec4ac98a24576bd3192e8583d75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts a single JsonValue to the corresponding FProperty (this may recurse if the property is a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> for instance).  <a href="../../d4/ded/classFJsonObjectConverter.html#ac2674ec4ac98a24576bd3192e8583d75">更多...</a><br /></td></tr>
+<tr class="separator:ac2674ec4ac98a24576bd3192e8583d75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac4d584c509903a07e345320869bef0c3"><td class="memItemLeft" align="right" valign="top"><a id="ac4d584c509903a07e345320869bef0c3" name="ac4d584c509903a07e345320869bef0c3"></a>
+static <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ObjectJsonCallback</b> (FProperty *Property, const void *Value)</td></tr>
+<tr class="memdesc:ac4d584c509903a07e345320869bef0c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Utility Export Callback for having object properties expanded to full Json. <br /></td></tr>
+<tr class="separator:ac4d584c509903a07e345320869bef0c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a32a39ccc0bf81667226c3ed13e58e128"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a32a39ccc0bf81667226c3ed13e58e128">StandardizeCase</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;StringIn)</td></tr>
+<tr class="memdesc:a32a39ccc0bf81667226c3ed13e58e128"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> case insensitivity can make the casing of UPROPERTIES unpredictable.  <a href="../../d4/ded/classFJsonObjectConverter.html#a32a39ccc0bf81667226c3ed13e58e128">更多...</a><br /></td></tr>
+<tr class="separator:a32a39ccc0bf81667226c3ed13e58e128"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac3113b71802c9d9ebb78d811e7c6e940"><td class="memTemplParams" colspan="2"><a id="ac3113b71802c9d9ebb78d811e7c6e940" name="ac3113b71802c9d9ebb78d811e7c6e940"></a>
+template&lt;typename CharType , template&lt; typename &gt; class PrintPolicy&gt; </td></tr>
+<tr class="memitem:ac3113b71802c9d9ebb78d811e7c6e940"><td class="memTemplItemLeft" align="right" valign="top">static bool&#160;</td><td class="memTemplItemRight" valign="bottom"><b>UStructToFormattedJsonObjectString</b> (const <a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *StructDefinition, const void *Struct, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutJsonString, int64 CheckFlags, int64 SkipFlags, int32 Indent=0, const CustomExportCallback *ExportCb=nullptr)</td></tr>
+<tr class="memdesc:ac3113b71802c9d9ebb78d811e7c6e940"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wrapper to UStructToJsonObjectString that allows a print policy to be specified. <br /></td></tr>
+<tr class="separator:ac3113b71802c9d9ebb78d811e7c6e940"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72073cd1e5d2020859468b577d7aeee4"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a72073cd1e5d2020859468b577d7aeee4">UStructToJsonAttributes</a> (const <a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *StructDefinition, const void *Struct, <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a>, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt; &gt; &amp;OutJsonAttributes, int64 CheckFlags, int64 SkipFlags, const CustomExportCallback *ExportCb=nullptr)</td></tr>
+<tr class="memdesc:a72073cd1e5d2020859468b577d7aeee4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts from a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> to a set of json attributes (possibly from within a JsonObject)  <a href="../../d4/ded/classFJsonObjectConverter.html#a72073cd1e5d2020859468b577d7aeee4">更多...</a><br /></td></tr>
+<tr class="separator:a72073cd1e5d2020859468b577d7aeee4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a289221475a89eb23da2fac5eb6bd834a"><td class="memTemplParams" colspan="2">template&lt;typename InStructType &gt; </td></tr>
+<tr class="memitem:a289221475a89eb23da2fac5eb6bd834a"><td class="memTemplItemLeft" align="right" valign="top">static <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d4/d11/classFJsonObject.html">FJsonObject</a> &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a289221475a89eb23da2fac5eb6bd834a">UStructToJsonObject</a> (const InStructType &amp;InStruct, int64 CheckFlags=0, int64 SkipFlags=0, const CustomExportCallback *ExportCb=nullptr)</td></tr>
+<tr class="memdesc:a289221475a89eb23da2fac5eb6bd834a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Templated version of UStructToJsonObject to try and make most of the params.  <a href="../../d4/ded/classFJsonObjectConverter.html#a289221475a89eb23da2fac5eb6bd834a">更多...</a><br /></td></tr>
+<tr class="separator:a289221475a89eb23da2fac5eb6bd834a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a795583ffa9c28650fe15335ef3113e1f"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a795583ffa9c28650fe15335ef3113e1f">UStructToJsonObject</a> (const <a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *StructDefinition, const void *Struct, <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/d11/classFJsonObject.html">FJsonObject</a> &gt; OutJsonObject, int64 CheckFlags, int64 SkipFlags, const CustomExportCallback *ExportCb=nullptr)</td></tr>
+<tr class="memdesc:a795583ffa9c28650fe15335ef3113e1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts from a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> to a Json Object, using exportText  <a href="../../d4/ded/classFJsonObjectConverter.html#a795583ffa9c28650fe15335ef3113e1f">更多...</a><br /></td></tr>
+<tr class="separator:a795583ffa9c28650fe15335ef3113e1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c3bc23773dbcb4ac4a27c88772b92dd"><td class="memTemplParams" colspan="2">template&lt;typename InStructType &gt; </td></tr>
+<tr class="memitem:a1c3bc23773dbcb4ac4a27c88772b92dd"><td class="memTemplItemLeft" align="right" valign="top">static bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a1c3bc23773dbcb4ac4a27c88772b92dd">UStructToJsonObjectString</a> (const InStructType &amp;InStruct, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutJsonString, int64 CheckFlags=0, int64 SkipFlags=0, int32 Indent=0, const CustomExportCallback *ExportCb=nullptr, bool bPrettyPrint=true)</td></tr>
+<tr class="memdesc:a1c3bc23773dbcb4ac4a27c88772b92dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Templated version; Converts from a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> to a json string containing an object, using exportText  <a href="../../d4/ded/classFJsonObjectConverter.html#a1c3bc23773dbcb4ac4a27c88772b92dd">更多...</a><br /></td></tr>
+<tr class="separator:a1c3bc23773dbcb4ac4a27c88772b92dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c3efce66a4a0469e9a0f96822d4cf69"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/ded/classFJsonObjectConverter.html#a4c3efce66a4a0469e9a0f96822d4cf69">UStructToJsonObjectString</a> (const <a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *StructDefinition, const void *Struct, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutJsonString, int64 CheckFlags, int64 SkipFlags, int32 Indent=0, const CustomExportCallback *ExportCb=nullptr, bool bPrettyPrint=true)</td></tr>
+<tr class="memdesc:a4c3efce66a4a0469e9a0f96822d4cf69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts from a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> to a json string containing an object, using exportText  <a href="../../d4/ded/classFJsonObjectConverter.html#a4c3efce66a4a0469e9a0f96822d4cf69">更多...</a><br /></td></tr>
+<tr class="separator:a4c3efce66a4a0469e9a0f96822d4cf69"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Class that handles converting Json objects to and from UStructs </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a24d858ace461a389f45178635057bae4" name="a24d858ace461a389f45178635057bae4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24d858ace461a389f45178635057bae4">&#9670;&#160;</a></span>DECLARE_DELEGATE_RetVal_TwoParams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FJsonObjectConverter::DECLARE_DELEGATE_RetVal_TwoParams </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt;&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">CustomExportCallback&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FProperty *&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Optional callback that will be run when exporting a single property to Json. </p>
+<p >If this returns a valid value it will be inserted into the export chain. If this returns nullptr or is not bound, it will try generic type-specific export behavior before falling back to outputting ExportText as a string. </p>
+
+</div>
+</div>
+<a id="a30b9b96627e02abb486f63913c4b9b7e" name="a30b9b96627e02abb486f63913c4b9b7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30b9b96627e02abb486f63913c4b9b7e">&#9670;&#160;</a></span>JsonArrayStringToUStruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OutStructType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FJsonObjectConverter::JsonArrayStringToUStruct </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>JsonString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; OutStructType &gt; *&#160;</td>
+          <td class="paramname"><em>OutStructArray</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts from a json string containing an array to an array of UStructs </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">JsonString</td><td>String containing JSON formatted data. </td></tr>
+    <tr><td class="paramname">OutStructArray</td><td>The <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> array to copy in to </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip properties that match any of these flags.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False if any properties matched but failed to deserialize. </dd></dl>
+
+</div>
+</div>
+<a id="a3effafe7d40a78effa00bf5aa0881499" name="a3effafe7d40a78effa00bf5aa0881499"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3effafe7d40a78effa00bf5aa0881499">&#9670;&#160;</a></span>JsonArrayToUStruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OutStructType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FJsonObjectConverter::JsonArrayToUStruct </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>JsonArray</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; OutStructType &gt; *&#160;</td>
+          <td class="paramname"><em>OutStructArray</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts from an array of json values to an array of UStructs. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">JsonArray</td><td>Array containing json values to convert. </td></tr>
+    <tr><td class="paramname">OutStructArray</td><td>The <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> array to copy in to </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip properties that match any of these flags.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False if any of the matching elements are not an object, or if one of the matching elements could not be converted to the specified <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> type. </dd></dl>
+
+</div>
+</div>
+<a id="a6775305dcbaa894060710559b0c61a22" name="a6775305dcbaa894060710559b0c61a22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6775305dcbaa894060710559b0c61a22">&#9670;&#160;</a></span>JsonAttributesToUStruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FJsonObjectConverter::JsonAttributesToUStruct </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a>, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>JsonAttributes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *&#160;</td>
+          <td class="paramname"><em>StructDefinition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>OutStruct</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts a set of json attributes (possibly from within a JsonObject) to a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a>, using importText </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">JsonAttributes</td><td>Json Object to copy data out of </td></tr>
+    <tr><td class="paramname">StructDefinition</td><td><a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> definition that is looked over for properties </td></tr>
+    <tr><td class="paramname">OutStruct</td><td>The <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> instance to copy in to </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip properties that match any of these flags</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False if any properties matched but failed to deserialize </dd></dl>
+
+</div>
+</div>
+<a id="a81ffaf708c2ffb6626a1927022e6a1f6" name="a81ffaf708c2ffb6626a1927022e6a1f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a81ffaf708c2ffb6626a1927022e6a1f6">&#9670;&#160;</a></span>JsonObjectStringToUStruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OutStructType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FJsonObjectConverter::JsonObjectStringToUStruct </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>JsonString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OutStructType *&#160;</td>
+          <td class="paramname"><em>OutStruct</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts from a json string containing an object to a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">JsonString</td><td>String containing JSON formatted data. </td></tr>
+    <tr><td class="paramname">OutStruct</td><td>The <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> instance to copy in to </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip properties that match any of these flags</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False if any properties matched but failed to deserialize </dd></dl>
+
+</div>
+</div>
+<a id="a0bcb84588519aa0054e5cfffd84d1c73" name="a0bcb84588519aa0054e5cfffd84d1c73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bcb84588519aa0054e5cfffd84d1c73">&#9670;&#160;</a></span>JsonObjectToUStruct() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FJsonObjectConverter::JsonObjectToUStruct </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/d11/classFJsonObject.html">FJsonObject</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>JsonObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *&#160;</td>
+          <td class="paramname"><em>StructDefinition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>OutStruct</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts from a Json Object to a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a>, using importText </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">JsonObject</td><td>Json Object to copy data out of </td></tr>
+    <tr><td class="paramname">StructDefinition</td><td><a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> definition that is looked over for properties </td></tr>
+    <tr><td class="paramname">Struct</td><td>The <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> instance to copy in to </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip properties that match any of these flags</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False if any properties matched but failed to deserialize </dd></dl>
+
+</div>
+</div>
+<a id="aa768d53c1344bc39552ea1cdc8e764a3" name="aa768d53c1344bc39552ea1cdc8e764a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa768d53c1344bc39552ea1cdc8e764a3">&#9670;&#160;</a></span>JsonObjectToUStruct() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OutStructType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FJsonObjectConverter::JsonObjectToUStruct </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/d11/classFJsonObject.html">FJsonObject</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>JsonObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OutStructType *&#160;</td>
+          <td class="paramname"><em>OutStruct</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Templated version of JsonObjectToUStruct </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">JsonObject</td><td>Json Object to copy data out of </td></tr>
+    <tr><td class="paramname">OutStruct</td><td>The <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> instance to copy in to </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip properties that match any of these flags</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False if any properties matched but failed to deserialize </dd></dl>
+
+</div>
+</div>
+<a id="ac2674ec4ac98a24576bd3192e8583d75" name="ac2674ec4ac98a24576bd3192e8583d75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac2674ec4ac98a24576bd3192e8583d75">&#9670;&#160;</a></span>JsonValueToUProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FJsonObjectConverter::JsonValueToUProperty </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>JsonValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FProperty *&#160;</td>
+          <td class="paramname"><em>Property</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>OutValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts a single JsonValue to the corresponding FProperty (this may recurse if the property is a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> for instance). </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">JsonValue</td><td>The value to assign to this property </td></tr>
+    <tr><td class="paramname">Property</td><td>The FProperty definition of the property we're setting. </td></tr>
+    <tr><td class="paramname">OutValue</td><td>Pointer to the property instance to be modified. </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert sub-properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip sub-properties that match any of these flags</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False if the property failed to serialize </dd></dl>
+
+</div>
+</div>
+<a id="a32a39ccc0bf81667226c3ed13e58e128" name="a32a39ccc0bf81667226c3ed13e58e128"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32a39ccc0bf81667226c3ed13e58e128">&#9670;&#160;</a></span>StandardizeCase()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../df/dc0/classFString.html">FString</a> FJsonObjectConverter::StandardizeCase </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>StringIn</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> case insensitivity can make the casing of UPROPERTIES unpredictable. </p>
+<p >Attempt to standardize output. </p>
+
+</div>
+</div>
+<a id="a72073cd1e5d2020859468b577d7aeee4" name="a72073cd1e5d2020859468b577d7aeee4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72073cd1e5d2020859468b577d7aeee4">&#9670;&#160;</a></span>UStructToJsonAttributes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FJsonObjectConverter::UStructToJsonAttributes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *&#160;</td>
+          <td class="paramname"><em>StructDefinition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>Struct</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a>, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d3/de3/classFJsonValue.html">FJsonValue</a> &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutJsonAttributes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const CustomExportCallback *&#160;</td>
+          <td class="paramname"><em>ExportCb</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts from a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> to a set of json attributes (possibly from within a JsonObject) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">StructDefinition</td><td><a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> definition that is looked over for properties </td></tr>
+    <tr><td class="paramname">Struct</td><td>The <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> instance to copy out of </td></tr>
+    <tr><td class="paramname">JsonAttributes</td><td>Map of attributes to copy in to </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip properties that match any of these flags </td></tr>
+    <tr><td class="paramname">ExportCb</td><td>Optional callback to override export behavior, if this returns null it will fallback to the default</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False if any properties failed to write </dd></dl>
+
+</div>
+</div>
+<a id="a289221475a89eb23da2fac5eb6bd834a" name="a289221475a89eb23da2fac5eb6bd834a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a289221475a89eb23da2fac5eb6bd834a">&#9670;&#160;</a></span>UStructToJsonObject() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InStructType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d4/d11/classFJsonObject.html">FJsonObject</a> &gt; FJsonObjectConverter::UStructToJsonObject </td>
+          <td>(</td>
+          <td class="paramtype">const InStructType &amp;&#160;</td>
+          <td class="paramname"><em>InStruct</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const CustomExportCallback *&#160;</td>
+          <td class="paramname"><em>ExportCb</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Templated version of UStructToJsonObject to try and make most of the params. </p>
+<p >Also serves as an example use case</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InStruct</td><td>The <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> instance to read from </td></tr>
+    <tr><td class="paramname">ExportCb</td><td>Optional callback to override export behavior, if this returns null it will fallback to the default </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip properties that match any of these flags </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd><a class="el" href="../../d4/d11/classFJsonObject.html" title="A Json Object is a structure holding an unordered set of name/value pairs.">FJsonObject</a> pointer. Invalid if an error occurred. </dd></dl>
+
+</div>
+</div>
+<a id="a795583ffa9c28650fe15335ef3113e1f" name="a795583ffa9c28650fe15335ef3113e1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a795583ffa9c28650fe15335ef3113e1f">&#9670;&#160;</a></span>UStructToJsonObject() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FJsonObjectConverter::UStructToJsonObject </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *&#160;</td>
+          <td class="paramname"><em>StructDefinition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>Struct</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d4/d11/classFJsonObject.html">FJsonObject</a> &gt;&#160;</td>
+          <td class="paramname"><em>OutJsonObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const CustomExportCallback *&#160;</td>
+          <td class="paramname"><em>ExportCb</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts from a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> to a Json Object, using exportText </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">StructDefinition</td><td><a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> definition that is looked over for properties </td></tr>
+    <tr><td class="paramname">Struct</td><td>The <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> instance to copy out of </td></tr>
+    <tr><td class="paramname">JsonObject</td><td>Json Object to be filled in with data from the ustruct </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip properties that match any of these flags </td></tr>
+    <tr><td class="paramname">ExportCb</td><td>Optional callback to override export behavior, if this returns null it will fallback to the default</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False if any properties failed to write </dd></dl>
+
+</div>
+</div>
+<a id="a1c3bc23773dbcb4ac4a27c88772b92dd" name="a1c3bc23773dbcb4ac4a27c88772b92dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c3bc23773dbcb4ac4a27c88772b92dd">&#9670;&#160;</a></span>UStructToJsonObjectString() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InStructType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FJsonObjectConverter::UStructToJsonObjectString </td>
+          <td>(</td>
+          <td class="paramtype">const InStructType &amp;&#160;</td>
+          <td class="paramname"><em>InStruct</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutJsonString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Indent</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const CustomExportCallback *&#160;</td>
+          <td class="paramname"><em>ExportCb</em> = <code>nullptr</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bPrettyPrint</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Templated version; Converts from a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> to a json string containing an object, using exportText </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Struct</td><td>The <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> instance to copy out of </td></tr>
+    <tr><td class="paramname">JsonObject</td><td>Json Object to be filled in with data from the ustruct </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip properties that match any of these flags </td></tr>
+    <tr><td class="paramname">Indent</td><td>How many tabs to add to the json serializer </td></tr>
+    <tr><td class="paramname">ExportCb</td><td>Optional callback to override export behavior, if this returns null it will fallback to the default </td></tr>
+    <tr><td class="paramname">bPrettyPrint</td><td>Option to use pretty print (e.g., adds line endings) or condensed print</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False if any properties failed to write </dd></dl>
+
+</div>
+</div>
+<a id="a4c3efce66a4a0469e9a0f96822d4cf69" name="a4c3efce66a4a0469e9a0f96822d4cf69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c3efce66a4a0469e9a0f96822d4cf69">&#9670;&#160;</a></span>UStructToJsonObjectString() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FJsonObjectConverter::UStructToJsonObjectString </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *&#160;</td>
+          <td class="paramname"><em>StructDefinition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>Struct</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutJsonString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>CheckFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>SkipFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Indent</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const CustomExportCallback *&#160;</td>
+          <td class="paramname"><em>ExportCb</em> = <code>nullptr</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bPrettyPrint</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts from a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> to a json string containing an object, using exportText </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">StructDefinition</td><td><a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> definition that is looked over for properties </td></tr>
+    <tr><td class="paramname">Struct</td><td>The <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> instance to copy out of </td></tr>
+    <tr><td class="paramname">JsonObject</td><td>Json Object to be filled in with data from the ustruct </td></tr>
+    <tr><td class="paramname">CheckFlags</td><td>Only convert properties that match at least one of these flags. If 0 check all properties. </td></tr>
+    <tr><td class="paramname">SkipFlags</td><td>Skip properties that match any of these flags </td></tr>
+    <tr><td class="paramname">Indent</td><td>How many tabs to add to the json serializer </td></tr>
+    <tr><td class="paramname">ExportCb</td><td>Optional callback to override export behavior, if this returns null it will fallback to the default </td></tr>
+    <tr><td class="paramname">bPrettyPrint</td><td>Option to use pretty print (e.g., adds line endings) or condensed print</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False if any properties failed to write </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>JsonObjectConverter.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

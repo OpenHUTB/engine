@@ -1,0 +1,488 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FInterpCurve&lt; T &gt; 模板类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../d6/d8e/classFInterpCurve-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FInterpCurve&lt; T &gt; 模板类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Template for interpolation curves.  
+ <a href="../../d2/dbf/classFInterpCurve.html#details">更多...</a></p>
+
+<p><code>#include &lt;InterpCurve.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aecf61ec2afbe95c027bc96ba93e637dc"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dbf/classFInterpCurve.html#aecf61ec2afbe95c027bc96ba93e637dc">AddPoint</a> (const float InVal, const T &amp;OutVal)</td></tr>
+<tr class="memdesc:aecf61ec2afbe95c027bc96ba93e637dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new keypoint to the InterpCurve with the supplied In and Out value.  <a href="../../d2/dbf/classFInterpCurve.html#aecf61ec2afbe95c027bc96ba93e637dc">更多...</a><br /></td></tr>
+<tr class="separator:aecf61ec2afbe95c027bc96ba93e637dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aefec031c6e8d63964406eedd289f59e7"><td class="memItemLeft" align="right" valign="top"><a id="aefec031c6e8d63964406eedd289f59e7" name="aefec031c6e8d63964406eedd289f59e7"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AutoSetTangents</b> (float Tension=0.0f, bool bStationaryEndpoints=true)</td></tr>
+<tr class="memdesc:aefec031c6e8d63964406eedd289f59e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Automatically set the tangents on the curve based on surrounding points <br /></td></tr>
+<tr class="separator:aefec031c6e8d63964406eedd289f59e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2c9740e927a7b3821299172aa5b5fc8f"><td class="memItemLeft" align="right" valign="top"><a id="a2c9740e927a7b3821299172aa5b5fc8f" name="a2c9740e927a7b3821299172aa5b5fc8f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CalcBounds</b> (T &amp;OutMin, T &amp;OutMax, const T &amp;Default=T(ForceInit)) const</td></tr>
+<tr class="memdesc:a2c9740e927a7b3821299172aa5b5fc8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the min/max out value that can be returned by this InterpCurve. <br /></td></tr>
+<tr class="separator:a2c9740e927a7b3821299172aa5b5fc8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1f48a1cbe3b186802c1c0310feefada0"><td class="memItemLeft" align="right" valign="top"><a id="a1f48a1cbe3b186802c1c0310feefada0" name="a1f48a1cbe3b186802c1c0310feefada0"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearLoopKey</b> ()</td></tr>
+<tr class="memdesc:a1f48a1cbe3b186802c1c0310feefada0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear loop key for curve <br /></td></tr>
+<tr class="separator:a1f48a1cbe3b186802c1c0310feefada0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a340e5af4102218e08a94dbf0678cbeef"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dbf/classFInterpCurve.html#a340e5af4102218e08a94dbf0678cbeef">Eval</a> (const float InVal, const T &amp;Default=T(ForceInit)) const</td></tr>
+<tr class="memdesc:a340e5af4102218e08a94dbf0678cbeef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the output for an arbitary input value.  <a href="../../d2/dbf/classFInterpCurve.html#a340e5af4102218e08a94dbf0678cbeef">更多...</a><br /></td></tr>
+<tr class="separator:a340e5af4102218e08a94dbf0678cbeef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72a9c560a419af2abb8518b8a32b8d1f"><td class="memItemLeft" align="right" valign="top"><a id="a72a9c560a419af2abb8518b8a32b8d1f" name="a72a9c560a419af2abb8518b8a32b8d1f"></a>
+T&#160;</td><td class="memItemRight" valign="bottom"><b>EvalDerivative</b> (const float InVal, const T &amp;Default=T(ForceInit)) const</td></tr>
+<tr class="memdesc:a72a9c560a419af2abb8518b8a32b8d1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the derivative at a point on the curve. <br /></td></tr>
+<tr class="separator:a72a9c560a419af2abb8518b8a32b8d1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7862ef261b11e7c6344274ae672c6662"><td class="memItemLeft" align="right" valign="top"><a id="a7862ef261b11e7c6344274ae672c6662" name="a7862ef261b11e7c6344274ae672c6662"></a>
+T&#160;</td><td class="memItemRight" valign="bottom"><b>EvalSecondDerivative</b> (const float InVal, const T &amp;Default=T(ForceInit)) const</td></tr>
+<tr class="memdesc:a7862ef261b11e7c6344274ae672c6662"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluate the second derivative at a point on the curve. <br /></td></tr>
+<tr class="separator:a7862ef261b11e7c6344274ae672c6662"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a98e35abf7c2d3addc1bd621eec368de7"><td class="memItemLeft" align="right" valign="top"><a id="a98e35abf7c2d3addc1bd621eec368de7" name="a98e35abf7c2d3addc1bd621eec368de7"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FInterpCurve</b> ()</td></tr>
+<tr class="memdesc:a98e35abf7c2d3addc1bd621eec368de7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor. <br /></td></tr>
+<tr class="separator:a98e35abf7c2d3addc1bd621eec368de7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2067e4f4ff9acaf4369a14c9b3164044"><td class="memItemLeft" align="right" valign="top"><a id="a2067e4f4ff9acaf4369a14c9b3164044" name="a2067e4f4ff9acaf4369a14c9b3164044"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetPointIndexForInputValue</b> (const float InValue) const</td></tr>
+<tr class="memdesc:a2067e4f4ff9acaf4369a14c9b3164044"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the lower index of the two points whose input values bound the supplied input value. <br /></td></tr>
+<tr class="separator:a2067e4f4ff9acaf4369a14c9b3164044"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f84aadb805f1c3881cd6f5bf02d958c"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dbf/classFInterpCurve.html#a2f84aadb805f1c3881cd6f5bf02d958c">InaccurateFindNearest</a> (const T &amp;PointInSpace, float &amp;OutDistanceSq) const</td></tr>
+<tr class="memdesc:a2f84aadb805f1c3881cd6f5bf02d958c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the nearest point on spline to the given point.  <a href="../../d2/dbf/classFInterpCurve.html#a2f84aadb805f1c3881cd6f5bf02d958c">更多...</a><br /></td></tr>
+<tr class="separator:a2f84aadb805f1c3881cd6f5bf02d958c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71454571f066671f84e14b5081342a24"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dbf/classFInterpCurve.html#a71454571f066671f84e14b5081342a24">InaccurateFindNearest</a> (const T &amp;PointInSpace, float &amp;OutDistanceSq, float &amp;OutSegment) const</td></tr>
+<tr class="memdesc:a71454571f066671f84e14b5081342a24"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the nearest point on spline to the given point.  <a href="../../d2/dbf/classFInterpCurve.html#a71454571f066671f84e14b5081342a24">更多...</a><br /></td></tr>
+<tr class="separator:a71454571f066671f84e14b5081342a24"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e0ef2583743f4f271cc72b41a1cda68"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dbf/classFInterpCurve.html#a8e0ef2583743f4f271cc72b41a1cda68">InaccurateFindNearestOnSegment</a> (const T &amp;PointInSpace, int32 PtIdx, float &amp;OutSquaredDistance) const</td></tr>
+<tr class="memdesc:a8e0ef2583743f4f271cc72b41a1cda68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the nearest point (to the given point) on segment between Points[PtIdx] and Points[PtIdx+1]  <a href="../../d2/dbf/classFInterpCurve.html#a8e0ef2583743f4f271cc72b41a1cda68">更多...</a><br /></td></tr>
+<tr class="separator:a8e0ef2583743f4f271cc72b41a1cda68"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:add2f3245103ef80b991036c27754b9ef"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dbf/classFInterpCurve.html#add2f3245103ef80b991036c27754b9ef">MovePoint</a> (int32 PointIndex, float NewInVal)</td></tr>
+<tr class="memdesc:add2f3245103ef80b991036c27754b9ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves a keypoint to a new In value.  <a href="../../d2/dbf/classFInterpCurve.html#add2f3245103ef80b991036c27754b9ef">更多...</a><br /></td></tr>
+<tr class="separator:add2f3245103ef80b991036c27754b9ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab96d12584360740cc4cbe555478004d"><td class="memItemLeft" align="right" valign="top"><a id="aab96d12584360740cc4cbe555478004d" name="aab96d12584360740cc4cbe555478004d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Reset</b> ()</td></tr>
+<tr class="memdesc:aab96d12584360740cc4cbe555478004d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears all keypoints from InterpCurve. <br /></td></tr>
+<tr class="separator:aab96d12584360740cc4cbe555478004d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1851c4bcbb49074004fe4d243e2d8541"><td class="memItemLeft" align="right" valign="top"><a id="a1851c4bcbb49074004fe4d243e2d8541" name="a1851c4bcbb49074004fe4d243e2d8541"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetLoopKey</b> (float InLoopKey)</td></tr>
+<tr class="memdesc:a1851c4bcbb49074004fe4d243e2d8541"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set loop key for curve <br /></td></tr>
+<tr class="separator:a1851c4bcbb49074004fe4d243e2d8541"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:aa71d14a8b31c2cd5bb8e0a649c23c517"><td class="memItemLeft" align="right" valign="top"><a id="aa71d14a8b31c2cd5bb8e0a649c23c517" name="aa71d14a8b31c2cd5bb8e0a649c23c517"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>bIsLooped</b></td></tr>
+<tr class="memdesc:aa71d14a8b31c2cd5bb8e0a649c23c517"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specify whether the curve is looped or not <br /></td></tr>
+<tr class="separator:aa71d14a8b31c2cd5bb8e0a649c23c517"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d3ee41d205227bf782fab9934f5b34f"><td class="memItemLeft" align="right" valign="top"><a id="a3d3ee41d205227bf782fab9934f5b34f" name="a3d3ee41d205227bf782fab9934f5b34f"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>LoopKeyOffset</b></td></tr>
+<tr class="memdesc:a3d3ee41d205227bf782fab9934f5b34f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specify the offset from the last point's input key corresponding to the loop point <br /></td></tr>
+<tr class="separator:a3d3ee41d205227bf782fab9934f5b34f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6deb728c68bf0f189eb64aeda3bc4e6b"><td class="memItemLeft" align="right" valign="top"><a id="a6deb728c68bf0f189eb64aeda3bc4e6b" name="a6deb728c68bf0f189eb64aeda3bc4e6b"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d0/d9d/classFInterpCurvePoint.html">FInterpCurvePoint</a>&lt; T &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>Points</b></td></tr>
+<tr class="memdesc:a6deb728c68bf0f189eb64aeda3bc4e6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Holds the collection of interpolation points. <br /></td></tr>
+<tr class="separator:a6deb728c68bf0f189eb64aeda3bc4e6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:a51fa4f20d28d38b404a1450780d3dbfd"><td class="memItemLeft" align="right" valign="top"><a id="a51fa4f20d28d38b404a1450780d3dbfd" name="a51fa4f20d28d38b404a1450780d3dbfd"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>operator!=</b> (const <a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a> &amp;Curve1, const <a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a> &amp;Curve2)</td></tr>
+<tr class="memdesc:a51fa4f20d28d38b404a1450780d3dbfd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compare inequality of two FInterpCurves <br /></td></tr>
+<tr class="separator:a51fa4f20d28d38b404a1450780d3dbfd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a498415e8a8fd4adef3c26255541ef9e8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dbf/classFInterpCurve.html#a498415e8a8fd4adef3c26255541ef9e8">operator&lt;&lt;</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar, <a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a> &amp;Curve)</td></tr>
+<tr class="memdesc:a498415e8a8fd4adef3c26255541ef9e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes the interp curve.  <a href="../../d2/dbf/classFInterpCurve.html#a498415e8a8fd4adef3c26255541ef9e8">更多...</a><br /></td></tr>
+<tr class="separator:a498415e8a8fd4adef3c26255541ef9e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40a1269b596c3e4b79664d736ad148f2"><td class="memItemLeft" align="right" valign="top"><a id="a40a1269b596c3e4b79664d736ad148f2" name="a40a1269b596c3e4b79664d736ad148f2"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>operator==</b> (const <a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a> &amp;Curve1, const <a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a> &amp;Curve2)</td></tr>
+<tr class="memdesc:a40a1269b596c3e4b79664d736ad148f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compare equality of two FInterpCurves <br /></td></tr>
+<tr class="separator:a40a1269b596c3e4b79664d736ad148f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;class T&gt;<br />
+class FInterpCurve&lt; T &gt;</div><p >Template for interpolation curves. </p>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d0/d9d/classFInterpCurvePoint.html" title="Template for interpolation points.">FInterpCurvePoint</a> </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="../../dd/da0/todo.html#_todo000007">待办事项:</a></b></dt><dd>Docs: <a class="el" href="../../d2/dbf/classFInterpCurve.html" title="Template for interpolation curves.">FInterpCurve</a> needs template and function documentation </dd></dl>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="aecf61ec2afbe95c027bc96ba93e637dc" name="aecf61ec2afbe95c027bc96ba93e637dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecf61ec2afbe95c027bc96ba93e637dc">&#9670;&#160;</a></span>AddPoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 <a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a>&lt; T &gt;::AddPoint </td>
+          <td>(</td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>InVal</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const T &amp;&#160;</td>
+          <td class="paramname"><em>OutVal</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds a new keypoint to the InterpCurve with the supplied In and Out value. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InVal</td><td></td></tr>
+    <tr><td class="paramname">OutVal</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The index of the new key. </dd></dl>
+
+</div>
+</div>
+<a id="a340e5af4102218e08a94dbf0678cbeef" name="a340e5af4102218e08a94dbf0678cbeef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a340e5af4102218e08a94dbf0678cbeef">&#9670;&#160;</a></span>Eval()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a>&lt; T &gt;::Eval </td>
+          <td>(</td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>InVal</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const T &amp;&#160;</td>
+          <td class="paramname"><em>Default</em> = <code>T(ForceInit)</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Evaluate the output for an arbitary input value. </p>
+<p >For inputs outside the range of the keys, the first/last key value is assumed. </p>
+
+</div>
+</div>
+<a id="a2f84aadb805f1c3881cd6f5bf02d958c" name="a2f84aadb805f1c3881cd6f5bf02d958c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f84aadb805f1c3881cd6f5bf02d958c">&#9670;&#160;</a></span>InaccurateFindNearest() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">float <a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a>&lt; T &gt;::InaccurateFindNearest </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;&#160;</td>
+          <td class="paramname"><em>PointInSpace</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;&#160;</td>
+          <td class="paramname"><em>OutDistanceSq</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Find the nearest point on spline to the given point. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PointInSpace</td><td>- the given point </td></tr>
+    <tr><td class="paramname">OutDistanceSq</td><td>- output - the squared distance between the given point and the closest found point. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The key (the 't' parameter) of the nearest point. </dd></dl>
+
+</div>
+</div>
+<a id="a71454571f066671f84e14b5081342a24" name="a71454571f066671f84e14b5081342a24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71454571f066671f84e14b5081342a24">&#9670;&#160;</a></span>InaccurateFindNearest() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">float <a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a>&lt; T &gt;::InaccurateFindNearest </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;&#160;</td>
+          <td class="paramname"><em>PointInSpace</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;&#160;</td>
+          <td class="paramname"><em>OutDistanceSq</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;&#160;</td>
+          <td class="paramname"><em>OutSegment</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Find the nearest point on spline to the given point. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PointInSpace</td><td>- the given point </td></tr>
+    <tr><td class="paramname">OutDistanceSq</td><td>- output - the squared distance between the given point and the closest found point. </td></tr>
+    <tr><td class="paramname">OutSegment</td><td>- output - the nearest segment to the given point. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The key (the 't' parameter) of the nearest point. </dd></dl>
+
+</div>
+</div>
+<a id="a8e0ef2583743f4f271cc72b41a1cda68" name="a8e0ef2583743f4f271cc72b41a1cda68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e0ef2583743f4f271cc72b41a1cda68">&#9670;&#160;</a></span>InaccurateFindNearestOnSegment()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">float <a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a>&lt; T &gt;::InaccurateFindNearestOnSegment </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;&#160;</td>
+          <td class="paramname"><em>PointInSpace</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>PtIdx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;&#160;</td>
+          <td class="paramname"><em>OutSquaredDistance</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Find the nearest point (to the given point) on segment between Points[PtIdx] and Points[PtIdx+1] </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PointInSpace</td><td>- the given point </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The key (the 't' parameter) of the found point. </dd></dl>
+
+</div>
+</div>
+<a id="add2f3245103ef80b991036c27754b9ef" name="add2f3245103ef80b991036c27754b9ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add2f3245103ef80b991036c27754b9ef">&#9670;&#160;</a></span>MovePoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 <a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a>&lt; T &gt;::MovePoint </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>PointIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>NewInVal</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Moves a keypoint to a new In value. </p>
+<p >This may change the index of the keypoint, so the new key index is returned.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PointIndex</td><td></td></tr>
+    <tr><td class="paramname">NewInVal</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd></dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">友元及相关函数文档</h2>
+<a id="a498415e8a8fd4adef3c26255541ef9e8" name="a498415e8a8fd4adef3c26255541ef9e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a498415e8a8fd4adef3c26255541ef9e8">&#9670;&#160;</a></span>operator&lt;&lt;</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp; operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/dbf/classFInterpCurve.html">FInterpCurve</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Curve</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes the interp curve. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Ar</td><td>Reference to the serialization archive. </td></tr>
+    <tr><td class="paramname">Curve</td><td>Reference to the interp curve being serialized.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Reference to the Archive after serialization. </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>InterpCurve.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

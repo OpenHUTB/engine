@@ -1,0 +1,862 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IMessageBus类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d0/de5/classIMessageBus-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IMessageBus类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for message buses.  
+ <a href="../../de/d92/classIMessageBus.html#details">更多...</a></p>
+
+<p><code>#include &lt;IMessageBus.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aa86daffcbce6f2a8d9ba8363eee2a539"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#aa86daffcbce6f2a8d9ba8363eee2a539">AddNotificationListener</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d5/d59/classIBusListener.html">IBusListener</a>, ESPMode::ThreadSafe &gt; &amp;Listener)=0</td></tr>
+<tr class="memdesc:aa86daffcbce6f2a8d9ba8363eee2a539"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a listener to the bus notifications  <a href="../../de/d92/classIMessageBus.html#aa86daffcbce6f2a8d9ba8363eee2a539">更多...</a><br /></td></tr>
+<tr class="separator:aa86daffcbce6f2a8d9ba8363eee2a539"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aef26644eaf313f7fecfcc860b5a617c3"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#aef26644eaf313f7fecfcc860b5a617c3">Forward</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d85/classIMessageContext.html">IMessageContext</a>, ESPMode::ThreadSafe &gt; &amp;Context, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &gt; &amp;Recipients, const <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &amp;Delay, const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../da/d23/classIMessageSender.html">IMessageSender</a>, ESPMode::ThreadSafe &gt; &amp;Forwarder)=0</td></tr>
+<tr class="memdesc:aef26644eaf313f7fecfcc860b5a617c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Forwards a previously received message.  <a href="../../de/d92/classIMessageBus.html#aef26644eaf313f7fecfcc860b5a617c3">更多...</a><br /></td></tr>
+<tr class="separator:aef26644eaf313f7fecfcc860b5a617c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac004411b88858a3e9f7aadc03e2b0bd4"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#ac004411b88858a3e9f7aadc03e2b0bd4">GetName</a> () const =0</td></tr>
+<tr class="separator:ac004411b88858a3e9f7aadc03e2b0bd4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac15c6e3e21960d525c361026b66fda33"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d55/classIMessageTracer.html">IMessageTracer</a>, ESPMode::ThreadSafe &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#ac15c6e3e21960d525c361026b66fda33">GetTracer</a> ()=0</td></tr>
+<tr class="memdesc:ac15c6e3e21960d525c361026b66fda33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the message bus tracer.  <a href="../../de/d92/classIMessageBus.html#ac15c6e3e21960d525c361026b66fda33">更多...</a><br /></td></tr>
+<tr class="separator:ac15c6e3e21960d525c361026b66fda33"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa4e8414b142b4e826389b9666081990f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#aa4e8414b142b4e826389b9666081990f">Intercept</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d0/d38/classIMessageInterceptor.html">IMessageInterceptor</a>, ESPMode::ThreadSafe &gt; &amp;Interceptor, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;MessageType)=0</td></tr>
+<tr class="memdesc:aa4e8414b142b4e826389b9666081990f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds an interceptor for messages of the specified type.  <a href="../../de/d92/classIMessageBus.html#aa4e8414b142b4e826389b9666081990f">更多...</a><br /></td></tr>
+<tr class="separator:aa4e8414b142b4e826389b9666081990f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc4cdbfe6ca2719ef5e6c7a589270c5a"><td class="memItemLeft" align="right" valign="top">virtual FOnMessageBusShutdown &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#abc4cdbfe6ca2719ef5e6c7a589270c5a">OnShutdown</a> ()=0</td></tr>
+<tr class="memdesc:abc4cdbfe6ca2719ef5e6c7a589270c5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a delegate that is executed when the message bus is shutting down.  <a href="../../de/d92/classIMessageBus.html#abc4cdbfe6ca2719ef5e6c7a589270c5a">更多...</a><br /></td></tr>
+<tr class="separator:abc4cdbfe6ca2719ef5e6c7a589270c5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad10f8e719ae2150685aa6918bbb45cd7"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#ad10f8e719ae2150685aa6918bbb45cd7">Publish</a> (void *Message, <a class="el" href="../../d1/d51/classUScriptStruct.html">UScriptStruct</a> *TypeInfo, EMessageScope Scope, const <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../d0/d53/classFName.html">FName</a>, <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;Annotations, const <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &amp;Delay, const <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a> &amp;Expiration, const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../da/d23/classIMessageSender.html">IMessageSender</a>, ESPMode::ThreadSafe &gt; &amp;Publisher)=0</td></tr>
+<tr class="memdesc:ad10f8e719ae2150685aa6918bbb45cd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sends a message to subscribed recipients.  <a href="../../de/d92/classIMessageBus.html#ad10f8e719ae2150685aa6918bbb45cd7">更多...</a><br /></td></tr>
+<tr class="separator:ad10f8e719ae2150685aa6918bbb45cd7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa62d35e82784a292e191f7a084e47a8a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#aa62d35e82784a292e191f7a084e47a8a">Register</a> (const <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &amp;Address, const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;Recipient)=0</td></tr>
+<tr class="memdesc:aa62d35e82784a292e191f7a084e47a8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers a message recipient with the message bus.  <a href="../../de/d92/classIMessageBus.html#aa62d35e82784a292e191f7a084e47a8a">更多...</a><br /></td></tr>
+<tr class="separator:aa62d35e82784a292e191f7a084e47a8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3e7227b2c4f92bc71b2f19f0d2163048"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#a3e7227b2c4f92bc71b2f19f0d2163048">RemoveNotificationListener</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d5/d59/classIBusListener.html">IBusListener</a>, ESPMode::ThreadSafe &gt; &amp;Listener)=0</td></tr>
+<tr class="memdesc:a3e7227b2c4f92bc71b2f19f0d2163048"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove a listener to the bus notifications  <a href="../../de/d92/classIMessageBus.html#a3e7227b2c4f92bc71b2f19f0d2163048">更多...</a><br /></td></tr>
+<tr class="separator:a3e7227b2c4f92bc71b2f19f0d2163048"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0caaa3996a3bb712151d4d86970756a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#af0caaa3996a3bb712151d4d86970756a">Send</a> (void *Message, <a class="el" href="../../d1/d51/classUScriptStruct.html">UScriptStruct</a> *TypeInfo, EMessageFlags Flags, const <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../d0/d53/classFName.html">FName</a>, <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;Annotations, const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d2/d88/classIMessageAttachment.html">IMessageAttachment</a>, ESPMode::ThreadSafe &gt; &amp;Attachment, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &gt; &amp;Recipients, const <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &amp;Delay, const <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a> &amp;Expiration, const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../da/d23/classIMessageSender.html">IMessageSender</a>, ESPMode::ThreadSafe &gt; &amp;Sender)=0</td></tr>
+<tr class="memdesc:af0caaa3996a3bb712151d4d86970756a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sends a message to multiple recipients.  <a href="../../de/d92/classIMessageBus.html#af0caaa3996a3bb712151d4d86970756a">更多...</a><br /></td></tr>
+<tr class="separator:af0caaa3996a3bb712151d4d86970756a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5519bbb86fe74cab6fee044e4051d2f0"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#a5519bbb86fe74cab6fee044e4051d2f0">Shutdown</a> ()=0</td></tr>
+<tr class="memdesc:a5519bbb86fe74cab6fee044e4051d2f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shuts down the message bus.  <a href="../../de/d92/classIMessageBus.html#a5519bbb86fe74cab6fee044e4051d2f0">更多...</a><br /></td></tr>
+<tr class="separator:a5519bbb86fe74cab6fee044e4051d2f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ab4a3ad791e0b324e1b7221f0441a91"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../de/de0/classIMessageSubscription.html">IMessageSubscription</a>, ESPMode::ThreadSafe &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#a3ab4a3ad791e0b324e1b7221f0441a91">Subscribe</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;Subscriber, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;MessageType, const <a class="el" href="../../d0/d01/classTRange.html">TRange</a>&lt; EMessageScope &gt; &amp;ScopeRange)=0</td></tr>
+<tr class="memdesc:a3ab4a3ad791e0b324e1b7221f0441a91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a subscription for published messages of the specified type.  <a href="../../de/d92/classIMessageBus.html#a3ab4a3ad791e0b324e1b7221f0441a91">更多...</a><br /></td></tr>
+<tr class="separator:a3ab4a3ad791e0b324e1b7221f0441a91"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a775df3a76f938b5b0f1401ca21382bb3"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#a775df3a76f938b5b0f1401ca21382bb3">Unintercept</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d0/d38/classIMessageInterceptor.html">IMessageInterceptor</a>, ESPMode::ThreadSafe &gt; &amp;Interceptor, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;MessageType)=0</td></tr>
+<tr class="memdesc:a775df3a76f938b5b0f1401ca21382bb3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes an interceptor for messages of the specified type.  <a href="../../de/d92/classIMessageBus.html#a775df3a76f938b5b0f1401ca21382bb3">更多...</a><br /></td></tr>
+<tr class="separator:a775df3a76f938b5b0f1401ca21382bb3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a420619d73eb8fe99053e734461346001"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#a420619d73eb8fe99053e734461346001">Unregister</a> (const <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &amp;Address)=0</td></tr>
+<tr class="memdesc:a420619d73eb8fe99053e734461346001"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregisters a message recipient from the message bus.  <a href="../../de/d92/classIMessageBus.html#a420619d73eb8fe99053e734461346001">更多...</a><br /></td></tr>
+<tr class="separator:a420619d73eb8fe99053e734461346001"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c54a64aa738d3a980ab00b1b5dcf0d0"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d92/classIMessageBus.html#a3c54a64aa738d3a980ab00b1b5dcf0d0">Unsubscribe</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;Subscriber, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;MessageType)=0</td></tr>
+<tr class="memdesc:a3c54a64aa738d3a980ab00b1b5dcf0d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cancels the specified message subscription.  <a href="../../de/d92/classIMessageBus.html#a3c54a64aa738d3a980ab00b1b5dcf0d0">更多...</a><br /></td></tr>
+<tr class="separator:a3c54a64aa738d3a980ab00b1b5dcf0d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25e910d68da55244cc45b9d3a9bd3e03"><td class="memItemLeft" align="right" valign="top"><a id="a25e910d68da55244cc45b9d3a9bd3e03" name="a25e910d68da55244cc45b9d3a9bd3e03"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IMessageBus</b> ()</td></tr>
+<tr class="memdesc:a25e910d68da55244cc45b9d3a9bd3e03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:a25e910d68da55244cc45b9d3a9bd3e03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for message buses. </p>
+<p >A message bus is the main logical component to facilitate communication between (possibly distributed) parts of an application using Message Passing as its underlying architectural pattern. It allows registered sender and recipient objects, subsequently referred to as Message Endpoints, to exchange structured data in the form of user defined messages[1].</p>
+<p >Depending on their usage, messages are classified into a number of types, such as commands, events and documents. In Unreal Engine, all these messages are modeled with regular built-in or user defined UStructs that may either be empty or contain data in the form of FProperty fields[2]. Before being dispatched, messages are internally wrapped into so called Message Context objects (<a class="el" href="../../d9/d85/classIMessageContext.html" title="Interface for message contexts.">IMessageContext</a>) that contain additional information about a message, such as when it was sent and the sender and recipients.</p>
+<p >The sending and receiving of messages is not limited to message endpoints within the same thread or process, but may be extended to other applications running on the same computer or on other computers connected to a network with so called Message Transport Plug-ins, such as the UdpMessaging plug-in that ships with Unreal Engine. The main goal of a message bus is to hide the technical details of the underlying transport mechanisms, so that users can focus on implementing their distributed applications rather than worrying about how data gets from one endpoint to another. A message bus makes it look as if all senders and recipients are located within the same process, regardless of whether that is actually the case or not. It is possible to restrict the reach of messages using so called Message Scopes (EMessageScope).</p>
+<p >All message recipients (objects implementing the see <a class="el" href="../../de/d5f/classIMessageReceiver.html" title="Interface for message recipients.">IMessageReceiver</a> interface) must be registered with the message bus through the see <a class="el" href="../../de/d92/classIMessageBus.html#aa62d35e82784a292e191f7a084e47a8a" title="Registers a message recipient with the message bus.">IMessageBus.Register</a> method. Before a recipient is destroyed it should unregister itself using the see <a class="el" href="../../de/d92/classIMessageBus.html#a420619d73eb8fe99053e734461346001" title="Unregisters a message recipient from the message bus.">IMessageBus.Unregister</a> method. Message senders (objects implementing the see <a class="el" href="../../da/d23/classIMessageSender.html" title="Interface for message senders.">IMessageSender</a> interface) do not register with the bus, but instead pass a reference to themselves each time they send a message. The <a class="el" href="../../de/d5f/classIMessageReceiver.html" title="Interface for message recipients.">IMessageReceiver</a> and <a class="el" href="../../da/d23/classIMessageSender.html" title="Interface for message senders.">IMessageSender</a> both are very low-level interfaces into the messaging system. Most users will prefer to use instances of the see <a class="el" href="../../d9/d91/classFMessageEndpoint.html" title="Implements a message endpoint for sending and receiving messages on a message bus.">FMessageEndpoint</a> class instead, which provides a much more convenient way of sending and receiving messages.</p>
+<p >Message buses in Unreal Engine support the following two common messaging patterns: Request-Reply and Publish-Subscribe. Please note that higher level concepts, such as Remote Procedure Call (RPC) are not part of the messaging system, but we may provide them as separate features in the future.</p>
+<p >In the Request-Reply pattern a message is sent to one or more particular message recipients using the <a class="el" href="../../de/d92/classIMessageBus.html#af0caaa3996a3bb712151d4d86970756a" title="Sends a message to multiple recipients.">IMessageBus.Send</a> method. Message recipients implement the see IMessageRecipient interface and are uniquely identified by their addresses (<a class="el" href="../../db/d04/structFMessageAddress.html" title="Structure for message endpoint addresses.">FMessageAddress</a>). After a message is received, the recipients may then reply with another message using the same <a class="el" href="../../de/d92/classIMessageBus.html#af0caaa3996a3bb712151d4d86970756a" title="Sends a message to multiple recipients.">IMessageBus.Send</a> method. Alternatively, a previously received message may be forwarded to another recipient using the see <a class="el" href="../../de/d92/classIMessageBus.html#aef26644eaf313f7fecfcc860b5a617c3" title="Forwards a previously received message.">IMessageBus.Forward</a> method. This pattern is useful when message recipients already know about each other and wish to communicate directly, i.e. to exchange commands or events.</p>
+<p >In the Publish-Subscribe pattern a message is sent to all message recipients on the bus using the see <a class="el" href="../../de/d92/classIMessageBus.html#ad10f8e719ae2150685aa6918bbb45cd7" title="Sends a message to subscribed recipients.">IMessageBus.Publish</a> method. Only recipients that previously subscribed to the type of the sent message using the <a class="el" href="../../de/d92/classIMessageBus.html#a3ab4a3ad791e0b324e1b7221f0441a91" title="Adds a subscription for published messages of the specified type.">IMessageBus.Subscribe</a> method will actually receive the message. All other recipients will not receive the message. After a published message is received, the recipients may respond with another message, either directly to the message sender using <a class="el" href="../../de/d92/classIMessageBus.html#af0caaa3996a3bb712151d4d86970756a" title="Sends a message to multiple recipients.">IMessageBus.Send</a> method, or by publishing another message using the the <a class="el" href="../../de/d92/classIMessageBus.html#ad10f8e719ae2150685aa6918bbb45cd7" title="Sends a message to subscribed recipients.">IMessageBus.Publish</a> method. This pattern is useful for discovering recipients on the bus and to message recipients that are unknown.</p>
+<p >Most applications will often use a combination of both Request-Reply and Publish-Subscribe. A typical implementation of distributed applications involves service providers and service consumers (a service can be any useful functionality provided by a system). The service consumers will often publish a special message in order to discover service providers. Service providers are subscribed to these special messages and will respond with another message that contains information about the provider and that is sent back directly to the consumer. The consumer is now aware of the service provider's existence and its message address, and it can then request services by directly sending all subsequent messages directly to it.</p>
+<p >The dispatching of sent and published messages to the correct recipients is accomplished by the Message Router, which is an internal component of the message bus. The message router maintains an address book of known message endpoints that allows it to determine the destination of messages. If a message cannot be delivered, it is forwarded to a so called Dead Letter Channel, which is a queue of messages that can be inspected for debugging purposes[3].</p>
+<p >It is possible to intercept messages before they are being routed to recipients by registering so called Message Interceptors (objects implementing the <a class="el" href="../../d0/d38/classIMessageInterceptor.html" title="Interface for message interceptors.">IMessageInterceptor</a> interface) with the message bus. This feature enables advanced use cases that require inspection or manipulation of messages contents, such as message filtering and enriching, splitting and aggregating, re-sequencing or authentication[4].</p>
+<p >The messaging system also provides a facility for debugging the system itself through the so called Message Tracer (an internal object implementing the see <a class="el" href="../../d1/d55/classIMessageTracer.html" title="Interface for message tracers.">IMessageTracer</a> interface) that can be accessed with the <a class="el" href="../../de/d92/classIMessageBus.html#ac15c6e3e21960d525c361026b66fda33" title="Gets the message bus tracer.">IMessageBus.GetTracer()</a> method. The message tracer is currently used in the Messaging Debugger - a visual debugging tool for the Messaging System in Unreal Frontend and the Unreal Editor.</p>
+<p >Notes:</p>
+<p >[1] The messaging implementation in Unreal Engine is more or less closely following the terminology in the Enterprise Integration Patterns book at <a href="http://www.eaipatterns.com/eaipatterns.html">http://www.eaipatterns.com/eaipatterns.html</a>. A good introduction to messaging concepts can also be found on MSDN at <a href="http://msdn.microsoft.com/en-us/library/ff647328.aspx">http://msdn.microsoft.com/en-us/library/ff647328.aspx</a></p>
+<p >[2] It is currently also required for such structures to implement a specific TStructOpsTypeTraits type trait or otherwise they will not be recognized as legal message types. Search for 'WithMessagingHandling' in the code base to find existing examples. We hope to remove the need for these type traits soon.</p>
+<p >[3] Dead letter channels are not implemented yet.</p>
+<p >[4] There are currently no built-in mechanisms for authentication and authorization, but they are on the to-do list.</p>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../db/d04/structFMessageAddress.html" title="Structure for message endpoint addresses.">FMessageAddress</a>, <a class="el" href="../../d9/d91/classFMessageEndpoint.html" title="Implements a message endpoint for sending and receiving messages on a message bus.">FMessageEndpoint</a>, <a class="el" href="../../de/d5f/classIMessageReceiver.html" title="Interface for message recipients.">IMessageReceiver</a>, <a class="el" href="../../da/d23/classIMessageSender.html" title="Interface for message senders.">IMessageSender</a> </dd></dl>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="aa86daffcbce6f2a8d9ba8363eee2a539" name="aa86daffcbce6f2a8d9ba8363eee2a539"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa86daffcbce6f2a8d9ba8363eee2a539">&#9670;&#160;</a></span>AddNotificationListener()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageBus::AddNotificationListener </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d5/d59/classIBusListener.html">IBusListener</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Listener</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a listener to the bus notifications </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Listener</td><td>The listener to as to the registration notifications </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aef26644eaf313f7fecfcc860b5a617c3" name="aef26644eaf313f7fecfcc860b5a617c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef26644eaf313f7fecfcc860b5a617c3">&#9670;&#160;</a></span>Forward()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageBus::Forward </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d85/classIMessageContext.html">IMessageContext</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Context</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Recipients</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &amp;&#160;</td>
+          <td class="paramname"><em>Delay</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../da/d23/classIMessageSender.html">IMessageSender</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Forwarder</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Forwards a previously received message. </p>
+<p >Messages can only be forwarded to endpoints within the same process.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Context</td><td>The context of the message to forward. </td></tr>
+    <tr><td class="paramname">Recipients</td><td>The list of message recipients to forward the message to. </td></tr>
+    <tr><td class="paramname">Delay</td><td>The deferral time. </td></tr>
+    <tr><td class="paramname">Forwarder</td><td>The sender that forwards the message. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d92/classIMessageBus.html#ad10f8e719ae2150685aa6918bbb45cd7" title="Sends a message to subscribed recipients.">Publish</a>, <a class="el" href="../../de/d92/classIMessageBus.html#af0caaa3996a3bb712151d4d86970756a" title="Sends a message to multiple recipients.">Send</a> </dd></dl>
+
+</div>
+</div>
+<a id="ac004411b88858a3e9f7aadc03e2b0bd4" name="ac004411b88858a3e9f7aadc03e2b0bd4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac004411b88858a3e9f7aadc03e2b0bd4">&#9670;&#160;</a></span>GetName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp; IMessageBus::GetName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>The name of this message bus. </dd></dl>
+
+</div>
+</div>
+<a id="ac15c6e3e21960d525c361026b66fda33" name="ac15c6e3e21960d525c361026b66fda33"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac15c6e3e21960d525c361026b66fda33">&#9670;&#160;</a></span>GetTracer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d55/classIMessageTracer.html">IMessageTracer</a>, ESPMode::ThreadSafe &gt; IMessageBus::GetTracer </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the message bus tracer. </p>
+<dl class="section return"><dt>返回</dt><dd>Weak pointer to the tracer object. </dd></dl>
+
+</div>
+</div>
+<a id="aa4e8414b142b4e826389b9666081990f" name="aa4e8414b142b4e826389b9666081990f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4e8414b142b4e826389b9666081990f">&#9670;&#160;</a></span>Intercept()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageBus::Intercept </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d0/d38/classIMessageInterceptor.html">IMessageInterceptor</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Interceptor</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>MessageType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adds an interceptor for messages of the specified type. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Interceptor</td><td>The interceptor. </td></tr>
+    <tr><td class="paramname">MessageType</td><td>The type of messages to intercept. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d92/classIMessageBus.html#a775df3a76f938b5b0f1401ca21382bb3" title="Removes an interceptor for messages of the specified type.">Unintercept</a> </dd></dl>
+
+</div>
+</div>
+<a id="abc4cdbfe6ca2719ef5e6c7a589270c5a" name="abc4cdbfe6ca2719ef5e6c7a589270c5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc4cdbfe6ca2719ef5e6c7a589270c5a">&#9670;&#160;</a></span>OnShutdown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FOnMessageBusShutdown &amp; IMessageBus::OnShutdown </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a delegate that is executed when the message bus is shutting down. </p>
+<dl class="section return"><dt>返回</dt><dd>The delegate. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d92/classIMessageBus.html#a5519bbb86fe74cab6fee044e4051d2f0" title="Shuts down the message bus.">Shutdown</a> </dd></dl>
+
+</div>
+</div>
+<a id="ad10f8e719ae2150685aa6918bbb45cd7" name="ad10f8e719ae2150685aa6918bbb45cd7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad10f8e719ae2150685aa6918bbb45cd7">&#9670;&#160;</a></span>Publish()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageBus::Publish </td>
+          <td>(</td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>Message</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d51/classUScriptStruct.html">UScriptStruct</a> *&#160;</td>
+          <td class="paramname"><em>TypeInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EMessageScope&#160;</td>
+          <td class="paramname"><em>Scope</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../d0/d53/classFName.html">FName</a>, <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Annotations</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &amp;&#160;</td>
+          <td class="paramname"><em>Delay</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a> &amp;&#160;</td>
+          <td class="paramname"><em>Expiration</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../da/d23/classIMessageSender.html">IMessageSender</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Publisher</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sends a message to subscribed recipients. </p>
+<p >The bus takes over ownership of the message's memory. It must NOT be freed by the caller.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Message</td><td>The message to publish. </td></tr>
+    <tr><td class="paramname">TypeInfo</td><td>The message's type information. </td></tr>
+    <tr><td class="paramname">Scope</td><td>The message scope. </td></tr>
+    <tr><td class="paramname">Annotations</td><td>An optional message annotations header. </td></tr>
+    <tr><td class="paramname">Delay</td><td>The delay after which to send the message. </td></tr>
+    <tr><td class="paramname">Expiration</td><td>The time at which the message expires. </td></tr>
+    <tr><td class="paramname">Publisher</td><td>The message publisher. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d92/classIMessageBus.html#aef26644eaf313f7fecfcc860b5a617c3" title="Forwards a previously received message.">Forward</a>, <a class="el" href="../../de/d92/classIMessageBus.html#af0caaa3996a3bb712151d4d86970756a" title="Sends a message to multiple recipients.">Send</a> </dd></dl>
+
+</div>
+</div>
+<a id="aa62d35e82784a292e191f7a084e47a8a" name="aa62d35e82784a292e191f7a084e47a8a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa62d35e82784a292e191f7a084e47a8a">&#9670;&#160;</a></span>Register()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageBus::Register </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &amp;&#160;</td>
+          <td class="paramname"><em>Address</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Recipient</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Registers a message recipient with the message bus. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Address</td><td>The address of the recipient to register. </td></tr>
+    <tr><td class="paramname">Recipient</td><td>The message recipient. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d92/classIMessageBus.html#a420619d73eb8fe99053e734461346001" title="Unregisters a message recipient from the message bus.">Unregister</a> </dd></dl>
+
+</div>
+</div>
+<a id="a3e7227b2c4f92bc71b2f19f0d2163048" name="a3e7227b2c4f92bc71b2f19f0d2163048"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e7227b2c4f92bc71b2f19f0d2163048">&#9670;&#160;</a></span>RemoveNotificationListener()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageBus::RemoveNotificationListener </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d5/d59/classIBusListener.html">IBusListener</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Listener</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove a listener to the bus notifications </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Listener</td><td>The listener to remove from the registration notifications </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af0caaa3996a3bb712151d4d86970756a" name="af0caaa3996a3bb712151d4d86970756a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0caaa3996a3bb712151d4d86970756a">&#9670;&#160;</a></span>Send()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageBus::Send </td>
+          <td>(</td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>Message</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d51/classUScriptStruct.html">UScriptStruct</a> *&#160;</td>
+          <td class="paramname"><em>TypeInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EMessageFlags&#160;</td>
+          <td class="paramname"><em>Flags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../d0/d53/classFName.html">FName</a>, <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Annotations</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d2/d88/classIMessageAttachment.html">IMessageAttachment</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Attachment</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Recipients</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &amp;&#160;</td>
+          <td class="paramname"><em>Delay</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a> &amp;&#160;</td>
+          <td class="paramname"><em>Expiration</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../da/d23/classIMessageSender.html">IMessageSender</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Sender</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sends a message to multiple recipients. </p>
+<p >The bus takes over ownership of the message's memory. It must NOT be freed by the caller.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Message</td><td>The message to send. </td></tr>
+    <tr><td class="paramname">TypeInfo</td><td>The message's type information. </td></tr>
+    <tr><td class="paramname">Flags</td><td>The message flags. </td></tr>
+    <tr><td class="paramname">Annotations</td><td>An optional message annotations header. </td></tr>
+    <tr><td class="paramname">Attachment</td><td>The binary data to attach to the message. </td></tr>
+    <tr><td class="paramname">Recipients</td><td>The list of message recipients. </td></tr>
+    <tr><td class="paramname">Delay</td><td>The delay after which to send the message. </td></tr>
+    <tr><td class="paramname">Expiration</td><td>The time at which the message expires. </td></tr>
+    <tr><td class="paramname">Sender</td><td>The message sender. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d92/classIMessageBus.html#aef26644eaf313f7fecfcc860b5a617c3" title="Forwards a previously received message.">Forward</a>, <a class="el" href="../../de/d92/classIMessageBus.html#ad10f8e719ae2150685aa6918bbb45cd7" title="Sends a message to subscribed recipients.">Publish</a> </dd></dl>
+
+</div>
+</div>
+<a id="a5519bbb86fe74cab6fee044e4051d2f0" name="a5519bbb86fe74cab6fee044e4051d2f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5519bbb86fe74cab6fee044e4051d2f0">&#9670;&#160;</a></span>Shutdown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageBus::Shutdown </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Shuts down the message bus. </p>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d92/classIMessageBus.html#abc4cdbfe6ca2719ef5e6c7a589270c5a" title="Returns a delegate that is executed when the message bus is shutting down.">OnShutdown</a> </dd></dl>
+
+</div>
+</div>
+<a id="a3ab4a3ad791e0b324e1b7221f0441a91" name="a3ab4a3ad791e0b324e1b7221f0441a91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ab4a3ad791e0b324e1b7221f0441a91">&#9670;&#160;</a></span>Subscribe()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../de/de0/classIMessageSubscription.html">IMessageSubscription</a>, ESPMode::ThreadSafe &gt; IMessageBus::Subscribe </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Subscriber</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>MessageType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d01/classTRange.html">TRange</a>&lt; EMessageScope &gt; &amp;&#160;</td>
+          <td class="paramname"><em>ScopeRange</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adds a subscription for published messages of the specified type. </p>
+<p >Subscriptions allow message consumers to receive published messages from the message bus. The returned interface can be used to query the subscription's details and its enabled state.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Subscriber</td><td>The subscriber wishing to receive the messages. </td></tr>
+    <tr><td class="paramname">MessageType</td><td>The type of messages to subscribe to (NAME_All = subscribe to all message types). </td></tr>
+    <tr><td class="paramname">ScopeRange</td><td>The range of message scopes to include in the subscription. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The added subscription, or nullptr if the subscription failed. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d92/classIMessageBus.html#a3c54a64aa738d3a980ab00b1b5dcf0d0" title="Cancels the specified message subscription.">Unsubscribe</a> </dd></dl>
+
+</div>
+</div>
+<a id="a775df3a76f938b5b0f1401ca21382bb3" name="a775df3a76f938b5b0f1401ca21382bb3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a775df3a76f938b5b0f1401ca21382bb3">&#9670;&#160;</a></span>Unintercept()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageBus::Unintercept </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d0/d38/classIMessageInterceptor.html">IMessageInterceptor</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Interceptor</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>MessageType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes an interceptor for messages of the specified type. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Interceptor</td><td>The interceptor to remove. </td></tr>
+    <tr><td class="paramname">MessageType</td><td>The type of messages to stop intercepting. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d92/classIMessageBus.html#aa4e8414b142b4e826389b9666081990f" title="Adds an interceptor for messages of the specified type.">Intercept</a> </dd></dl>
+
+</div>
+</div>
+<a id="a420619d73eb8fe99053e734461346001" name="a420619d73eb8fe99053e734461346001"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a420619d73eb8fe99053e734461346001">&#9670;&#160;</a></span>Unregister()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageBus::Unregister </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &amp;&#160;</td>
+          <td class="paramname"><em>Address</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Unregisters a message recipient from the message bus. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Address</td><td>The address of the recipient to unregister. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d92/classIMessageBus.html#aa62d35e82784a292e191f7a084e47a8a" title="Registers a message recipient with the message bus.">Register</a> </dd></dl>
+
+</div>
+</div>
+<a id="a3c54a64aa738d3a980ab00b1b5dcf0d0" name="a3c54a64aa738d3a980ab00b1b5dcf0d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c54a64aa738d3a980ab00b1b5dcf0d0">&#9670;&#160;</a></span>Unsubscribe()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageBus::Unsubscribe </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Subscriber</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>MessageType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cancels the specified message subscription. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Subscriber</td><td>The subscriber wishing to stop receiving the messages. </td></tr>
+    <tr><td class="paramname">MessageType</td><td>The type of messages to unsubscribe from (NAME_All = all types). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d92/classIMessageBus.html#a3ab4a3ad791e0b324e1b7221f0441a91" title="Adds a subscription for published messages of the specified type.">Subscribe</a> </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IMessageBus.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

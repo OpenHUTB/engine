@@ -1,0 +1,382 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FShaderCompilingManager类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../de/d83/classFShaderCompilingManager-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FShaderCompilingManager类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Manager of asynchronous and parallel shader compilation.  
+ <a href="../../d7/d06/classFShaderCompilingManager.html#details">更多...</a></p>
+
+<p><code>#include &lt;ShaderCompiler.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a93e2f679e2a8ec27a408fddc57872232"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d06/classFShaderCompilingManager.html#a93e2f679e2a8ec27a408fddc57872232">AddJobs</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d52/classFShaderCommonCompileJob.html">FShaderCommonCompileJob</a>, ESPMode::ThreadSafe &gt; &gt; &amp;NewJobs, bool bOptimizeForLowLatency, bool bRecreateComponentRenderStateOnCompletion, const <a class="el" href="../../df/dc0/classFString.html">FString</a> MaterialBasePath, <a class="el" href="../../df/dc0/classFString.html">FString</a> PermutationString=<a class="el" href="../../df/dc0/classFString.html">FString</a>(&quot;&quot;), bool bSkipResultProcessing=false)</td></tr>
+<tr class="memdesc:a93e2f679e2a8ec27a408fddc57872232"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds shader jobs to be asynchronously compiled.  <a href="../../d7/d06/classFShaderCompilingManager.html#a93e2f679e2a8ec27a408fddc57872232">更多...</a><br /></td></tr>
+<tr class="separator:a93e2f679e2a8ec27a408fddc57872232"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa70b991c7f4c8a9ccbc4131d42bb166d"><td class="memItemLeft" align="right" valign="top"><a id="aa70b991c7f4c8a9ccbc4131d42bb166d" name="aa70b991c7f4c8a9ccbc4131d42bb166d"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>CancelCompilation</b> (const TCHAR *MaterialName, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt; &amp;ShaderMapIdsToCancel)</td></tr>
+<tr class="memdesc:aa70b991c7f4c8a9ccbc4131d42bb166d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all outstanding compile jobs for the passed shader maps. <br /></td></tr>
+<tr class="separator:aa70b991c7f4c8a9ccbc4131d42bb166d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2672e1e32d0915e1821958a276cf6e97"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d06/classFShaderCompilingManager.html#a2672e1e32d0915e1821958a276cf6e97">FinishAllCompilation</a> ()</td></tr>
+<tr class="memdesc:a2672e1e32d0915e1821958a276cf6e97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blocks until completion of all async shader compiling, and assigns shader maps to relevant materials.  <a href="../../d7/d06/classFShaderCompilingManager.html#a2672e1e32d0915e1821958a276cf6e97">更多...</a><br /></td></tr>
+<tr class="separator:a2672e1e32d0915e1821958a276cf6e97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb234c37552b1470704fdcc741d676ec"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d06/classFShaderCompilingManager.html#adb234c37552b1470704fdcc741d676ec">FinishCompilation</a> (const TCHAR *MaterialName, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt; &amp;ShaderMapIdsToFinishCompiling)</td></tr>
+<tr class="memdesc:adb234c37552b1470704fdcc741d676ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blocks until completion of the requested shader maps.  <a href="../../d7/d06/classFShaderCompilingManager.html#adb234c37552b1470704fdcc741d676ec">更多...</a><br /></td></tr>
+<tr class="separator:adb234c37552b1470704fdcc741d676ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc42213655925a9e2b6b79a492c91f30"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d06/classFShaderCompilingManager.html#acc42213655925a9e2b6b79a492c91f30">GetNumRemainingJobs</a> () const</td></tr>
+<tr class="memdesc:acc42213655925a9e2b6b79a492c91f30"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of outstanding compile jobs.  <a href="../../d7/d06/classFShaderCompilingManager.html#acc42213655925a9e2b6b79a492c91f30">更多...</a><br /></td></tr>
+<tr class="separator:acc42213655925a9e2b6b79a492c91f30"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e49db06a6b1bbade1b2ddda650a403b"><td class="memItemLeft" align="right" valign="top"><a id="a2e49db06a6b1bbade1b2ddda650a403b" name="a2e49db06a6b1bbade1b2ddda650a403b"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasShaderJobs</b> () const</td></tr>
+<tr class="memdesc:a2e49db06a6b1bbade1b2ddda650a403b"><td class="mdescLeft">&#160;</td><td class="mdescRight">return true if we have shader jobs in any state shader jobs are removed when they are applied to the gamethreadshadermap accessable from gamethread <br /></td></tr>
+<tr class="separator:a2e49db06a6b1bbade1b2ddda650a403b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33fb795f03a60d5ebdd316c7198ab376"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d06/classFShaderCompilingManager.html#a33fb795f03a60d5ebdd316c7198ab376">IsCompiling</a> () const</td></tr>
+<tr class="memdesc:a33fb795f03a60d5ebdd316c7198ab376"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether async compiling is happening.  <a href="../../d7/d06/classFShaderCompilingManager.html#a33fb795f03a60d5ebdd316c7198ab376">更多...</a><br /></td></tr>
+<tr class="separator:a33fb795f03a60d5ebdd316c7198ab376"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c310d330bf0a2bf7ad011bddf4e8e97"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d06/classFShaderCompilingManager.html#a6c310d330bf0a2bf7ad011bddf4e8e97">ProcessAsyncResults</a> (bool bLimitExecutionTime, bool bBlockOnGlobalShaderCompletion)</td></tr>
+<tr class="memdesc:a6c310d330bf0a2bf7ad011bddf4e8e97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Processes completed asynchronous shader maps, and assigns them to relevant materials.  <a href="../../d7/d06/classFShaderCompilingManager.html#a6c310d330bf0a2bf7ad011bddf4e8e97">更多...</a><br /></td></tr>
+<tr class="separator:a6c310d330bf0a2bf7ad011bddf4e8e97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a213184431f93fec0718ffa333f80d733"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d06/classFShaderCompilingManager.html#a213184431f93fec0718ffa333f80d733">ShouldDisplayCompilingNotification</a> () const</td></tr>
+<tr class="memdesc:a213184431f93fec0718ffa333f80d733"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether to display a notification that shader compiling is happening in the background.  <a href="../../d7/d06/classFShaderCompilingManager.html#a213184431f93fec0718ffa333f80d733">更多...</a><br /></td></tr>
+<tr class="separator:a213184431f93fec0718ffa333f80d733"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3663486d32d4f56def621191d28199e1"><td class="memItemLeft" align="right" valign="top"><a id="a3663486d32d4f56def621191d28199e1" name="a3663486d32d4f56def621191d28199e1"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>Shutdown</b> ()</td></tr>
+<tr class="memdesc:a3663486d32d4f56def621191d28199e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shutdown the shader compiler manager, this will shutdown immediately and not process any more shader compile requests. <br /></td></tr>
+<tr class="separator:a3663486d32d4f56def621191d28199e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a91aa0d24456c32ade1bf3e9cd0977a3c"><td class="memItemLeft" align="right" valign="top"><a id="a91aa0d24456c32ade1bf3e9cd0977a3c" name="a91aa0d24456c32ade1bf3e9cd0977a3c"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsShaderCompilerWorkerRunning</b> (<a class="el" href="../../dd/d59/structFProcHandle.html">FProcHandle</a> &amp;WorkerHandle)</td></tr>
+<tr class="memdesc:a91aa0d24456c32ade1bf3e9cd0977a3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the given shader compile worker is still running. <br /></td></tr>
+<tr class="separator:a91aa0d24456c32ade1bf3e9cd0977a3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:a6cee1a4a9b8c0ce8f09430f20cb20ade"><td class="memItemLeft" align="right" valign="top"><a id="a6cee1a4a9b8c0ce8f09430f20cb20ade" name="a6cee1a4a9b8c0ce8f09430f20cb20ade"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>FShaderCompileThreadRunnable</b></td></tr>
+<tr class="separator:a6cee1a4a9b8c0ce8f09430f20cb20ade"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Manager of asynchronous and parallel shader compilation. </p>
+<p >This class contains an interface to enqueue and retreive asynchronous shader jobs, and manages a <a class="el" href="../../df/d8d/classFShaderCompileThreadRunnable.html" title="Shader compiling thread This runs in the background while UE4 is running, launches shader compile wor...">FShaderCompileThreadRunnable</a>. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a93e2f679e2a8ec27a408fddc57872232" name="a93e2f679e2a8ec27a408fddc57872232"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93e2f679e2a8ec27a408fddc57872232">&#9670;&#160;</a></span>AddJobs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API void FShaderCompilingManager::AddJobs </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d52/classFShaderCommonCompileJob.html">FShaderCommonCompileJob</a>, ESPMode::ThreadSafe &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>NewJobs</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bOptimizeForLowLatency</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bRecreateComponentRenderStateOnCompletion</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td>
+          <td class="paramname"><em>MaterialBasePath</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td>
+          <td class="paramname"><em>PermutationString</em> = <code><a class="el" href="../../df/dc0/classFString.html">FString</a>(&quot;&quot;)</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bSkipResultProcessing</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds shader jobs to be asynchronously compiled. </p>
+<p >FinishCompilation or ProcessAsyncResults must be used to get the results. </p>
+
+</div>
+</div>
+<a id="a2672e1e32d0915e1821958a276cf6e97" name="a2672e1e32d0915e1821958a276cf6e97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2672e1e32d0915e1821958a276cf6e97">&#9670;&#160;</a></span>FinishAllCompilation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API void FShaderCompilingManager::FinishAllCompilation </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Blocks until completion of all async shader compiling, and assigns shader maps to relevant materials. </p>
+<p >This should be called before exit if the DDC needs to be made up to date. </p>
+
+</div>
+</div>
+<a id="adb234c37552b1470704fdcc741d676ec" name="adb234c37552b1470704fdcc741d676ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb234c37552b1470704fdcc741d676ec">&#9670;&#160;</a></span>FinishCompilation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API void FShaderCompilingManager::FinishCompilation </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>MaterialName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>ShaderMapIdsToFinishCompiling</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Blocks until completion of the requested shader maps. </p>
+<p ><br  />
+ This will not assign the shader map to any materials, the caller is responsible for that. </p>
+
+</div>
+</div>
+<a id="acc42213655925a9e2b6b79a492c91f30" name="acc42213655925a9e2b6b79a492c91f30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc42213655925a9e2b6b79a492c91f30">&#9670;&#160;</a></span>GetNumRemainingJobs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 FShaderCompilingManager::GetNumRemainingJobs </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the number of outstanding compile jobs. </p>
+<p >Note: This is dependent on NumOutstandingJobs which is updated from another thread, so the results are non-deterministic. </p>
+
+</div>
+</div>
+<a id="a33fb795f03a60d5ebdd316c7198ab376" name="a33fb795f03a60d5ebdd316c7198ab376"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33fb795f03a60d5ebdd316c7198ab376">&#9670;&#160;</a></span>IsCompiling()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FShaderCompilingManager::IsCompiling </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns whether async compiling is happening. </p>
+<p >Note: This is dependent on NumOutstandingJobs which is updated from another thread, so the results are non-deterministic. </p>
+
+</div>
+</div>
+<a id="a6c310d330bf0a2bf7ad011bddf4e8e97" name="a6c310d330bf0a2bf7ad011bddf4e8e97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c310d330bf0a2bf7ad011bddf4e8e97">&#9670;&#160;</a></span>ProcessAsyncResults()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API void FShaderCompilingManager::ProcessAsyncResults </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bLimitExecutionTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bBlockOnGlobalShaderCompletion</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Processes completed asynchronous shader maps, and assigns them to relevant materials. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bLimitExecutionTime</td><td>- When enabled, ProcessAsyncResults will be bandwidth throttled by ProcessGameThreadTargetTime, to limit hitching. ProcessAsyncResults will then have to be called often to finish all shader maps (eg from Tick). Otherwise, all compiled shader maps will be processed. </td></tr>
+    <tr><td class="paramname">bBlockOnGlobalShaderCompletion</td><td>- When enabled, ProcessAsyncResults will block until global shader maps are complete. This must be done before using global shaders for rendering. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a213184431f93fec0718ffa333f80d733" name="a213184431f93fec0718ffa333f80d733"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a213184431f93fec0718ffa333f80d733">&#9670;&#160;</a></span>ShouldDisplayCompilingNotification()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FShaderCompilingManager::ShouldDisplayCompilingNotification </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns whether to display a notification that shader compiling is happening in the background. </p>
+<p >Note: This is dependent on NumOutstandingJobs which is updated from another thread, so the results are non-deterministic. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ShaderCompiler.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

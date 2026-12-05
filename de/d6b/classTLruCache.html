@@ -1,0 +1,989 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: TLruCache&lt; KeyType, ValueType, KeyComp &gt; 模板类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">类</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="../../d4/d2c/classTLruCache-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">TLruCache&lt; KeyType, ValueType, KeyComp &gt; 模板类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implements a Least Recently Used (LRU) cache.  
+ <a href="../../de/d6b/classTLruCache.html#details">更多...</a></p>
+
+<p><code>#include &lt;LruCache.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d9e/classTLruCache_1_1TBaseIterator.html">TBaseIterator</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base class for cache iterators.  <a href="../../da/d9e/classTLruCache_1_1TBaseIterator.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d16/classTLruCache_1_1TConstIterator.html">TConstIterator</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache iterator (const).  <a href="../../de/d16/classTLruCache_1_1TConstIterator.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d0f/classTLruCache_1_1TIterator.html">TIterator</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache iterator.  <a href="../../d4/d0f/classTLruCache_1_1TIterator.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a28720e8d4e8429b70889a2f3a7cfea56"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a28720e8d4e8429b70889a2f3a7cfea56">Add</a> (const KeyType &amp;Key, const ValueType &amp;Value)</td></tr>
+<tr class="memdesc:a28720e8d4e8429b70889a2f3a7cfea56"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add an entry to the cache.  <a href="../../de/d6b/classTLruCache.html#a28720e8d4e8429b70889a2f3a7cfea56">更多...</a><br /></td></tr>
+<tr class="separator:a28720e8d4e8429b70889a2f3a7cfea56"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83c122f72fac0d03c7afd7546b703adb"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a83c122f72fac0d03c7afd7546b703adb">Contains</a> (const KeyType &amp;Key) const</td></tr>
+<tr class="memdesc:a83c122f72fac0d03c7afd7546b703adb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether an entry with the specified key is in the cache.  <a href="../../de/d6b/classTLruCache.html#a83c122f72fac0d03c7afd7546b703adb">更多...</a><br /></td></tr>
+<tr class="separator:a83c122f72fac0d03c7afd7546b703adb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa844fa7f2c848130d0da3723b106daa2"><td class="memTemplParams" colspan="2">template&lt;typename Predicate &gt; </td></tr>
+<tr class="memitem:aa844fa7f2c848130d0da3723b106daa2"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#aa844fa7f2c848130d0da3723b106daa2">ContainsByPredicate</a> (Predicate Pred) const</td></tr>
+<tr class="memdesc:aa844fa7f2c848130d0da3723b106daa2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether an entry for which a predicate returns true is in the cache.  <a href="../../de/d6b/classTLruCache.html#aa844fa7f2c848130d0da3723b106daa2">更多...</a><br /></td></tr>
+<tr class="separator:aa844fa7f2c848130d0da3723b106daa2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a575b822e1ce1117edb2f5dc9e7e098e0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a575b822e1ce1117edb2f5dc9e7e098e0">Empty</a> (int32 InMaxNumElements=0)</td></tr>
+<tr class="memdesc:a575b822e1ce1117edb2f5dc9e7e098e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Empty the cache.  <a href="../../de/d6b/classTLruCache.html#a575b822e1ce1117edb2f5dc9e7e098e0">更多...</a><br /></td></tr>
+<tr class="separator:a575b822e1ce1117edb2f5dc9e7e098e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2f9aa71f864d5686d1f4fb729bfd73e"><td class="memTemplParams" colspan="2">template&lt;typename Predicate &gt; </td></tr>
+<tr class="memitem:ab2f9aa71f864d5686d1f4fb729bfd73e"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; ValueType &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#ab2f9aa71f864d5686d1f4fb729bfd73e">FilterByPredicate</a> (Predicate Pred) const</td></tr>
+<tr class="memdesc:ab2f9aa71f864d5686d1f4fb729bfd73e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filter the entries in the cache using a predicate.  <a href="../../de/d6b/classTLruCache.html#ab2f9aa71f864d5686d1f4fb729bfd73e">更多...</a><br /></td></tr>
+<tr class="separator:ab2f9aa71f864d5686d1f4fb729bfd73e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d63d177eb5ab07390ac642dc6ea0389"><td class="memItemLeft" align="right" valign="top">FORCEINLINE const ValueType *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a1d63d177eb5ab07390ac642dc6ea0389">Find</a> (const KeyType &amp;Key) const</td></tr>
+<tr class="memdesc:a1d63d177eb5ab07390ac642dc6ea0389"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the value of the entry with the specified key.  <a href="../../de/d6b/classTLruCache.html#a1d63d177eb5ab07390ac642dc6ea0389">更多...</a><br /></td></tr>
+<tr class="separator:a1d63d177eb5ab07390ac642dc6ea0389"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad2e9b5798f963780a3afb5ad955c02da"><td class="memItemLeft" align="right" valign="top">const ValueType *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#ad2e9b5798f963780a3afb5ad955c02da">FindAndTouch</a> (const KeyType &amp;Key)</td></tr>
+<tr class="memdesc:ad2e9b5798f963780a3afb5ad955c02da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the value of the entry with the specified key and mark it as the most recently used.  <a href="../../de/d6b/classTLruCache.html#ad2e9b5798f963780a3afb5ad955c02da">更多...</a><br /></td></tr>
+<tr class="separator:ad2e9b5798f963780a3afb5ad955c02da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d35955cbddfb06004e8d5c73bc30181"><td class="memItemLeft" align="right" valign="top">const ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a9d35955cbddfb06004e8d5c73bc30181">FindAndTouchChecked</a> (const KeyType &amp;Key)</td></tr>
+<tr class="memdesc:a9d35955cbddfb06004e8d5c73bc30181"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the value of the entry with the specified key and mark it as the most recently used.  <a href="../../de/d6b/classTLruCache.html#a9d35955cbddfb06004e8d5c73bc30181">更多...</a><br /></td></tr>
+<tr class="separator:a9d35955cbddfb06004e8d5c73bc30181"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94a324dd5bc17b6f0d1714901c2c7e72"><td class="memItemLeft" align="right" valign="top">ValueType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a94a324dd5bc17b6f0d1714901c2c7e72">FindAndTouchRef</a> (const KeyType &amp;Key)</td></tr>
+<tr class="memdesc:a94a324dd5bc17b6f0d1714901c2c7e72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the value of the entry with the specified key and mark it as the most recently used.  <a href="../../de/d6b/classTLruCache.html#a94a324dd5bc17b6f0d1714901c2c7e72">更多...</a><br /></td></tr>
+<tr class="separator:a94a324dd5bc17b6f0d1714901c2c7e72"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a599a526396172d31e9c4b4adba49443b"><td class="memTemplParams" colspan="2">template&lt;typename Predicate &gt; </td></tr>
+<tr class="memitem:a599a526396172d31e9c4b4adba49443b"><td class="memTemplItemLeft" align="right" valign="top">const ValueType *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a599a526396172d31e9c4b4adba49443b">FindByPredicate</a> (Predicate Pred) const</td></tr>
+<tr class="memdesc:a599a526396172d31e9c4b4adba49443b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the value of an entry using a predicate.  <a href="../../de/d6b/classTLruCache.html#a599a526396172d31e9c4b4adba49443b">更多...</a><br /></td></tr>
+<tr class="separator:a599a526396172d31e9c4b4adba49443b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2c6212391a5318cb74518fd7ef44082e"><td class="memItemLeft" align="right" valign="top">FORCEINLINE const ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a2c6212391a5318cb74518fd7ef44082e">FindChecked</a> (const KeyType &amp;Key) const</td></tr>
+<tr class="memdesc:a2c6212391a5318cb74518fd7ef44082e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the value of the entry with the specified key.  <a href="../../de/d6b/classTLruCache.html#a2c6212391a5318cb74518fd7ef44082e">更多...</a><br /></td></tr>
+<tr class="separator:a2c6212391a5318cb74518fd7ef44082e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae9023d5051960792150ce45a3b106814"><td class="memItemLeft" align="right" valign="top">FORCEINLINE ValueType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#ae9023d5051960792150ce45a3b106814">FindRef</a> (const KeyType &amp;Key) const</td></tr>
+<tr class="memdesc:ae9023d5051960792150ce45a3b106814"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the value of the entry with the specified key.  <a href="../../de/d6b/classTLruCache.html#ae9023d5051960792150ce45a3b106814">更多...</a><br /></td></tr>
+<tr class="separator:ae9023d5051960792150ce45a3b106814"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b43c00891d3bb1a57bde490c17ee538"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a3b43c00891d3bb1a57bde490c17ee538">GetKeys</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; KeyType &gt; &amp;OutKeys) const</td></tr>
+<tr class="memdesc:a3b43c00891d3bb1a57bde490c17ee538"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the keys of all cached entries.  <a href="../../de/d6b/classTLruCache.html#a3b43c00891d3bb1a57bde490c17ee538">更多...</a><br /></td></tr>
+<tr class="separator:a3b43c00891d3bb1a57bde490c17ee538"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8d790841aebb6fce7c03b62a6f7d09e4"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a8d790841aebb6fce7c03b62a6f7d09e4">Max</a> () const</td></tr>
+<tr class="memdesc:a8d790841aebb6fce7c03b62a6f7d09e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the maximum number of entries in the cache.  <a href="../../de/d6b/classTLruCache.html#a8d790841aebb6fce7c03b62a6f7d09e4">更多...</a><br /></td></tr>
+<tr class="separator:a8d790841aebb6fce7c03b62a6f7d09e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae9dabe93fc42e0454799f4b84ef0c775"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#ae9dabe93fc42e0454799f4b84ef0c775">Num</a> () const</td></tr>
+<tr class="memdesc:ae9dabe93fc42e0454799f4b84ef0c775"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of entries in the cache.  <a href="../../de/d6b/classTLruCache.html#ae9dabe93fc42e0454799f4b84ef0c775">更多...</a><br /></td></tr>
+<tr class="separator:ae9dabe93fc42e0454799f4b84ef0c775"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:add0afd8102de54fbc95e512b06fbbd0a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#add0afd8102de54fbc95e512b06fbbd0a">Remove</a> (const KeyType &amp;Key)</td></tr>
+<tr class="memdesc:add0afd8102de54fbc95e512b06fbbd0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all entries with the specified key from the cache.  <a href="../../de/d6b/classTLruCache.html#add0afd8102de54fbc95e512b06fbbd0a">更多...</a><br /></td></tr>
+<tr class="separator:add0afd8102de54fbc95e512b06fbbd0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a636ced94ab7d1f359a9731e03848c3e8"><td class="memTemplParams" colspan="2">template&lt;typename Predicate &gt; </td></tr>
+<tr class="memitem:a636ced94ab7d1f359a9731e03848c3e8"><td class="memTemplItemLeft" align="right" valign="top">int32&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a636ced94ab7d1f359a9731e03848c3e8">RemoveByPredicate</a> (Predicate Pred)</td></tr>
+<tr class="memdesc:a636ced94ab7d1f359a9731e03848c3e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all entries using a predicate.  <a href="../../de/d6b/classTLruCache.html#a636ced94ab7d1f359a9731e03848c3e8">更多...</a><br /></td></tr>
+<tr class="separator:a636ced94ab7d1f359a9731e03848c3e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10c72139507343d548bb059f3d645642"><td class="memItemLeft" align="right" valign="top">FORCEINLINE ValueType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a10c72139507343d548bb059f3d645642">RemoveLeastRecent</a> ()</td></tr>
+<tr class="memdesc:a10c72139507343d548bb059f3d645642"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove and return the least recent element from the cache.  <a href="../../de/d6b/classTLruCache.html#a10c72139507343d548bb059f3d645642">更多...</a><br /></td></tr>
+<tr class="separator:a10c72139507343d548bb059f3d645642"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d2957ba682054ba70941edbab28718b"><td class="memItemLeft" align="right" valign="top"><a id="a7d2957ba682054ba70941edbab28718b" name="a7d2957ba682054ba70941edbab28718b"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TLruCache</b> ()</td></tr>
+<tr class="memdesc:a7d2957ba682054ba70941edbab28718b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor (empty cache that cannot hold any values). <br /></td></tr>
+<tr class="separator:a7d2957ba682054ba70941edbab28718b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4437dc21f6e9606c1a0594aae3d96173"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a4437dc21f6e9606c1a0594aae3d96173">TLruCache</a> (int32 InMaxNumElements)</td></tr>
+<tr class="memdesc:a4437dc21f6e9606c1a0594aae3d96173"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create and initialize a new instance.  <a href="../../de/d6b/classTLruCache.html#a4437dc21f6e9606c1a0594aae3d96173">更多...</a><br /></td></tr>
+<tr class="separator:a4437dc21f6e9606c1a0594aae3d96173"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a355a5d742e7c3f0f2da99737627606"><td class="memItemLeft" align="right" valign="top"><a id="a3a355a5d742e7c3f0f2da99737627606" name="a3a355a5d742e7c3f0f2da99737627606"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>~TLruCache</b> ()</td></tr>
+<tr class="memdesc:a3a355a5d742e7c3f0f2da99737627606"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor. <br /></td></tr>
+<tr class="separator:a3a355a5d742e7c3f0f2da99737627606"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a007487a40d42a413dae892ebaab9355d"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a007487a40d42a413dae892ebaab9355d">MarkAsRecent</a> (FCacheEntry &amp;Entry)</td></tr>
+<tr class="memdesc:a007487a40d42a413dae892ebaab9355d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mark the given entry as recently used.  <a href="../../de/d6b/classTLruCache.html#a007487a40d42a413dae892ebaab9355d">更多...</a><br /></td></tr>
+<tr class="separator:a007487a40d42a413dae892ebaab9355d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c104806d158eb08f3771e4c74a1e729"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d6b/classTLruCache.html#a5c104806d158eb08f3771e4c74a1e729">Remove</a> (FCacheEntry *Entry)</td></tr>
+<tr class="memdesc:a5c104806d158eb08f3771e4c74a1e729"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the specified entry from the cache.  <a href="../../de/d6b/classTLruCache.html#a5c104806d158eb08f3771e4c74a1e729">更多...</a><br /></td></tr>
+<tr class="separator:a5c104806d158eb08f3771e4c74a1e729"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename KeyType, typename ValueType, typename KeyComp = DefaultKeyComparer&lt;KeyType&gt;&gt;<br />
+class TLruCache&lt; KeyType, ValueType, KeyComp &gt;</div><p >Implements a Least Recently Used (LRU) cache. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">KeyType</td><td>The type of cache entry keys. </td></tr>
+    <tr><td class="paramname">ValueType</td><td>The type of cache entry values. </td></tr>
+    <tr><td class="paramname">KeyFuncs</td><td>Optional functions for comparing keys in the lookup set (see <a class="el" href="../../d8/d90/structBaseKeyFuncs.html" title="The base KeyFuncs type with some useful definitions for all KeyFuncs; meant to be derived from instea...">BaseKeyFuncs</a> in Set.h). </td></tr>
+  </table>
+  </dd>
+</dl>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a4437dc21f6e9606c1a0594aae3d96173" name="a4437dc21f6e9606c1a0594aae3d96173"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4437dc21f6e9606c1a0594aae3d96173">&#9670;&#160;</a></span>TLruCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;<a class="el" href="../../de/d6b/classTLruCache.html">::TLruCache</a> </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InMaxNumElements</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create and initialize a new instance. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InMaxNumElements</td><td>The maximum number of elements this cache can hold. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a28720e8d4e8429b70889a2f3a7cfea56" name="a28720e8d4e8429b70889a2f3a7cfea56"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28720e8d4e8429b70889a2f3a7cfea56">&#9670;&#160;</a></span>Add()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::Add </td>
+          <td>(</td>
+          <td class="paramtype">const KeyType &amp;&#160;</td>
+          <td class="paramname"><em>Key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const ValueType &amp;&#160;</td>
+          <td class="paramname"><em>Value</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add an entry to the cache. </p>
+<p >If an entry with the specified key already exists in the cache, the value of the existing entry will be updated. The added or updated entry will be marked as the most recently used one.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The entry's lookup key. </td></tr>
+    <tr><td class="paramname">Value</td><td>The entry's value. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#a575b822e1ce1117edb2f5dc9e7e098e0" title="Empty the cache.">Empty</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a1d63d177eb5ab07390ac642dc6ea0389" title="Find the value of the entry with the specified key.">Find</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a3b43c00891d3bb1a57bde490c17ee538" title="Find the keys of all cached entries.">GetKeys</a>, <a class="el" href="../../de/d6b/classTLruCache.html#add0afd8102de54fbc95e512b06fbbd0a" title="Remove all entries with the specified key from the cache.">Remove</a> </dd></dl>
+
+</div>
+</div>
+<a id="a83c122f72fac0d03c7afd7546b703adb" name="a83c122f72fac0d03c7afd7546b703adb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83c122f72fac0d03c7afd7546b703adb">&#9670;&#160;</a></span>Contains()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::Contains </td>
+          <td>(</td>
+          <td class="paramtype">const KeyType &amp;&#160;</td>
+          <td class="paramname"><em>Key</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check whether an entry with the specified key is in the cache. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key of the entry to check. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the entry is in the cache, false otherwise. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#a28720e8d4e8429b70889a2f3a7cfea56" title="Add an entry to the cache.">Add</a>, <a class="el" href="../../de/d6b/classTLruCache.html#aa844fa7f2c848130d0da3723b106daa2" title="Check whether an entry for which a predicate returns true is in the cache.">ContainsByPredicate</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a575b822e1ce1117edb2f5dc9e7e098e0" title="Empty the cache.">Empty</a>, <a class="el" href="../../de/d6b/classTLruCache.html#ab2f9aa71f864d5686d1f4fb729bfd73e" title="Filter the entries in the cache using a predicate.">FilterByPredicate</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a1d63d177eb5ab07390ac642dc6ea0389" title="Find the value of the entry with the specified key.">Find</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a3b43c00891d3bb1a57bde490c17ee538" title="Find the keys of all cached entries.">GetKeys</a>, <a class="el" href="../../de/d6b/classTLruCache.html#add0afd8102de54fbc95e512b06fbbd0a" title="Remove all entries with the specified key from the cache.">Remove</a> </dd></dl>
+
+</div>
+</div>
+<a id="aa844fa7f2c848130d0da3723b106daa2" name="aa844fa7f2c848130d0da3723b106daa2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa844fa7f2c848130d0da3723b106daa2">&#9670;&#160;</a></span>ContainsByPredicate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<div class="memtemplate">
+template&lt;typename Predicate &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::ContainsByPredicate </td>
+          <td>(</td>
+          <td class="paramtype">Predicate&#160;</td>
+          <td class="paramname"><em>Pred</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check whether an entry for which a predicate returns true is in the cache. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Pred</td><td>The predicate functor to apply to each entry. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if at least one matching entry is in the cache, false otherwise. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#a83c122f72fac0d03c7afd7546b703adb" title="Check whether an entry with the specified key is in the cache.">Contains</a>, <a class="el" href="../../de/d6b/classTLruCache.html#ab2f9aa71f864d5686d1f4fb729bfd73e" title="Filter the entries in the cache using a predicate.">FilterByPredicate</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a599a526396172d31e9c4b4adba49443b" title="Find the value of an entry using a predicate.">FindByPredicate</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a636ced94ab7d1f359a9731e03848c3e8" title="Remove all entries using a predicate.">RemoveByPredicate</a> </dd></dl>
+
+</div>
+</div>
+<a id="a575b822e1ce1117edb2f5dc9e7e098e0" name="a575b822e1ce1117edb2f5dc9e7e098e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a575b822e1ce1117edb2f5dc9e7e098e0">&#9670;&#160;</a></span>Empty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::Empty </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InMaxNumElements</em> = <code>0</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Empty the cache. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InMaxNumElements</td><td>The maximum number of elements this cache can hold (default = 0). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#a28720e8d4e8429b70889a2f3a7cfea56" title="Add an entry to the cache.">Add</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a1d63d177eb5ab07390ac642dc6ea0389" title="Find the value of the entry with the specified key.">Find</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a3b43c00891d3bb1a57bde490c17ee538" title="Find the keys of all cached entries.">GetKeys</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a8d790841aebb6fce7c03b62a6f7d09e4" title="Get the maximum number of entries in the cache.">Max</a>, <a class="el" href="../../de/d6b/classTLruCache.html#ae9dabe93fc42e0454799f4b84ef0c775" title="Get the number of entries in the cache.">Num</a>, <a class="el" href="../../de/d6b/classTLruCache.html#add0afd8102de54fbc95e512b06fbbd0a" title="Remove all entries with the specified key from the cache.">Remove</a> </dd></dl>
+
+</div>
+</div>
+<a id="ab2f9aa71f864d5686d1f4fb729bfd73e" name="ab2f9aa71f864d5686d1f4fb729bfd73e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2f9aa71f864d5686d1f4fb729bfd73e">&#9670;&#160;</a></span>FilterByPredicate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<div class="memtemplate">
+template&lt;typename Predicate &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; ValueType &gt; <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::FilterByPredicate </td>
+          <td>(</td>
+          <td class="paramtype">Predicate&#160;</td>
+          <td class="paramname"><em>Pred</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Filter the entries in the cache using a predicate. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Pred</td><td>The predicate functor to apply to each entry. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Collection of values for which the predicate returned true. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#aa844fa7f2c848130d0da3723b106daa2" title="Check whether an entry for which a predicate returns true is in the cache.">ContainsByPredicate</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a599a526396172d31e9c4b4adba49443b" title="Find the value of an entry using a predicate.">FindByPredicate</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a1d63d177eb5ab07390ac642dc6ea0389" title="Find the value of the entry with the specified key.">Find</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a636ced94ab7d1f359a9731e03848c3e8" title="Remove all entries using a predicate.">RemoveByPredicate</a> </dd></dl>
+
+</div>
+</div>
+<a id="a1d63d177eb5ab07390ac642dc6ea0389" name="a1d63d177eb5ab07390ac642dc6ea0389"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d63d177eb5ab07390ac642dc6ea0389">&#9670;&#160;</a></span>Find()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE const ValueType * <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::Find </td>
+          <td>(</td>
+          <td class="paramtype">const KeyType &amp;&#160;</td>
+          <td class="paramname"><em>Key</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the value of the entry with the specified key. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key of the entry to get. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the value, or nullptr if not found. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#a28720e8d4e8429b70889a2f3a7cfea56" title="Add an entry to the cache.">Add</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a83c122f72fac0d03c7afd7546b703adb" title="Check whether an entry with the specified key is in the cache.">Contains</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a575b822e1ce1117edb2f5dc9e7e098e0" title="Empty the cache.">Empty</a>, <a class="el" href="../../de/d6b/classTLruCache.html#ad2e9b5798f963780a3afb5ad955c02da" title="Find the value of the entry with the specified key and mark it as the most recently used.">FindAndTouch</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a3b43c00891d3bb1a57bde490c17ee538" title="Find the keys of all cached entries.">GetKeys</a>, <a class="el" href="../../de/d6b/classTLruCache.html#add0afd8102de54fbc95e512b06fbbd0a" title="Remove all entries with the specified key from the cache.">Remove</a> </dd></dl>
+
+</div>
+</div>
+<a id="ad2e9b5798f963780a3afb5ad955c02da" name="ad2e9b5798f963780a3afb5ad955c02da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2e9b5798f963780a3afb5ad955c02da">&#9670;&#160;</a></span>FindAndTouch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const ValueType * <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::FindAndTouch </td>
+          <td>(</td>
+          <td class="paramtype">const KeyType &amp;&#160;</td>
+          <td class="paramname"><em>Key</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the value of the entry with the specified key and mark it as the most recently used. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key of the entry to get. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the value, or nullptr if not found. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#a28720e8d4e8429b70889a2f3a7cfea56" title="Add an entry to the cache.">Add</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a83c122f72fac0d03c7afd7546b703adb" title="Check whether an entry with the specified key is in the cache.">Contains</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a575b822e1ce1117edb2f5dc9e7e098e0" title="Empty the cache.">Empty</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a1d63d177eb5ab07390ac642dc6ea0389" title="Find the value of the entry with the specified key.">Find</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a3b43c00891d3bb1a57bde490c17ee538" title="Find the keys of all cached entries.">GetKeys</a>, <a class="el" href="../../de/d6b/classTLruCache.html#add0afd8102de54fbc95e512b06fbbd0a" title="Remove all entries with the specified key from the cache.">Remove</a> </dd></dl>
+
+</div>
+</div>
+<a id="a9d35955cbddfb06004e8d5c73bc30181" name="a9d35955cbddfb06004e8d5c73bc30181"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d35955cbddfb06004e8d5c73bc30181">&#9670;&#160;</a></span>FindAndTouchChecked()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const ValueType &amp; <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::FindAndTouchChecked </td>
+          <td>(</td>
+          <td class="paramtype">const KeyType &amp;&#160;</td>
+          <td class="paramname"><em>Key</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the value of the entry with the specified key and mark it as the most recently used. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key of the entry to get. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the value, or triggers an assertion if the key does not exist. </dd></dl>
+
+</div>
+</div>
+<a id="a94a324dd5bc17b6f0d1714901c2c7e72" name="a94a324dd5bc17b6f0d1714901c2c7e72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94a324dd5bc17b6f0d1714901c2c7e72">&#9670;&#160;</a></span>FindAndTouchRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ValueType <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::FindAndTouchRef </td>
+          <td>(</td>
+          <td class="paramtype">const KeyType &amp;&#160;</td>
+          <td class="paramname"><em>Key</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the value of the entry with the specified key and mark it as the most recently used. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key of the entry to get. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Copy of the value, or the default value for the ValueType if the key does not exist. </dd></dl>
+
+</div>
+</div>
+<a id="a599a526396172d31e9c4b4adba49443b" name="a599a526396172d31e9c4b4adba49443b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a599a526396172d31e9c4b4adba49443b">&#9670;&#160;</a></span>FindByPredicate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<div class="memtemplate">
+template&lt;typename Predicate &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const ValueType * <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::FindByPredicate </td>
+          <td>(</td>
+          <td class="paramtype">Predicate&#160;</td>
+          <td class="paramname"><em>Pred</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the value of an entry using a predicate. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Pred</td><td>The predicate functor to apply to each entry. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A value for which the predicate returned true, or nullptr if not found. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#aa844fa7f2c848130d0da3723b106daa2" title="Check whether an entry for which a predicate returns true is in the cache.">ContainsByPredicate</a>, <a class="el" href="../../de/d6b/classTLruCache.html#ab2f9aa71f864d5686d1f4fb729bfd73e" title="Filter the entries in the cache using a predicate.">FilterByPredicate</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a636ced94ab7d1f359a9731e03848c3e8" title="Remove all entries using a predicate.">RemoveByPredicate</a> </dd></dl>
+
+</div>
+</div>
+<a id="a2c6212391a5318cb74518fd7ef44082e" name="a2c6212391a5318cb74518fd7ef44082e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c6212391a5318cb74518fd7ef44082e">&#9670;&#160;</a></span>FindChecked()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE const ValueType &amp; <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::FindChecked </td>
+          <td>(</td>
+          <td class="paramtype">const KeyType &amp;&#160;</td>
+          <td class="paramname"><em>Key</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the value of the entry with the specified key. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key of the entry to get. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Reference to the value, or triggers an assertion if the key does not exist. </dd></dl>
+
+</div>
+</div>
+<a id="ae9023d5051960792150ce45a3b106814" name="ae9023d5051960792150ce45a3b106814"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9023d5051960792150ce45a3b106814">&#9670;&#160;</a></span>FindRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE ValueType <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::FindRef </td>
+          <td>(</td>
+          <td class="paramtype">const KeyType &amp;&#160;</td>
+          <td class="paramname"><em>Key</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the value of the entry with the specified key. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key of the entry to get. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Copy of the value, or the default value for the ValueType if the key does not exist. </dd></dl>
+
+</div>
+</div>
+<a id="a3b43c00891d3bb1a57bde490c17ee538" name="a3b43c00891d3bb1a57bde490c17ee538"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b43c00891d3bb1a57bde490c17ee538">&#9670;&#160;</a></span>GetKeys()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::GetKeys </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; KeyType &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutKeys</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the keys of all cached entries. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutKeys</td><td>Will contain the collection of keys. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#a28720e8d4e8429b70889a2f3a7cfea56" title="Add an entry to the cache.">Add</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a575b822e1ce1117edb2f5dc9e7e098e0" title="Empty the cache.">Empty</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a1d63d177eb5ab07390ac642dc6ea0389" title="Find the value of the entry with the specified key.">Find</a> </dd></dl>
+
+</div>
+</div>
+<a id="a007487a40d42a413dae892ebaab9355d" name="a007487a40d42a413dae892ebaab9355d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a007487a40d42a413dae892ebaab9355d">&#9670;&#160;</a></span>MarkAsRecent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::MarkAsRecent </td>
+          <td>(</td>
+          <td class="paramtype">FCacheEntry &amp;&#160;</td>
+          <td class="paramname"><em>Entry</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Mark the given entry as recently used. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Entry</td><td>The entry to mark. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8d790841aebb6fce7c03b62a6f7d09e4" name="a8d790841aebb6fce7c03b62a6f7d09e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d790841aebb6fce7c03b62a6f7d09e4">&#9670;&#160;</a></span>Max()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int32 <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::Max </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the maximum number of entries in the cache. </p>
+<dl class="section return"><dt>返回</dt><dd>Maximum number of entries. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#a575b822e1ce1117edb2f5dc9e7e098e0" title="Empty the cache.">Empty</a>, <a class="el" href="../../de/d6b/classTLruCache.html#ae9dabe93fc42e0454799f4b84ef0c775" title="Get the number of entries in the cache.">Num</a> </dd></dl>
+
+</div>
+</div>
+<a id="ae9dabe93fc42e0454799f4b84ef0c775" name="ae9dabe93fc42e0454799f4b84ef0c775"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9dabe93fc42e0454799f4b84ef0c775">&#9670;&#160;</a></span>Num()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int32 <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::Num </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the number of entries in the cache. </p>
+<dl class="section return"><dt>返回</dt><dd>Number of entries. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#a575b822e1ce1117edb2f5dc9e7e098e0" title="Empty the cache.">Empty</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a8d790841aebb6fce7c03b62a6f7d09e4" title="Get the maximum number of entries in the cache.">Max</a> </dd></dl>
+
+</div>
+</div>
+<a id="add0afd8102de54fbc95e512b06fbbd0a" name="add0afd8102de54fbc95e512b06fbbd0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add0afd8102de54fbc95e512b06fbbd0a">&#9670;&#160;</a></span>Remove() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::Remove </td>
+          <td>(</td>
+          <td class="paramtype">const KeyType &amp;&#160;</td>
+          <td class="paramname"><em>Key</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove all entries with the specified key from the cache. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key of the entries to remove. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#a28720e8d4e8429b70889a2f3a7cfea56" title="Add an entry to the cache.">Add</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a575b822e1ce1117edb2f5dc9e7e098e0" title="Empty the cache.">Empty</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a1d63d177eb5ab07390ac642dc6ea0389" title="Find the value of the entry with the specified key.">Find</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a636ced94ab7d1f359a9731e03848c3e8" title="Remove all entries using a predicate.">RemoveByPredicate</a> </dd></dl>
+
+</div>
+</div>
+<a id="a5c104806d158eb08f3771e4c74a1e729" name="a5c104806d158eb08f3771e4c74a1e729"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c104806d158eb08f3771e4c74a1e729">&#9670;&#160;</a></span>Remove() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::Remove </td>
+          <td>(</td>
+          <td class="paramtype">FCacheEntry *&#160;</td>
+          <td class="paramname"><em>Entry</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove the specified entry from the cache. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Entry</td><td>The entry to remove. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a636ced94ab7d1f359a9731e03848c3e8" name="a636ced94ab7d1f359a9731e03848c3e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a636ced94ab7d1f359a9731e03848c3e8">&#9670;&#160;</a></span>RemoveByPredicate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<div class="memtemplate">
+template&lt;typename Predicate &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::RemoveByPredicate </td>
+          <td>(</td>
+          <td class="paramtype">Predicate&#160;</td>
+          <td class="paramname"><em>Pred</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove all entries using a predicate. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Pred</td><td>The predicate function to apply to each entry. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Number of removed entries. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/d6b/classTLruCache.html#aa844fa7f2c848130d0da3723b106daa2" title="Check whether an entry for which a predicate returns true is in the cache.">ContainsByPredicate</a>, <a class="el" href="../../de/d6b/classTLruCache.html#ab2f9aa71f864d5686d1f4fb729bfd73e" title="Filter the entries in the cache using a predicate.">FilterByPredicate</a>, <a class="el" href="../../de/d6b/classTLruCache.html#a599a526396172d31e9c4b4adba49443b" title="Find the value of an entry using a predicate.">FindByPredicate</a>, <a class="el" href="../../de/d6b/classTLruCache.html#add0afd8102de54fbc95e512b06fbbd0a" title="Remove all entries with the specified key from the cache.">Remove</a> </dd></dl>
+
+</div>
+</div>
+<a id="a10c72139507343d548bb059f3d645642" name="a10c72139507343d548bb059f3d645642"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10c72139507343d548bb059f3d645642">&#9670;&#160;</a></span>RemoveLeastRecent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename KeyComp  = DefaultKeyComparer&lt;KeyType&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE ValueType <a class="el" href="../../de/d6b/classTLruCache.html">TLruCache</a>&lt; KeyType, ValueType, KeyComp &gt;::RemoveLeastRecent </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove and return the least recent element from the cache. </p>
+<dl class="section return"><dt>返回</dt><dd>Copy of removed value. </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>LruCache.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

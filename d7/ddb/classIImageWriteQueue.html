@@ -1,0 +1,198 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IImageWriteQueue类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../dc/d1c/classIImageWriteQueue-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IImageWriteQueue类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Public interface for an asynchronous queue of work dedicated to writing images to disk  
+ <a href="../../d7/ddb/classIImageWriteQueue.html#details">更多...</a></p>
+
+<p><code>#include &lt;ImageWriteQueue.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ad9fa2e38236f2c51ecd9be4ea97ca284"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/d43/classTFuture.html">TFuture</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/ddb/classIImageWriteQueue.html#ad9fa2e38236f2c51ecd9be4ea97ca284">CreateFence</a> (const <a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void()&gt; &amp;InOnFenceReached=<a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void()&gt;())=0</td></tr>
+<tr class="memdesc:ad9fa2e38236f2c51ecd9be4ea97ca284"><td class="mdescLeft">&#160;</td><td class="mdescRight">(thread-safe) Create a fence at the current position in the queue.  <a href="../../d7/ddb/classIImageWriteQueue.html#ad9fa2e38236f2c51ecd9be4ea97ca284">更多...</a><br /></td></tr>
+<tr class="separator:ad9fa2e38236f2c51ecd9be4ea97ca284"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9096fadc929b9a97afa52c5efe1fd34"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/d43/classTFuture.html">TFuture</a>&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/ddb/classIImageWriteQueue.html#aa9096fadc929b9a97afa52c5efe1fd34">Enqueue</a> (TUniquePtr&lt; <a class="el" href="../../df/da7/classIImageWriteTaskBase.html">IImageWriteTaskBase</a> &gt; &amp;&amp;InTask, bool bInBlockIfAtCapacity=true)=0</td></tr>
+<tr class="memdesc:aa9096fadc929b9a97afa52c5efe1fd34"><td class="mdescLeft">&#160;</td><td class="mdescRight">(thread-safe) Enqueue a new asynchronous image write task.  <a href="../../d7/ddb/classIImageWriteQueue.html#aa9096fadc929b9a97afa52c5efe1fd34">更多...</a><br /></td></tr>
+<tr class="separator:aa9096fadc929b9a97afa52c5efe1fd34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:add5a67aa301b02fae16133ad4130703d"><td class="memItemLeft" align="right" valign="top"><a id="add5a67aa301b02fae16133ad4130703d" name="add5a67aa301b02fae16133ad4130703d"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetNumPendingTasks</b> () const =0</td></tr>
+<tr class="memdesc:add5a67aa301b02fae16133ad4130703d"><td class="mdescLeft">&#160;</td><td class="mdescRight">(thread-safe) Query the number of tasks currently pending or in progress <br /></td></tr>
+<tr class="separator:add5a67aa301b02fae16133ad4130703d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Public interface for an asynchronous queue of work dedicated to writing images to disk </p>
+<p >Concurrency metrics are controllable by ImageWriteQueue.MaxConcurrency and ImageWriteQueue.MaxQueueSize Dispatched tasks can contain callbacks that are called on the main thread when completed. It is possible to wait on completion of the current queue state by creating a 'fence' that can be waited upon </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ad9fa2e38236f2c51ecd9be4ea97ca284" name="ad9fa2e38236f2c51ecd9be4ea97ca284"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9fa2e38236f2c51ecd9be4ea97ca284">&#9670;&#160;</a></span>CreateFence()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/d43/classTFuture.html">TFuture</a>&lt; void &gt; IImageWriteQueue::CreateFence </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void()&gt; &amp;&#160;</td>
+          <td class="paramname"><em>InOnFenceReached</em> = <code><a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt;&#160;void()&gt;()</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>(thread-safe) Create a fence at the current position in the queue. </p>
+<p >The future and callback will be invoked when all existing tasks in the queue have been completed. </p><dl class="section note"><dt>注解</dt><dd>: Where the queue is empty, the future will be immediately fulfilled, and callback invoked on the next main thread tick.</dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InOnFenceReached</td><td>A callback to be invoked when the fence has been reached (ie <em>all</em> work ahead of it in the queue has been completed) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A future that is fulfilled when the current state of the queue has been completely finished </dd></dl>
+
+</div>
+</div>
+<a id="aa9096fadc929b9a97afa52c5efe1fd34" name="aa9096fadc929b9a97afa52c5efe1fd34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9096fadc929b9a97afa52c5efe1fd34">&#9670;&#160;</a></span>Enqueue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/d43/classTFuture.html">TFuture</a>&lt; bool &gt; IImageWriteQueue::Enqueue </td>
+          <td>(</td>
+          <td class="paramtype">TUniquePtr&lt; <a class="el" href="../../df/da7/classIImageWriteTaskBase.html">IImageWriteTaskBase</a> &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"><em>InTask</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bInBlockIfAtCapacity</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>(thread-safe) Enqueue a new asynchronous image write task. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InTask</td><td>A unique pointer to a task to perform on a thread when available. Pass with MoveTemp(). </td></tr>
+    <tr><td class="paramname">bInBlockIfAtCapacity</td><td>Wait until the number of pending tasks does not exceed the queue capacity. If false and the number of pending tasks does exceed, the function will return and will not enqueue the task. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A future to the completion state of the task (success or failure), or an invalid future in the case where the task could not be dispatched </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ImageWriteQueue.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

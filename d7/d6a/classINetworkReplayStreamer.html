@@ -1,0 +1,617 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: INetworkReplayStreamer类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d8/d8e/classINetworkReplayStreamer-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">INetworkReplayStreamer类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Generic interface for network replay streaming  
+ <a href="../../d7/d6a/classINetworkReplayStreamer.html#details">更多...</a></p>
+
+<p><code>#include &lt;NetworkReplayStreaming.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 INetworkReplayStreamer 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d7/d6a/classINetworkReplayStreamer.png" usemap="#INetworkReplayStreamer_map" alt=""/>
+  <map id="INetworkReplayStreamer_map" name="INetworkReplayStreamer_map">
+<area href="../../db/db3/classFHttpNetworkReplayStreamer.html" title="Http network replay streaming manager" alt="FHttpNetworkReplayStreamer" shape="rect" coords="0,56,217,80"/>
+<area href="../../de/df9/classFInMemoryNetworkReplayStreamer.html" title="Streamer that keeps all data in memory only" alt="FInMemoryNetworkReplayStreamer" shape="rect" coords="227,56,444,80"/>
+<area href="../../d8/d69/classFLocalFileNetworkReplayStreamer.html" title="Local file streamer that supports playback/recording to a single file on disk" alt="FLocalFileNetworkReplayStreamer" shape="rect" coords="454,56,671,80"/>
+<area href="../../d1/d15/classFNullNetworkReplayStreamer.html" title="Default streamer that goes straight to the HD" alt="FNullNetworkReplayStreamer" shape="rect" coords="681,56,898,80"/>
+<area href="../../d1/d78/classFSaveGameNetworkReplayStreamer.html" title="Local file streamer that supports playback/recording to files on disk, and transferring replays to an..." alt="FSaveGameNetworkReplayStreamer" shape="rect" coords="454,112,671,136"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a306f0cce13db9a16bf4cd184f5e761d2"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d6a/classINetworkReplayStreamer.html#a306f0cce13db9a16bf4cd184f5e761d2">AddUserToReplay</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;UserString)=0</td></tr>
+<tr class="memdesc:a306f0cce13db9a16bf4cd184f5e761d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a join-in-progress user to the set of users associated with the currently recording replay (if any)  <a href="../../d7/d6a/classINetworkReplayStreamer.html#a306f0cce13db9a16bf4cd184f5e761d2">更多...</a><br /></td></tr>
+<tr class="separator:a306f0cce13db9a16bf4cd184f5e761d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a01aca64ee2bdd0b2506d9c3b32a0428a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d6a/classINetworkReplayStreamer.html#a01aca64ee2bdd0b2506d9c3b32a0428a">DeleteFinishedStream</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;StreamName, const FDeleteFinishedStreamCallback &amp;Delegate)=0</td></tr>
+<tr class="memdesc:a01aca64ee2bdd0b2506d9c3b32a0428a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempts to delete the stream with the specified name.  <a href="../../d7/d6a/classINetworkReplayStreamer.html#a01aca64ee2bdd0b2506d9c3b32a0428a">更多...</a><br /></td></tr>
+<tr class="separator:a01aca64ee2bdd0b2506d9c3b32a0428a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe951a0638e870812aa072774184f75b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d6a/classINetworkReplayStreamer.html#abe951a0638e870812aa072774184f75b">EnumerateRecentStreams</a> (const FNetworkReplayVersion &amp;ReplayVersion, const int32 UserIndex, const FEnumerateStreamsCallback &amp;Delegate)=0</td></tr>
+<tr class="memdesc:abe951a0638e870812aa072774184f75b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves the streams that have been recently viewed.  <a href="../../d7/d6a/classINetworkReplayStreamer.html#abe951a0638e870812aa072774184f75b">更多...</a><br /></td></tr>
+<tr class="separator:abe951a0638e870812aa072774184f75b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a4b2f0fdad1d1f9f18f55fe02db86c8"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d6a/classINetworkReplayStreamer.html#a2a4b2f0fdad1d1f9f18f55fe02db86c8">EnumerateStreams</a> (const FNetworkReplayVersion &amp;ReplayVersion, const int32 UserIndex, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;MetaString, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;ExtraParms, const FEnumerateStreamsCallback &amp;Delegate)=0</td></tr>
+<tr class="memdesc:a2a4b2f0fdad1d1f9f18f55fe02db86c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves the streams that are available for viewing.  <a href="../../d7/d6a/classINetworkReplayStreamer.html#a2a4b2f0fdad1d1f9f18f55fe02db86c8">更多...</a><br /></td></tr>
+<tr class="separator:a2a4b2f0fdad1d1f9f18f55fe02db86c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1da3fb78db9e181450287c6d1e9f975d"><td class="memItemLeft" align="right" valign="top">virtual EStreamingOperationResult&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d6a/classINetworkReplayStreamer.html#a1da3fb78db9e181450287c6d1e9f975d">GetDemoPath</a> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;DemoPath) const =0</td></tr>
+<tr class="memdesc:a1da3fb78db9e181450287c6d1e9f975d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the current base directory where Demos are stored.  <a href="../../d7/d6a/classINetworkReplayStreamer.html#a1da3fb78db9e181450287c6d1e9f975d">更多...</a><br /></td></tr>
+<tr class="separator:a1da3fb78db9e181450287c6d1e9f975d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a449c6f5531c3cde4732075f33a56c01a"><td class="memItemLeft" align="right" valign="top"><a id="a449c6f5531c3cde4732075f33a56c01a" name="a449c6f5531c3cde4732075f33a56c01a"></a>
+virtual ENetworkReplayError::Type&#160;</td><td class="memItemRight" valign="bottom"><b>GetLastError</b> () const =0</td></tr>
+<tr class="memdesc:a449c6f5531c3cde4732075f33a56c01a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the last error that occurred while streaming replays <br /></td></tr>
+<tr class="separator:a449c6f5531c3cde4732075f33a56c01a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af1318f46e573b4cf86bb8be69f8fa416"><td class="memItemLeft" align="right" valign="top"><a id="af1318f46e573b4cf86bb8be69f8fa416" name="af1318f46e573b4cf86bb8be69f8fa416"></a>
+virtual uint32&#160;</td><td class="memItemRight" valign="bottom"><b>GetMaxFriendlyNameSize</b> () const =0</td></tr>
+<tr class="memdesc:af1318f46e573b4cf86bb8be69f8fa416"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the maximum size of the friendly name text for this streamer, or 0 for unlimited. <br /></td></tr>
+<tr class="separator:af1318f46e573b4cf86bb8be69f8fa416"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e529e30ba110bf2daaf476223941596"><td class="memItemLeft" align="right" valign="top"><a id="a2e529e30ba110bf2daaf476223941596" name="a2e529e30ba110bf2daaf476223941596"></a>
+virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetReplayID</b> () const =0</td></tr>
+<tr class="memdesc:a2e529e30ba110bf2daaf476223941596"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the active replay name <br /></td></tr>
+<tr class="separator:a2e529e30ba110bf2daaf476223941596"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae72d48b3654867c44e8e124f95825ff3"><td class="memItemLeft" align="right" valign="top"><a id="ae72d48b3654867c44e8e124f95825ff3" name="ae72d48b3654867c44e8e124f95825ff3"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsLive</b> () const =0</td></tr>
+<tr class="memdesc:ae72d48b3654867c44e8e124f95825ff3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the playing stream is currently in progress <br /></td></tr>
+<tr class="separator:ae72d48b3654867c44e8e124f95825ff3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac5c717e7dc19f310dc06504ecea9e862"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d6a/classINetworkReplayStreamer.html#ac5c717e7dc19f310dc06504ecea9e862">KeepReplay</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ReplayName, const bool bKeep, const FKeepReplayCallback &amp;Delegate)=0</td></tr>
+<tr class="memdesc:ac5c717e7dc19f310dc06504ecea9e862"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to commit a replay to permanent storage.  <a href="../../d7/d6a/classINetworkReplayStreamer.html#ac5c717e7dc19f310dc06504ecea9e862">更多...</a><br /></td></tr>
+<tr class="separator:ac5c717e7dc19f310dc06504ecea9e862"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61658af0d2acfead9d19fe0a275ddab1"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d6a/classINetworkReplayStreamer.html#a61658af0d2acfead9d19fe0a275ddab1">RenameReplay</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ReplayName, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;NewName, const FRenameReplayCallback &amp;Delegate)=0</td></tr>
+<tr class="memdesc:a61658af0d2acfead9d19fe0a275ddab1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to change the name of a replay.  <a href="../../d7/d6a/classINetworkReplayStreamer.html#a61658af0d2acfead9d19fe0a275ddab1">更多...</a><br /></td></tr>
+<tr class="separator:a61658af0d2acfead9d19fe0a275ddab1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1e72bdde2e44e76aee92ed307cb19a5"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d6a/classINetworkReplayStreamer.html#ab1e72bdde2e44e76aee92ed307cb19a5">RenameReplayFriendlyName</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ReplayName, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;NewFriendlyName, const FRenameReplayCallback &amp;Delegate)=0</td></tr>
+<tr class="memdesc:ab1e72bdde2e44e76aee92ed307cb19a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to change the friendly name of a replay.  <a href="../../d7/d6a/classINetworkReplayStreamer.html#ab1e72bdde2e44e76aee92ed307cb19a5">更多...</a><br /></td></tr>
+<tr class="separator:ab1e72bdde2e44e76aee92ed307cb19a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a59fda448a4730cac9577d93373b7a333"><td class="memItemLeft" align="right" valign="top">virtual EStreamingOperationResult&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d6a/classINetworkReplayStreamer.html#a59fda448a4730cac9577d93373b7a333">SetDemoPath</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;DemoPath)=0</td></tr>
+<tr class="memdesc:a59fda448a4730cac9577d93373b7a333"><td class="mdescLeft">&#160;</td><td class="mdescRight">Changes the base directory where Demos are stored.  <a href="../../d7/d6a/classINetworkReplayStreamer.html#a59fda448a4730cac9577d93373b7a333">更多...</a><br /></td></tr>
+<tr class="separator:a59fda448a4730cac9577d93373b7a333"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a77002fb2396ae46bcb8ea08623e2e833"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d6a/classINetworkReplayStreamer.html#a77002fb2396ae46bcb8ea08623e2e833">SetTimeBufferHintSeconds</a> (const float InTimeBufferHintSeconds)=0</td></tr>
+<tr class="memdesc:a77002fb2396ae46bcb8ea08623e2e833"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a hint for how much data needs to be kept in memory.  <a href="../../d7/d6a/classINetworkReplayStreamer.html#a77002fb2396ae46bcb8ea08623e2e833">更多...</a><br /></td></tr>
+<tr class="separator:a77002fb2396ae46bcb8ea08623e2e833"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Generic interface for network replay streaming </p>
+<p >When a delegate is provided as an argument, it is expected that the implementation calls that delegate upon completion, and indicates success / failure through an appropriate result type passed into the delegate. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a306f0cce13db9a16bf4cd184f5e761d2" name="a306f0cce13db9a16bf4cd184f5e761d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a306f0cce13db9a16bf4cd184f5e761d2">&#9670;&#160;</a></span>AddUserToReplay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void INetworkReplayStreamer::AddUserToReplay </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>UserString</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adds a join-in-progress user to the set of users associated with the currently recording replay (if any) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">UserString</td><td>a string that uniquely identifies the user, usually his or her <a class="el" href="../../d7/d7c/classFUniqueNetId.html" title="Abstraction of a profile service online Id The class is meant to be opaque">FUniqueNetId</a> </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../db/db3/classFHttpNetworkReplayStreamer.html#a262d6171fc867859078aff21562fcbd6">FHttpNetworkReplayStreamer</a>, <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#a22f532b9acd771e4370153fc7e634219">FInMemoryNetworkReplayStreamer</a>, <a class="el" href="../../d8/d69/classFLocalFileNetworkReplayStreamer.html#a2583eeb17e8352c141d455279078077d">FLocalFileNetworkReplayStreamer</a> , 以及 <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#a2121289d0a49fe3e71bb97e55a75569d">FNullNetworkReplayStreamer</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a01aca64ee2bdd0b2506d9c3b32a0428a" name="a01aca64ee2bdd0b2506d9c3b32a0428a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01aca64ee2bdd0b2506d9c3b32a0428a">&#9670;&#160;</a></span>DeleteFinishedStream()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void INetworkReplayStreamer::DeleteFinishedStream </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>StreamName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FDeleteFinishedStreamCallback &amp;&#160;</td>
+          <td class="paramname"><em>Delegate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Attempts to delete the stream with the specified name. </p>
+<p >May execute asynchronously.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">StreamName</td><td>The name of the stream to delete </td></tr>
+    <tr><td class="paramname">Delegate</td><td>A delegate that will be executed if bound when the delete operation completes </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../d1/d78/classFSaveGameNetworkReplayStreamer.html#a0a6e3850f29818c37c492485fd6fa403">FSaveGameNetworkReplayStreamer</a>, <a class="el" href="../../db/db3/classFHttpNetworkReplayStreamer.html#a6a1e5f1dc1221d19c2db534ef587bd6b">FHttpNetworkReplayStreamer</a>, <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#ad71cf028dee2d4db83becdb6fadac490">FInMemoryNetworkReplayStreamer</a>, <a class="el" href="../../d8/d69/classFLocalFileNetworkReplayStreamer.html#a7989f25af13d10ff74705cce89ca7f07">FLocalFileNetworkReplayStreamer</a> , 以及 <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#aa059c9091746195b694ad76234c0fc0f">FNullNetworkReplayStreamer</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="abe951a0638e870812aa072774184f75b" name="abe951a0638e870812aa072774184f75b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe951a0638e870812aa072774184f75b">&#9670;&#160;</a></span>EnumerateRecentStreams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void INetworkReplayStreamer::EnumerateRecentStreams </td>
+          <td>(</td>
+          <td class="paramtype">const FNetworkReplayVersion &amp;&#160;</td>
+          <td class="paramname"><em>ReplayVersion</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int32&#160;</td>
+          <td class="paramname"><em>UserIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FEnumerateStreamsCallback &amp;&#160;</td>
+          <td class="paramname"><em>Delegate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Retrieves the streams that have been recently viewed. </p>
+<p >May execute asynchronously.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Delegate</td><td>A delegate that will be executed if bound when the list of streams is available </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../db/db3/classFHttpNetworkReplayStreamer.html#a6f666ba9b7427d10895cbb6d00f5e9be">FHttpNetworkReplayStreamer</a>, <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#adbe93319cc5d23f1a8dda95614fc3c88">FInMemoryNetworkReplayStreamer</a>, <a class="el" href="../../d8/d69/classFLocalFileNetworkReplayStreamer.html#a156e32b7c4edfc39c93baeb202c33360">FLocalFileNetworkReplayStreamer</a>, <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#a8660e62e490c3cce51b6f1a0fd1fd56d">FNullNetworkReplayStreamer</a> , 以及 <a class="el" href="../../d1/d78/classFSaveGameNetworkReplayStreamer.html#a313b5d00511dd6173df35f53c94323c4">FSaveGameNetworkReplayStreamer</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a2a4b2f0fdad1d1f9f18f55fe02db86c8" name="a2a4b2f0fdad1d1f9f18f55fe02db86c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a4b2f0fdad1d1f9f18f55fe02db86c8">&#9670;&#160;</a></span>EnumerateStreams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void INetworkReplayStreamer::EnumerateStreams </td>
+          <td>(</td>
+          <td class="paramtype">const FNetworkReplayVersion &amp;&#160;</td>
+          <td class="paramname"><em>ReplayVersion</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int32&#160;</td>
+          <td class="paramname"><em>UserIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>MetaString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>ExtraParms</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FEnumerateStreamsCallback &amp;&#160;</td>
+          <td class="paramname"><em>Delegate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Retrieves the streams that are available for viewing. </p>
+<p >May execute asynchronously. Allows the caller to pass in a custom list of query parameters </p>
+
+<p>在 <a class="el" href="../../db/db3/classFHttpNetworkReplayStreamer.html#ada3fc71d31390472efe619099acd3154">FHttpNetworkReplayStreamer</a>, <a class="el" href="../../d8/d69/classFLocalFileNetworkReplayStreamer.html#a02487f77483d3a7053f8633be37e962b">FLocalFileNetworkReplayStreamer</a>, <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#a4027b7d0f648efa4bb759674cd830f51">FNullNetworkReplayStreamer</a>, <a class="el" href="../../d1/d78/classFSaveGameNetworkReplayStreamer.html#ab7f69bcf509a58b2a5cbea98d5fa4b86">FSaveGameNetworkReplayStreamer</a> , 以及 <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#a6ebe3fad2ea86153e488401a9bb1d098">FInMemoryNetworkReplayStreamer</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a1da3fb78db9e181450287c6d1e9f975d" name="a1da3fb78db9e181450287c6d1e9f975d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1da3fb78db9e181450287c6d1e9f975d">&#9670;&#160;</a></span>GetDemoPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual EStreamingOperationResult INetworkReplayStreamer::GetDemoPath </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>DemoPath</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the current base directory where Demos are stored. </p>
+<p >Note, this will always fail for streamers that don't support replays stored on disk. </p>
+
+<p>在 <a class="el" href="../../db/db3/classFHttpNetworkReplayStreamer.html#a05191d75ce974d7f872e38f67fb91bc6">FHttpNetworkReplayStreamer</a>, <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#a3cbc62f58b68c0e6ba72102983ee77ba">FInMemoryNetworkReplayStreamer</a>, <a class="el" href="../../d8/d69/classFLocalFileNetworkReplayStreamer.html#a286923cb0b6c9af78e213bcb4bfd3b72">FLocalFileNetworkReplayStreamer</a> , 以及 <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#a944cee60c16afb4cf96421c0219bfee9">FNullNetworkReplayStreamer</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="ac5c717e7dc19f310dc06504ecea9e862" name="ac5c717e7dc19f310dc06504ecea9e862"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5c717e7dc19f310dc06504ecea9e862">&#9670;&#160;</a></span>KeepReplay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void INetworkReplayStreamer::KeepReplay </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>ReplayName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>bKeep</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FKeepReplayCallback &amp;&#160;</td>
+          <td class="paramname"><em>Delegate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Used to commit a replay to permanent storage. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ReplayName</td><td>Name of the replay to keep. </td></tr>
+    <tr><td class="paramname">bKeep</td><td>Whether or not we actually want to keep this replay. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../db/db3/classFHttpNetworkReplayStreamer.html#acf60a7a7cd6a592694946c2624cd30dd">FHttpNetworkReplayStreamer</a>, <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#ae5fafd9a2525b0b2cdac1e88cfb56474">FInMemoryNetworkReplayStreamer</a>, <a class="el" href="../../d8/d69/classFLocalFileNetworkReplayStreamer.html#ae78bdabd2a94c406fe4077a29018cdac">FLocalFileNetworkReplayStreamer</a>, <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#a737114171245589515c0928bfae59b22">FNullNetworkReplayStreamer</a> , 以及 <a class="el" href="../../d1/d78/classFSaveGameNetworkReplayStreamer.html#ae96186317fcbecfeb9ce89191a655cee">FSaveGameNetworkReplayStreamer</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a61658af0d2acfead9d19fe0a275ddab1" name="a61658af0d2acfead9d19fe0a275ddab1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61658af0d2acfead9d19fe0a275ddab1">&#9670;&#160;</a></span>RenameReplay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void INetworkReplayStreamer::RenameReplay </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>ReplayName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>NewName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FRenameReplayCallback &amp;&#160;</td>
+          <td class="paramname"><em>Delegate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Used to change the name of a replay. </p>
+<p >Note, this <b>will</b> change the name used to refer to the replay (if successful).</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ReplayName</td><td>Name of the replay to rename. </td></tr>
+    <tr><td class="paramname">NewName</td><td>The new name for the replay. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../db/db3/classFHttpNetworkReplayStreamer.html#a78ff3d63f1110068b37ee3a4f5ef681f">FHttpNetworkReplayStreamer</a>, <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#a0d4ce1593c3d5b74be2988d22851a5fb">FInMemoryNetworkReplayStreamer</a>, <a class="el" href="../../d8/d69/classFLocalFileNetworkReplayStreamer.html#a64277b06165f2a7f1c71580d01f387ec">FLocalFileNetworkReplayStreamer</a>, <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#acdd89c0a628140bb37d7f29c6a04ab1e">FNullNetworkReplayStreamer</a> , 以及 <a class="el" href="../../d1/d78/classFSaveGameNetworkReplayStreamer.html#a25fa70af36e2ec94bd1790a8ab831f45">FSaveGameNetworkReplayStreamer</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="ab1e72bdde2e44e76aee92ed307cb19a5" name="ab1e72bdde2e44e76aee92ed307cb19a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1e72bdde2e44e76aee92ed307cb19a5">&#9670;&#160;</a></span>RenameReplayFriendlyName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void INetworkReplayStreamer::RenameReplayFriendlyName </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>ReplayName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>NewFriendlyName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FRenameReplayCallback &amp;&#160;</td>
+          <td class="paramname"><em>Delegate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Used to change the friendly name of a replay. </p>
+<p >Note, changing the friendly name <b>does not</b> change the name used to refer to replay.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ReplayName</td><td>Name of the replay to rename. </td></tr>
+    <tr><td class="paramname">NewFriendlyName</td><td>The new friendly name for the replay. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../db/db3/classFHttpNetworkReplayStreamer.html#aebbf180ecb0ab774cccaf6aacf450ed0">FHttpNetworkReplayStreamer</a>, <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#a83e3ddb564fcd04570d6d183a2deeb38">FInMemoryNetworkReplayStreamer</a>, <a class="el" href="../../d8/d69/classFLocalFileNetworkReplayStreamer.html#afefd6384a1c24508d0814e1923fc7000">FLocalFileNetworkReplayStreamer</a>, <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#a93aa1449e8c44870f6bb59f4c390ac04">FNullNetworkReplayStreamer</a> , 以及 <a class="el" href="../../d1/d78/classFSaveGameNetworkReplayStreamer.html#ab01d067444469a9fd93ca89724757420">FSaveGameNetworkReplayStreamer</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a59fda448a4730cac9577d93373b7a333" name="a59fda448a4730cac9577d93373b7a333"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59fda448a4730cac9577d93373b7a333">&#9670;&#160;</a></span>SetDemoPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual EStreamingOperationResult INetworkReplayStreamer::SetDemoPath </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>DemoPath</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Changes the base directory where Demos are stored. </p>
+<p >Note, this will always fail for streamers that don't support replays stored on disk. This method should not be called after StartStreaming, or while async operations are pending on a streamer. </p>
+
+<p>在 <a class="el" href="../../db/db3/classFHttpNetworkReplayStreamer.html#ae27c3188e101e9676c1cace4b342586e">FHttpNetworkReplayStreamer</a>, <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#a3856e78ff012a4f72179b5290baffdd2">FInMemoryNetworkReplayStreamer</a>, <a class="el" href="../../d8/d69/classFLocalFileNetworkReplayStreamer.html#a5a86704a0f32b836149796fbb22ec0a4">FLocalFileNetworkReplayStreamer</a> , 以及 <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#ac9f058bf140c754f4922d9ccffa9564b">FNullNetworkReplayStreamer</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a77002fb2396ae46bcb8ea08623e2e833" name="a77002fb2396ae46bcb8ea08623e2e833"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77002fb2396ae46bcb8ea08623e2e833">&#9670;&#160;</a></span>SetTimeBufferHintSeconds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void INetworkReplayStreamer::SetTimeBufferHintSeconds </td>
+          <td>(</td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>InTimeBufferHintSeconds</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets a hint for how much data needs to be kept in memory. </p>
+<p >If set to a value greater than zero, a streamer implementation may free any in-memory data that would be required to go to a time before the beginning of the buffer. </p>
+
+<p>在 <a class="el" href="../../db/db3/classFHttpNetworkReplayStreamer.html#a3c09d679f2dffbe452fad56a93d6fa50">FHttpNetworkReplayStreamer</a>, <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#afecb1918edffdafd052b140bdebe2658">FInMemoryNetworkReplayStreamer</a>, <a class="el" href="../../d8/d69/classFLocalFileNetworkReplayStreamer.html#a6f9c72584c05d24d334c802b72cd707d">FLocalFileNetworkReplayStreamer</a> , 以及 <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#a2d4279605e9d27dc6fb8ca006202fb03">FNullNetworkReplayStreamer</a> 内被实现.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>NetworkReplayStreaming.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

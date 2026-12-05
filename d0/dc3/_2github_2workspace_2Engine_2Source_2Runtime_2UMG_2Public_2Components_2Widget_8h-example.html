@@ -1,0 +1,1238 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: /github/workspace/Engine/Source/Runtime/UMG/Public/Components/Widget.h</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">/github/workspace/Engine/Source/Runtime/UMG/Public/Components/Widget.h</div></div>
+</div><!--header-->
+<div class="contents">
+<p >Gets the underlying slate widget or constructs it if it doesn't exist.</p>
+<p >Gets the underlying slate widget or constructs it if it doesn't exist.</p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ConstructMethod</td><td>allows the caller to specify a custom constructor that will be provided the default parameters we use to construct the slate widget, this allows the caller to construct derived types of <a class="el" href="../../d4/dc2/classSObjectWidget.html" title="The SObjectWidget allows UMG to insert an SWidget into the hierarchy that manages the lifetime of the...">SObjectWidget</a> in cases where additional functionality at the slate level is desirable. <br  />
+</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>class SObjectWidgetCustom : public <a class="el" href="../../d4/dc2/classSObjectWidget.html" title="The SObjectWidget allows UMG to insert an SWidget into the hierarchy that manages the lifetime of the...">SObjectWidget</a>, public IMixinBehavior { }</p>
+<p >Widget-&gt;TakeDerivedWidget&lt;SObjectWidgetCustom&gt;( []( UUserWidget* Widget, <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef&lt;SWidget&gt;</a> Content ) { return SNew( SObjectWidgetCustom, Widget ) [ Content ]; });</p>
+<div class="fragment"><div class="line"><span class="comment">// Copyright Epic Games, Inc. All Rights Reserved.</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#pragma once</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#include &quot;CoreMinimal.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;UObject/ObjectMacros.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Misc/Attribute.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Templates/SubclassOf.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;UObject/ScriptMacros.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Styling/SlateColor.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Layout/Visibility.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Layout/Geometry.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Widgets/SWidget.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Types/SlateStructs.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Components/Visual.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Styling/SlateBrush.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;UObject/TextProperty.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Components/SlateWrapperTypes.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Slate/WidgetTransform.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;UObject/UObjectThreadContext.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;GameFramework/PlayerController.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;Blueprint/WidgetNavigation.h&quot;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#include &quot;Widget.generated.h&quot;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">class </span><a id="_a0" name="_a0"></a><a class="code hl_class" href="../../df/d0b/classULocalPlayer.html">ULocalPlayer</a>;</div>
+<div class="line"><span class="keyword">class </span><a id="_a1" name="_a1"></a><a class="code hl_class" href="../../d4/dc2/classSObjectWidget.html">SObjectWidget</a>;</div>
+<div class="line"><span class="keyword">class </span><a id="_a2" name="_a2"></a><a class="code hl_class" href="../../de/dc7/classUPanelSlot.html">UPanelSlot</a>;</div>
+<div class="line"><span class="keyword">class </span>UPropertyBinding;</div>
+<div class="line"><span class="keyword">class </span><a id="_a3" name="_a3"></a><a class="code hl_class" href="../../da/d52/classUUserWidget.html">UUserWidget</a>;</div>
+<div class="line"><span class="keyword">struct </span>FDynamicPropertyPath;</div>
+<div class="line"><span class="keyword">enum class</span> ECheckBoxState : uint8;</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">namespace </span>UMWidget</div>
+<div class="line">{</div>
+<div class="line">    <span class="comment">// valid keywords for the UCLASS macro</span></div>
+<div class="line">    <span class="keyword">enum</span></div>
+<div class="line">    {</div>
+<div class="line">        <span class="comment">// [ClassMetadata] [PropertyMetadata] Specifies the base class by which to filter available entry classes within DynamicEntryBox and any ListViewBase.</span></div>
+<div class="line">        EntryClass,</div>
+<div class="line"> </div>
+<div class="line">        <span class="comment">// [ClassMetadata] [PropertyMetadata] Specifies the base class by which to filter available entry classes within DynamicEntryBox and any ListViewBase.</span></div>
+<div class="line">        EntryInterface,</div>
+<div class="line">    };</div>
+<div class="line"> </div>
+<div class="line">    <span class="comment">// valid metadata keywords for the UPROPERTY macro</span></div>
+<div class="line">    <span class="keyword">enum</span></div>
+<div class="line">    {</div>
+<div class="line">        <span class="comment">// [PropertyMetadata] This property if changed will rebuild the widget designer preview.  Use sparingly, try to update most properties by</span></div>
+<div class="line">        <span class="comment">// setting them in the SynchronizeProperties function.</span></div>
+<div class="line">        <span class="comment">// UPROPERTY(meta=(DesignerRebuild))</span></div>
+<div class="line">        DesignerRebuild,</div>
+<div class="line"> </div>
+<div class="line">        <span class="comment">// [PropertyMetadata] This property requires a widget be bound to it in the designer.  Allows easy native access to designer defined controls.</span></div>
+<div class="line">        <span class="comment">// UPROPERTY(meta=(BindWidget))</span></div>
+<div class="line">        BindWidget,</div>
+<div class="line"> </div>
+<div class="line">        <span class="comment">// [PropertyMetadata] This property optionally allows a widget be bound to it in the designer.  Allows easy native access to designer defined controls.</span></div>
+<div class="line">        <span class="comment">// UPROPERTY(meta=(BindWidgetOptional))</span></div>
+<div class="line">        BindWidgetOptional,</div>
+<div class="line"> </div>
+<div class="line">        <span class="comment">// [PropertyMetadata] This property optionally allows a widget be bound to it in the designer.  Allows easy native access to designer defined controls.</span></div>
+<div class="line">        <span class="comment">// UPROPERTY(meta=(BindWidget, OptionalWidget=true))</span></div>
+<div class="line">        OptionalWidget,</div>
+<div class="line"> </div>
+<div class="line">        <span class="comment">// [PropertyMetadata] This property requires a widget animation be bound to it in the designer.  Allows easy native access to designer defined animations.</span></div>
+<div class="line">        <span class="comment">// UPROPERTY(meta=(BindWidgetAnim))</span></div>
+<div class="line">        BindWidgetAnim,</div>
+<div class="line"> </div>
+<div class="line">        <span class="comment">// [PropertyMetadata] This property optionally allows a animation widget be bound to it in the designer.  Allows easy native access to designer defined animation.</span></div>
+<div class="line">        <span class="comment">// UPROPERTY(meta=(BindWidgetAnimOptional))</span></div>
+<div class="line">        BindWidgetAnimOptional,</div>
+<div class="line"> </div>
+<div class="line">        <span class="comment">// [PropertyMetadata] Exposes a dynamic delegate property in the details panel for the widget.</span></div>
+<div class="line">        <span class="comment">// UPROPERTY(meta=(IsBindableEvent))</span></div>
+<div class="line">        IsBindableEvent,</div>
+<div class="line"> </div>
+<div class="line">        <span class="comment">// [ClassMetadata] [PropertyMetadata] Specifies the base class by which to filter available entry classes within DynamicEntryBox and any ListViewBase.</span></div>
+<div class="line">        <span class="comment">// EntryClass, (Commented out so as to avoid duplicate name with version in the Class section, but still show in the property section)</span></div>
+<div class="line"> </div>
+<div class="line">        <span class="comment">// [ClassMetadata] [PropertyMetadata] Specifies the base class by which to filter available entry classes within DynamicEntryBox and any ListViewBase.</span></div>
+<div class="line">        <span class="comment">//EntryInterface, (Commented out so as to avoid duplicate name with version in the Class section, but still show in the property section)</span></div>
+<div class="line">    };</div>
+<div class="line">}</div>
+<div class="line"> </div>
+<div class="line"> </div>
+<div class="line"> </div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">/**</span></div>
+<div class="line"><span class="comment"> * Helper macro for binding to a delegate or using the constant value when constructing the underlying SWidget</span></div>
+<div class="line"><span class="comment"> */</span></div>
+<div class="line"><span class="preprocessor">#define OPTIONAL_BINDING(ReturnType, MemberName)                \</span></div>
+<div class="line"><span class="preprocessor">    DEPRECATED_MACRO(4.17, &quot;OPTIONAL_BINDING macro is deprecated.  Please use PROPERTY_BINDING in place and you&#39;ll need to define a PROPERTY_BINDING_IMPLEMENTATION in your header instead.&quot;</span>) \</div>
+<div class="line">    ( MemberName ## Delegate.IsBound() &amp;&amp; !IsDesignTime() )     \</div>
+<div class="line">    ?                                                           \</div>
+<div class="line">        TAttribute&lt; ReturnType &gt;::Create(MemberName ## Delegate.GetUObject(), MemberName ## Delegate.GetFunctionName()) \</div>
+<div class="line">    :                                                           \</div>
+<div class="line">        TAttribute&lt; ReturnType &gt;(MemberName)</div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if WITH_EDITOR</span></div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">/**</span></div>
+<div class="line"><span class="comment"> * Helper macro for binding to a delegate or using the constant value when constructing the underlying SWidget.</span></div>
+<div class="line"><span class="comment"> * These macros create a binding that has a layer of indirection that allows blueprint debugging to work more effectively.</span></div>
+<div class="line"><span class="comment"> */</span></div>
+<div class="line"><span class="preprocessor">#define PROPERTY_BINDING(ReturnType, MemberName)                    \</span></div>
+<div class="line"><span class="preprocessor">    ( MemberName ## Delegate.IsBound() &amp;&amp; !IsDesignTime() )         \</span></div>
+<div class="line"><span class="preprocessor">    ?                                                               \</span></div>
+<div class="line"><span class="preprocessor">        BIND_UOBJECT_ATTRIBUTE(ReturnType, K2_Gate_ ## MemberName)  \</span></div>
+<div class="line"><span class="preprocessor">    :                                                               \</span></div>
+<div class="line"><span class="preprocessor">        TAttribute&lt; ReturnType &gt;(MemberName)</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#define BITFIELD_PROPERTY_BINDING(MemberName)                       \</span></div>
+<div class="line"><span class="preprocessor">    ( MemberName ## Delegate.IsBound() &amp;&amp; !IsDesignTime() )         \</span></div>
+<div class="line"><span class="preprocessor">    ?                                                               \</span></div>
+<div class="line"><span class="preprocessor">        BIND_UOBJECT_ATTRIBUTE(bool, K2_Gate_ ## MemberName)        \</span></div>
+<div class="line"><span class="preprocessor">    :                                                               \</span></div>
+<div class="line"><span class="preprocessor">        TAttribute&lt; bool &gt;(MemberName != 0)</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#define PROPERTY_BINDING_IMPLEMENTATION(ReturnType, MemberName)         \</span></div>
+<div class="line"><span class="preprocessor">    ReturnType K2_Cache_ ## MemberName;                                 \</span></div>
+<div class="line"><span class="preprocessor">    ReturnType K2_Gate_ ## MemberName()                                 \</span></div>
+<div class="line"><span class="preprocessor">    {                                                                   \</span></div>
+<div class="line"><span class="preprocessor">        if (CanSafelyRouteEvent())                                      \</span></div>
+<div class="line"><span class="preprocessor">        {                                                               \</span></div>
+<div class="line"><span class="preprocessor">            K2_Cache_ ## MemberName = TAttribute&lt; ReturnType &gt;::Create(MemberName ## Delegate.GetUObject(), MemberName ## Delegate.GetFunctionName()).Get(); \</span></div>
+<div class="line"><span class="preprocessor">        }                                                               \</span></div>
+<div class="line"><span class="preprocessor">                                                                        \</span></div>
+<div class="line"><span class="preprocessor">        return K2_Cache_ ## MemberName;                                 \</span></div>
+<div class="line"><span class="preprocessor">    }</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#else</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#define PROPERTY_BINDING(ReturnType, MemberName)                \</span></div>
+<div class="line"><span class="preprocessor">    ( MemberName ## Delegate.IsBound() &amp;&amp; !IsDesignTime() )     \</span></div>
+<div class="line"><span class="preprocessor">    ?                                                           \</span></div>
+<div class="line"><span class="preprocessor">        TAttribute&lt; ReturnType &gt;::Create(MemberName ## Delegate.GetUObject(), MemberName ## Delegate.GetFunctionName()) \</span></div>
+<div class="line"><span class="preprocessor">    :                                                           \</span></div>
+<div class="line"><span class="preprocessor">        TAttribute&lt; ReturnType &gt;(MemberName)</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#define BITFIELD_PROPERTY_BINDING(MemberName)                   \</span></div>
+<div class="line"><span class="preprocessor">    ( MemberName ## Delegate.IsBound() &amp;&amp; !IsDesignTime() )     \</span></div>
+<div class="line"><span class="preprocessor">    ?                                                           \</span></div>
+<div class="line"><span class="preprocessor">        TAttribute&lt; bool &gt;::Create(MemberName ## Delegate.GetUObject(), MemberName ## Delegate.GetFunctionName()) \</span></div>
+<div class="line"><span class="preprocessor">    :                                                           \</span></div>
+<div class="line"><span class="preprocessor">        TAttribute&lt; bool &gt;(MemberName != 0)</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#define PROPERTY_BINDING_IMPLEMENTATION(Type, MemberName) </span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#define GAME_SAFE_OPTIONAL_BINDING(ReturnType, MemberName) PROPERTY_BINDING(ReturnType, MemberName)</span></div>
+<div class="line"><span class="preprocessor">#define GAME_SAFE_BINDING_IMPLEMENTATION(ReturnType, MemberName) PROPERTY_BINDING_IMPLEMENTATION(ReturnType, MemberName)</span></div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">/**</span></div>
+<div class="line"><span class="comment"> * Helper macro for binding to a delegate or using the constant value when constructing the underlying SWidget,</span></div>
+<div class="line"><span class="comment"> * also allows a conversion function to be provided to convert between the SWidget value and the value exposed to UMG.</span></div>
+<div class="line"><span class="comment"> */</span></div>
+<div class="line"><span class="preprocessor">#define OPTIONAL_BINDING_CONVERT(ReturnType, MemberName, ConvertedType, ConversionFunction) \</span></div>
+<div class="line"><span class="preprocessor">        ( MemberName ## Delegate.IsBound() &amp;&amp; !IsDesignTime() )                             \</span></div>
+<div class="line"><span class="preprocessor">        ?                                                                                   \</span></div>
+<div class="line"><span class="preprocessor">            TAttribute&lt; ConvertedType &gt;::Create(TAttribute&lt; ConvertedType &gt;::FGetter::CreateUObject(this, &amp;ThisClass::ConversionFunction, TAttribute&lt; ReturnType &gt;::Create(MemberName ## Delegate.GetUObject(), MemberName ## Delegate.GetFunctionName()))) \</span></div>
+<div class="line"><span class="preprocessor">        :                                                                                   \</span></div>
+<div class="line"><span class="preprocessor">            ConversionFunction(TAttribute&lt; ReturnType &gt;(MemberName))</span></div>
+<div class="line"> </div>
+<div class="line"> </div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">/**</span></div>
+<div class="line"><span class="comment"> * Flags used by the widget designer.</span></div>
+<div class="line"><span class="comment"> */</span></div>
+<div class="line">UENUM()</div>
+<div class="line">enum class EWidgetDesignFlags : uint8</div>
+<div class="line">{</div>
+<div class="line">    None                = 0,</div>
+<div class="line">    Designing           = 1 &lt;&lt; 0,</div>
+<div class="line">    ShowOutline         = 1 &lt;&lt; 1,</div>
+<div class="line">    ExecutePreConstruct = 1 &lt;&lt; 2</div>
+<div class="line">};</div>
+<div class="line"> </div>
+<div class="line">ENUM_CLASS_FLAGS(EWidgetDesignFlags);</div>
+<div class="line"> </div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if WITH_EDITOR</span></div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">/**</span></div>
+<div class="line"><span class="comment"> * Event args that are sent whenever the designer is changed in some big way, allows for more accurate previews for</span></div>
+<div class="line"><span class="comment"> * widgets that need to anticipate things about the size of the screen, or other similar device factors.</span></div>
+<div class="line"><span class="comment"> */</span></div>
+<div class="line"><span class="keyword">struct </span>FDesignerChangedEventArgs</div>
+<div class="line">{</div>
+<div class="line"><span class="keyword">public</span>:</div>
+<div class="line">    FDesignerChangedEventArgs()</div>
+<div class="line">        : bScreenPreview(false)</div>
+<div class="line">        , Size(0, 0)</div>
+<div class="line">        , DpiScale(1.0f)</div>
+<div class="line">    {</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">public</span>:</div>
+<div class="line">    <span class="keywordtype">bool</span> bScreenPreview;</div>
+<div class="line">    <a id="_a4" name="_a4"></a><a class="code hl_struct" href="../../d4/d66/structFVector2D.html">FVector2D</a> Size;</div>
+<div class="line">    <span class="keywordtype">float</span> DpiScale;</div>
+<div class="line">};</div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#ifndef WIDGET_INCLUDE_RELFECTION_METADATA</span></div>
+<div class="line"><span class="preprocessor">    #define WIDGET_INCLUDE_RELFECTION_METADATA !UE_BUILD_SHIPPING</span></div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line"> </div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">/**</span></div>
+<div class="line"><span class="comment"> * This is the base class for all wrapped Slate controls that are exposed to UObjects.</span></div>
+<div class="line"><span class="comment"> */</span></div>
+<div class="line">UCLASS(Abstract, BlueprintType, Blueprintable)</div>
+<div class="line"><span class="keyword">class </span>UMG_API <a id="_a5" name="_a5"></a><a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a> : <span class="keyword">public</span> <a id="_a6" name="_a6"></a><a class="code hl_class" href="../../d8/d50/classUVisual.html">UVisual</a></div>
+<div class="line">{</div>
+<div class="line">    GENERATED_UCLASS_BODY()</div>
+<div class="line"> </div>
+<div class="line">public:</div>
+<div class="line"> </div>
+<div class="line">    <span class="comment">// Common Bindings - If you add any new common binding, you must provide a UPropertyBinding for it.</span></div>
+<div class="line">    <span class="comment">//                   all primitive binding in UMG goes through native binding evaluators to prevent</span></div>
+<div class="line">    <span class="comment">//                   thunking through the VM.</span></div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(<span class="keywordtype">bool</span>, FGetBool);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(<span class="keywordtype">float</span>, FGetFloat);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(int32, FGetInt32);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(FText, FGetText);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(<a id="_a7" name="_a7"></a><a class="code hl_struct" href="../../df/d51/structFSlateColor.html">FSlateColor</a>, FGetSlateColor);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(<a id="_a8" name="_a8"></a><a class="code hl_struct" href="../../d5/dd9/structFLinearColor.html">FLinearColor</a>, FGetLinearColor);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(<a id="_a9" name="_a9"></a><a class="code hl_struct" href="../../d4/d54/structFSlateBrush.html">FSlateBrush</a>, FGetSlateBrush);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(ESlateVisibility, FGetSlateVisibility);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(<a class="code hl_namespace" href="../../d5/d2b/namespaceEMouseCursor.html">EMouseCursor</a>::Type, FGetMouseCursor);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(ECheckBoxState, FGetCheckBoxState);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(<a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>*, FGetWidget);</div>
+<div class="line"> </div>
+<div class="line">    <span class="comment">// Events</span></div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal_OneParam(<a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>*, FGenerateWidgetForString, <a id="_a10" name="_a10"></a><a class="code hl_class" href="../../df/dc0/classFString.html">FString</a>, Item);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal_OneParam(<a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>*, FGenerateWidgetForObject, <a id="_a11" name="_a11"></a><a class="code hl_class" href="../../df/def/classUObject.html">UObject</a>*, Item);</div>
+<div class="line"> </div>
+<div class="line">    <span class="comment">// Events</span></div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal(<a id="_a12" name="_a12"></a><a class="code hl_struct" href="../../d5/d95/structFEventReply.html">FEventReply</a>, FOnReply);</div>
+<div class="line">    DECLARE_DYNAMIC_DELEGATE_RetVal_TwoParams(<a class="code hl_struct" href="../../d5/d95/structFEventReply.html">FEventReply</a>, FOnPointerEvent, <a id="_a13" name="_a13"></a><a class="code hl_struct" href="../../d2/d62/structFGeometry.html">FGeometry</a>, MyGeometry, const <a id="_a14" name="_a14"></a><a class="code hl_struct" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a>&amp;, MouseEvent);</div>
+<div class="line"> </div>
+<div class="line">    typedef <a id="_a15" name="_a15"></a><a class="code hl_class" href="../../de/d23/classTFunctionRef.html">TFunctionRef</a>&lt;<a id="_a16" name="_a16"></a><a class="code hl_class" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt;<a class="code hl_class" href="../../d4/dc2/classSObjectWidget.html">SObjectWidget</a>&gt;( <a class="code hl_class" href="../../da/d52/classUUserWidget.html">UUserWidget</a>*, <a id="_a17" name="_a17"></a><a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt;<a id="_a18" name="_a18"></a><a class="code hl_class" href="../../dd/de2/classSWidget.html">SWidget</a>&gt; )&gt; ConstructMethodType;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * The parent slot of the UWidget.  Allows us to easily inline edit the layout controlling this widget.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UPROPERTY(Instanced, TextExportTransient, EditAnywhere, BlueprintReadOnly, Category=Layout, meta=(ShowOnlyInnerProperties))</div>
+<div class="line">    <a class="code hl_class" href="../../de/dc7/classUPanelSlot.html">UPanelSlot</a>* Slot;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** A bindable delegate for bIsEnabled */</span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    FGetBool bIsEnabledDelegate;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Tooltip text to show when the user hovers over the widget with the mouse */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, BlueprintReadOnly, Category=&quot;Behavior&quot;, meta=(MultiLine=true))</div>
+<div class="line">    FText ToolTipText;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** A bindable delegate for ToolTipText */</span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    FGetText ToolTipTextDelegate;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Tooltip widget to show when the user hovers over the widget with the mouse */</span></div>
+<div class="line">    UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=&quot;Behavior&quot;, AdvancedDisplay)</div>
+<div class="line">    <a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>* ToolTipWidget;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** A bindable delegate for ToolTipWidget */</span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    FGetWidget ToolTipWidgetDelegate;</div>
+<div class="line"> </div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** A bindable delegate for Visibility */</span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    FGetSlateVisibility VisibilityDelegate;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** A bindable delegate for Cursor */</span></div>
+<div class="line">    <span class="comment">//UPROPERTY()</span></div>
+<div class="line">    <span class="comment">//FGetMouseCursor CursorDelegate;</span></div>
+<div class="line"> </div>
+<div class="line">public:</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** The render transform of the widget allows for arbitrary 2D transforms to be applied to the widget. */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, BlueprintReadOnly, Category=&quot;Render Transform&quot;, meta=( DisplayName=&quot;Transform&quot; ))</div>
+<div class="line">    <a id="_a19" name="_a19"></a><a class="code hl_struct" href="../../d1/d58/structFWidgetTransform.html">FWidgetTransform</a> RenderTransform;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * The render transform pivot controls the location about which transforms are applied.  </span></div>
+<div class="line"><span class="comment">     * This value is a normalized coordinate about which things like rotations will occur.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, BlueprintReadOnly, Category=&quot;Render Transform&quot;, meta=( DisplayName=&quot;Pivot&quot; ))</div>
+<div class="line">    <a class="code hl_struct" href="../../d4/d66/structFVector2D.html">FVector2D</a> RenderTransformPivot;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Allows controls to be exposed as variables in a blueprint.  Not all controls need to be exposed</span></div>
+<div class="line"><span class="comment">     * as variables, so this allows only the most useful ones to end up being exposed.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    uint8 bIsVariable:1;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Flag if the Widget was created from a blueprint */</span></div>
+<div class="line">    UPROPERTY(Transient)</div>
+<div class="line">    uint8 bCreatedByConstructionScript:1;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets whether this widget can be modified interactively by the user */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, BlueprintReadOnly, Category=&quot;Behavior&quot;)</div>
+<div class="line">    uint8 bIsEnabled:1;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**  */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, Category=&quot;Behavior&quot;, meta=(InlineEditConditionToggle))</div>
+<div class="line">    uint8 bOverride_Cursor : 1;</div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if WITH_EDITORONLY_DATA</span></div>
+<div class="line">    <span class="comment">// These editor-only properties exist for two reasons:</span></div>
+<div class="line">    <span class="comment">//   1. To make details customization easier to write, specifically in regards to the binding extension widget</span></div>
+<div class="line">    <span class="comment">//   2. To allow subclasses to set their default values without having to subclass USlateAccessibleWidgetData</span></div>
+<div class="line">    <span class="comment">// Every time one of these properties changes, it&#39;s data is propagated to AccessibleWidgetData if it exists.</span></div>
+<div class="line">    <span class="comment">// The creations of AccessibleWidgetData is controlled by the details customization through a CheckBox.</span></div>
+<div class="line">    <span class="comment">// The reason this is set up like this is to reduce the memory footprint of UWidget since overriding the default</span></div>
+<div class="line">    <span class="comment">// accessibility rules for a particular widget will be relatively rare. In a shipped game, if no custom rules</span></div>
+<div class="line">    <span class="comment">// are defined, there will only be the memory cost of the UObject pointer.</span></div>
+<div class="line">    <span class="comment">//</span></div>
+<div class="line">    <span class="comment">// IMPORTANT: Any user-editable variables added to USlateAccessibleWidgetData should be duplicated here as well.</span></div>
+<div class="line">    <span class="comment">//            Additionally, its edit condition must be manually assigned in UMGDetailCustomizations.</span></div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Override all of the default accessibility behavior and text for this widget. */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, Category=<span class="stringliteral">&quot;Accessibility&quot;</span>)</div>
+<div class="line">    uint8 bOverrideAccessibleDefaults : 1;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Whether or not children of this widget can appear as distinct accessible widgets. */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, Category=&quot;Accessibility&quot;, meta=(EditCondition=&quot;bOverrideAccessibleDefaults&quot;))</div>
+<div class="line">    uint8 bCanChildrenBeAccessible : 1;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Whether or not the widget is accessible, and how to describe it. If set to custom, additional customization options will appear. */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, Category=&quot;Accessibility&quot;, meta=(EditCondition=&quot;bOverrideAccessibleDefaults&quot;))</div>
+<div class="line">    ESlateAccessibleBehavior AccessibleBehavior;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** How to describe this widget when it&#39;s being presented through a summary of a parent widget. If set to custom, additional customization options will appear. */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, Category=&quot;Accessibility&quot;, AdvancedDisplay, meta=(EditCondition=&quot;bOverrideAccessibleDefaults&quot;))</div>
+<div class="line">    ESlateAccessibleBehavior AccessibleSummaryBehavior;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** When AccessibleBehavior is set to Custom, this is the text that will be used to describe the widget. */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, Category=&quot;Accessibility&quot;, meta=(MultiLine=true))</div>
+<div class="line">    FText AccessibleText;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** An optional delegate that may be assigned in place of AccessibleText for creating a TAttribute */</span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    <a id="_a20" name="_a20"></a><a class="code hl_class" href="../../d3/dd1/classUSlateAccessibleWidgetData.html">USlateAccessibleWidgetData</a>::FGetText AccessibleTextDelegate;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** When AccessibleSummaryBehavior is set to Custom, this is the text that will be used to describe the widget. */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, Category=&quot;Accessibility&quot;, meta=(MultiLine=true), AdvancedDisplay)</div>
+<div class="line">    FText AccessibleSummaryText;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** An optional delegate that may be assigned in place of AccessibleSummaryText for creating a TAttribute */</span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    <a class="code hl_class" href="../../d3/dd1/classUSlateAccessibleWidgetData.html">USlateAccessibleWidgetData</a>::FGetText AccessibleSummaryTextDelegate;</div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">private</span>:<span class="comment"></span></div>
+<div class="line"><span class="comment">    /** A custom set of accessibility rules for this widget. If null, default rules for the widget are used. */</span></div>
+<div class="line">    UPROPERTY(Instanced)</div>
+<div class="line">    <a class="code hl_class" href="../../d3/dd1/classUSlateAccessibleWidgetData.html">USlateAccessibleWidgetData</a>* AccessibleWidgetData;</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">protected</span>:</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * If true prevents the widget or its child&#39;s geometry or layout information from being cached.  If this widget</span></div>
+<div class="line"><span class="comment">     * changes every frame, but you want it to still be in an invalidation panel you should make it as volatile</span></div>
+<div class="line"><span class="comment">     * instead of invalidating it every frame, which would prevent the invalidation panel from actually</span></div>
+<div class="line"><span class="comment">     * ever caching anything.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, BlueprintReadOnly, Category=<span class="stringliteral">&quot;Performance&quot;</span>)</div>
+<div class="line">    uint8 bIsVolatile:1;</div>
+<div class="line"> </div>
+<div class="line">public:</div>
+<div class="line"><span class="preprocessor">#if WITH_EDITORONLY_DATA</span><span class="comment"></span></div>
+<div class="line"><span class="comment">    /** Stores the design time flag setting if the widget is hidden inside the designer */</span><span class="preprocessor"></span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    uint8 bHiddenInDesigner:1;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Stores the design time flag setting if the widget is expanded inside the designer */</span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    uint8 bExpandedInDesigner:1;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Stores the design time flag setting if the widget is locked inside the designer */</span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    uint8 bLockedInDesigner:1;</div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** The cursor to show when the mouse is over the widget */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, BlueprintReadOnly, Category=<span class="stringliteral">&quot;Behavior&quot;</span>, AdvancedDisplay, meta=( editcondition=<span class="stringliteral">&quot;bOverride_Cursor&quot;</span> ))</div>
+<div class="line">    <a id="_a21" name="_a21"></a><a class="code hl_class" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt;<a class="code hl_namespace" href="../../d5/d2b/namespaceEMouseCursor.html">EMouseCursor</a>::Type&gt; Cursor;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Controls how the clipping behavior of this widget.  Normally content that overflows the</span></div>
+<div class="line"><span class="comment">     * bounds of the widget continues rendering.  Enabling clipping prevents that overflowing content</span></div>
+<div class="line"><span class="comment">     * from being seen.</span></div>
+<div class="line"><span class="comment">     *</span></div>
+<div class="line"><span class="comment">     * NOTE: Elements in different clipping spaces can not be batched together, and so there is a</span></div>
+<div class="line"><span class="comment">     * performance cost to clipping.  Do not enable clipping unless a panel actually needs to prevent</span></div>
+<div class="line"><span class="comment">     * content from showing up outside its bounds.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, Category = &quot;Clipping&quot;)</div>
+<div class="line">    EWidgetClipping Clipping;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** The visibility of the widget */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, Category=&quot;Behavior&quot;)</div>
+<div class="line">    ESlateVisibility Visibility;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** The opacity of the widget */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, Category=&quot;Behavior&quot;)</div>
+<div class="line">    <span class="keywordtype">float</span> RenderOpacity;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * The navigation object for this widget is optionally created if the user has configured custom</span></div>
+<div class="line"><span class="comment">     * navigation rules for this widget in the widget designer.  Those rules determine how navigation transitions</span></div>
+<div class="line"><span class="comment">     * can occur between widgets.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UPROPERTY(Instanced, EditAnywhere, BlueprintReadOnly, Category=&quot;Navigation&quot;)</div>
+<div class="line">    class UWidgetNavigation* Navigation;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Allows you to set a new flow direction */</span></div>
+<div class="line">    UPROPERTY(EditAnywhere, Category = &quot;Localization&quot;)</div>
+<div class="line">    EFlowDirectionPreference FlowDirectionPreference;</div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if WITH_EDITORONLY_DATA</span></div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Stores a reference to the asset responsible for this widgets construction. */</span></div>
+<div class="line">    <a id="_a22" name="_a22"></a><a class="code hl_struct" href="../../d3/daa/structTWeakObjectPtr.html">TWeakObjectPtr&lt;UObject&gt;</a> WidgetGeneratedBy;</div>
+<div class="line">    </div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">public</span>:</div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if WITH_EDITOR</span></div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Is this widget locked in the designer UI */</span></div>
+<div class="line">    <span class="keywordtype">bool</span> IsLockedInDesigner()<span class="keyword"> const</span></div>
+<div class="line"><span class="keyword">    </span>{</div>
+<div class="line">        <span class="keywordflow">return</span> bLockedInDesigner;</div>
+<div class="line">    }</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** @param bLockedInDesigner should this widget be locked */</span></div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> SetLockedInDesigner(<span class="keywordtype">bool</span> NewLockedInDesigner)</div>
+<div class="line">    {</div>
+<div class="line">        bLockedInDesigner = NewLockedInDesigner;</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if !UE_BUILD_SHIPPING</span><span class="comment"></span></div>
+<div class="line"><span class="comment">    /** Stores a reference to the class responsible for this widgets construction. */</span><span class="preprocessor"></span></div>
+<div class="line">    <a class="code hl_struct" href="../../d3/daa/structTWeakObjectPtr.html">TWeakObjectPtr&lt;UClass&gt;</a> WidgetGeneratedByClass;</div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">public</span>:</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=<span class="stringliteral">&quot;Widget|Transform&quot;</span>)</div>
+<div class="line">    void SetRenderTransform(<a class="code hl_struct" href="../../d1/d58/structFWidgetTransform.html">FWidgetTransform</a> InTransform);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget|Transform&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetRenderScale(<a class="code hl_struct" href="../../d4/d66/structFVector2D.html">FVector2D</a> Scale);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget|Transform&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetRenderShear(<a class="code hl_struct" href="../../d4/d66/structFVector2D.html">FVector2D</a> Shear);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget|Transform&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetRenderTransformAngle(<span class="keywordtype">float</span> Angle);</div>
+<div class="line">    <span class="comment"></span></div>
+<div class="line"><span class="comment">    /** */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = &quot;Widget|Transform&quot;)</div>
+<div class="line">    <span class="keywordtype">float</span> GetRenderTransformAngle() const;</div>
+<div class="line">    <span class="comment"></span></div>
+<div class="line"><span class="comment">    /** */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget|Transform&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetRenderTranslation(<a class="code hl_struct" href="../../d4/d66/structFVector2D.html">FVector2D</a> Translation);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget|Transform&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetRenderTransformPivot(<a class="code hl_struct" href="../../d4/d66/structFVector2D.html">FVector2D</a> Pivot);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the current enabled status of the widget */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">bool</span> GetIsEnabled() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the current enabled status of the widget */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    virtual <span class="keywordtype">void</span> SetIsEnabled(<span class="keywordtype">bool</span> bInIsEnabled);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the tooltip text for the widget. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetToolTipText(const FText&amp; InToolTipText);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets a custom widget as the tooltip of the widget. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetToolTip(<a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>* Widget);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the cursor to show over the widget. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetCursor(<a class="code hl_namespace" href="../../d5/d2b/namespaceEMouseCursor.html">EMouseCursor</a>::Type InCursor);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Resets the cursor to use on the widget, removing any customization for it. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> ResetCursor();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Returns true if the widget is Visible, HitTestInvisible or SelfHitTestInvisible. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">bool</span> IsVisible() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the current visibility of the widget. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    ESlateVisibility GetVisibility() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the visibility of the widget. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    virtual <span class="keywordtype">void</span> SetVisibility(ESlateVisibility InVisibility);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the current visibility of the widget. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">float</span> GetRenderOpacity() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the visibility of the widget. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetRenderOpacity(<span class="keywordtype">float</span> InOpacity);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the clipping state of this widget. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = &quot;Widget&quot;)</div>
+<div class="line">    EWidgetClipping GetClipping() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the clipping state of this widget. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = &quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetClipping(EWidgetClipping InClipping);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the forced volatility of the widget. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> ForceVolatile(<span class="keywordtype">bool</span> bForce);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Returns true if the widget is currently being hovered by a pointer device */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    virtual <span class="keywordtype">bool</span> IsHovered() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Checks to see if this widget currently has the keyboard focus</span></div>
+<div class="line"><span class="comment">     *</span></div>
+<div class="line"><span class="comment">     * @return  True if this widget has keyboard focus</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">bool</span> HasKeyboardFocus() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Checks to see if this widget is the current mouse captor</span></div>
+<div class="line"><span class="comment">     * @return  True if this widget has captured the mouse</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">bool</span> HasMouseCapture() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Checks to see if this widget is the current mouse captor</span></div>
+<div class="line"><span class="comment">     *  @param User index to check for capture</span></div>
+<div class="line"><span class="comment">     *  @param Optional pointer index to check for capture</span></div>
+<div class="line"><span class="comment">     *  @return  True if this widget has captured the mouse with given user and pointer</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = &quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">bool</span> HasMouseCaptureByUser(int32 UserIndex, int32 PointerIndex = -1) const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the focus to this widget. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetKeyboardFocus();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Returns true if this widget is focused by a specific user. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">bool</span> HasUserFocus(<a id="_a23" name="_a23"></a><a class="code hl_class" href="../../dd/d46/classAPlayerController.html">APlayerController</a>* PlayerController) const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Returns true if this widget is focused by any user. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">bool</span> HasAnyUserFocus() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Returns true if any descendant widget is focused by any user. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;, meta=(DisplayName=&quot;HasAnyUserFocusedDescendants&quot;))</div>
+<div class="line">    <span class="keywordtype">bool</span> HasFocusedDescendants() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Returns true if any descendant widget is focused by a specific user. */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">bool</span> HasUserFocusedDescendants(<a class="code hl_class" href="../../dd/d46/classAPlayerController.html">APlayerController</a>* PlayerController) const;</div>
+<div class="line">    <span class="comment"></span></div>
+<div class="line"><span class="comment">    /** Sets the focus to this widget for the owning user */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetFocus();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the focus to this widget for a specific user (if setting focus for the owning user, prefer SetFocus()) */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetUserFocus(<a class="code hl_class" href="../../dd/d46/classAPlayerController.html">APlayerController</a>* PlayerController);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Forces a pre-pass.  A pre-pass caches the desired size of the widget hierarchy owned by this widget.  </span></div>
+<div class="line"><span class="comment">     * One pre-pass already happens for every widget before Tick occurs.  You only need to perform another </span></div>
+<div class="line"><span class="comment">     * pre-pass if you are adding child widgets this frame and want them to immediately be visible this frame.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> ForceLayoutPrepass();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Invalidates the widget from the view of a layout caching widget that may own this widget.</span></div>
+<div class="line"><span class="comment">     * will force the owning widget to redraw and cache children on the next paint pass.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> InvalidateLayoutAndVolatility();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the widgets desired size.</span></div>
+<div class="line"><span class="comment">     * NOTE: The underlying Slate widget must exist and be valid, also at least one pre-pass must</span></div>
+<div class="line"><span class="comment">     *       have occurred before this value will be of any use.</span></div>
+<div class="line"><span class="comment">     * </span></div>
+<div class="line"><span class="comment">     * @return The widget&#39;s desired size</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    <a class="code hl_struct" href="../../d4/d66/structFVector2D.html">FVector2D</a> GetDesiredSize() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     *  Sets the widget navigation rules for all directions. This can only be called on widgets that are in a widget tree.</span></div>
+<div class="line"><span class="comment">     *  @param Rule The rule to use when navigation is taking place</span></div>
+<div class="line"><span class="comment">     *  @param WidgetToFocus When using the Explicit rule, focus on this widget</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = &quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetAllNavigationRules(EUINavigationRule Rule, <a id="_a24" name="_a24"></a><a class="code hl_class" href="../../d0/d53/classFName.html">FName</a> WidgetToFocus);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     *  Sets the widget navigation rules for a specific direction. This can only be called on widgets that are in a widget tree.</span></div>
+<div class="line"><span class="comment">     *  @param Direction</span></div>
+<div class="line"><span class="comment">     *  @param Rule The rule to use when navigation is taking place</span></div>
+<div class="line"><span class="comment">     *  @param WidgetToFocus When using the Explicit rule, focus on this widget</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UE_DEPRECATED(4.23, &quot;SetNavigationRule is deprecated. Please use either SetNavigationRuleBase or SetNavigationRuleExplicit or SetNavigationRuleCustom or SetNavigationRuleCustomBoundary.&quot;)</div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = &quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetNavigationRule(EUINavigation Direction, EUINavigationRule Rule, <a class="code hl_class" href="../../d0/d53/classFName.html">FName</a> WidgetToFocus);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     *  Sets the widget navigation rules for a specific direction. This can only be called on widgets that are in a widget tree. This works only for non Explicit, non Custom and non CustomBoundary Rules.</span></div>
+<div class="line"><span class="comment">     *  @param Direction</span></div>
+<div class="line"><span class="comment">     *  @param Rule The rule to use when navigation is taking place</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = &quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetNavigationRuleBase(EUINavigation Direction, EUINavigationRule Rule);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     *  Sets the widget navigation rules for a specific direction. This can only be called on widgets that are in a widget tree. This works only for Explicit Rule.</span></div>
+<div class="line"><span class="comment">     *  @param Direction</span></div>
+<div class="line"><span class="comment">     *  @param InWidget Focus on this widget instance</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = &quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetNavigationRuleExplicit(EUINavigation Direction, <a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>* InWidget);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     *  Sets the widget navigation rules for a specific direction. This can only be called on widgets that are in a widget tree. This works only for Custom Rule.</span></div>
+<div class="line"><span class="comment">     *  @param Direction</span></div>
+<div class="line"><span class="comment">     *  @param InCustomDelegate Custom Delegate that will be called</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = &quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetNavigationRuleCustom(EUINavigation Direction, FCustomWidgetNavigationDelegate InCustomDelegate);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     *  Sets the widget navigation rules for a specific direction. This can only be called on widgets that are in a widget tree. This works only for CustomBoundary Rule.</span></div>
+<div class="line"><span class="comment">     *  @param Direction</span></div>
+<div class="line"><span class="comment">     *  @param InCustomDelegate Custom Delegate that will be called</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = &quot;Widget&quot;)</div>
+<div class="line">    <span class="keywordtype">void</span> SetNavigationRuleCustomBoundary(EUINavigation Direction, FCustomWidgetNavigationDelegate InCustomDelegate);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the parent widget */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    class <a id="_a25" name="_a25"></a><a class="code hl_class" href="../../db/d89/classUPanelWidget.html">UPanelWidget</a>* GetParent() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Removes the widget from its parent widget.  If this widget was added to the player&#39;s screen or the viewport</span></div>
+<div class="line"><span class="comment">     * it will also be removed from those containers.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    virtual <span class="keywordtype">void</span> RemoveFromParent();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the last geometry used to Tick the widget.  This data may not exist yet if this call happens prior to </span></div>
+<div class="line"><span class="comment">     * the widget having been ticked/painted, or it may be out of date, or a frame behind.</span></div>
+<div class="line"><span class="comment">     *</span></div>
+<div class="line"><span class="comment">     * We recommend not to use this data unless there&#39;s no other way to solve your problem.  Normally in Slate we</span></div>
+<div class="line"><span class="comment">     * try and handle these issues by making a dependent widget part of the hierarchy, as to avoid frame behind</span></div>
+<div class="line"><span class="comment">     * or what are referred to as hysteresis problems, both caused by depending on geometry from the previous frame</span></div>
+<div class="line"><span class="comment">     * being used to advise how to layout a dependent object the current frame.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    const <a class="code hl_struct" href="../../d2/d62/structFGeometry.html">FGeometry</a>&amp; GetCachedGeometry() const;</div>
+<div class="line"> </div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    const <a class="code hl_struct" href="../../d2/d62/structFGeometry.html">FGeometry</a>&amp; GetTickSpaceGeometry() const;</div>
+<div class="line"> </div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category=&quot;Widget&quot;)</div>
+<div class="line">    const <a class="code hl_struct" href="../../d2/d62/structFGeometry.html">FGeometry</a>&amp; GetPaintSpaceGeometry() const;<span class="comment"></span></div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the underlying slate widget or constructs it if it doesn&#39;t exist.  If you&#39;re looking to replace</span></div>
+<div class="line"><span class="comment">     * what slate widget gets constructed look for RebuildWidget.  For extremely special cases where you actually</span></div>
+<div class="line"><span class="comment">     * need to change the the GC Root widget of the constructed User Widget - you need to use TakeDerivedWidget</span></div>
+<div class="line"><span class="comment">     * you must also take care to not call TakeWidget before calling TakeDerivedWidget, as that would put the wrong</span></div>
+<div class="line"><span class="comment">     * expected wrapper around the resulting widget being constructed.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    <a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt;<a class="code hl_class" href="../../dd/de2/classSWidget.html">SWidget</a>&gt; TakeWidget();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the underlying slate widget or constructs it if it doesn&#39;t exist.</span></div>
+<div class="line"><span class="comment">     * </span></div>
+<div class="line"><span class="comment">     * @param ConstructMethod allows the caller to specify a custom constructor that will be provided the </span></div>
+<div class="line"><span class="comment">     *                        default parameters we use to construct the slate widget, this allows the caller </span></div>
+<div class="line"><span class="comment">     *                        to construct derived types of SObjectWidget in cases where additional </span></div>
+<div class="line"><span class="comment">     *                        functionality at the slate level is desirable.  </span></div>
+<div class="line"><span class="comment">     * @example</span></div>
+<div class="line"><span class="comment">     *      class SObjectWidgetCustom : public SObjectWidget, public IMixinBehavior</span></div>
+<div class="line"><span class="comment">     *      { }</span></div>
+<div class="line"><span class="comment">     * </span></div>
+<div class="line"><span class="comment">     *      Widget-&gt;TakeDerivedWidget&lt;SObjectWidgetCustom&gt;( []( UUserWidget* Widget, TSharedRef&lt;SWidget&gt; Content ) {</span></div>
+<div class="line"><span class="comment">     *          return SNew( SObjectWidgetCustom, Widget ) </span></div>
+<div class="line"><span class="comment">     *                  [</span></div>
+<div class="line"><span class="comment">     *                      Content</span></div>
+<div class="line"><span class="comment">     *                  ];</span></div>
+<div class="line"><span class="comment">     *      });</span></div>
+<div class="line"><span class="comment">     * </span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    template &lt;class WidgetType = <a class="code hl_class" href="../../d4/dc2/classSObjectWidget.html">SObjectWidget</a>&gt;</div>
+<div class="line">    <a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt;WidgetType&gt; TakeDerivedWidget(ConstructMethodType ConstructMethod)</div>
+<div class="line">    {</div>
+<div class="line">        <span class="keyword">static_assert</span>(<a id="_a26" name="_a26"></a><a class="code hl_struct" href="../../dc/d2b/structTIsDerivedFrom.html">TIsDerivedFrom&lt;WidgetType, SObjectWidget&gt;::IsDerived</a>, <span class="stringliteral">&quot;TakeDerivedWidget can only be used to create SObjectWidget instances&quot;</span>);</div>
+<div class="line">        <span class="keywordflow">return</span> StaticCastSharedRef&lt;WidgetType&gt;(TakeWidget_Private(ConstructMethod));</div>
+<div class="line">    }</div>
+<div class="line">    </div>
+<div class="line"><span class="keyword">private</span>:</div>
+<div class="line">    <a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef&lt;SWidget&gt;</a> TakeWidget_Private( ConstructMethodType ConstructMethod );</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">public</span>:</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the last created widget does not recreate the gc container for the widget if one is needed. */</span></div>
+<div class="line">    <a class="code hl_class" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr&lt;SWidget&gt;</a> GetCachedWidget() <span class="keyword">const</span>;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the last created widget does not recreate the gc container for the widget if one is needed. */</span></div>
+<div class="line">    <span class="keywordtype">bool</span> IsConstructed() <span class="keyword">const</span>;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the game instance associated with this UI.</span></div>
+<div class="line"><span class="comment">     * @return a pointer to the owning game instance</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, BlueprintCosmetic, Category = <span class="stringliteral">&quot;Widget&quot;</span>)</div>
+<div class="line">    <a id="_a27" name="_a27"></a><a class="code hl_class" href="../../d8/dc1/classUGameInstance.html">UGameInstance</a>* GetGameInstance() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the game instance associated with this UI.</span></div>
+<div class="line"><span class="comment">     * @return a pointer to the owning game instance</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    template &lt;class TGameInstance = <a class="code hl_class" href="../../d8/dc1/classUGameInstance.html">UGameInstance</a>&gt;</div>
+<div class="line">    TGameInstance* GetGameInstance()<span class="keyword"> const</span></div>
+<div class="line"><span class="keyword">    </span>{</div>
+<div class="line">        <span class="keywordflow">return</span> Cast&lt;TGameInstance&gt;(GetGameInstance());</div>
+<div class="line">    }</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the player controller associated with this UI.</span></div>
+<div class="line"><span class="comment">     * @return The player controller that owns the UI.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, BlueprintCosmetic, Category = <span class="stringliteral">&quot;Widget&quot;</span>)</div>
+<div class="line">    virtual <a class="code hl_class" href="../../dd/d46/classAPlayerController.html">APlayerController</a>* GetOwningPlayer() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the player controller associated with this UI cast to the template type.</span></div>
+<div class="line"><span class="comment">     * @return The player controller that owns the UI. May be NULL if the cast fails.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    template &lt;class TPlayerController = <a class="code hl_class" href="../../dd/d46/classAPlayerController.html">APlayerController</a> &gt;</div>
+<div class="line">    TPlayerController* GetOwningPlayer()<span class="keyword"> const</span></div>
+<div class="line"><span class="keyword">    </span>{</div>
+<div class="line">        <span class="keywordflow">return</span> Cast&lt;TPlayerController&gt;(GetOwningPlayer());</div>
+<div class="line">    }</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the local player associated with this UI.</span></div>
+<div class="line"><span class="comment">     * @return The owning local player.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, BlueprintCosmetic, Category = <span class="stringliteral">&quot;Widget&quot;</span>)</div>
+<div class="line">    virtual <a class="code hl_class" href="../../df/d0b/classULocalPlayer.html">ULocalPlayer</a>* GetOwningLocalPlayer() const;</div>
+<div class="line">    <span class="comment"></span></div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the local player associated with this UI cast to the template type.</span></div>
+<div class="line"><span class="comment">     * @return The owning local player. May be NULL if the cast fails.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    template &lt; class T &gt;</div>
+<div class="line">    T* GetOwningLocalPlayer()<span class="keyword"> const</span></div>
+<div class="line"><span class="keyword">    </span>{</div>
+<div class="line">        <span class="keywordflow">return</span> Cast&lt;T&gt;(GetOwningLocalPlayer());</div>
+<div class="line">    }</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the accessible text from the underlying Slate accessible widget</span></div>
+<div class="line"><span class="comment">     * @return The accessible text of the underlying Slate accessible widget. Returns an empty text if</span></div>
+<div class="line"><span class="comment">      * accessibility is dsabled or the underlying accessible widget is invalid.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = <span class="stringliteral">&quot;Widget&quot;</span>)</div>
+<div class="line">    FText GetAccessibleText() const;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Gets the accessible summary text from the underlying Slate accessible widget.</span></div>
+<div class="line"><span class="comment">     * @return The accessible summary text of the underlying Slate accessible widget. Returns an empty text if</span></div>
+<div class="line"><span class="comment">      * accessibility is dsabled or the underlying accessible widget is invalid.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    UFUNCTION(BlueprintCallable, Category = &quot;Widget&quot;)</div>
+<div class="line">    FText GetAccessibleSummaryText() const;</div>
+<div class="line">    <span class="comment"></span></div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Applies all properties to the native widget if possible.  This is called after a widget is constructed.</span></div>
+<div class="line"><span class="comment">     * It can also be called by the editor to update modified state, so ensure all initialization to a widgets</span></div>
+<div class="line"><span class="comment">     * properties are performed here, or the property and visual state may become unsynced.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    virtual <span class="keywordtype">void</span> SynchronizeProperties();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Called by the owning user widget after the slate widget has been created.  After the entire widget tree</span></div>
+<div class="line"><span class="comment">     * has been initialized, any widget reference that was needed to support navigating to another widget will</span></div>
+<div class="line"><span class="comment">     * now be initialized and ready for usage.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    <span class="keywordtype">void</span> BuildNavigation();</div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if WITH_EDITOR</span><span class="comment"></span></div>
+<div class="line"><span class="comment">    /** Returns if the widget is currently being displayed in the designer, it may want to display different data. */</span><span class="preprocessor"></span></div>
+<div class="line">    FORCEINLINE <span class="keywordtype">bool</span> IsDesignTime()<span class="keyword"> const</span></div>
+<div class="line"><span class="keyword">    </span>{</div>
+<div class="line">        <span class="keywordflow">return</span> HasAnyDesignerFlags(EWidgetDesignFlags::Designing);</div>
+<div class="line">    }</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the designer flags on the widget. */</span></div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> SetDesignerFlags(EWidgetDesignFlags NewFlags);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the designer flags currently set on the widget. */</span></div>
+<div class="line">    FORCEINLINE EWidgetDesignFlags GetDesignerFlags()<span class="keyword"> const</span></div>
+<div class="line"><span class="keyword">    </span>{</div>
+<div class="line">        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>EWidgetDesignFlags<span class="keyword">&gt;</span>(DesignerFlags);</div>
+<div class="line">    }</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Tests if any of the flags exist on this widget. */</span></div>
+<div class="line">    FORCEINLINE <span class="keywordtype">bool</span> HasAnyDesignerFlags(EWidgetDesignFlags FlagsToCheck)<span class="keyword"> const</span></div>
+<div class="line"><span class="keyword">    </span>{</div>
+<div class="line">        <span class="keywordflow">return</span> EnumHasAnyFlags(GetDesignerFlags(), FlagsToCheck);</div>
+<div class="line">    }</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Returns the friendly name of the widget to display in the editor */</span></div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="../../df/dc0/classFString.html">FString</a>&amp; GetDisplayLabel()<span class="keyword"> const</span></div>
+<div class="line"><span class="keyword">    </span>{</div>
+<div class="line">        <span class="keywordflow">return</span> DisplayLabel;</div>
+<div class="line">    }</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the friendly name of the widget to display in the editor */</span></div>
+<div class="line">    <span class="keywordtype">void</span> SetDisplayLabel(<span class="keyword">const</span> <a class="code hl_class" href="../../df/dc0/classFString.html">FString</a>&amp; DisplayLabel);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Returns the category name of the widget */</span></div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="../../df/dc0/classFString.html">FString</a>&amp; GetCategoryName() <span class="keyword">const</span>;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Sets the category name of the widget */</span></div>
+<div class="line">    <span class="keywordtype">void</span> SetCategoryName(<span class="keyword">const</span> <a class="code hl_class" href="../../df/dc0/classFString.html">FString</a>&amp; InValue);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Called at the end of Widget Blueprint compilation.</span></div>
+<div class="line"><span class="comment">     * Allows UMG elements to evaluate their default states and determine whether they are acceptable.</span></div>
+<div class="line"><span class="comment">     * To trigger compilation failure, add an error to the log. Warnings and notes will be visible, but will not cause compiles to fail.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> ValidateCompiledDefaults(<span class="keyword">class</span> IWidgetCompilerLog&amp; CompileLog)<span class="keyword"> const </span>{}</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Mark this object as modified, also mark the slot as modified. */</span></div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a id="a28" name="a28"></a><a class="code hl_function" href="../../df/def/classUObject.html#ab0f0f8daecbe624a3fbfa7f7f5efbac7">Modify</a>(<span class="keywordtype">bool</span> bAlwaysMarkDirty = <span class="keyword">true</span>) <span class="keyword">override</span>;</div>
+<div class="line"><span class="preprocessor">#else</span></div>
+<div class="line">    FORCEINLINE <span class="keywordtype">bool</span> IsDesignTime()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line">    <span class="comment"></span></div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Recurses up the list of parents and returns true if this widget is a descendant of the PossibleParent</span></div>
+<div class="line"><span class="comment">     * @return true if this widget is a child of the PossibleParent</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    <span class="keywordtype">bool</span> IsChildOf(<a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>* PossibleParent);</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**  */</span></div>
+<div class="line">    <span class="keywordtype">bool</span> AddBinding(FDelegateProperty* DelegateProperty, <a class="code hl_class" href="../../df/def/classUObject.html">UObject</a>* SourceObject, <span class="keyword">const</span> FDynamicPropertyPath&amp; BindingPath);</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">static</span> <a id="_a29" name="_a29"></a><a class="code hl_class" href="../../dd/d22/classTSubclassOf.html">TSubclassOf&lt;UPropertyBinding&gt;</a> FindBinderClassForDestination(FProperty* Property);</div>
+<div class="line"> </div>
+<div class="line">    <span class="comment">// Begin UObject</span></div>
+<div class="line">    <span class="keyword">virtual</span> <a id="_a30" name="_a30"></a><a class="code hl_class" href="../../dc/db2/classUWorld.html">UWorld</a>* GetWorld() <span class="keyword">const override</span>;</div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a id="a31" name="a31"></a><a class="code hl_function" href="../../df/def/classUObject.html#a668591a1d5d5e33d0e375232f2bf6d05">FinishDestroy</a>() <span class="keyword">override</span>;</div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a id="a32" name="a32"></a><a class="code hl_function" href="../../df/def/classUObject.html#a6177eafcd4096915d51f3db56ae46c5a">PreSave</a>(<span class="keyword">const</span> <span class="keyword">class</span> ITargetPlatform* TargetPlatform) <span class="keyword">override</span>;</div>
+<div class="line">    <span class="comment">// End UObject</span></div>
+<div class="line"> </div>
+<div class="line">    FORCEINLINE <span class="keywordtype">bool</span> CanSafelyRouteEvent()</div>
+<div class="line">    {</div>
+<div class="line">        <span class="keywordflow">return</span> !IsDesignTime() &amp;&amp; CanSafelyRouteCall();</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    FORCEINLINE <span class="keywordtype">bool</span> CanSafelyRoutePaint()</div>
+<div class="line">    {</div>
+<div class="line">        <span class="keywordflow">return</span> CanSafelyRouteCall();</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">protected</span>:</div>
+<div class="line">    FORCEINLINE <span class="keywordtype">bool</span> CanSafelyRouteCall() { <span class="keywordflow">return</span> !(GIntraFrameDebuggingGameThread || <a id="a33" name="a33"></a><a class="code hl_function" href="../../d6/d7b/classUObjectBaseUtility.html#a82a31cbf10327b74d6ba6ff96904a7bf">IsUnreachable</a>() || <a id="a34" name="a34"></a><a class="code hl_function" href="../../d5/db3/classTThreadSingleton.html#aea51233dbd1892d695d2a9b727b7a5a6">FUObjectThreadContext::Get</a>().IsRoutingPostLoad); }</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">public</span>:</div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if WITH_EDITOR</span></div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Is the label generated or provided by the user? */</span></div>
+<div class="line">    <span class="keywordtype">bool</span> IsGeneratedName() <span class="keyword">const</span>;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Get Label Metadata, which may be as simple as a bit of string data to help identify an anonymous text block. */</span></div>
+<div class="line">    <span class="keyword">virtual</span> <a class="code hl_class" href="../../df/dc0/classFString.html">FString</a> GetLabelMetadata() <span class="keyword">const</span>;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the label to display to the user for this widget. */</span></div>
+<div class="line">    FText GetLabelText() <span class="keyword">const</span>;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the label to display to the user for this widget, including any extra metadata like the text string for text. */</span></div>
+<div class="line">    FText GetLabelTextWithMetadata() <span class="keyword">const</span>;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the palette category of the widget */</span></div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keyword">const</span> FText GetPaletteCategory();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /**</span></div>
+<div class="line"><span class="comment">     * Called by the palette after constructing a new widget, allows the widget to perform interesting </span></div>
+<div class="line"><span class="comment">     * default setup that we don&#39;t want to be UObject Defaults.</span></div>
+<div class="line"><span class="comment">     */</span></div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> OnCreationFromPalette() { }</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the editor icon */</span></div>
+<div class="line">    UE_DEPRECATED(4.12, <span class="stringliteral">&quot;GetEditorIcon is deprecated. Please define widget icons in your style set in the form ClassIcon.MyWidget, and register your style through FClassIconFinder::(Un)RegisterIconSource&quot;</span>)</div>
+<div class="line">    virtual const <a class="code hl_struct" href="../../d4/d54/structFSlateBrush.html">FSlateBrush</a>* GetEditorIcon();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Allows general fixups and connections only used at editor time. */</span></div>
+<div class="line">    virtual <span class="keywordtype">void</span> ConnectEditorData() { }</div>
+<div class="line"> </div>
+<div class="line">    <span class="comment">// UObject interface</span></div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> PostEditChangeProperty(<span class="keyword">struct</span> <a id="_a35" name="_a35"></a><a class="code hl_struct" href="../../d6/dc7/structFPropertyChangedEvent.html">FPropertyChangedEvent</a>&amp; PropertyChangedEvent) <span class="keyword">override</span>;</div>
+<div class="line">    <span class="comment">// End of UObject interface</span></div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Is the widget visible in the designer?  If this widget is &#39;hidden in the designer&#39; or a parent is, this widget will also return false here. */</span></div>
+<div class="line">    <span class="keywordtype">bool</span> IsVisibleInDesigner() <span class="keyword">const</span>;</div>
+<div class="line"> </div>
+<div class="line">    <span class="comment">// Begin Designer contextual events</span></div>
+<div class="line">    <span class="keywordtype">void</span> SelectByDesigner();</div>
+<div class="line">    <span class="keywordtype">void</span> DeselectByDesigner();</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> OnDesignerChanged(<span class="keyword">const</span> FDesignerChangedEventArgs&amp; EventArgs) { }</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> OnSelectedByDesigner() { }</div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> OnDeselectedByDesigner() { }</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> OnDescendantSelectedByDesigner(<a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>* DescendantWidget) { }</div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> OnDescendantDeselectedByDesigner(<a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>* DescendantWidget) { }</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> OnBeginEditByDesigner() { }</div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> OnEndEditByDesigner() { }</div>
+<div class="line">    <span class="comment">// End Designer contextual events</span></div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line">    <span class="comment">// Utility methods</span></div>
+<div class="line">    <span class="comment">//@TODO UMG: Should move elsewhere</span></div>
+<div class="line">    <span class="keyword">static</span> <a id="_a36" name="_a36"></a><a class="code hl_struct" href="../../dd/d9b/structEVisibility.html">EVisibility</a> ConvertSerializedVisibilityToRuntime(ESlateVisibility Input);</div>
+<div class="line">    <span class="keyword">static</span> ESlateVisibility ConvertRuntimeToSerializedVisibility(<span class="keyword">const</span> <a class="code hl_struct" href="../../dd/d9b/structEVisibility.html">EVisibility</a>&amp; Input);</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">static</span> <a id="_a37" name="_a37"></a><a class="code hl_struct" href="../../d6/d22/structFSizeParam.html">FSizeParam</a> ConvertSerializedSizeParamToRuntime(<span class="keyword">const</span> <a id="_a38" name="_a38"></a><a class="code hl_struct" href="../../d4/d91/structFSlateChildSize.html">FSlateChildSize</a>&amp; Input);</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">static</span> <a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>* FindChildContainingDescendant(<a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>* Root, <a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>* Descendant);</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">static</span> <a class="code hl_class" href="../../df/dc0/classFString.html">FString</a> GetDefaultFontName();</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">protected</span>:</div>
+<div class="line"><span class="preprocessor">#if WITH_EDITOR</span></div>
+<div class="line">    <span class="comment">// This is an implementation detail that allows us to show and hide the widget in the designer</span></div>
+<div class="line">    <span class="comment">// regardless of the actual visibility state set by the user.</span></div>
+<div class="line">    <a class="code hl_struct" href="../../dd/d9b/structEVisibility.html">EVisibility</a> GetVisibilityInDesigner() <span class="keyword">const</span>;</div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> OnBindingChanged(<span class="keyword">const</span> <a class="code hl_class" href="../../d0/d53/classFName.html">FName</a>&amp; Property);</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">protected</span>:</div>
+<div class="line">    <a class="code hl_class" href="../../df/def/classUObject.html">UObject</a>* GetSourceAssetOrClass() <span class="keyword">const</span>;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Function implemented by all subclasses of UWidget is called when the underlying SWidget needs to be constructed. */</span></div>
+<div class="line">    <span class="keyword">virtual</span> <a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef&lt;SWidget&gt;</a> RebuildWidget();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Function called after the underlying SWidget is constructed. */</span></div>
+<div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> OnWidgetRebuilt();</div>
+<div class="line">    </div>
+<div class="line"><span class="preprocessor">#if WITH_EDITOR</span><span class="comment"></span></div>
+<div class="line"><span class="comment">    /** Utility method for building a design time wrapper widget. */</span><span class="preprocessor"></span></div>
+<div class="line">    UE_DEPRECATED(4.17, <span class="stringliteral">&quot;Don&#39;t call this function in RebuildWidget any more.  Override RebuildDesignWidget, and build the wrapper there; widgets that derive from Panel already do this.  If you need to recreate the dashed outline you can use CreateDesignerOutline inside RebuildDesignWidget.&quot;</span>)</div>
+<div class="line">    <a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt;<a class="code hl_class" href="../../dd/de2/classSWidget.html">SWidget</a>&gt; BuildDesignTimeWidget(<a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt;<a class="code hl_class" href="../../dd/de2/classSWidget.html">SWidget</a>&gt; WrapWidget) { <span class="keywordflow">return</span> CreateDesignerOutline(WrapWidget); }</div>
+<div class="line"><span class="preprocessor">#else</span><span class="comment"></span></div>
+<div class="line"><span class="comment">    /** Just returns the incoming widget in non-editor builds. */</span><span class="preprocessor"></span></div>
+<div class="line">    UE_DEPRECATED(4.17, <span class="stringliteral">&quot;Don&#39;t call this function in RebuildWidget any more.  Override RebuildDesignWidget, and build the wrapper there; widgets that derive from Panel already do this.  If you need to recreate the dashed outline you can use CreateDesignerOutline inside RebuildDesignWidget.&quot;</span>)</div>
+<div class="line">    FORCEINLINE <a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt;<a class="code hl_class" href="../../dd/de2/classSWidget.html">SWidget</a>&gt; BuildDesignTimeWidget(<a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt;<a class="code hl_class" href="../../dd/de2/classSWidget.html">SWidget</a>&gt; WrapWidget) { <span class="keywordflow">return</span> WrapWidget; }</div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if WITH_EDITOR</span></div>
+<div class="line">    <span class="keyword">virtual</span> <a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef&lt;SWidget&gt;</a> RebuildDesignWidget(<a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef&lt;SWidget&gt;</a> Content);</div>
+<div class="line"> </div>
+<div class="line">    <a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef&lt;SWidget&gt;</a> CreateDesignerOutline(<a class="code hl_class" href="../../de/df2/classTSharedRef.html">TSharedRef&lt;SWidget&gt;</a> Content) <span class="keyword">const</span>;</div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordtype">void</span> UpdateRenderTransform();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Gets the base name used to generate the display label/name of this widget. */</span></div>
+<div class="line">    FText GetDisplayNameBase() <span class="keyword">const</span>;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Copy all accessible properties to the AccessibleWidgetData object */</span></div>
+<div class="line">    <span class="keywordtype">void</span> SynchronizeAccessibleData();</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">protected</span>:</div>
+<div class="line">    <span class="comment">//TODO UMG Consider moving conversion functions into another class.</span></div>
+<div class="line">    <span class="comment">// Conversion functions</span></div>
+<div class="line">    <a class="code hl_struct" href="../../dd/d9b/structEVisibility.html">EVisibility</a> ConvertVisibility(<a id="_a39" name="_a39"></a><a class="code hl_class" href="../../dd/dcd/classTAttribute.html">TAttribute&lt;ESlateVisibility&gt;</a> SerializedType)<span class="keyword"> const</span></div>
+<div class="line"><span class="keyword">    </span>{</div>
+<div class="line">        ESlateVisibility SlateVisibility = SerializedType.<a id="a40" name="a40"></a><a class="code hl_function" href="../../dd/dcd/classTAttribute.html#a08b5ad02ab005018cef6ed26fd2db616">Get</a>();</div>
+<div class="line">        <span class="keywordflow">return</span> ConvertSerializedVisibilityToRuntime(SlateVisibility);</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    <a id="_a41" name="_a41"></a><a class="code hl_struct" href="../../d7/d70/structTOptional.html">TOptional&lt;float&gt;</a> ConvertFloatToOptionalFloat(<a class="code hl_class" href="../../dd/dcd/classTAttribute.html">TAttribute&lt;float&gt;</a> InFloat)<span class="keyword"> const</span></div>
+<div class="line"><span class="keyword">    </span>{</div>
+<div class="line">        <span class="keywordflow">return</span> InFloat.<a class="code hl_function" href="../../dd/dcd/classTAttribute.html#a08b5ad02ab005018cef6ed26fd2db616">Get</a>();</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    <a class="code hl_struct" href="../../df/d51/structFSlateColor.html">FSlateColor</a> ConvertLinearColorToSlateColor(<a class="code hl_class" href="../../dd/dcd/classTAttribute.html">TAttribute&lt;FLinearColor&gt;</a> InLinearColor)<span class="keyword"> const</span></div>
+<div class="line"><span class="keyword">    </span>{</div>
+<div class="line">        <span class="keywordflow">return</span> <a class="code hl_struct" href="../../df/d51/structFSlateColor.html">FSlateColor</a>(InLinearColor.<a class="code hl_function" href="../../dd/dcd/classTAttribute.html#a08b5ad02ab005018cef6ed26fd2db616">Get</a>());</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordtype">void</span> SetNavigationRuleInternal(EUINavigation Direction, EUINavigationRule Rule, <a class="code hl_class" href="../../d0/d53/classFName.html">FName</a> WidgetToFocus = NAME_None, <a class="code hl_class" href="../../dc/d8d/classUWidget.html">UWidget</a>* InWidget = <span class="keyword">nullptr</span>, FCustomWidgetNavigationDelegate InCustomDelegate = FCustomWidgetNavigationDelegate());</div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if WITH_ACCESSIBILITY</span><span class="comment"></span></div>
+<div class="line"><span class="comment">    /** Gets the widget that accessibility properties should synchronize to. */</span><span class="preprocessor"></span></div>
+<div class="line">    <span class="keyword">virtual</span> <a class="code hl_class" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr&lt;SWidget&gt;</a> GetAccessibleWidget() <span class="keyword">const</span>;</div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">protected</span>:<span class="comment"></span></div>
+<div class="line"><span class="comment">    /** The underlying SWidget. */</span></div>
+<div class="line">    <a id="_a42" name="_a42"></a><a class="code hl_class" href="../../da/d84/classTWeakPtr.html">TWeakPtr&lt;SWidget&gt;</a> MyWidget;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** The underlying SWidget contained in a SObjectWidget */</span></div>
+<div class="line">    <a class="code hl_class" href="../../da/d84/classTWeakPtr.html">TWeakPtr&lt;SObjectWidget&gt;</a> MyGCWidget;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Native property bindings. */</span></div>
+<div class="line">    UPROPERTY(Transient)</div>
+<div class="line">    <a id="_a43" name="_a43"></a><a class="code hl_class" href="../../d4/d52/classTArray.html">TArray&lt;UPropertyBinding*&gt;</a> NativeBindings;</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">static</span> <a class="code hl_class" href="../../d4/d52/classTArray.html">TArray&lt;TSubclassOf&lt;UPropertyBinding&gt;</a>&gt; BinderClasses;</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">private</span>:</div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if WITH_EDITORONLY_DATA</span><span class="comment"></span></div>
+<div class="line"><span class="comment">    /** Any flags used by the designer at edit time. */</span><span class="preprocessor"></span></div>
+<div class="line">    UPROPERTY(Transient)</div>
+<div class="line">    uint8 DesignerFlags;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** The friendly name for this widget displayed in the designer and BP graph. */</span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    <a class="code hl_class" href="../../df/dc0/classFString.html">FString</a> DisplayLabel;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** The underlying SWidget for the design time wrapper widget. */</span></div>
+<div class="line">    <a class="code hl_class" href="../../da/d84/classTWeakPtr.html">TWeakPtr</a>&lt;<a class="code hl_class" href="../../dd/de2/classSWidget.html">SWidget</a>&gt; DesignWrapperWidget;</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Category name used in the widget designer for sorting purpose */</span></div>
+<div class="line">    UPROPERTY()</div>
+<div class="line">    <a class="code hl_class" href="../../df/dc0/classFString.html">FString</a> CategoryName;</div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#if !(UE_BUILD_SHIPPING || UE_BUILD_TEST)</span></div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordtype">void</span> VerifySynchronizeProperties();</div>
+<div class="line"><span class="comment"></span> </div>
+<div class="line"><span class="comment">    /** Did we route the synchronize properties call? */</span></div>
+<div class="line">    <span class="keywordtype">bool</span> bRoutedSynchronizeProperties;</div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#else</span></div>
+<div class="line">    FORCEINLINE <span class="keywordtype">void</span> VerifySynchronizeProperties() { }</div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">private</span>:</div>
+<div class="line">    PROPERTY_BINDING_IMPLEMENTATION(FText, ToolTipText);</div>
+<div class="line">    PROPERTY_BINDING_IMPLEMENTATION(<span class="keywordtype">bool</span>, bIsEnabled);</div>
+<div class="line"><span class="preprocessor">#if WITH_EDITORONLY_DATA</span></div>
+<div class="line">    PROPERTY_BINDING_IMPLEMENTATION(FText, AccessibleText);</div>
+<div class="line">    PROPERTY_BINDING_IMPLEMENTATION(FText, AccessibleSummaryText);</div>
+<div class="line"><span class="preprocessor">#endif</span></div>
+<div class="line">};</div>
+<div class="ttc" id="aclassAPlayerController_html"><div class="ttname"><a href="../../dd/d46/classAPlayerController.html">APlayerController</a></div><div class="ttdoc">PlayerControllers are used by human players to control Pawns.</div><div class="ttdef"><b>Definition:</b> PlayerController.h:224</div></div>
+<div class="ttc" id="aclassFName_html"><div class="ttname"><a href="../../d0/d53/classFName.html">FName</a></div><div class="ttdoc">Public name, available to the world.</div><div class="ttdef"><b>Definition:</b> NameTypes.h:404</div></div>
+<div class="ttc" id="aclassFString_html"><div class="ttname"><a href="../../df/dc0/classFString.html">FString</a></div><div class="ttdoc">A dynamically sizeable string.</div><div class="ttdef"><b>Definition:</b> UnrealString.h:43</div></div>
+<div class="ttc" id="aclassSObjectWidget_html"><div class="ttname"><a href="../../d4/dc2/classSObjectWidget.html">SObjectWidget</a></div><div class="ttdoc">The SObjectWidget allows UMG to insert an SWidget into the hierarchy that manages the lifetime of the...</div><div class="ttdef"><b>Definition:</b> SObjectWidget.h:31</div></div>
+<div class="ttc" id="aclassSWidget_html"><div class="ttname"><a href="../../dd/de2/classSWidget.html">SWidget</a></div><div class="ttdoc">HOW TO DEPRECATE SLATE_ATTRIBUTES</div><div class="ttdef"><b>Definition:</b> SWidget.h:211</div></div>
+<div class="ttc" id="aclassTArray_html"><div class="ttname"><a href="../../d4/d52/classTArray.html">TArray</a></div><div class="ttdoc">Templated dynamic array</div><div class="ttdef"><b>Definition:</b> Core/Public/Containers/Array.h:288</div></div>
+<div class="ttc" id="aclassTAttribute_html"><div class="ttname"><a href="../../dd/dcd/classTAttribute.html">TAttribute</a></div><div class="ttdoc">Attribute object</div><div class="ttdef"><b>Definition:</b> Attribute.h:15</div></div>
+<div class="ttc" id="aclassTAttribute_html_a08b5ad02ab005018cef6ed26fd2db616"><div class="ttname"><a href="../../dd/dcd/classTAttribute.html#a08b5ad02ab005018cef6ed26fd2db616">TAttribute::Get</a></div><div class="ttdeci">const ObjectType &amp; Get() const</div><div class="ttdoc">Gets the attribute's current value.</div><div class="ttdef"><b>Definition:</b> Attribute.h:150</div></div>
+<div class="ttc" id="aclassTEnumAsByte_html"><div class="ttname"><a href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a></div><div class="ttdoc">Template to store enumeration values as bytes in a type-safe way.</div><div class="ttdef"><b>Definition:</b> EnumAsByte.h:19</div></div>
+<div class="ttc" id="aclassTFunctionRef_html"><div class="ttname"><a href="../../de/d23/classTFunctionRef.html">TFunctionRef</a></div><div class="ttdoc">TFunctionRef&lt;FuncType&gt;</div><div class="ttdef"><b>Definition:</b> Function.h:846</div></div>
+<div class="ttc" id="aclassTSharedPtr_html"><div class="ttname"><a href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a></div><div class="ttdoc">TSharedPtr is a non-intrusive reference-counted authoritative object pointer.</div><div class="ttdef"><b>Definition:</b> SharedPointer.h:560</div></div>
+<div class="ttc" id="aclassTSharedRef_html"><div class="ttname"><a href="../../de/df2/classTSharedRef.html">TSharedRef</a></div><div class="ttdoc">TSharedRef is a non-nullable, non-intrusive reference-counted authoritative object reference.</div><div class="ttdef"><b>Definition:</b> SharedPointer.h:159</div></div>
+<div class="ttc" id="aclassTSubclassOf_html"><div class="ttname"><a href="../../dd/d22/classTSubclassOf.html">TSubclassOf</a></div><div class="ttdoc">Template to allow TClassType's to be passed around with type safety</div><div class="ttdef"><b>Definition:</b> SubclassOf.h:15</div></div>
+<div class="ttc" id="aclassTThreadSingleton_html_aea51233dbd1892d695d2a9b727b7a5a6"><div class="ttname"><a href="../../d5/db3/classTThreadSingleton.html#aea51233dbd1892d695d2a9b727b7a5a6">TThreadSingleton&lt; FUObjectThreadContext &gt;::Get</a></div><div class="ttdeci">static FORCEINLINE FUObjectThreadContext &amp; Get()</div><div class="ttdef"><b>Definition:</b> ThreadSingleton.h:81</div></div>
+<div class="ttc" id="aclassTWeakPtr_html"><div class="ttname"><a href="../../da/d84/classTWeakPtr.html">TWeakPtr</a></div><div class="ttdoc">TWeakPtr is a non-intrusive reference-counted weak object pointer.</div><div class="ttdef"><b>Definition:</b> SharedPointer.h:1033</div></div>
+<div class="ttc" id="aclassUGameInstance_html"><div class="ttname"><a href="../../d8/dc1/classUGameInstance.html">UGameInstance</a></div><div class="ttdoc">GameInstance: high-level manager object for an instance of the running game.</div><div class="ttdef"><b>Definition:</b> GameInstance.h:151</div></div>
+<div class="ttc" id="aclassULocalPlayer_html"><div class="ttname"><a href="../../df/d0b/classULocalPlayer.html">ULocalPlayer</a></div><div class="ttdoc">Each player that is active on the current client has a LocalPlayer.</div><div class="ttdef"><b>Definition:</b> LocalPlayer.h:168</div></div>
+<div class="ttc" id="aclassUObjectBaseUtility_html_a82a31cbf10327b74d6ba6ff96904a7bf"><div class="ttname"><a href="../../d6/d7b/classUObjectBaseUtility.html#a82a31cbf10327b74d6ba6ff96904a7bf">UObjectBaseUtility::IsUnreachable</a></div><div class="ttdeci">FORCEINLINE bool IsUnreachable() const</div><div class="ttdoc">Checks if the object is unreachable.</div><div class="ttdef"><b>Definition:</b> UObjectBaseUtility.h:221</div></div>
+<div class="ttc" id="aclassUObject_html"><div class="ttname"><a href="../../df/def/classUObject.html">UObject</a></div><div class="ttdoc">The base class of all UE4 objects.</div><div class="ttdef"><b>Definition:</b> Object.h:47</div></div>
+<div class="ttc" id="aclassUObject_html_a6177eafcd4096915d51f3db56ae46c5a"><div class="ttname"><a href="../../df/def/classUObject.html#a6177eafcd4096915d51f3db56ae46c5a">UObject::PreSave</a></div><div class="ttdeci">virtual void PreSave(const class ITargetPlatform *TargetPlatform)</div><div class="ttdoc">Presave function.</div></div>
+<div class="ttc" id="aclassUObject_html_a668591a1d5d5e33d0e375232f2bf6d05"><div class="ttname"><a href="../../df/def/classUObject.html#a668591a1d5d5e33d0e375232f2bf6d05">UObject::FinishDestroy</a></div><div class="ttdeci">virtual void FinishDestroy()</div><div class="ttdoc">Called to finish destroying the object.</div></div>
+<div class="ttc" id="aclassUObject_html_ab0f0f8daecbe624a3fbfa7f7f5efbac7"><div class="ttname"><a href="../../df/def/classUObject.html#ab0f0f8daecbe624a3fbfa7f7f5efbac7">UObject::Modify</a></div><div class="ttdeci">FORCEINLINE bool Modify(bool bAlwaysMarkDirty=true)</div><div class="ttdoc">Note that the object will be modified.</div><div class="ttdef"><b>Definition:</b> Object.h:246</div></div>
+<div class="ttc" id="aclassUPanelSlot_html"><div class="ttname"><a href="../../de/dc7/classUPanelSlot.html">UPanelSlot</a></div><div class="ttdoc">The base class for all Slots in UMG.</div><div class="ttdef"><b>Definition:</b> PanelSlot.h:13</div></div>
+<div class="ttc" id="aclassUPanelWidget_html"><div class="ttname"><a href="../../db/d89/classUPanelWidget.html">UPanelWidget</a></div><div class="ttdoc">The base class for all UMG panel widgets.</div><div class="ttdef"><b>Definition:</b> PanelWidget.h:15</div></div>
+<div class="ttc" id="aclassUSlateAccessibleWidgetData_html"><div class="ttname"><a href="../../d3/dd1/classUSlateAccessibleWidgetData.html">USlateAccessibleWidgetData</a></div><div class="ttdoc">A container for all accessible properties for a UWidget that will be passed to the underlying SWidget...</div><div class="ttdef"><b>Definition:</b> SlateWrapperTypes.h:62</div></div>
+<div class="ttc" id="aclassUUserWidget_html"><div class="ttname"><a href="../../da/d52/classUUserWidget.html">UUserWidget</a></div><div class="ttdoc">The user widget is extensible by users through the WidgetBlueprint.</div><div class="ttdef"><b>Definition:</b> UserWidget.h:206</div></div>
+<div class="ttc" id="aclassUVisual_html"><div class="ttname"><a href="../../d8/d50/classUVisual.html">UVisual</a></div><div class="ttdoc">The base class for elements in UMG: slots and widgets.</div><div class="ttdef"><b>Definition:</b> Visual.h:13</div></div>
+<div class="ttc" id="aclassUWidget_html"><div class="ttname"><a href="../../dc/d8d/classUWidget.html">UWidget</a></div><div class="ttdoc">This is the base class for all wrapped Slate controls that are exposed to UObjects.</div><div class="ttdef"><b>Definition:</b> Widget.h:219</div></div>
+<div class="ttc" id="aclassUWorld_html"><div class="ttname"><a href="../../dc/db2/classUWorld.html">UWorld</a></div><div class="ttdoc">The World is the top level object representing a map or a sandbox in which Actors and Components will...</div><div class="ttdef"><b>Definition:</b> World.h:885</div></div>
+<div class="ttc" id="anamespaceEMouseCursor_html"><div class="ttname"><a href="../../d5/d2b/namespaceEMouseCursor.html">EMouseCursor</a></div><div class="ttdoc">Mouse cursor types</div><div class="ttdef"><b>Definition:</b> ICursor.h:16</div></div>
+<div class="ttc" id="astructEVisibility_html"><div class="ttname"><a href="../../dd/d9b/structEVisibility.html">EVisibility</a></div><div class="ttdoc">Is an entity visible?</div><div class="ttdef"><b>Definition:</b> Visibility.h:9</div></div>
+<div class="ttc" id="astructFEventReply_html"><div class="ttname"><a href="../../d5/d95/structFEventReply.html">FEventReply</a></div><div class="ttdoc">Allows users to handle events and return information to the underlying UI layer.</div><div class="ttdef"><b>Definition:</b> SlateWrapperTypes.h:129</div></div>
+<div class="ttc" id="astructFGeometry_html"><div class="ttname"><a href="../../d2/d62/structFGeometry.html">FGeometry</a></div><div class="ttdoc">Represents the position, size, and absolute position of a Widget in Slate.</div><div class="ttdef"><b>Definition:</b> Geometry.h:30</div></div>
+<div class="ttc" id="astructFLinearColor_html"><div class="ttname"><a href="../../d5/dd9/structFLinearColor.html">FLinearColor</a></div><div class="ttdoc">A linear, 32-bit/component floating point RGBA color.</div><div class="ttdef"><b>Definition:</b> Color.h:33</div></div>
+<div class="ttc" id="astructFPointerEvent_html"><div class="ttname"><a href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a></div><div class="ttdoc">FPointerEvent describes a mouse or touch action (e.g.</div><div class="ttdef"><b>Definition:</b> Events.h:619</div></div>
+<div class="ttc" id="astructFPropertyChangedEvent_html"><div class="ttname"><a href="../../d6/dc7/structFPropertyChangedEvent.html">FPropertyChangedEvent</a></div><div class="ttdoc">Structure for passing pre and post edit change events</div><div class="ttdef"><b>Definition:</b> UnrealType.h:5357</div></div>
+<div class="ttc" id="astructFSizeParam_html"><div class="ttname"><a href="../../d6/d22/structFSizeParam.html">FSizeParam</a></div><div class="ttdoc">Base structure for size parameters.</div><div class="ttdef"><b>Definition:</b> SlateStructs.h:84</div></div>
+<div class="ttc" id="astructFSlateBrush_html"><div class="ttname"><a href="../../d4/d54/structFSlateBrush.html">FSlateBrush</a></div><div class="ttdoc">An brush which contains information about how to draw a Slate element</div><div class="ttdef"><b>Definition:</b> SlateBrush.h:110</div></div>
+<div class="ttc" id="astructFSlateChildSize_html"><div class="ttname"><a href="../../d4/d91/structFSlateChildSize.html">FSlateChildSize</a></div><div class="ttdoc">A struct exposing size param related properties to UMG.</div><div class="ttdef"><b>Definition:</b> SlateWrapperTypes.h:145</div></div>
+<div class="ttc" id="astructFSlateColor_html"><div class="ttname"><a href="../../df/d51/structFSlateColor.html">FSlateColor</a></div><div class="ttdoc">A Slate color can be a directly specified value, or the color can be pulled from a WidgetStyle.</div><div class="ttdef"><b>Definition:</b> SlateColor.h:41</div></div>
+<div class="ttc" id="astructFVector2D_html"><div class="ttname"><a href="../../d4/d66/structFVector2D.html">FVector2D</a></div><div class="ttdoc">A vector in 2-D space composed of components (X, Y) with floating point precision.</div><div class="ttdef"><b>Definition:</b> Vector2D.h:18</div></div>
+<div class="ttc" id="astructFWidgetTransform_html"><div class="ttname"><a href="../../d1/d58/structFWidgetTransform.html">FWidgetTransform</a></div><div class="ttdoc">Describes the standard transformation of a widget</div><div class="ttdef"><b>Definition:</b> WidgetTransform.h:16</div></div>
+<div class="ttc" id="astructTIsDerivedFrom_html"><div class="ttname"><a href="../../dc/d2b/structTIsDerivedFrom.html">TIsDerivedFrom</a></div><div class="ttdoc">Is type DerivedType inherited from BaseType.</div><div class="ttdef"><b>Definition:</b> UnrealTypeTraits.h:42</div></div>
+<div class="ttc" id="astructTOptional_html"><div class="ttname"><a href="../../d7/d70/structTOptional.html">TOptional</a></div><div class="ttdoc">When we have an optional value IsSet() returns true, and GetValue() is meaningful.</div><div class="ttdef"><b>Definition:</b> Optional.h:17</div></div>
+<div class="ttc" id="astructTWeakObjectPtr_html"><div class="ttname"><a href="../../d3/daa/structTWeakObjectPtr.html">TWeakObjectPtr</a></div><div class="ttdoc">TWeakObjectPtr is the templated version of the generic FWeakObjectPtr</div><div class="ttdef"><b>Definition:</b> WeakObjectPtrTemplates.h:31</div></div>
+</div><!-- fragment --> </div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

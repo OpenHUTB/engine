@@ -1,0 +1,394 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FTextFormat类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../df/d0f/classFTextFormat-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FTextFormat类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Cached compiled expression used by the text formatter.  
+ <a href="../../da/df4/classFTextFormat.html#details">更多...</a></p>
+
+<p><code>#include &lt;Text.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:a9b1ec6b8cab2980962bca99f7458cb6c"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/df4/classFTextFormat.html#a9b1ec6b8cab2980962bca99f7458cb6c">EExpressionType</a> { <a class="el" href="../../da/df4/classFTextFormat.html#a9b1ec6b8cab2980962bca99f7458cb6ca4bbb8f967da6d1a610596d7257179c2b">Invalid</a>
+, <a class="el" href="../../da/df4/classFTextFormat.html#a9b1ec6b8cab2980962bca99f7458cb6ca1fbb1e3943c2c6c560247ac8f9289780">Simple</a>
+, <a class="el" href="../../da/df4/classFTextFormat.html#a9b1ec6b8cab2980962bca99f7458cb6ca10b4eb76294b70d7fd6df997ff06edb1">Complex</a>
+ }</td></tr>
+<tr class="separator:a9b1ec6b8cab2980962bca99f7458cb6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a8836009e319f349828d8e604b1e46d8e"><td class="memItemLeft" align="right" valign="top"><a id="a8836009e319f349828d8e604b1e46d8e" name="a8836009e319f349828d8e604b1e46d8e"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FTextFormat</b> ()</td></tr>
+<tr class="memdesc:a8836009e319f349828d8e604b1e46d8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct an instance using an empty FText. <br /></td></tr>
+<tr class="separator:a8836009e319f349828d8e604b1e46d8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3450331e4355bf76025dfe5fd64881a9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/df4/classFTextFormat.html#a3450331e4355bf76025dfe5fd64881a9">FTextFormat</a> (const FText &amp;InText)</td></tr>
+<tr class="memdesc:a3450331e4355bf76025dfe5fd64881a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct an instance from an FText.  <a href="../../da/df4/classFTextFormat.html#a3450331e4355bf76025dfe5fd64881a9">更多...</a><br /></td></tr>
+<tr class="separator:a3450331e4355bf76025dfe5fd64881a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4a24fce98b557ad3fb3552485fb34adc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/df4/classFTextFormat.html#a4a24fce98b557ad3fb3552485fb34adc">FTextFormat</a> (const FText &amp;InText, <a class="el" href="../../de/df2/classTSharedRef.html">FTextFormatPatternDefinitionConstRef</a> InCustomPatternDef)</td></tr>
+<tr class="memdesc:a4a24fce98b557ad3fb3552485fb34adc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct an instance from an FText and custom format pattern definition.  <a href="../../da/df4/classFTextFormat.html#a4a24fce98b557ad3fb3552485fb34adc">更多...</a><br /></td></tr>
+<tr class="separator:a4a24fce98b557ad3fb3552485fb34adc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a358eba7c3571eb058963758edd82083b"><td class="memItemLeft" align="right" valign="top"><a id="a358eba7c3571eb058963758edd82083b" name="a358eba7c3571eb058963758edd82083b"></a>
+<a class="el" href="../../da/df4/classFTextFormat.html#a9b1ec6b8cab2980962bca99f7458cb6c">EExpressionType</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetExpressionType</b> () const</td></tr>
+<tr class="memdesc:a358eba7c3571eb058963758edd82083b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the type of expression currently compiled. <br /></td></tr>
+<tr class="separator:a358eba7c3571eb058963758edd82083b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92a03bcb0b2527be61f12eef509fa897"><td class="memItemLeft" align="right" valign="top"><a id="a92a03bcb0b2527be61f12eef509fa897" name="a92a03bcb0b2527be61f12eef509fa897"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>GetFormatArgumentNames</b> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;OutArgumentNames) const</td></tr>
+<tr class="memdesc:a92a03bcb0b2527be61f12eef509fa897"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append the names of any arguments to the given array. <br /></td></tr>
+<tr class="separator:a92a03bcb0b2527be61f12eef509fa897"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a01bef7f4cd21ce2cc95d0fe46ff2f0ca"><td class="memItemLeft" align="right" valign="top"><a id="a01bef7f4cd21ce2cc95d0fe46ff2f0ca" name="a01bef7f4cd21ce2cc95d0fe46ff2f0ca"></a>
+<a class="el" href="../../de/df2/classTSharedRef.html">FTextFormatPatternDefinitionConstRef</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetPatternDefinition</b> () const</td></tr>
+<tr class="memdesc:a01bef7f4cd21ce2cc95d0fe46ff2f0ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the format pattern definition being used. <br /></td></tr>
+<tr class="separator:a01bef7f4cd21ce2cc95d0fe46ff2f0ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1efe92864ad64734498bef9051f6ba42"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/df4/classFTextFormat.html#a1efe92864ad64734498bef9051f6ba42">GetSourceString</a> () const</td></tr>
+<tr class="memdesc:a1efe92864ad64734498bef9051f6ba42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the source string that we're holding.  <a href="../../da/df4/classFTextFormat.html#a1efe92864ad64734498bef9051f6ba42">更多...</a><br /></td></tr>
+<tr class="separator:a1efe92864ad64734498bef9051f6ba42"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4e2551c89ed8856fb62899f508652b27"><td class="memItemLeft" align="right" valign="top">FText&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/df4/classFTextFormat.html#a4e2551c89ed8856fb62899f508652b27">GetSourceText</a> () const</td></tr>
+<tr class="memdesc:a4e2551c89ed8856fb62899f508652b27"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the source text that we're holding.  <a href="../../da/df4/classFTextFormat.html#a4e2551c89ed8856fb62899f508652b27">更多...</a><br /></td></tr>
+<tr class="separator:a4e2551c89ed8856fb62899f508652b27"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2954006ab09c8e54d70bbca2cf89dce7"><td class="memItemLeft" align="right" valign="top"><a id="a2954006ab09c8e54d70bbca2cf89dce7" name="a2954006ab09c8e54d70bbca2cf89dce7"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IdenticalTo</b> (const <a class="el" href="../../da/df4/classFTextFormat.html">FTextFormat</a> &amp;Other, const ETextIdenticalModeFlags CompareModeFlags) const</td></tr>
+<tr class="memdesc:a2954006ab09c8e54d70bbca2cf89dce7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether this instance is considered identical to the other instance, based on the comparison flags provided. <br /></td></tr>
+<tr class="separator:a2954006ab09c8e54d70bbca2cf89dce7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8303e88ce3ea8df262d7aa145997e490"><td class="memItemLeft" align="right" valign="top"><a id="a8303e88ce3ea8df262d7aa145997e490" name="a8303e88ce3ea8df262d7aa145997e490"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsValid</b> () const</td></tr>
+<tr class="memdesc:a8303e88ce3ea8df262d7aa145997e490"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test to see whether this instance contains valid compiled data. <br /></td></tr>
+<tr class="separator:a8303e88ce3ea8df262d7aa145997e490"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad6147e0f9895123a0dd8e9c7f50dd4ed"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/df4/classFTextFormat.html#ad6147e0f9895123a0dd8e9c7f50dd4ed">ValidatePattern</a> (const <a class="el" href="../../d8/d2f/classTSharedPtr.html">FCulturePtr</a> &amp;InCulture, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;OutValidationErrors) const</td></tr>
+<tr class="memdesc:ad6147e0f9895123a0dd8e9c7f50dd4ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validate the format pattern is valid based on the rules of the given culture (or null to use the current language).  <a href="../../da/df4/classFTextFormat.html#ad6147e0f9895123a0dd8e9c7f50dd4ed">更多...</a><br /></td></tr>
+<tr class="separator:ad6147e0f9895123a0dd8e9c7f50dd4ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a8433c2ebcfe1ffeb1aa22d6e614e0a6e"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/df4/classFTextFormat.html">FTextFormat</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/df4/classFTextFormat.html#a8433c2ebcfe1ffeb1aa22d6e614e0a6e">FromString</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InString)</td></tr>
+<tr class="memdesc:a8433c2ebcfe1ffeb1aa22d6e614e0a6e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct an instance from an <a class="el" href="../../df/dc0/classFString.html" title="A dynamically sizeable string.">FString</a>.  <a href="../../da/df4/classFTextFormat.html#a8433c2ebcfe1ffeb1aa22d6e614e0a6e">更多...</a><br /></td></tr>
+<tr class="separator:a8433c2ebcfe1ffeb1aa22d6e614e0a6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad88dcb2988977ad08d1bea39124cdf0a"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/df4/classFTextFormat.html">FTextFormat</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/df4/classFTextFormat.html#ad88dcb2988977ad08d1bea39124cdf0a">FromString</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InString, <a class="el" href="../../de/df2/classTSharedRef.html">FTextFormatPatternDefinitionConstRef</a> InCustomPatternDef)</td></tr>
+<tr class="memdesc:ad88dcb2988977ad08d1bea39124cdf0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct an instance from an <a class="el" href="../../df/dc0/classFString.html" title="A dynamically sizeable string.">FString</a> and custom format pattern definition.  <a href="../../da/df4/classFTextFormat.html#ad88dcb2988977ad08d1bea39124cdf0a">更多...</a><br /></td></tr>
+<tr class="separator:ad88dcb2988977ad08d1bea39124cdf0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:ad979866653a9b36212a3b9028843a197"><td class="memItemLeft" align="right" valign="top"><a id="ad979866653a9b36212a3b9028843a197" name="ad979866653a9b36212a3b9028843a197"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>FTextFormatter</b></td></tr>
+<tr class="separator:ad979866653a9b36212a3b9028843a197"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Cached compiled expression used by the text formatter. </p>
+<p >The compiled expression will automatically update if the display string is changed. See TextFormatter.cpp for the definition. </p>
+</div><h2 class="groupheader">成员枚举类型说明</h2>
+<a id="a9b1ec6b8cab2980962bca99f7458cb6c" name="a9b1ec6b8cab2980962bca99f7458cb6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b1ec6b8cab2980962bca99f7458cb6c">&#9670;&#160;</a></span>EExpressionType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="../../da/df4/classFTextFormat.html#a9b1ec6b8cab2980962bca99f7458cb6c">FTextFormat::EExpressionType</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a9b1ec6b8cab2980962bca99f7458cb6ca4bbb8f967da6d1a610596d7257179c2b" name="a9b1ec6b8cab2980962bca99f7458cb6ca4bbb8f967da6d1a610596d7257179c2b"></a>Invalid&#160;</td><td class="fielddoc"><p >Invalid expression </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a9b1ec6b8cab2980962bca99f7458cb6ca1fbb1e3943c2c6c560247ac8f9289780" name="a9b1ec6b8cab2980962bca99f7458cb6ca1fbb1e3943c2c6c560247ac8f9289780"></a>Simple&#160;</td><td class="fielddoc"><p >Simple expression, containing no arguments or argument modifiers </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a9b1ec6b8cab2980962bca99f7458cb6ca10b4eb76294b70d7fd6df997ff06edb1" name="a9b1ec6b8cab2980962bca99f7458cb6ca10b4eb76294b70d7fd6df997ff06edb1"></a>Complex&#160;</td><td class="fielddoc"><p >Complex expression, containing arguments or argument modifiers </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a3450331e4355bf76025dfe5fd64881a9" name="a3450331e4355bf76025dfe5fd64881a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3450331e4355bf76025dfe5fd64881a9">&#9670;&#160;</a></span>FTextFormat() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FTextFormat::FTextFormat </td>
+          <td>(</td>
+          <td class="paramtype">const FText &amp;&#160;</td>
+          <td class="paramname"><em>InText</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Construct an instance from an FText. </p>
+<p >The text will be immediately compiled. </p>
+
+</div>
+</div>
+<a id="a4a24fce98b557ad3fb3552485fb34adc" name="a4a24fce98b557ad3fb3552485fb34adc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a24fce98b557ad3fb3552485fb34adc">&#9670;&#160;</a></span>FTextFormat() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FTextFormat::FTextFormat </td>
+          <td>(</td>
+          <td class="paramtype">const FText &amp;&#160;</td>
+          <td class="paramname"><em>InText</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/df2/classTSharedRef.html">FTextFormatPatternDefinitionConstRef</a>&#160;</td>
+          <td class="paramname"><em>InCustomPatternDef</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Construct an instance from an FText and custom format pattern definition. </p>
+<p >The text will be immediately compiled. </p>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a8433c2ebcfe1ffeb1aa22d6e614e0a6e" name="a8433c2ebcfe1ffeb1aa22d6e614e0a6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8433c2ebcfe1ffeb1aa22d6e614e0a6e">&#9670;&#160;</a></span>FromString() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../da/df4/classFTextFormat.html">FTextFormat</a> FTextFormat::FromString </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InString</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Construct an instance from an <a class="el" href="../../df/dc0/classFString.html" title="A dynamically sizeable string.">FString</a>. </p>
+<p >The string will be immediately compiled. </p>
+
+</div>
+</div>
+<a id="ad88dcb2988977ad08d1bea39124cdf0a" name="ad88dcb2988977ad08d1bea39124cdf0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad88dcb2988977ad08d1bea39124cdf0a">&#9670;&#160;</a></span>FromString() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../da/df4/classFTextFormat.html">FTextFormat</a> FTextFormat::FromString </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/df2/classTSharedRef.html">FTextFormatPatternDefinitionConstRef</a>&#160;</td>
+          <td class="paramname"><em>InCustomPatternDef</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Construct an instance from an <a class="el" href="../../df/dc0/classFString.html" title="A dynamically sizeable string.">FString</a> and custom format pattern definition. </p>
+<p >The string will be immediately compiled. </p>
+
+</div>
+</div>
+<a id="a1efe92864ad64734498bef9051f6ba42" name="a1efe92864ad64734498bef9051f6ba42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1efe92864ad64734498bef9051f6ba42">&#9670;&#160;</a></span>GetSourceString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp; FTextFormat::GetSourceString </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the source string that we're holding. </p>
+<p >If we're holding a text then we'll return its internal string. </p>
+
+</div>
+</div>
+<a id="a4e2551c89ed8856fb62899f508652b27" name="a4e2551c89ed8856fb62899f508652b27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e2551c89ed8856fb62899f508652b27">&#9670;&#160;</a></span>GetSourceText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FText FTextFormat::GetSourceText </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the source text that we're holding. </p>
+<p >If we're holding a string then we'll construct a new text. </p>
+
+</div>
+</div>
+<a id="ad6147e0f9895123a0dd8e9c7f50dd4ed" name="ad6147e0f9895123a0dd8e9c7f50dd4ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6147e0f9895123a0dd8e9c7f50dd4ed">&#9670;&#160;</a></span>ValidatePattern()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FTextFormat::ValidatePattern </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">FCulturePtr</a> &amp;&#160;</td>
+          <td class="paramname"><em>InCulture</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutValidationErrors</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Validate the format pattern is valid based on the rules of the given culture (or null to use the current language). </p>
+<dl class="section return"><dt>返回</dt><dd>true if the pattern is valid, or false if not (false may also fill in OutValidationErrors). </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>Text.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

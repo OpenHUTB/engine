@@ -1,0 +1,433 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FLiveLinkLog类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pro-static-attribs">静态 Protected 属性</a> &#124;
+<a href="../../d2/d9b/classFLiveLinkLog-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FLiveLinkLog类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>This class represents a log of LiveLink output each of which can be a rich tokenized message  
+ <a href="../../db/d2f/classFLiveLinkLog.html#details">更多...</a></p>
+
+<p><code>#include &lt;LiveLinkLog.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a34ef8108b979b2fff1c1dfc4ab46947d"><td class="memItemLeft" align="right" valign="top"><a id="a34ef8108b979b2fff1c1dfc4ab46947d" name="a34ef8108b979b2fff1c1dfc4ab46947d"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>GetLogCount</b> (int32 &amp;OutErrorCount, int32 &amp;OutWarningCount, int32 &amp;OutInfoCount) const =0</td></tr>
+<tr class="memdesc:a34ef8108b979b2fff1c1dfc4ab46947d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the total number of error, warning and info messages that occurred. <br /></td></tr>
+<tr class="separator:a34ef8108b979b2fff1c1dfc4ab46947d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7907beae13b050e4c797cf457ba855ac"><td class="memItemLeft" align="right" valign="top"><a id="a7907beae13b050e4c797cf457ba855ac" name="a7907beae13b050e4c797cf457ba855ac"></a>
+virtual TPair&lt; int32, <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetOccurrence</b> (<a class="el" href="../../d0/d53/classFName.html">FName</a> MessageID, FLiveLinkSubjectKey SubjectKey) const =0</td></tr>
+<tr class="memdesc:a7907beae13b050e4c797cf457ba855ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of time the message with the MessageID and SubjectKey occurred. <br /></td></tr>
+<tr class="separator:a7907beae13b050e4c797cf457ba855ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aebd8ca27838fe0eaca8c81e1be2406ce"><td class="memItemLeft" align="right" valign="top"><a id="aebd8ca27838fe0eaca8c81e1be2406ce" name="aebd8ca27838fe0eaca8c81e1be2406ce"></a>
+virtual TPair&lt; int32, <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetSelectedOccurrence</b> () const =0</td></tr>
+<tr class="memdesc:aebd8ca27838fe0eaca8c81e1be2406ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of time the selected message occurred. <br /></td></tr>
+<tr class="separator:aebd8ca27838fe0eaca8c81e1be2406ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad579f63496c84282ed3b88b816ad6f45"><td class="memItemLeft" align="right" valign="top"><a id="ad579f63496c84282ed3b88b816ad6f45" name="ad579f63496c84282ed3b88b816ad6f45"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FLiveLinkLog</b> ()=default</td></tr>
+<tr class="memdesc:ad579f63496c84282ed3b88b816ad6f45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dtor <br /></td></tr>
+<tr class="separator:ad579f63496c84282ed3b88b816ad6f45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a37bd9527f7c1688946f3c6de159f0984"><td class="memTemplParams" colspan="2"><a id="a37bd9527f7c1688946f3c6de159f0984" name="a37bd9527f7c1688946f3c6de159f0984"></a>
+template&lt;typename FormatType , typename... ArgsType&gt; </td></tr>
+<tr class="memitem:a37bd9527f7c1688946f3c6de159f0984"><td class="memTemplItemLeft" align="right" valign="top">static void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>Error</b> (const FormatType &amp;Format, ArgsType... Args)</td></tr>
+<tr class="memdesc:a37bd9527f7c1688946f3c6de159f0984"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write an error in to the LiveLink log. <br /></td></tr>
+<tr class="separator:a37bd9527f7c1688946f3c6de159f0984"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49022aa9531d8eca55445f3f5e9850dd"><td class="memTemplParams" colspan="2">template&lt;typename FormatType , typename... ArgsType&gt; </td></tr>
+<tr class="memitem:a49022aa9531d8eca55445f3f5e9850dd"><td class="memTemplItemLeft" align="right" valign="top">static void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../db/d2f/classFLiveLinkLog.html#a49022aa9531d8eca55445f3f5e9850dd">ErrorOnce</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> MessageID, const FLiveLinkSubjectKey &amp;SubjectKey, const FormatType &amp;Format, ArgsType... Args)</td></tr>
+<tr class="memdesc:a49022aa9531d8eca55445f3f5e9850dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write a error in to the LiveLink log.  <a href="../../db/d2f/classFLiveLinkLog.html#a49022aa9531d8eca55445f3f5e9850dd">更多...</a><br /></td></tr>
+<tr class="separator:a49022aa9531d8eca55445f3f5e9850dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1892acc7f3b513ee15a0b3f620052bae"><td class="memTemplParams" colspan="2"><a id="a1892acc7f3b513ee15a0b3f620052bae" name="a1892acc7f3b513ee15a0b3f620052bae"></a>
+template&lt;typename FormatType , typename... ArgsType&gt; </td></tr>
+<tr class="memitem:a1892acc7f3b513ee15a0b3f620052bae"><td class="memTemplItemLeft" align="right" valign="top">static void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>Info</b> (const FormatType &amp;Format, ArgsType... Args)</td></tr>
+<tr class="memdesc:a1892acc7f3b513ee15a0b3f620052bae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write an info in to the LiveLink log. <br /></td></tr>
+<tr class="separator:a1892acc7f3b513ee15a0b3f620052bae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0269a04468a7e6b9b83e12b6ef39a70d"><td class="memTemplParams" colspan="2">template&lt;typename FormatType , typename... ArgsType&gt; </td></tr>
+<tr class="memitem:a0269a04468a7e6b9b83e12b6ef39a70d"><td class="memTemplItemLeft" align="right" valign="top">static void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../db/d2f/classFLiveLinkLog.html#a0269a04468a7e6b9b83e12b6ef39a70d">InfoOnce</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> MessageID, const FLiveLinkSubjectKey &amp;SubjectKey, const FormatType &amp;Format, ArgsType... Args)</td></tr>
+<tr class="memdesc:a0269a04468a7e6b9b83e12b6ef39a70d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write a info in to the LiveLink log.  <a href="../../db/d2f/classFLiveLinkLog.html#a0269a04468a7e6b9b83e12b6ef39a70d">更多...</a><br /></td></tr>
+<tr class="separator:a0269a04468a7e6b9b83e12b6ef39a70d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa7a8b07ecd660652ee754082adfe236"><td class="memTemplParams" colspan="2">template&lt;typename FormatType , typename... ArgsType&gt; </td></tr>
+<tr class="memitem:afa7a8b07ecd660652ee754082adfe236"><td class="memTemplItemLeft" align="right" valign="top">static <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../dc/dce/classFTokenizedMessage.html">FTokenizedMessage</a> &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../db/d2f/classFLiveLinkLog.html#afa7a8b07ecd660652ee754082adfe236">TokenizedMessage</a> (<a class="el" href="../../d1/d21/namespaceEMessageSeverity.html#a7270af8fc63d2233231fd8f0f9c5239d">EMessageSeverity::Type</a> Severity, const FormatType &amp;Format, ArgsType... Args)</td></tr>
+<tr class="memdesc:afa7a8b07ecd660652ee754082adfe236"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write an message in to the LiveLink log.  <a href="../../db/d2f/classFLiveLinkLog.html#afa7a8b07ecd660652ee754082adfe236">更多...</a><br /></td></tr>
+<tr class="separator:afa7a8b07ecd660652ee754082adfe236"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3df27a3c57365b320e5f91c69b0ce593"><td class="memTemplParams" colspan="2">template&lt;typename FormatType , typename... ArgsType&gt; </td></tr>
+<tr class="memitem:a3df27a3c57365b320e5f91c69b0ce593"><td class="memTemplItemLeft" align="right" valign="top">static <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../dc/dce/classFTokenizedMessage.html">FTokenizedMessage</a> &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../db/d2f/classFLiveLinkLog.html#a3df27a3c57365b320e5f91c69b0ce593">TokenizedMessageOnce</a> (<a class="el" href="../../d1/d21/namespaceEMessageSeverity.html#a7270af8fc63d2233231fd8f0f9c5239d">EMessageSeverity::Type</a> Severity, <a class="el" href="../../d0/d53/classFName.html">FName</a> MessageID, const FLiveLinkSubjectKey &amp;SubjectKey, const FormatType &amp;Format, ArgsType... Args)</td></tr>
+<tr class="memdesc:a3df27a3c57365b320e5f91c69b0ce593"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write a repeatable message in to the LiveLink log.  <a href="../../db/d2f/classFLiveLinkLog.html#a3df27a3c57365b320e5f91c69b0ce593">更多...</a><br /></td></tr>
+<tr class="separator:a3df27a3c57365b320e5f91c69b0ce593"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61d8800dc16eca712495f8828053a6d1"><td class="memTemplParams" colspan="2"><a id="a61d8800dc16eca712495f8828053a6d1" name="a61d8800dc16eca712495f8828053a6d1"></a>
+template&lt;typename FormatType , typename... ArgsType&gt; </td></tr>
+<tr class="memitem:a61d8800dc16eca712495f8828053a6d1"><td class="memTemplItemLeft" align="right" valign="top">static void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>Warning</b> (const FormatType &amp;Format, ArgsType... Args)</td></tr>
+<tr class="memdesc:a61d8800dc16eca712495f8828053a6d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write an warning in to the LiveLink log. <br /></td></tr>
+<tr class="separator:a61d8800dc16eca712495f8828053a6d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a21359c8182e00fc4ef253a34e49f62b7"><td class="memTemplParams" colspan="2">template&lt;typename FormatType , typename... ArgsType&gt; </td></tr>
+<tr class="memitem:a21359c8182e00fc4ef253a34e49f62b7"><td class="memTemplItemLeft" align="right" valign="top">static void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../db/d2f/classFLiveLinkLog.html#a21359c8182e00fc4ef253a34e49f62b7">WarningOnce</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> MessageID, const FLiveLinkSubjectKey &amp;SubjectKey, const FormatType &amp;Format, ArgsType... Args)</td></tr>
+<tr class="memdesc:a21359c8182e00fc4ef253a34e49f62b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write a warning in to the LiveLink log.  <a href="../../db/d2f/classFLiveLinkLog.html#a21359c8182e00fc4ef253a34e49f62b7">更多...</a><br /></td></tr>
+<tr class="separator:a21359c8182e00fc4ef253a34e49f62b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-static-attribs" name="pro-static-attribs"></a>
+静态 Protected 属性</h2></td></tr>
+<tr class="memitem:abe5cd90c60ddedd43998011c9202439b"><td class="memItemLeft" align="right" valign="top"><a id="abe5cd90c60ddedd43998011c9202439b" name="abe5cd90c60ddedd43998011c9202439b"></a>
+static TUniquePtr&lt; <a class="el" href="../../db/d2f/classFLiveLinkLog.html">FLiveLinkLog</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>Instance</b></td></tr>
+<tr class="memdesc:abe5cd90c60ddedd43998011c9202439b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The instance that will manage the logging <br /></td></tr>
+<tr class="separator:abe5cd90c60ddedd43998011c9202439b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >This class represents a log of LiveLink output each of which can be a rich tokenized message </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a49022aa9531d8eca55445f3f5e9850dd" name="a49022aa9531d8eca55445f3f5e9850dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49022aa9531d8eca55445f3f5e9850dd">&#9670;&#160;</a></span>ErrorOnce()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename FormatType , typename... ArgsType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FLiveLinkLog::ErrorOnce </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>MessageID</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>SubjectKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FormatType &amp;&#160;</td>
+          <td class="paramname"><em>Format</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ArgsType...&#160;</td>
+          <td class="paramname"><em>Args</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write a error in to the LiveLink log. </p>
+<p >If the error occurred more than once for that SubjectKey, a counter will indicate the number of time it did occurred. </p>
+
+</div>
+</div>
+<a id="a0269a04468a7e6b9b83e12b6ef39a70d" name="a0269a04468a7e6b9b83e12b6ef39a70d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0269a04468a7e6b9b83e12b6ef39a70d">&#9670;&#160;</a></span>InfoOnce()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename FormatType , typename... ArgsType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FLiveLinkLog::InfoOnce </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>MessageID</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>SubjectKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FormatType &amp;&#160;</td>
+          <td class="paramname"><em>Format</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ArgsType...&#160;</td>
+          <td class="paramname"><em>Args</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write a info in to the LiveLink log. </p>
+<p >If the info occurred more than once for that SubjectKey, a counter will indicate the number of time it did occurred. </p>
+
+</div>
+</div>
+<a id="afa7a8b07ecd660652ee754082adfe236" name="afa7a8b07ecd660652ee754082adfe236"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa7a8b07ecd660652ee754082adfe236">&#9670;&#160;</a></span>TokenizedMessage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename FormatType , typename... ArgsType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../dc/dce/classFTokenizedMessage.html">FTokenizedMessage</a> &gt; FLiveLinkLog::TokenizedMessage </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/d21/namespaceEMessageSeverity.html#a7270af8fc63d2233231fd8f0f9c5239d">EMessageSeverity::Type</a>&#160;</td>
+          <td class="paramname"><em>Severity</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FormatType &amp;&#160;</td>
+          <td class="paramname"><em>Format</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ArgsType...&#160;</td>
+          <td class="paramname"><em>Args</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write an message in to the LiveLink log. </p>
+<p >Will returns a valid TokenizedMessage if a new TokenizedMessage was created. </p>
+
+</div>
+</div>
+<a id="a3df27a3c57365b320e5f91c69b0ce593" name="a3df27a3c57365b320e5f91c69b0ce593"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3df27a3c57365b320e5f91c69b0ce593">&#9670;&#160;</a></span>TokenizedMessageOnce()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename FormatType , typename... ArgsType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../dc/dce/classFTokenizedMessage.html">FTokenizedMessage</a> &gt; FLiveLinkLog::TokenizedMessageOnce </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/d21/namespaceEMessageSeverity.html#a7270af8fc63d2233231fd8f0f9c5239d">EMessageSeverity::Type</a>&#160;</td>
+          <td class="paramname"><em>Severity</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>MessageID</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>SubjectKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FormatType &amp;&#160;</td>
+          <td class="paramname"><em>Format</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ArgsType...&#160;</td>
+          <td class="paramname"><em>Args</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write a repeatable message in to the LiveLink log. </p>
+<p >Will returns a valid TokenizedMessage if a new TokenizedMessage was created. If the info occurred more than once for that SubjectKey, a counter will indicate the number of time it did occurred. </p>
+
+</div>
+</div>
+<a id="a21359c8182e00fc4ef253a34e49f62b7" name="a21359c8182e00fc4ef253a34e49f62b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21359c8182e00fc4ef253a34e49f62b7">&#9670;&#160;</a></span>WarningOnce()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename FormatType , typename... ArgsType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FLiveLinkLog::WarningOnce </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>MessageID</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FLiveLinkSubjectKey &amp;&#160;</td>
+          <td class="paramname"><em>SubjectKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FormatType &amp;&#160;</td>
+          <td class="paramname"><em>Format</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ArgsType...&#160;</td>
+          <td class="paramname"><em>Args</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write a warning in to the LiveLink log. </p>
+<p >If the warning occurred more than once for that SubjectKey, a counter will indicate the number of time it did occurred. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>LiveLinkLog.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

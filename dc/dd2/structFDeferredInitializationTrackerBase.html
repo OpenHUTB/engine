@@ -1,0 +1,340 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FDeferredInitializationTrackerBase结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="../../d5/df6/structFDeferredInitializationTrackerBase-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FDeferredInitializationTrackerBase结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A base struct for storing FObjectInitializers that were not run on Blueprint objects post-construction (presumably because the object's super/archetype had not been fully serialized yet).  
+ <a href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#details">更多...</a></p>
+
+<p><code>#include &lt;BlueprintSupport.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FDeferredInitializationTrackerBase 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../dc/dd2/structFDeferredInitializationTrackerBase.png" usemap="#FDeferredInitializationTrackerBase_map" alt=""/>
+  <map id="FDeferredInitializationTrackerBase_map" name="FDeferredInitializationTrackerBase_map">
+<area href="../../db/db2/structFDeferredCdoInitializationTracker.html" title="Specialized FDeferredInitializationTracker for tracking deferred Blueprint CDOs specifically." alt="FDeferredCdoInitializationTracker" shape="rect" coords="0,56,222,80"/>
+<area href="../../d2/da5/structFDeferredSubObjInitializationTracker.html" title="Specialized FDeferredInitializationTracker for tracking deferred Blueprint sub-objects specifically." alt="FDeferredSubObjInitializationTracker" shape="rect" coords="232,56,454,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a9c87b67b7700c0516a9bc9f658b3dae3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#a9c87b67b7700c0516a9bc9f658b3dae3">Add</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *InitDependecy, const <a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> &amp;DeferringInitializer)</td></tr>
+<tr class="memdesc:a9c87b67b7700c0516a9bc9f658b3dae3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes a copy of the specified initializer and stores it (mapped under its dependency), so that it can instead be executed later via <a class="el" href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#a13f61f44c25bfa3e27c7e9322d746449" title="Runs all deferred initializers that were dependent on the specified archetype (unless they&#39;re depende...">ResolveArchetypeInstances()</a>.  <a href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#a9c87b67b7700c0516a9bc9f658b3dae3">更多...</a><br /></td></tr>
+<tr class="separator:a9c87b67b7700c0516a9bc9f658b3dae3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9bdb2c1f5290df8b1f7e434d8326664"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#ac9bdb2c1f5290df8b1f7e434d8326664">DeferPreload</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object)</td></tr>
+<tr class="memdesc:ac9bdb2c1f5290df8b1f7e434d8326664"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines if the specified object needs to have its Preload() call deferred (this is meant to be called from Preload() itself).  <a href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#ac9bdb2c1f5290df8b1f7e434d8326664">更多...</a><br /></td></tr>
+<tr class="separator:ac9bdb2c1f5290df8b1f7e434d8326664"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a525e4790b70bfa77bf276f2004e6bca0"><td class="memItemLeft" align="right" valign="top"><a id="a525e4790b70bfa77bf276f2004e6bca0" name="a525e4790b70bfa77bf276f2004e6bca0"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsInitializationDeferred</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *Object) const</td></tr>
+<tr class="memdesc:a525e4790b70bfa77bf276f2004e6bca0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks to see if the specified object has had its initialization deferred (meaning a super/archetype hasn't had FObjectInitializer::PostConstructInit() ran on it yet). <br /></td></tr>
+<tr class="separator:a525e4790b70bfa77bf276f2004e6bca0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13f61f44c25bfa3e27c7e9322d746449"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#a13f61f44c25bfa3e27c7e9322d746449">ResolveArchetypeInstances</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *ArchetypeKey)</td></tr>
+<tr class="memdesc:a13f61f44c25bfa3e27c7e9322d746449"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs all deferred initializers that were dependent on the specified archetype (unless they're dependent on another), and runs Preload() on any objects that had their Preload() skipped as a result.  <a href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#a13f61f44c25bfa3e27c7e9322d746449">更多...</a><br /></td></tr>
+<tr class="separator:a13f61f44c25bfa3e27c7e9322d746449"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:add94baf15325e720d867fe0d7197459c"><td class="memItemLeft" align="right" valign="top"><a id="add94baf15325e720d867fe0d7197459c" name="add94baf15325e720d867fe0d7197459c"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsResolving</b> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *ArchetypeInstance) const</td></tr>
+<tr class="memdesc:add94baf15325e720d867fe0d7197459c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to keep <a class="el" href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#ac9bdb2c1f5290df8b1f7e434d8326664" title="Determines if the specified object needs to have its Preload() call deferred (this is meant to be cal...">DeferPreload()</a> from re-adding objects while we're in the midst of resolving. <br /></td></tr>
+<tr class="separator:add94baf15325e720d867fe0d7197459c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab905e4e64fe92040657f9b8f5dd73a0e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#ab905e4e64fe92040657f9b8f5dd73a0e">PreloadDeferredDependents</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *ArchetypeInstance)</td></tr>
+<tr class="memdesc:ab905e4e64fe92040657f9b8f5dd73a0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs through all objects that had their Preload() skipped due to an initializer being deferred.  <a href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#ab905e4e64fe92040657f9b8f5dd73a0e">更多...</a><br /></td></tr>
+<tr class="separator:ab905e4e64fe92040657f9b8f5dd73a0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9ee6ed130b3b41706620b1df1772420"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#ad9ee6ed130b3b41706620b1df1772420">ResolveDeferredInitialization</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *ResolvingObject, <a class="el" href="../../df/def/classUObject.html">UObject</a> *ArchetypeInstance)</td></tr>
+<tr class="memdesc:ad9ee6ed130b3b41706620b1df1772420"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the deferred initializer for the specified archetype object if its not dependent on other archetypes (like a sub-object that first requires the super's CDO to be constructed, and then for its archetype to be serialized).  <a href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#ad9ee6ed130b3b41706620b1df1772420">更多...</a><br /></td></tr>
+<tr class="separator:ad9ee6ed130b3b41706620b1df1772420"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:afd6c990d9f021a17a0e182295f0939f8"><td class="memItemLeft" align="right" valign="top"><a id="afd6c990d9f021a17a0e182295f0939f8" name="afd6c990d9f021a17a0e182295f0939f8"></a>
+<a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; const <a class="el" href="../../df/def/classUObject.html">UObject</a> *, <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ArchetypeInstanceMap</b></td></tr>
+<tr class="memdesc:afd6c990d9f021a17a0e182295f0939f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tracks objects that have had their initialization deferred as a result of their archetype not being fully serialized (maps archetype =&gt; list-o-instances) <br /></td></tr>
+<tr class="separator:afd6c990d9f021a17a0e182295f0939f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26afd868dad19b63ea6b5e4872e56c1c"><td class="memItemLeft" align="right" valign="top"><a id="a26afd868dad19b63ea6b5e4872e56c1c" name="a26afd868dad19b63ea6b5e4872e56c1c"></a>
+<a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> *, <a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>DeferredInitializers</b></td></tr>
+<tr class="memdesc:a26afd868dad19b63ea6b5e4872e56c1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">A map that lets us look up FObjectInitializers by their <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> <br /></td></tr>
+<tr class="separator:a26afd868dad19b63ea6b5e4872e56c1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac202ed0c8f2c4c045cf13b53128093da"><td class="memItemLeft" align="right" valign="top"><a id="ac202ed0c8f2c4c045cf13b53128093da" name="ac202ed0c8f2c4c045cf13b53128093da"></a>
+<a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> *, <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>DeferredPreloads</b></td></tr>
+<tr class="memdesc:ac202ed0c8f2c4c045cf13b53128093da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Track default objects that had their Preload() skipped, because a archetype dependency should initialize first <br /></td></tr>
+<tr class="separator:ac202ed0c8f2c4c045cf13b53128093da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ed0d627b59411804dec7cc0ea816cf4"><td class="memItemLeft" align="right" valign="top"><a id="a7ed0d627b59411804dec7cc0ea816cf4" name="a7ed0d627b59411804dec7cc0ea816cf4"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ResolvingObjects</b></td></tr>
+<tr class="memdesc:a7ed0d627b59411804dec7cc0ea816cf4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to keep <a class="el" href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#a13f61f44c25bfa3e27c7e9322d746449" title="Runs all deferred initializers that were dependent on the specified archetype (unless they&#39;re depende...">ResolveArchetypeInstances()</a> from re-adding sub-objects via <a class="el" href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#ac9bdb2c1f5290df8b1f7e434d8326664" title="Determines if the specified object needs to have its Preload() call deferred (this is meant to be cal...">DeferPreload()</a> <br /></td></tr>
+<tr class="separator:a7ed0d627b59411804dec7cc0ea816cf4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A base struct for storing FObjectInitializers that were not run on Blueprint objects post-construction (presumably because the object's super/archetype had not been fully serialized yet). </p>
+<p >This was designed to hold onto FObjectInitializers until a later point, when they can properly be ran (after the archetype has been serialized). </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a9c87b67b7700c0516a9bc9f658b3dae3" name="a9c87b67b7700c0516a9bc9f658b3dae3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c87b67b7700c0516a9bc9f658b3dae3">&#9670;&#160;</a></span>Add()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> * FDeferredInitializationTrackerBase::Add </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>InitDependecy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d5/d7f/classFObjectInitializer.html">FObjectInitializer</a> &amp;&#160;</td>
+          <td class="paramname"><em>DeferringInitializer</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Makes a copy of the specified initializer and stores it (mapped under its dependency), so that it can instead be executed later via <a class="el" href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#a13f61f44c25bfa3e27c7e9322d746449" title="Runs all deferred initializers that were dependent on the specified archetype (unless they&#39;re depende...">ResolveArchetypeInstances()</a>. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InitDependecy</td><td>The object (usually the initializer's archetype) that this initializer is dependent on. The key you'll pass to <a class="el" href="../../dc/dd2/structFDeferredInitializationTrackerBase.html#a13f61f44c25bfa3e27c7e9322d746449" title="Runs all deferred initializers that were dependent on the specified archetype (unless they&#39;re depende...">ResolveArchetypeInstances()</a> later to run this initializer. </td></tr>
+    <tr><td class="paramname">DeferringInitializer</td><td>The initializer you want to defer.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>@raturn A copy of the specified initializer. This should always succeed (only returns null if InitDependecy is null). </p>
+
+</div>
+</div>
+<a id="ac9bdb2c1f5290df8b1f7e434d8326664" name="ac9bdb2c1f5290df8b1f7e434d8326664"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9bdb2c1f5290df8b1f7e434d8326664">&#9670;&#160;</a></span>DeferPreload()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FDeferredInitializationTrackerBase::DeferPreload </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Object</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Determines if the specified object needs to have its Preload() call deferred (this is meant to be called from Preload() itself). </p>
+<p >If so, this will record the object and serialize it in later, once it's initializer dependency has been resolved (from ResolveArchetypeInstances).</p>
+<p >This should be the case for any object that's had its initialization deferred (need to initialize before you serialize), and any dependencies (sub-objects, etc.) waiting on that object's initialization.</p>
+<dl class="section return"><dt>返回</dt><dd>True if Object's load/serialization should be skipped (for now). </dd></dl>
+
+<p>被 <a class="el" href="../../db/db2/structFDeferredCdoInitializationTracker.html#a069efeec237fbc112b5c1a77ee618dbe">FDeferredCdoInitializationTracker</a> 重载.</p>
+
+</div>
+</div>
+<a id="ab905e4e64fe92040657f9b8f5dd73a0e" name="ab905e4e64fe92040657f9b8f5dd73a0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab905e4e64fe92040657f9b8f5dd73a0e">&#9670;&#160;</a></span>PreloadDeferredDependents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FDeferredInitializationTrackerBase::PreloadDeferredDependents </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>ArchetypeInstance</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Runs through all objects that had their Preload() skipped due to an initializer being deferred. </p>
+<p >Runs serialization on each object. </p>
+
+</div>
+</div>
+<a id="a13f61f44c25bfa3e27c7e9322d746449" name="a13f61f44c25bfa3e27c7e9322d746449"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13f61f44c25bfa3e27c7e9322d746449">&#9670;&#160;</a></span>ResolveArchetypeInstances()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FDeferredInitializationTrackerBase::ResolveArchetypeInstances </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>ArchetypeKey</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Runs all deferred initializers that were dependent on the specified archetype (unless they're dependent on another), and runs Preload() on any objects that had their Preload() skipped as a result. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ArchetypeKey</td><td>The initializer dependency that has been fully loaded/serialized. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad9ee6ed130b3b41706620b1df1772420" name="ad9ee6ed130b3b41706620b1df1772420"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9ee6ed130b3b41706620b1df1772420">&#9670;&#160;</a></span>ResolveDeferredInitialization()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FDeferredInitializationTrackerBase::ResolveDeferredInitialization </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>ResolvingObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>ArchetypeInstance</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Runs the deferred initializer for the specified archetype object if its not dependent on other archetypes (like a sub-object that first requires the super's CDO to be constructed, and then for its archetype to be serialized). </p>
+<p >If the initializer needs to be further deferred, this should re-register under its new dependency.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ResolvingObject</td><td>The dependency that has been fully loaded/serialized, that the object's initializer was logged under. </td></tr>
+    <tr><td class="paramname">ArchetypeInstance</td><td>The object which has had its initializer deferred.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the initializer was ran, other wise false. </dd></dl>
+
+<p>被 <a class="el" href="../../d2/da5/structFDeferredSubObjInitializationTracker.html#a4e0251710915d2282b24bedc950420c0">FDeferredSubObjInitializationTracker</a> 重载.</p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>BlueprintSupport.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

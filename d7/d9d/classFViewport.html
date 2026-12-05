@@ -1,0 +1,1498 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FViewport类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">类</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="#pub-static-attribs">静态 Public 属性</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="#pro-static-attribs">静态 Protected 属性</a> &#124;
+<a href="../../dd/db5/classFViewport-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FViewport类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Encapsulates the I/O of a viewport.  
+ <a href="../../d7/d9d/classFViewport.html#details">更多...</a></p>
+
+<p><code>#include &lt;UnrealClient.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FViewport 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d7/d9d/classFViewport.png" usemap="#FViewport_map" alt=""/>
+  <map id="FViewport_map" name="FViewport_map">
+<area href="../../dd/d05/classFRenderTarget.html" title="A render target." alt="FRenderTarget" shape="rect" coords="0,0,115,24"/>
+<area href="../../d8/ddf/classFRenderResource.html" title="A rendering resource which is owned by the rendering thread." alt="FRenderResource" shape="rect" coords="125,0,240,24"/>
+<area href="../../db/d34/classFDummyViewport.html" title="Minimal viewport for assisting with taking screenshots (also used within a plugin)" alt="FDummyViewport" shape="rect" coords="0,112,115,136"/>
+<area href="../../dc/d87/classFSceneViewport.html" title="A viewport for use with Slate SViewport widgets." alt="FSceneViewport" shape="rect" coords="125,112,240,136"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dba/classFViewport_1_1FHitProxyMap.html">FHitProxyMap</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A map from 2D coordinates to cached hit proxies.  <a href="../../dc/dba/classFViewport_1_1FHitProxyMap.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a3236450d033824f73a8c1bf0d031e40a"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a3236450d033824f73a8c1bf0d031e40a">BeginRenderFrame</a> (FRHICommandListImmediate &amp;RHICmdList)</td></tr>
+<tr class="memdesc:a3236450d033824f73a8c1bf0d031e40a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts a new rendering frame.  <a href="../../d7/d9d/classFViewport.html#a3236450d033824f73a8c1bf0d031e40a">更多...</a><br /></td></tr>
+<tr class="separator:a3236450d033824f73a8c1bf0d031e40a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a896efac3f6f6511e76df91f03895b6d4"><td class="memItemLeft" align="right" valign="top">ENGINE_API <a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a896efac3f6f6511e76df91f03895b6d4">CalculateViewExtents</a> (float AspectRatio, const <a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a> &amp;ViewRect)</td></tr>
+<tr class="memdesc:a896efac3f6f6511e76df91f03895b6d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the view inside the viewport when the aspect ratio is locked.  <a href="../../d7/d9d/classFViewport.html#a896efac3f6f6511e76df91f03895b6d4">更多...</a><br /></td></tr>
+<tr class="separator:a896efac3f6f6511e76df91f03895b6d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a159e2b6641498d001318a7a7e82ea846"><td class="memItemLeft" align="right" valign="top"><a id="a159e2b6641498d001318a7a7e82ea846" name="a159e2b6641498d001318a7a7e82ea846"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>DECLARE_MULTICAST_DELEGATE_TwoParams</b> (FOnViewportResized, <a class="el" href="../../d7/d9d/classFViewport.html">FViewport</a> *, uint32)</td></tr>
+<tr class="memdesc:a159e2b6641498d001318a7a7e82ea846"><td class="mdescLeft">&#160;</td><td class="mdescRight">delegate type for viewport resize events ( Params: FViewport* Viewport, uint32 ) <br /></td></tr>
+<tr class="separator:a159e2b6641498d001318a7a7e82ea846"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a377b9aa31508bc5e009d3f2a93b74999"><td class="memItemLeft" align="right" valign="top"><a id="a377b9aa31508bc5e009d3f2a93b74999" name="a377b9aa31508bc5e009d3f2a93b74999"></a>
+virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>DeferInvalidateHitProxy</b> ()</td></tr>
+<tr class="memdesc:a377b9aa31508bc5e009d3f2a93b74999"><td class="mdescLeft">&#160;</td><td class="mdescRight">Invalidates the viewport's cached hit proxies at the end of the frame. <br /></td></tr>
+<tr class="separator:a377b9aa31508bc5e009d3f2a93b74999"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1eb373e44d38585a32ba2ca60cad0544"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a1eb373e44d38585a32ba2ca60cad0544">Draw</a> (bool bShouldPresent=true)</td></tr>
+<tr class="memdesc:a1eb373e44d38585a32ba2ca60cad0544"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the viewport's displayed pixels with the results of calling ViewportClient-&gt;Draw.  <a href="../../d7/d9d/classFViewport.html#a1eb373e44d38585a32ba2ca60cad0544">更多...</a><br /></td></tr>
+<tr class="separator:a1eb373e44d38585a32ba2ca60cad0544"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5258cbb7ab7a89b567020e8221af94f1"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a5258cbb7ab7a89b567020e8221af94f1">DrawStatsHUD</a> (<a class="el" href="../../de/df4/classFCanvas.html">FCanvas</a> *InCanvas, const int32 InX, const int32 InY)</td></tr>
+<tr class="memdesc:a5258cbb7ab7a89b567020e8221af94f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">First chance for viewports to render custom stats text  <a href="../../d7/d9d/classFViewport.html#a5258cbb7ab7a89b567020e8221af94f1">更多...</a><br /></td></tr>
+<tr class="separator:a5258cbb7ab7a89b567020e8221af94f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d82c35c1d544ffb6987873541ca9933"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a9d82c35c1d544ffb6987873541ca9933">EndRenderFrame</a> (FRHICommandListImmediate &amp;RHICmdList, bool bPresent, bool bLockToVsync)</td></tr>
+<tr class="memdesc:a9d82c35c1d544ffb6987873541ca9933"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ends a rendering frame.  <a href="../../d7/d9d/classFViewport.html#a9d82c35c1d544ffb6987873541ca9933">更多...</a><br /></td></tr>
+<tr class="separator:a9d82c35c1d544ffb6987873541ca9933"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e1535c61deddc8a807169aee4145c83"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a8e1535c61deddc8a807169aee4145c83">EnqueueBeginRenderFrame</a> (const bool bShouldPresent)</td></tr>
+<tr class="memdesc:a8e1535c61deddc8a807169aee4145c83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts a new rendering frame.  <a href="../../d7/d9d/classFViewport.html#a8e1535c61deddc8a807169aee4145c83">更多...</a><br /></td></tr>
+<tr class="separator:a8e1535c61deddc8a807169aee4145c83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8a8d98160c0dbfb63ef5f4500c6b643"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#aa8a8d98160c0dbfb63ef5f4500c6b643">EnqueueEndRenderFrame</a> (const bool bLockToVsync, const bool bShouldPresent)</td></tr>
+<tr class="memdesc:aa8a8d98160c0dbfb63ef5f4500c6b643"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ends a rendering frame.  <a href="../../d7/d9d/classFViewport.html#aa8a8d98160c0dbfb63ef5f4500c6b643">更多...</a><br /></td></tr>
+<tr class="separator:aa8a8d98160c0dbfb63ef5f4500c6b643"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d61d1534f7d0a126463806d49e3e561"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a5d61d1534f7d0a126463806d49e3e561">GetActorsAndModelsInHitProxy</a> (<a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a> InRect, <a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../d1/da4/classAActor.html">AActor</a> * &gt; &amp;OutActors, <a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; UModel * &gt; &amp;OutModels)</td></tr>
+<tr class="memdesc:a5d61d1534f7d0a126463806d49e3e561"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns all actors and models found in the hit proxy within a specified region.  <a href="../../d7/d9d/classFViewport.html#a5d61d1534f7d0a126463806d49e3e561">更多...</a><br /></td></tr>
+<tr class="separator:a5d61d1534f7d0a126463806d49e3e561"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3cc6d74d9e39c5ca6bdee1bae026fe36"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../de/df4/classFCanvas.html">FCanvas</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a3cc6d74d9e39c5ca6bdee1bae026fe36">GetDebugCanvas</a> ()</td></tr>
+<tr class="separator:a3cc6d74d9e39c5ca6bdee1bae026fe36"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a08951f99501f76cd1d192b32c3bc3f08"><td class="memItemLeft" align="right" valign="top">virtual float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a08951f99501f76cd1d192b32c3bc3f08">GetDesiredAspectRatio</a> () const</td></tr>
+<tr class="separator:a08951f99501f76cd1d192b32c3bc3f08"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a253669923acb71836e09f1935576722a"><td class="memItemLeft" align="right" valign="top"><a id="a253669923acb71836e09f1935576722a" name="a253669923acb71836e09f1935576722a"></a>
+virtual ENGINE_API <a class="el" href="../../d4/d90/structFRHIGPUMask.html">FRHIGPUMask</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetGPUMask</b> (FRHICommandListImmediate &amp;RHICmdList) const override</td></tr>
+<tr class="memdesc:a253669923acb71836e09f1935576722a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the GPU nodes on which to render this viewport. <br /></td></tr>
+<tr class="separator:a253669923acb71836e09f1935576722a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a898e8ade8e2f5635693b6d9f331e4105"><td class="memItemLeft" align="right" valign="top">ENGINE_API <a class="el" href="../../df/dfa/classHHitProxy.html">HHitProxy</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a898e8ade8e2f5635693b6d9f331e4105">GetHitProxy</a> (int32 X, int32 Y)</td></tr>
+<tr class="memdesc:a898e8ade8e2f5635693b6d9f331e4105"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the dominant hit proxy at a given point.  <a href="../../d7/d9d/classFViewport.html#a898e8ade8e2f5635693b6d9f331e4105">更多...</a><br /></td></tr>
+<tr class="separator:a898e8ade8e2f5635693b6d9f331e4105"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9be082201e01e870eb6290050d8c712b"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a9be082201e01e870eb6290050d8c712b">GetHitProxyMap</a> (<a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a> InRect, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dfa/classHHitProxy.html">HHitProxy</a> * &gt; &amp;OutMap)</td></tr>
+<tr class="memdesc:a9be082201e01e870eb6290050d8c712b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the hit proxies from an area of the screen into a buffer.  <a href="../../d7/d9d/classFViewport.html#a9be082201e01e870eb6290050d8c712b">更多...</a><br /></td></tr>
+<tr class="separator:a9be082201e01e870eb6290050d8c712b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa57c57bc3d45a5ad4c9d2b2f8074021f"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#aa57c57bc3d45a5ad4c9d2b2f8074021f">GetRenderTargetTextureSizeXY</a> () const</td></tr>
+<tr class="memdesc:aa57c57bc3d45a5ad4c9d2b2f8074021f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns dimensions of RenderTarget texture.  <a href="../../d7/d9d/classFViewport.html#aa57c57bc3d45a5ad4c9d2b2f8074021f">更多...</a><br /></td></tr>
+<tr class="separator:aa57c57bc3d45a5ad4c9d2b2f8074021f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a57fb2b0ffcf51975cb19efb39f028d20"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../da/d4c/classFViewportFrame.html">FViewportFrame</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a57fb2b0ffcf51975cb19efb39f028d20">GetViewportFrame</a> ()=0</td></tr>
+<tr class="memdesc:a57fb2b0ffcf51975cb19efb39f028d20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves the interface to the viewport's frame, if it has one.  <a href="../../d7/d9d/classFViewport.html#a57fb2b0ffcf51975cb19efb39f028d20">更多...</a><br /></td></tr>
+<tr class="separator:a57fb2b0ffcf51975cb19efb39f028d20"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a46ed0f310d974ee8d59d3614838f4c"><td class="memItemLeft" align="right" valign="top"><a id="a2a46ed0f310d974ee8d59d3614838f4c" name="a2a46ed0f310d974ee8d59d3614838f4c"></a>
+const <a class="el" href="../../da/da2/classTRefCountPtr.html">FViewportRHIRef</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetViewportRHI</b> () const</td></tr>
+<tr class="memdesc:a2a46ed0f310d974ee8d59d3614838f4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accessors for RHI resources <br /></td></tr>
+<tr class="separator:a2a46ed0f310d974ee8d59d3614838f4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f20a78ff1f76320b0e04e24e435a4e9"><td class="memItemLeft" align="right" valign="top"><a id="a3f20a78ff1f76320b0e04e24e435a4e9" name="a3f20a78ff1f76320b0e04e24e435a4e9"></a>
+virtual ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasToggleFreezeCommand</b> () override</td></tr>
+<tr class="memdesc:a3f20a78ff1f76320b0e04e24e435a4e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns if there is a command to freeze <br /></td></tr>
+<tr class="separator:a3f20a78ff1f76320b0e04e24e435a4e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac184f1d833e8ef1502a2322517681b64"><td class="memItemLeft" align="right" valign="top"><a id="ac184f1d833e8ef1502a2322517681b64" name="ac184f1d833e8ef1502a2322517681b64"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>Invalidate</b> ()</td></tr>
+<tr class="memdesc:ac184f1d833e8ef1502a2322517681b64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Invalidates cached hit proxies and the display. <br /></td></tr>
+<tr class="separator:ac184f1d833e8ef1502a2322517681b64"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a3a07f2b255547cbf21d368f834589a"><td class="memItemLeft" align="right" valign="top"><a id="a3a3a07f2b255547cbf21d368f834589a" name="a3a3a07f2b255547cbf21d368f834589a"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>InvalidateDisplay</b> ()=0</td></tr>
+<tr class="memdesc:a3a3a07f2b255547cbf21d368f834589a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Invalidates the viewport's displayed pixels. <br /></td></tr>
+<tr class="separator:a3a3a07f2b255547cbf21d368f834589a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3bd6a3d54fce7263181dc4003846b5a1"><td class="memItemLeft" align="right" valign="top"><a id="a3bd6a3d54fce7263181dc4003846b5a1" name="a3bd6a3d54fce7263181dc4003846b5a1"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>InvalidateHitProxy</b> ()</td></tr>
+<tr class="memdesc:a3bd6a3d54fce7263181dc4003846b5a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Invalidates cached hit proxies <br /></td></tr>
+<tr class="separator:a3bd6a3d54fce7263181dc4003846b5a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e3b2e62108e8d1575c1ee412f71c7c4"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a7e3b2e62108e8d1575c1ee412f71c7c4">IsCursorVisible</a> () const</td></tr>
+<tr class="memdesc:a7e3b2e62108e8d1575c1ee412f71c7c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the mouse cursor is currently visible  <a href="../../d7/d9d/classFViewport.html#a7e3b2e62108e8d1575c1ee412f71c7c4">更多...</a><br /></td></tr>
+<tr class="separator:a7e3b2e62108e8d1575c1ee412f71c7c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c37bb47abbf74d4ab12fad4bba5e856"><td class="memItemLeft" align="right" valign="top"><a id="a6c37bb47abbf74d4ab12fad4bba5e856" name="a6c37bb47abbf74d4ab12fad4bba5e856"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsHDRViewport</b> () const</td></tr>
+<tr class="memdesc:a6c37bb47abbf74d4ab12fad4bba5e856"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this viewport should be rendered in HDR <br /></td></tr>
+<tr class="separator:a6c37bb47abbf74d4ab12fad4bba5e856"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5080afadd71fcfcfcb7a7b70834a9663"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a5080afadd71fcfcfcb7a7b70834a9663">IsKeyboardAvailable</a> (int32 ControllerID) const</td></tr>
+<tr class="separator:a5080afadd71fcfcfcb7a7b70834a9663"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6123cdaadac459bf4125526bdcbb7918"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a6123cdaadac459bf4125526bdcbb7918">IsMouseAvailable</a> (int32 ControllerID) const</td></tr>
+<tr class="separator:a6123cdaadac459bf4125526bdcbb7918"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade016f649955bf852047c311fe309d22"><td class="memItemLeft" align="right" valign="top"><a id="ade016f649955bf852047c311fe309d22" name="ade016f649955bf852047c311fe309d22"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsPlayInEditorViewport</b> () const</td></tr>
+<tr class="memdesc:ade016f649955bf852047c311fe309d22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the viewport is for play in editor <br /></td></tr>
+<tr class="separator:ade016f649955bf852047c311fe309d22"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33b97c8ee8a630b151a13ec233a5baf5"><td class="memItemLeft" align="right" valign="top"><a id="a33b97c8ee8a630b151a13ec233a5baf5" name="a33b97c8ee8a630b151a13ec233a5baf5"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsSlateViewport</b> () const</td></tr>
+<tr class="memdesc:a33b97c8ee8a630b151a13ec233a5baf5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this is an FSlateSceneViewport <br /></td></tr>
+<tr class="separator:a33b97c8ee8a630b151a13ec233a5baf5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a429189c31477d462654d46f90910b2"><td class="memItemLeft" align="right" valign="top"><a id="a3a429189c31477d462654d46f90910b2" name="a3a429189c31477d462654d46f90910b2"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsStereoRenderingAllowed</b> () const</td></tr>
+<tr class="memdesc:a3a429189c31477d462654d46f90910b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Should return true, if stereo rendering is allowed in this viewport <br /></td></tr>
+<tr class="separator:a3a429189c31477d462654d46f90910b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad38adc848e117fd645bcf4038c450cc1"><td class="memItemLeft" align="right" valign="top"><a id="ad38adc848e117fd645bcf4038c450cc1" name="ad38adc848e117fd645bcf4038c450cc1"></a>
+virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>ProcessToggleFreezeCommand</b> () override</td></tr>
+<tr class="memdesc:ad38adc848e117fd645bcf4038c450cc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handles freezing/unfreezing of rendering <br /></td></tr>
+<tr class="separator:ad38adc848e117fd645bcf4038c450cc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a56ae1896e1c5b8448d55940c624c1b8f"><td class="memItemLeft" align="right" valign="top"><a id="a56ae1896e1c5b8448d55940c624c1b8f" name="a56ae1896e1c5b8448d55940c624c1b8f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetHDRMode</b> (bool bHDR)</td></tr>
+<tr class="memdesc:a56ae1896e1c5b8448d55940c624c1b8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets HDR Status of Viewport <br /></td></tr>
+<tr class="separator:a56ae1896e1c5b8448d55940c624c1b8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b5ad707206760e51486e937d929ca9f"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a3b5ad707206760e51486e937d929ca9f">SetInitialSize</a> (<a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a> InitialSizeXY)</td></tr>
+<tr class="memdesc:a3b5ad707206760e51486e937d929ca9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the initial size of this viewport.  <a href="../../d7/d9d/classFViewport.html#a3b5ad707206760e51486e937d929ca9f">更多...</a><br /></td></tr>
+<tr class="separator:a3b5ad707206760e51486e937d929ca9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ab0d57a8f47c873043f1cb89da4d248"><td class="memItemLeft" align="right" valign="top"><a id="a6ab0d57a8f47c873043f1cb89da4d248" name="a6ab0d57a8f47c873043f1cb89da4d248"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetPlayInEditorViewport</b> (bool bInPlayInEditorViewport)</td></tr>
+<tr class="memdesc:a6ab0d57a8f47c873043f1cb89da4d248"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets this viewport as a play in editor viewport <br /></td></tr>
+<tr class="separator:a6ab0d57a8f47c873043f1cb89da4d248"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae204a6efad41eb370342cab3a8a20268"><td class="memItemLeft" align="right" valign="top"><a id="ae204a6efad41eb370342cab3a8a20268" name="ae204a6efad41eb370342cab3a8a20268"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetPreCaptureMousePosFromSlateCursor</b> ()</td></tr>
+<tr class="memdesc:ae204a6efad41eb370342cab3a8a20268"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets PreCapture coordinates from the current position of the slate cursor. <br /></td></tr>
+<tr class="separator:ae204a6efad41eb370342cab3a8a20268"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45ed9902f9d3420ef5bf7a53375a29ae"><td class="memItemLeft" align="right" valign="top"><a id="a45ed9902f9d3420ef5bf7a53375a29ae" name="a45ed9902f9d3420ef5bf7a53375a29ae"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetRequiresVsync</b> (bool bShouldVsync)</td></tr>
+<tr class="memdesc:a45ed9902f9d3420ef5bf7a53375a29ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indicate that the viewport should be block for vsync. <br /></td></tr>
+<tr class="separator:a45ed9902f9d3420ef5bf7a53375a29ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ef352de119868840114ee0b00849d3d"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a2ef352de119868840114ee0b00849d3d">SetViewportClient</a> (<a class="el" href="../../d9/dc0/classFViewportClient.html">FViewportClient</a> *InViewportClient)</td></tr>
+<tr class="memdesc:a2ef352de119868840114ee0b00849d3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a viewport client if one wasn't provided at construction time.  <a href="../../d7/d9d/classFViewport.html#a2ef352de119868840114ee0b00849d3d">更多...</a><br /></td></tr>
+<tr class="separator:a2ef352de119868840114ee0b00849d3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8f67cc38f827641db75013696d8f65ad"><td class="memItemLeft" align="right" valign="top">ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a8f67cc38f827641db75013696d8f65ad">TakeHighResScreenShot</a> ()</td></tr>
+<tr class="memdesc:a8f67cc38f827641db75013696d8f65ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Trigger a high res screenshot.  <a href="../../d7/d9d/classFViewport.html#a8f67cc38f827641db75013696d8f65ad">更多...</a><br /></td></tr>
+<tr class="separator:a8f67cc38f827641db75013696d8f65ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48ab4348b0dbbc18c3c30343a46ec65e"><td class="memItemLeft" align="right" valign="top"><a id="a48ab4348b0dbbc18c3c30343a46ec65e" name="a48ab4348b0dbbc18c3c30343a46ec65e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateRenderTargetSurfaceRHIToCurrentBackBuffer</b> ()</td></tr>
+<tr class="memdesc:a48ab4348b0dbbc18c3c30343a46ec65e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the render target surface RHI to the current back buffer <br /></td></tr>
+<tr class="separator:a48ab4348b0dbbc18c3c30343a46ec65e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab8c660c72add049dd162335f6189729e"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#ab8c660c72add049dd162335f6189729e">ViewportToVirtualDesktopPixel</a> (<a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a> ViewportCoordinate) const =0</td></tr>
+<tr class="memdesc:ab8c660c72add049dd162335f6189729e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transforms a coordinate in the local space of this viewport into a virtual desktop pixel.  <a href="../../d7/d9d/classFViewport.html#ab8c660c72add049dd162335f6189729e">更多...</a><br /></td></tr>
+<tr class="separator:ab8c660c72add049dd162335f6189729e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a689a7527f109c0b8c46e65a55fe84faa"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a689a7527f109c0b8c46e65a55fe84faa">VirtualDesktopPixelToViewport</a> (<a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a> VirtualDesktopPointPx) const =0</td></tr>
+<tr class="memdesc:a689a7527f109c0b8c46e65a55fe84faa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transforms a virtual desktop pixel (the origin is in the primary screen's top left corner) to the local space of this viewport  <a href="../../d7/d9d/classFViewport.html#a689a7527f109c0b8c46e65a55fe84faa">更多...</a><br /></td></tr>
+<tr class="separator:a689a7527f109c0b8c46e65a55fe84faa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classFRenderTarget"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classFRenderTarget')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../dd/d05/classFRenderTarget.html">FRenderTarget</a></td></tr>
+<tr class="memitem:afbd756870ba1498f4b7c0f1f29b2e70e inherit pub_methods_classFRenderTarget"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d05/classFRenderTarget.html#afbd756870ba1498f4b7c0f1f29b2e70e">GetDisplayGamma</a> () const</td></tr>
+<tr class="separator:afbd756870ba1498f4b7c0f1f29b2e70e inherit pub_methods_classFRenderTarget"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3067eef72b4468b2323591b87a18f473 inherit pub_methods_classFRenderTarget"><td class="memItemLeft" align="right" valign="top"><a id="a3067eef72b4468b2323591b87a18f473" name="a3067eef72b4468b2323591b87a18f473"></a>
+virtual ENGINE_API <a class="el" href="../../d4/d90/structFRHIGPUMask.html">FRHIGPUMask</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetGPUMask</b> (FRHICommandListImmediate &amp;RHICmdList) const</td></tr>
+<tr class="memdesc:a3067eef72b4468b2323591b87a18f473 inherit pub_methods_classFRenderTarget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the GPU nodes on which to render this rendertarget. <br /></td></tr>
+<tr class="separator:a3067eef72b4468b2323591b87a18f473 inherit pub_methods_classFRenderTarget"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a152f5f5bf2ce4c8e8620927a0cc252fc inherit pub_methods_classFRenderTarget"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API const <a class="el" href="../../da/da2/classTRefCountPtr.html">FTexture2DRHIRef</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d05/classFRenderTarget.html#a152f5f5bf2ce4c8e8620927a0cc252fc">GetRenderTargetTexture</a> () const</td></tr>
+<tr class="memdesc:a152f5f5bf2ce4c8e8620927a0cc252fc inherit pub_methods_classFRenderTarget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accessor for the surface RHI when setting this render target  <a href="../../dd/d05/classFRenderTarget.html#a152f5f5bf2ce4c8e8620927a0cc252fc">更多...</a><br /></td></tr>
+<tr class="separator:a152f5f5bf2ce4c8e8620927a0cc252fc inherit pub_methods_classFRenderTarget"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab06d4d185c1d485813977649f34828b6 inherit pub_methods_classFRenderTarget"><td class="memItemLeft" align="right" valign="top"><a id="ab06d4d185c1d485813977649f34828b6" name="ab06d4d185c1d485813977649f34828b6"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasToggleFreezeCommand</b> ()</td></tr>
+<tr class="memdesc:ab06d4d185c1d485813977649f34828b6 inherit pub_methods_classFRenderTarget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns if there is a command to toggle freezerendering <br /></td></tr>
+<tr class="separator:ab06d4d185c1d485813977649f34828b6 inherit pub_methods_classFRenderTarget"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a330480fd2362e545b4a754b6c20397de inherit pub_methods_classFRenderTarget"><td class="memItemLeft" align="right" valign="top"><a id="a330480fd2362e545b4a754b6c20397de" name="a330480fd2362e545b4a754b6c20397de"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ProcessToggleFreezeCommand</b> ()</td></tr>
+<tr class="memdesc:a330480fd2362e545b4a754b6c20397de inherit pub_methods_classFRenderTarget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handles freezing/unfreezing of rendering <br /></td></tr>
+<tr class="separator:a330480fd2362e545b4a754b6c20397de inherit pub_methods_classFRenderTarget"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13e63e9d01231c83eb5296f58a1fc511 inherit pub_methods_classFRenderTarget"><td class="memItemLeft" align="right" valign="top">ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d05/classFRenderTarget.html#a13e63e9d01231c83eb5296f58a1fc511">ReadFloat16Pixels</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../db/dd4/classFFloat16Color.html">FFloat16Color</a> &gt; &amp;OutputBuffer, ECubeFace CubeFace=CubeFace_PosX)</td></tr>
+<tr class="memdesc:a13e63e9d01231c83eb5296f58a1fc511 inherit pub_methods_classFRenderTarget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the viewport's displayed pixels into the given color buffer.  <a href="../../dd/d05/classFRenderTarget.html#a13e63e9d01231c83eb5296f58a1fc511">更多...</a><br /></td></tr>
+<tr class="separator:a13e63e9d01231c83eb5296f58a1fc511 inherit pub_methods_classFRenderTarget"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a02848e54647b92f37b9b9ceafd933aa4 inherit pub_methods_classFRenderTarget"><td class="memItemLeft" align="right" valign="top">ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d05/classFRenderTarget.html#a02848e54647b92f37b9b9ceafd933aa4">ReadLinearColorPixels</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d5/dd9/structFLinearColor.html">FLinearColor</a> &gt; &amp;OutputBuffer, <a class="el" href="../../de/dfe/classFReadSurfaceDataFlags.html">FReadSurfaceDataFlags</a> InFlags=<a class="el" href="../../de/dfe/classFReadSurfaceDataFlags.html">FReadSurfaceDataFlags</a>(RCM_MinMax, CubeFace_MAX), <a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a> InRect=<a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a>(0, 0, 0, 0))</td></tr>
+<tr class="memdesc:a02848e54647b92f37b9b9ceafd933aa4 inherit pub_methods_classFRenderTarget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the viewport's displayed pixels into the given color buffer.  <a href="../../dd/d05/classFRenderTarget.html#a02848e54647b92f37b9b9ceafd933aa4">更多...</a><br /></td></tr>
+<tr class="separator:a02848e54647b92f37b9b9ceafd933aa4 inherit pub_methods_classFRenderTarget"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7dbb77c1a58171cd1dff8200b6901641 inherit pub_methods_classFRenderTarget"><td class="memItemLeft" align="right" valign="top">ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d05/classFRenderTarget.html#a7dbb77c1a58171cd1dff8200b6901641">ReadPixels</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;OutImageData, <a class="el" href="../../de/dfe/classFReadSurfaceDataFlags.html">FReadSurfaceDataFlags</a> InFlags=<a class="el" href="../../de/dfe/classFReadSurfaceDataFlags.html">FReadSurfaceDataFlags</a>(RCM_UNorm, CubeFace_MAX), <a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a> InRect=<a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a>(0, 0, 0, 0))</td></tr>
+<tr class="memdesc:a7dbb77c1a58171cd1dff8200b6901641 inherit pub_methods_classFRenderTarget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the viewport's displayed pixels into a preallocated color buffer.  <a href="../../dd/d05/classFRenderTarget.html#a7dbb77c1a58171cd1dff8200b6901641">更多...</a><br /></td></tr>
+<tr class="separator:a7dbb77c1a58171cd1dff8200b6901641 inherit pub_methods_classFRenderTarget"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a773eaa162add1d70e37c85adb7e889fc inherit pub_methods_classFRenderTarget"><td class="memItemLeft" align="right" valign="top">ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d05/classFRenderTarget.html#a773eaa162add1d70e37c85adb7e889fc">ReadPixelsPtr</a> (FColor *OutImageBytes, <a class="el" href="../../de/dfe/classFReadSurfaceDataFlags.html">FReadSurfaceDataFlags</a> InFlags=<a class="el" href="../../de/dfe/classFReadSurfaceDataFlags.html">FReadSurfaceDataFlags</a>(RCM_UNorm, CubeFace_MAX), <a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a> InSrcRect=<a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a>(0, 0, 0, 0))</td></tr>
+<tr class="memdesc:a773eaa162add1d70e37c85adb7e889fc inherit pub_methods_classFRenderTarget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the viewport's displayed pixels into a preallocated color buffer.  <a href="../../dd/d05/classFRenderTarget.html#a773eaa162add1d70e37c85adb7e889fc">更多...</a><br /></td></tr>
+<tr class="separator:a773eaa162add1d70e37c85adb7e889fc inherit pub_methods_classFRenderTarget"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:acbd28c90df15ccd35b7614f42e5c7dce"><td class="memItemLeft" align="right" valign="top">static ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#acbd28c90df15ccd35b7614f42e5c7dce">IsGameRenderingEnabled</a> ()</td></tr>
+<tr class="memdesc:acbd28c90df15ccd35b7614f42e5c7dce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether rendering is globally enabled or disabled.  <a href="../../d7/d9d/classFViewport.html#acbd28c90df15ccd35b7614f42e5c7dce">更多...</a><br /></td></tr>
+<tr class="separator:acbd28c90df15ccd35b7614f42e5c7dce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a21fb41ccc1181cfceabab0f7447c747c"><td class="memItemLeft" align="right" valign="top">static ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a21fb41ccc1181cfceabab0f7447c747c">SetGameRenderingEnabled</a> (bool bIsEnabled, int32 <a class="el" href="../../d7/d9d/classFViewport.html#aba9b2d5a7b9a98459154a62c5710bbdd">PresentAndStopMovieDelay</a>=0)</td></tr>
+<tr class="memdesc:a21fb41ccc1181cfceabab0f7447c747c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Globally enables/disables rendering  <a href="../../d7/d9d/classFViewport.html#a21fb41ccc1181cfceabab0f7447c747c">更多...</a><br /></td></tr>
+<tr class="separator:a21fb41ccc1181cfceabab0f7447c747c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:a30502e9b2bffb9db56e43e7f5eca5b41"><td class="memItemLeft" align="right" valign="top"><a id="a30502e9b2bffb9db56e43e7f5eca5b41" name="a30502e9b2bffb9db56e43e7f5eca5b41"></a>
+<a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>AppVersionString</b></td></tr>
+<tr class="memdesc:a30502e9b2bffb9db56e43e7f5eca5b41"><td class="mdescLeft">&#160;</td><td class="mdescRight">The current version of the running instance <br /></td></tr>
+<tr class="separator:a30502e9b2bffb9db56e43e7f5eca5b41"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静态 Public 属性</h2></td></tr>
+<tr class="memitem:ae7d12d13fbd01a36447ae6fec4e58e3b"><td class="memItemLeft" align="right" valign="top"><a id="ae7d12d13fbd01a36447ae6fec4e58e3b" name="ae7d12d13fbd01a36447ae6fec4e58e3b"></a>
+static ENGINE_API FOnViewportResized&#160;</td><td class="memItemRight" valign="bottom"><b>ViewportResizedEvent</b></td></tr>
+<tr class="memdesc:ae7d12d13fbd01a36447ae6fec4e58e3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Send when a viewport is resized <br /></td></tr>
+<tr class="separator:ae7d12d13fbd01a36447ae6fec4e58e3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:ad2dedeb2345f592dc421586273af2dc5"><td class="memItemLeft" align="right" valign="top"><a id="ad2dedeb2345f592dc421586273af2dc5" name="ad2dedeb2345f592dc421586273af2dc5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>HighResScreenshot</b> ()</td></tr>
+<tr class="memdesc:ad2dedeb2345f592dc421586273af2dc5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Take a high-resolution screenshot and save to disk. <br /></td></tr>
+<tr class="separator:ad2dedeb2345f592dc421586273af2dc5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a524162f3c380cc74624826c941901a31"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a524162f3c380cc74624826c941901a31">InitDynamicRHI</a> () override</td></tr>
+<tr class="memdesc:a524162f3c380cc74624826c941901a31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the dynamic RHI resource and/or RHI render target used by this resource.  <a href="../../d7/d9d/classFViewport.html#a524162f3c380cc74624826c941901a31">更多...</a><br /></td></tr>
+<tr class="separator:a524162f3c380cc74624826c941901a31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4fc56488c6c295e92d5ae360184e58ed"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a4fc56488c6c295e92d5ae360184e58ed">InitRHI</a> () override</td></tr>
+<tr class="memdesc:a4fc56488c6c295e92d5ae360184e58ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the RHI resources used by this resource.  <a href="../../d7/d9d/classFViewport.html#a4fc56488c6c295e92d5ae360184e58ed">更多...</a><br /></td></tr>
+<tr class="separator:a4fc56488c6c295e92d5ae360184e58ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94ce77cf4c4a04569852e1a1fa73adcb"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a94ce77cf4c4a04569852e1a1fa73adcb">ReleaseDynamicRHI</a> () override</td></tr>
+<tr class="memdesc:a94ce77cf4c4a04569852e1a1fa73adcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the dynamic RHI resource and/or RHI render target resources used by this resource.  <a href="../../d7/d9d/classFViewport.html#a94ce77cf4c4a04569852e1a1fa73adcb">更多...</a><br /></td></tr>
+<tr class="separator:a94ce77cf4c4a04569852e1a1fa73adcb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7525c9e96b482cd622a04946b9ebc654"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a7525c9e96b482cd622a04946b9ebc654">ReleaseRHI</a> () override</td></tr>
+<tr class="memdesc:a7525c9e96b482cd622a04946b9ebc654"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the RHI resources used by this resource.  <a href="../../d7/d9d/classFViewport.html#a7525c9e96b482cd622a04946b9ebc654">更多...</a><br /></td></tr>
+<tr class="separator:a7525c9e96b482cd622a04946b9ebc654"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a18d044dab2ac1e0b318eb2448824bf34"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#a18d044dab2ac1e0b318eb2448824bf34">UpdateViewportRHI</a> (bool bDestroyed, uint32 NewSizeX, uint32 NewSizeY, <a class="el" href="../../d9/d27/namespaceEWindowMode.html#a72a4951601b13b91a28b81b19cc37992">EWindowMode::Type</a> NewWindowMode, EPixelFormat PreferredPixelFormat)</td></tr>
+<tr class="memdesc:a18d044dab2ac1e0b318eb2448824bf34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the viewport RHI with the current viewport state.  <a href="../../d7/d9d/classFViewport.html#a18d044dab2ac1e0b318eb2448824bf34">更多...</a><br /></td></tr>
+<tr class="separator:a18d044dab2ac1e0b318eb2448824bf34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_methods_classFRenderTarget"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classFRenderTarget')"><img src="../../closed.png" alt="-"/>&#160;Protected 成员函数 继承自 <a class="el" href="../../dd/d05/classFRenderTarget.html">FRenderTarget</a></td></tr>
+<tr class="memitem:a6a103cfbf197cb26f879b55b7c8625fa inherit pro_methods_classFRenderTarget"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d05/classFRenderTarget.html#a6a103cfbf197cb26f879b55b7c8625fa">ReadFloat16Pixels</a> (<a class="el" href="../../db/dd4/classFFloat16Color.html">FFloat16Color</a> *OutImageBytes, ECubeFace CubeFace=CubeFace_PosX)</td></tr>
+<tr class="memdesc:a6a103cfbf197cb26f879b55b7c8625fa inherit pro_methods_classFRenderTarget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the viewport's displayed pixels into a preallocated color buffer.  <a href="../../dd/d05/classFRenderTarget.html#a6a103cfbf197cb26f879b55b7c8625fa">更多...</a><br /></td></tr>
+<tr class="separator:a6a103cfbf197cb26f879b55b7c8625fa inherit pro_methods_classFRenderTarget"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f8dd346195acd06727072ab37cb8d81 inherit pro_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a2f8dd346195acd06727072ab37cb8d81" name="a2f8dd346195acd06727072ab37cb8d81"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FRenderResource</b> ()</td></tr>
+<tr class="memdesc:a2f8dd346195acd06727072ab37cb8d81 inherit pro_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor. <br /></td></tr>
+<tr class="separator:a2f8dd346195acd06727072ab37cb8d81 inherit pro_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75dc6adce1c568b15eb46b8c7cf13ac5 inherit pro_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a75dc6adce1c568b15eb46b8c7cf13ac5" name="a75dc6adce1c568b15eb46b8c7cf13ac5"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FRenderResource</b> (<a class="el" href="../../da/d95/namespaceERHIFeatureLevel.html#a75c8c7d7a8fd491c611674d80a3304f6">ERHIFeatureLevel::Type</a> InFeatureLevel)</td></tr>
+<tr class="memdesc:a75dc6adce1c568b15eb46b8c7cf13ac5 inherit pro_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor when we know what feature level this resource should support <br /></td></tr>
+<tr class="separator:a75dc6adce1c568b15eb46b8c7cf13ac5 inherit pro_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a117dbe7196924b049e962f44d5c12cd0 inherit pro_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a117dbe7196924b049e962f44d5c12cd0">GetFriendlyName</a> () const</td></tr>
+<tr class="separator:a117dbe7196924b049e962f44d5c12cd0 inherit pro_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5577e9ab70e6e88deced467b51492585 inherit pro_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a5577e9ab70e6e88deced467b51492585">InitDynamicRHI</a> ()</td></tr>
+<tr class="memdesc:a5577e9ab70e6e88deced467b51492585 inherit pro_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the dynamic RHI resource and/or RHI render target used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a5577e9ab70e6e88deced467b51492585">更多...</a><br /></td></tr>
+<tr class="separator:a5577e9ab70e6e88deced467b51492585 inherit pro_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13c65cfc58ea3fc5c9252906d11f6d1c inherit pro_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a13c65cfc58ea3fc5c9252906d11f6d1c">InitResource</a> ()</td></tr>
+<tr class="memdesc:a13c65cfc58ea3fc5c9252906d11f6d1c inherit pro_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the resource.  <a href="../../d8/ddf/classFRenderResource.html#a13c65cfc58ea3fc5c9252906d11f6d1c">更多...</a><br /></td></tr>
+<tr class="separator:a13c65cfc58ea3fc5c9252906d11f6d1c inherit pro_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75f14b7bba009cd28d78c47f38d50547 inherit pro_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a75f14b7bba009cd28d78c47f38d50547">InitRHI</a> ()</td></tr>
+<tr class="memdesc:a75f14b7bba009cd28d78c47f38d50547 inherit pro_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the RHI resources used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a75f14b7bba009cd28d78c47f38d50547">更多...</a><br /></td></tr>
+<tr class="separator:a75f14b7bba009cd28d78c47f38d50547 inherit pro_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a397ce9f5d93590dde2e2c929aaae2e22 inherit pro_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a397ce9f5d93590dde2e2c929aaae2e22">ReleaseDynamicRHI</a> ()</td></tr>
+<tr class="memdesc:a397ce9f5d93590dde2e2c929aaae2e22 inherit pro_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the dynamic RHI resource and/or RHI render target resources used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a397ce9f5d93590dde2e2c929aaae2e22">更多...</a><br /></td></tr>
+<tr class="separator:a397ce9f5d93590dde2e2c929aaae2e22 inherit pro_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d0ecea08e71628da16f8f6f2b69fa96 inherit pro_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a1d0ecea08e71628da16f8f6f2b69fa96">ReleaseResource</a> ()</td></tr>
+<tr class="memdesc:a1d0ecea08e71628da16f8f6f2b69fa96 inherit pro_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prepares the resource for deletion.  <a href="../../d8/ddf/classFRenderResource.html#a1d0ecea08e71628da16f8f6f2b69fa96">更多...</a><br /></td></tr>
+<tr class="separator:a1d0ecea08e71628da16f8f6f2b69fa96 inherit pro_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23e1456223078c8515f0f2c08353d9e4 inherit pro_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a23e1456223078c8515f0f2c08353d9e4">ReleaseRHI</a> ()</td></tr>
+<tr class="memdesc:a23e1456223078c8515f0f2c08353d9e4 inherit pro_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the RHI resources used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a23e1456223078c8515f0f2c08353d9e4">更多...</a><br /></td></tr>
+<tr class="separator:a23e1456223078c8515f0f2c08353d9e4 inherit pro_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2fc06a280f8e9cdd987fbf2108fcdfb9 inherit pro_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a2fc06a280f8e9cdd987fbf2108fcdfb9">UpdateRHI</a> ()</td></tr>
+<tr class="memdesc:a2fc06a280f8e9cdd987fbf2108fcdfb9 inherit pro_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">If the resource's RHI resources have been initialized, then release and reinitialize it.  <a href="../../d8/ddf/classFRenderResource.html#a2fc06a280f8e9cdd987fbf2108fcdfb9">更多...</a><br /></td></tr>
+<tr class="separator:a2fc06a280f8e9cdd987fbf2108fcdfb9 inherit pro_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a554d7a3a59aa99c796477c8964880336 inherit pro_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a554d7a3a59aa99c796477c8964880336" name="a554d7a3a59aa99c796477c8964880336"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FRenderResource</b> ()</td></tr>
+<tr class="memdesc:a554d7a3a59aa99c796477c8964880336 inherit pro_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor used to catch unreleased resources. <br /></td></tr>
+<tr class="separator:a554d7a3a59aa99c796477c8964880336 inherit pro_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:a73f011b5396a0aa09aedfbb05b2c3e7d"><td class="memItemLeft" align="right" valign="top"><a id="a73f011b5396a0aa09aedfbb05b2c3e7d" name="a73f011b5396a0aa09aedfbb05b2c3e7d"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>bHasRequestedToggleFreeze</b>: 1</td></tr>
+<tr class="memdesc:a73f011b5396a0aa09aedfbb05b2c3e7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">If a toggle freeze request has been made <br /></td></tr>
+<tr class="separator:a73f011b5396a0aa09aedfbb05b2c3e7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14bd044cf6a397ed34bab257df28288e"><td class="memItemLeft" align="right" valign="top"><a id="a14bd044cf6a397ed34bab257df28288e" name="a14bd044cf6a397ed34bab257df28288e"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>bHitProxiesCached</b>: 1</td></tr>
+<tr class="memdesc:a14bd044cf6a397ed34bab257df28288e"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if the hit proxy buffer buffer has up to date hit proxies for this viewport. <br /></td></tr>
+<tr class="separator:a14bd044cf6a397ed34bab257df28288e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2355ed8571cc9c645316fe9510a1dc1c"><td class="memItemLeft" align="right" valign="top"><a id="a2355ed8571cc9c645316fe9510a1dc1c" name="a2355ed8571cc9c645316fe9510a1dc1c"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>bIsHDR</b>: 1</td></tr>
+<tr class="memdesc:a2355ed8571cc9c645316fe9510a1dc1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">If true this viewport is being displayed on a HDR monitor <br /></td></tr>
+<tr class="separator:a2355ed8571cc9c645316fe9510a1dc1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5bec7708d81528b988aefacbad8fa55f"><td class="memItemLeft" align="right" valign="top"><a id="a5bec7708d81528b988aefacbad8fa55f" name="a5bec7708d81528b988aefacbad8fa55f"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>bIsPlayInEditorViewport</b>: 1</td></tr>
+<tr class="memdesc:a5bec7708d81528b988aefacbad8fa55f"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true this viewport is for play in editor <br /></td></tr>
+<tr class="separator:a5bec7708d81528b988aefacbad8fa55f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89812ea7220e7d7e67be3ec686d5652f"><td class="memItemLeft" align="right" valign="top"><a id="a89812ea7220e7d7e67be3ec686d5652f" name="a89812ea7220e7d7e67be3ec686d5652f"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>bIsSlateViewport</b>: 1</td></tr>
+<tr class="memdesc:a89812ea7220e7d7e67be3ec686d5652f"><td class="mdescLeft">&#160;</td><td class="mdescRight">If true this viewport is an FSlateSceneViewport <br /></td></tr>
+<tr class="separator:a89812ea7220e7d7e67be3ec686d5652f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb025d005e95cc922d23ef96fcc3d9fb"><td class="memItemLeft" align="right" valign="top"><a id="abb025d005e95cc922d23ef96fcc3d9fb" name="abb025d005e95cc922d23ef96fcc3d9fb"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>bRequiresHitProxyStorage</b>: 1</td></tr>
+<tr class="memdesc:abb025d005e95cc922d23ef96fcc3d9fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if the viewport client requires hit proxy storage. <br /></td></tr>
+<tr class="separator:abb025d005e95cc922d23ef96fcc3d9fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa7730453a27fb76e45b0e51b7b0754d1"><td class="memItemLeft" align="right" valign="top"><a id="aa7730453a27fb76e45b0e51b7b0754d1" name="aa7730453a27fb76e45b0e51b7b0754d1"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>bTakeHighResScreenShot</b></td></tr>
+<tr class="memdesc:aa7730453a27fb76e45b0e51b7b0754d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triggers the taking of a high res screen shot for this viewport. <br /></td></tr>
+<tr class="separator:aa7730453a27fb76e45b0e51b7b0754d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb8a2b71c26e6b460306bbe11447dcab"><td class="memItemLeft" align="right" valign="top"><a id="aeb8a2b71c26e6b460306bbe11447dcab" name="aeb8a2b71c26e6b460306bbe11447dcab"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CachedHitProxyData</b></td></tr>
+<tr class="memdesc:aeb8a2b71c26e6b460306bbe11447dcab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cached hit proxy data. <br /></td></tr>
+<tr class="separator:aeb8a2b71c26e6b460306bbe11447dcab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0f537299a4aab96adf4fcfba62ec6129"><td class="memItemLeft" align="right" valign="top"><a id="a0f537299a4aab96adf4fcfba62ec6129" name="a0f537299a4aab96adf4fcfba62ec6129"></a>
+<a class="el" href="../../dc/dba/classFViewport_1_1FHitProxyMap.html">FHitProxyMap</a>&#160;</td><td class="memItemRight" valign="bottom"><b>HitProxyMap</b></td></tr>
+<tr class="memdesc:a0f537299a4aab96adf4fcfba62ec6129"><td class="mdescLeft">&#160;</td><td class="mdescRight">The viewport's hit proxy map. <br /></td></tr>
+<tr class="separator:a0f537299a4aab96adf4fcfba62ec6129"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a171f8a727538b1d4208729a69e482dca"><td class="memItemLeft" align="right" valign="top"><a id="a171f8a727538b1d4208729a69e482dca" name="a171f8a727538b1d4208729a69e482dca"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>HitProxySize</b></td></tr>
+<tr class="memdesc:a171f8a727538b1d4208729a69e482dca"><td class="mdescLeft">&#160;</td><td class="mdescRight">The size of the region to check hit proxies <br /></td></tr>
+<tr class="separator:a171f8a727538b1d4208729a69e482dca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d00c499fb6abae9f3bface6790bdb97"><td class="memItemLeft" align="right" valign="top"><a id="a6d00c499fb6abae9f3bface6790bdb97" name="a6d00c499fb6abae9f3bface6790bdb97"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>InitialPositionX</b></td></tr>
+<tr class="memdesc:a6d00c499fb6abae9f3bface6790bdb97"><td class="mdescLeft">&#160;</td><td class="mdescRight">The initial position of the viewport. <br /></td></tr>
+<tr class="separator:a6d00c499fb6abae9f3bface6790bdb97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8951b488646bfb49c6fae79b1da857e6"><td class="memItemLeft" align="right" valign="top"><a id="a8951b488646bfb49c6fae79b1da857e6" name="a8951b488646bfb49c6fae79b1da857e6"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>InitialPositionY</b></td></tr>
+<tr class="memdesc:a8951b488646bfb49c6fae79b1da857e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">The initial position of the viewport. <br /></td></tr>
+<tr class="separator:a8951b488646bfb49c6fae79b1da857e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8ae7cf17ee2bafbb434884f507baa8b0"><td class="memItemLeft" align="right" valign="top"><a id="a8ae7cf17ee2bafbb434884f507baa8b0" name="a8ae7cf17ee2bafbb434884f507baa8b0"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>SizeX</b></td></tr>
+<tr class="memdesc:a8ae7cf17ee2bafbb434884f507baa8b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">The width of the viewport. <br /></td></tr>
+<tr class="separator:a8ae7cf17ee2bafbb434884f507baa8b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea690b9a390d3df69480d4e9779b1d47"><td class="memItemLeft" align="right" valign="top"><a id="aea690b9a390d3df69480d4e9779b1d47" name="aea690b9a390d3df69480d4e9779b1d47"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>SizeY</b></td></tr>
+<tr class="memdesc:aea690b9a390d3df69480d4e9779b1d47"><td class="mdescLeft">&#160;</td><td class="mdescRight">The height of the viewport. <br /></td></tr>
+<tr class="separator:aea690b9a390d3df69480d4e9779b1d47"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b54dcc3044a2e38f6c0af9738f8de17"><td class="memItemLeft" align="right" valign="top"><a id="a8b54dcc3044a2e38f6c0af9738f8de17" name="a8b54dcc3044a2e38f6c0af9738f8de17"></a>
+<a class="el" href="../../d9/dc0/classFViewportClient.html">FViewportClient</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>ViewportClient</b></td></tr>
+<tr class="memdesc:a8b54dcc3044a2e38f6c0af9738f8de17"><td class="mdescLeft">&#160;</td><td class="mdescRight">The viewport's client. <br /></td></tr>
+<tr class="separator:a8b54dcc3044a2e38f6c0af9738f8de17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c5715564f29f5d24e20bfdcecbd31e9"><td class="memItemLeft" align="right" valign="top"><a id="a0c5715564f29f5d24e20bfdcecbd31e9" name="a0c5715564f29f5d24e20bfdcecbd31e9"></a>
+<a class="el" href="../../da/da2/classTRefCountPtr.html">FViewportRHIRef</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ViewportRHI</b></td></tr>
+<tr class="memdesc:a0c5715564f29f5d24e20bfdcecbd31e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The RHI viewport. <br /></td></tr>
+<tr class="separator:a0c5715564f29f5d24e20bfdcecbd31e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a935c47c700e5bdca83f2a3d9ccfed8ec"><td class="memItemLeft" align="right" valign="top"><a id="a935c47c700e5bdca83f2a3d9ccfed8ec" name="a935c47c700e5bdca83f2a3d9ccfed8ec"></a>
+<a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ViewportType</b></td></tr>
+<tr class="memdesc:a935c47c700e5bdca83f2a3d9ccfed8ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used internally for testing runtime instance type before casting <br /></td></tr>
+<tr class="separator:a935c47c700e5bdca83f2a3d9ccfed8ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6439fc616470861cc55e565d66b8edf3"><td class="memItemLeft" align="right" valign="top"><a id="a6439fc616470861cc55e565d66b8edf3" name="a6439fc616470861cc55e565d66b8edf3"></a>
+<a class="el" href="../../d9/d27/namespaceEWindowMode.html#a72a4951601b13b91a28b81b19cc37992">EWindowMode::Type</a>&#160;</td><td class="memItemRight" valign="bottom"><b>WindowMode</b></td></tr>
+<tr class="memdesc:a6439fc616470861cc55e565d66b8edf3"><td class="mdescLeft">&#160;</td><td class="mdescRight">What is the current window mode. <br /></td></tr>
+<tr class="separator:a6439fc616470861cc55e565d66b8edf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-static-attribs" name="pro-static-attribs"></a>
+静态 Protected 属性</h2></td></tr>
+<tr class="memitem:a9b587b7518c2d8d952614b83c1f85e31"><td class="memItemLeft" align="right" valign="top"><a id="a9b587b7518c2d8d952614b83c1f85e31" name="a9b587b7518c2d8d952614b83c1f85e31"></a>
+static ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><b>bIsGameRenderingEnabled</b></td></tr>
+<tr class="memdesc:a9b587b7518c2d8d952614b83c1f85e31"><td class="mdescLeft">&#160;</td><td class="mdescRight">true if we should draw game viewports (has no effect on Editor viewports) <br /></td></tr>
+<tr class="separator:a9b587b7518c2d8d952614b83c1f85e31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aba9b2d5a7b9a98459154a62c5710bbdd"><td class="memItemLeft" align="right" valign="top">static int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/classFViewport.html#aba9b2d5a7b9a98459154a62c5710bbdd">PresentAndStopMovieDelay</a></td></tr>
+<tr class="memdesc:aba9b2d5a7b9a98459154a62c5710bbdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Delay in frames to disable present (but still render scene) and stopping of a movie.  <a href="../../d7/d9d/classFViewport.html#aba9b2d5a7b9a98459154a62c5710bbdd">更多...</a><br /></td></tr>
+<tr class="separator:aba9b2d5a7b9a98459154a62c5710bbdd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+额外继承的成员函数</h2></td></tr>
+<tr class="inherit_header pro_static_methods_classFRenderResource"><td colspan="2" onclick="javascript:toggleInherit('pro_static_methods_classFRenderResource')"><img src="../../closed.png" alt="-"/>&#160;静态 Protected 成员函数 继承自 <a class="el" href="../../d8/ddf/classFRenderResource.html">FRenderResource</a></td></tr>
+<tr class="memitem:a5c47c5260b1a697b41e2a6ad438228d6 inherit pro_static_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a5c47c5260b1a697b41e2a6ad438228d6" name="a5c47c5260b1a697b41e2a6ad438228d6"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>InitPreRHIResources</b> ()</td></tr>
+<tr class="memdesc:a5c47c5260b1a697b41e2a6ad438228d6 inherit pro_static_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize all resources initialized before the RHI was initialized <br /></td></tr>
+<tr class="separator:a5c47c5260b1a697b41e2a6ad438228d6 inherit pro_static_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Encapsulates the I/O of a viewport. </p>
+<p >The viewport display is implemented using the platform independent RHI. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a3236450d033824f73a8c1bf0d031e40a" name="a3236450d033824f73a8c1bf0d031e40a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3236450d033824f73a8c1bf0d031e40a">&#9670;&#160;</a></span>BeginRenderFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ENGINE_API void FViewport::BeginRenderFrame </td>
+          <td>(</td>
+          <td class="paramtype">FRHICommandListImmediate &amp;&#160;</td>
+          <td class="paramname"><em>RHICmdList</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Starts a new rendering frame. </p>
+<p >Called from the rendering thread. </p>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a01dbec4f86dfa6b3492fb02a607799d3">FSceneViewport</a> , 以及 <a class="el" href="../../db/d34/classFDummyViewport.html#a2ee8c15f48d40ad6313349cde2ded957">FDummyViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a896efac3f6f6511e76df91f03895b6d4" name="a896efac3f6f6511e76df91f03895b6d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a896efac3f6f6511e76df91f03895b6d4">&#9670;&#160;</a></span>CalculateViewExtents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API <a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a> FViewport::CalculateViewExtents </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>AspectRatio</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a> &amp;&#160;</td>
+          <td class="paramname"><em>ViewRect</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calculates the view inside the viewport when the aspect ratio is locked. </p>
+<p >Used for creating cinematic bars. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Aspect</td><td>[in] ratio to lock to </td></tr>
+    <tr><td class="paramname">ViewRect</td><td>[in] unconstrained view rectangle </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>constrained view rectangle </dd></dl>
+
+</div>
+</div>
+<a id="a1eb373e44d38585a32ba2ca60cad0544" name="a1eb373e44d38585a32ba2ca60cad0544"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1eb373e44d38585a32ba2ca60cad0544">&#9670;&#160;</a></span>Draw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API void FViewport::Draw </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bShouldPresent</em> = <code>true</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Updates the viewport's displayed pixels with the results of calling ViewportClient-&gt;Draw. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bShouldPresent</td><td>Whether we want this frame to be presented </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5258cbb7ab7a89b567020e8221af94f1" name="a5258cbb7ab7a89b567020e8221af94f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5258cbb7ab7a89b567020e8221af94f1">&#9670;&#160;</a></span>DrawStatsHUD()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 FViewport::DrawStatsHUD </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/df4/classFCanvas.html">FCanvas</a> *&#160;</td>
+          <td class="paramname"><em>InCanvas</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int32&#160;</td>
+          <td class="paramname"><em>InX</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int32&#160;</td>
+          <td class="paramname"><em>InY</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>First chance for viewports to render custom stats text </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InCanvas</td><td>- Canvas for rendering </td></tr>
+    <tr><td class="paramname">InX</td><td>- Starting X for drawing </td></tr>
+    <tr><td class="paramname">InY</td><td>- Starting Y for drawing </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>- Y for next stat drawing </dd></dl>
+
+</div>
+</div>
+<a id="a9d82c35c1d544ffb6987873541ca9933" name="a9d82c35c1d544ffb6987873541ca9933"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d82c35c1d544ffb6987873541ca9933">&#9670;&#160;</a></span>EndRenderFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ENGINE_API void FViewport::EndRenderFrame </td>
+          <td>(</td>
+          <td class="paramtype">FRHICommandListImmediate &amp;&#160;</td>
+          <td class="paramname"><em>RHICmdList</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bPresent</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bLockToVsync</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ends a rendering frame. </p>
+<p >Called from the rendering thread. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bPresent</td><td>Whether the frame should be presented to the screen </td></tr>
+    <tr><td class="paramname">bLockToVsync</td><td>Whether the GPU should block until VSYNC before presenting </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a81243be9f16864a5ebd2a90acf21d63a">FSceneViewport</a> , 以及 <a class="el" href="../../db/d34/classFDummyViewport.html#ac85ad360fc354e97e39781c7259fc114">FDummyViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a8e1535c61deddc8a807169aee4145c83" name="a8e1535c61deddc8a807169aee4145c83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e1535c61deddc8a807169aee4145c83">&#9670;&#160;</a></span>EnqueueBeginRenderFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ENGINE_API void FViewport::EnqueueBeginRenderFrame </td>
+          <td>(</td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>bShouldPresent</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Starts a new rendering frame. </p>
+<p >Called from the game thread thread. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bShouldPresent</td><td>Whether the frame will be presented to the screen </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#af08565d99ef522f4a76b7f7240dd4334">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="aa8a8d98160c0dbfb63ef5f4500c6b643" name="aa8a8d98160c0dbfb63ef5f4500c6b643"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8a8d98160c0dbfb63ef5f4500c6b643">&#9670;&#160;</a></span>EnqueueEndRenderFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ENGINE_API void FViewport::EnqueueEndRenderFrame </td>
+          <td>(</td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>bLockToVsync</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>bShouldPresent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ends a rendering frame. </p>
+<p >Called from the game thread. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bPresent</td><td>Whether the frame should be presented to the screen </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#ac0be9885aebf46ea7ca94adfef5496d7">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a5d61d1534f7d0a126463806d49e3e561" name="a5d61d1534f7d0a126463806d49e3e561"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d61d1534f7d0a126463806d49e3e561">&#9670;&#160;</a></span>GetActorsAndModelsInHitProxy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API void FViewport::GetActorsAndModelsInHitProxy </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a>&#160;</td>
+          <td class="paramname"><em>InRect</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../d1/da4/classAActor.html">AActor</a> * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutActors</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; UModel * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutModels</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns all actors and models found in the hit proxy within a specified region. </p>
+<p >InRect must be entirely within the viewport's client area. If the hit proxies are not cached, this will call ViewportClient-&gt;Draw with a hit-testing canvas. </p>
+
+</div>
+</div>
+<a id="a3cc6d74d9e39c5ca6bdee1bae026fe36" name="a3cc6d74d9e39c5ca6bdee1bae026fe36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cc6d74d9e39c5ca6bdee1bae026fe36">&#9670;&#160;</a></span>GetDebugCanvas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../de/df4/classFCanvas.html">FCanvas</a> * FViewport::GetDebugCanvas </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>A canvas that can be used while this viewport is being drawn to render debug elements on top of everything else </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a967d027282cf1669a8f4d54a1de8c2ec">FSceneViewport</a> , 以及 <a class="el" href="../../db/d34/classFDummyViewport.html#afcaa539e97aa6dafeec5670ae2575542">FDummyViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a08951f99501f76cd1d192b32c3bc3f08" name="a08951f99501f76cd1d192b32c3bc3f08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08951f99501f76cd1d192b32c3bc3f08">&#9670;&#160;</a></span>GetDesiredAspectRatio()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual float FViewport::GetDesiredAspectRatio </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>aspect ratio that this viewport should be rendered at </dd></dl>
+
+</div>
+</div>
+<a id="a898e8ade8e2f5635693b6d9f331e4105" name="a898e8ade8e2f5635693b6d9f331e4105"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a898e8ade8e2f5635693b6d9f331e4105">&#9670;&#160;</a></span>GetHitProxy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API <a class="el" href="../../df/dfa/classHHitProxy.html">HHitProxy</a> * FViewport::GetHitProxy </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>X</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Y</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the dominant hit proxy at a given point. </p>
+<p >If X,Y are outside the client area of the viewport, returns NULL. Caution is required as calling Invalidate after this will free the returned <a class="el" href="../../df/dfa/classHHitProxy.html" title="Base class for detecting user-interface hits.">HHitProxy</a>. </p>
+
+</div>
+</div>
+<a id="a9be082201e01e870eb6290050d8c712b" name="a9be082201e01e870eb6290050d8c712b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9be082201e01e870eb6290050d8c712b">&#9670;&#160;</a></span>GetHitProxyMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API void FViewport::GetHitProxyMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d80/structFIntRect.html">FIntRect</a>&#160;</td>
+          <td class="paramname"><em>InRect</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dfa/classHHitProxy.html">HHitProxy</a> * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutMap</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Copies the hit proxies from an area of the screen into a buffer. </p>
+<p >InRect must be entirely within the viewport's client area. If the hit proxies are not cached, this will call ViewportClient-&gt;Draw with a hit-testing canvas. </p>
+
+</div>
+</div>
+<a id="aa57c57bc3d45a5ad4c9d2b2f8074021f" name="aa57c57bc3d45a5ad4c9d2b2f8074021f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa57c57bc3d45a5ad4c9d2b2f8074021f">&#9670;&#160;</a></span>GetRenderTargetTextureSizeXY()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a> FViewport::GetRenderTargetTextureSizeXY </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns dimensions of RenderTarget texture. </p>
+<p >Can be called on a game thread. </p>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a3beb6c0941c047972d00a6ef59a53348">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a57fb2b0ffcf51975cb19efb39f028d20" name="a57fb2b0ffcf51975cb19efb39f028d20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57fb2b0ffcf51975cb19efb39f028d20">&#9670;&#160;</a></span>GetViewportFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../da/d4c/classFViewportFrame.html">FViewportFrame</a> * FViewport::GetViewportFrame </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Retrieves the interface to the viewport's frame, if it has one. </p>
+<dl class="section return"><dt>返回</dt><dd>The viewport's frame interface. </dd></dl>
+
+<p>在 <a class="el" href="../../dc/d87/classFSceneViewport.html#ad1f311a1f7dbf9eec37ca4efe595e78b">FSceneViewport</a> , 以及 <a class="el" href="../../db/d34/classFDummyViewport.html#ae613b7635486922110321b306e4a7a3e">FDummyViewport</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a524162f3c380cc74624826c941901a31" name="a524162f3c380cc74624826c941901a31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a524162f3c380cc74624826c941901a31">&#9670;&#160;</a></span>InitDynamicRHI()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ENGINE_API void FViewport::InitDynamicRHI </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Initializes the dynamic RHI resource and/or RHI render target used by this resource. </p>
+<p >Called when the resource is initialized, or when reseting all RHI resources. Resources that need to initialize after a D3D device reset must implement this function. This is only called by the rendering thread. </p>
+
+<p>重载 <a class="el" href="../../d8/ddf/classFRenderResource.html#a5577e9ab70e6e88deced467b51492585">FRenderResource</a> .</p>
+
+<p>被 <a class="el" href="../../db/d34/classFDummyViewport.html#a6d81e86330ae941445c0f531c98e012d">FDummyViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a4fc56488c6c295e92d5ae360184e58ed" name="a4fc56488c6c295e92d5ae360184e58ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4fc56488c6c295e92d5ae360184e58ed">&#9670;&#160;</a></span>InitRHI()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ENGINE_API void FViewport::InitRHI </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Initializes the RHI resources used by this resource. </p>
+<p >Called when entering the state where both the resource and the RHI have been initialized. This is only called by the rendering thread. </p>
+
+<p>重载 <a class="el" href="../../d8/ddf/classFRenderResource.html#a75f14b7bba009cd28d78c47f38d50547">FRenderResource</a> .</p>
+
+<p>被 <a class="el" href="../../db/d34/classFDummyViewport.html#a049c7c45c5c02d2fd1e484e10903f719">FDummyViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a7e3b2e62108e8d1575c1ee412f71c7c4" name="a7e3b2e62108e8d1575c1ee412f71c7c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e3b2e62108e8d1575c1ee412f71c7c4">&#9670;&#160;</a></span>IsCursorVisible()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FViewport::IsCursorVisible </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns true if the mouse cursor is currently visible </p>
+<dl class="section return"><dt>返回</dt><dd>True if the mouse cursor is currently visible, otherwise false. </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a04abf60db9b863ea0a2e93336cd9e7e0">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="acbd28c90df15ccd35b7614f42e5c7dce" name="acbd28c90df15ccd35b7614f42e5c7dce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acbd28c90df15ccd35b7614f42e5c7dce">&#9670;&#160;</a></span>IsGameRenderingEnabled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API bool FViewport::IsGameRenderingEnabled </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns whether rendering is globally enabled or disabled. </p>
+<dl class="section return"><dt>返回</dt><dd>true if rendering is globally enabled, otherwise false. </dd></dl>
+
+</div>
+</div>
+<a id="a5080afadd71fcfcfcb7a7b70834a9663" name="a5080afadd71fcfcfcb7a7b70834a9663"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5080afadd71fcfcfcb7a7b70834a9663">&#9670;&#160;</a></span>IsKeyboardAvailable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FViewport::IsKeyboardAvailable </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>ControllerID</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>whether or not this Controller has a keyboard available to be used </dd></dl>
+
+</div>
+</div>
+<a id="a6123cdaadac459bf4125526bdcbb7918" name="a6123cdaadac459bf4125526bdcbb7918"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6123cdaadac459bf4125526bdcbb7918">&#9670;&#160;</a></span>IsMouseAvailable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FViewport::IsMouseAvailable </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>ControllerID</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>whether or not this Controller has a mouse available to be used </dd></dl>
+
+</div>
+</div>
+<a id="a94ce77cf4c4a04569852e1a1fa73adcb" name="a94ce77cf4c4a04569852e1a1fa73adcb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94ce77cf4c4a04569852e1a1fa73adcb">&#9670;&#160;</a></span>ReleaseDynamicRHI()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ENGINE_API void FViewport::ReleaseDynamicRHI </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Releases the dynamic RHI resource and/or RHI render target resources used by this resource. </p>
+<p >Called when the resource is released, or when reseting all RHI resources. Resources that need to release before a D3D device reset must implement this function. This is only called by the rendering thread. </p>
+
+<p>重载 <a class="el" href="../../d8/ddf/classFRenderResource.html#a397ce9f5d93590dde2e2c929aaae2e22">FRenderResource</a> .</p>
+
+</div>
+</div>
+<a id="a7525c9e96b482cd622a04946b9ebc654" name="a7525c9e96b482cd622a04946b9ebc654"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7525c9e96b482cd622a04946b9ebc654">&#9670;&#160;</a></span>ReleaseRHI()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ENGINE_API void FViewport::ReleaseRHI </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Releases the RHI resources used by this resource. </p>
+<p >Called when leaving the state where both the resource and the RHI have been initialized. This is only called by the rendering thread. </p>
+
+<p>重载 <a class="el" href="../../d8/ddf/classFRenderResource.html#a23e1456223078c8515f0f2c08353d9e4">FRenderResource</a> .</p>
+
+<p>被 <a class="el" href="../../db/d34/classFDummyViewport.html#a892d02e95f76a172eceb10b072011f7b">FDummyViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a21fb41ccc1181cfceabab0f7447c747c" name="a21fb41ccc1181cfceabab0f7447c747c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21fb41ccc1181cfceabab0f7447c747c">&#9670;&#160;</a></span>SetGameRenderingEnabled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API void FViewport::SetGameRenderingEnabled </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bIsEnabled</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>PresentAndStopMovieDelay</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Globally enables/disables rendering </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bIsEnabled</td><td>true if drawing should occur </td></tr>
+    <tr><td class="paramname">PresentAndStopMovieDelay</td><td>Number of frames to delay before enabling bPresent in RHIEndDrawingViewport, and before stopping the movie </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a3b5ad707206760e51486e937d929ca9f" name="a3b5ad707206760e51486e937d929ca9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b5ad707206760e51486e937d929ca9f">&#9670;&#160;</a></span>SetInitialSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API void FViewport::SetInitialSize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a>&#160;</td>
+          <td class="paramname"><em>InitialSizeXY</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets the initial size of this viewport. </p>
+<p >Will do nothing if the viewport has already been sized</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InitialSizeXY</td><td>The initial size of the viewport </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2ef352de119868840114ee0b00849d3d" name="a2ef352de119868840114ee0b00849d3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ef352de119868840114ee0b00849d3d">&#9670;&#160;</a></span>SetViewportClient()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ENGINE_API void FViewport::SetViewportClient </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/dc0/classFViewportClient.html">FViewportClient</a> *&#160;</td>
+          <td class="paramname"><em>InViewportClient</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets a viewport client if one wasn't provided at construction time. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InViewportClient</td><td>- The viewport client to set. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8f67cc38f827641db75013696d8f65ad" name="a8f67cc38f827641db75013696d8f65ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f67cc38f827641db75013696d8f65ad">&#9670;&#160;</a></span>TakeHighResScreenShot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API bool FViewport::TakeHighResScreenShot </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Trigger a high res screenshot. </p>
+<p >Returns true if the screenshot can be taken, and false if it can't. The screenshot can fail if the requested multiplier makes the screen too big for the GPU to cope with </p>
+
+</div>
+</div>
+<a id="a18d044dab2ac1e0b318eb2448824bf34" name="a18d044dab2ac1e0b318eb2448824bf34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18d044dab2ac1e0b318eb2448824bf34">&#9670;&#160;</a></span>UpdateViewportRHI()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ENGINE_API void FViewport::UpdateViewportRHI </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bDestroyed</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>NewSizeX</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>NewSizeY</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/d27/namespaceEWindowMode.html#a72a4951601b13b91a28b81b19cc37992">EWindowMode::Type</a>&#160;</td>
+          <td class="paramname"><em>NewWindowMode</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EPixelFormat&#160;</td>
+          <td class="paramname"><em>PreferredPixelFormat</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Updates the viewport RHI with the current viewport state. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bDestroyed</td><td>- True if the viewport has been destroyed. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a54b5cca54ec2de9beb4e7580b72f3b82">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="ab8c660c72add049dd162335f6189729e" name="ab8c660c72add049dd162335f6189729e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8c660c72add049dd162335f6189729e">&#9670;&#160;</a></span>ViewportToVirtualDesktopPixel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a> FViewport::ViewportToVirtualDesktopPixel </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a>&#160;</td>
+          <td class="paramname"><em>ViewportCoordinate</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Transforms a coordinate in the local space of this viewport into a virtual desktop pixel. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ViewportCoordiante</td><td>Normalized coordniate in the rate [0..1]; (0,0) is upper left and (1,1) is lower right.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>the transformed coordinate. It is in virtual desktop pixels. </dd></dl>
+
+<p>在 <a class="el" href="../../dc/d87/classFSceneViewport.html#a72d3b5fe9d905ff7bf37ad97939894fe">FSceneViewport</a> , 以及 <a class="el" href="../../db/d34/classFDummyViewport.html#a0e32758de189535b70407fdb2c264d43">FDummyViewport</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a689a7527f109c0b8c46e65a55fe84faa" name="a689a7527f109c0b8c46e65a55fe84faa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a689a7527f109c0b8c46e65a55fe84faa">&#9670;&#160;</a></span>VirtualDesktopPixelToViewport()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a> FViewport::VirtualDesktopPixelToViewport </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a>&#160;</td>
+          <td class="paramname"><em>VirtualDesktopPointPx</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Transforms a virtual desktop pixel (the origin is in the primary screen's top left corner) to the local space of this viewport </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">VirtualDesktopPointPx</td><td>Coordinate on the virtual desktop in pixel units. Desktop is considered virtual because multiple monitors are supported.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The transformed pixel. It is normalized to the range [0, 1] </dd></dl>
+
+<p>在 <a class="el" href="../../dc/d87/classFSceneViewport.html#ade2b8f32e4cbce91e198b12c9e2f6c5a">FSceneViewport</a> , 以及 <a class="el" href="../../db/d34/classFDummyViewport.html#abfd5a590383a513bb5b1453db87ef682">FDummyViewport</a> 内被实现.</p>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="aba9b2d5a7b9a98459154a62c5710bbdd" name="aba9b2d5a7b9a98459154a62c5710bbdd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba9b2d5a7b9a98459154a62c5710bbdd">&#9670;&#160;</a></span>PresentAndStopMovieDelay</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 FViewport::PresentAndStopMovieDelay</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Delay in frames to disable present (but still render scene) and stopping of a movie. </p>
+<p >This is useful to keep playing a movie while driver caches things on the first frame, which can be slow. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>UnrealClient.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

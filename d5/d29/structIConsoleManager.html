@@ -1,0 +1,1786 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IConsoleManager结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../db/d7e/structIConsoleManager-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IConsoleManager结构体 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>handles console commands and variables, registered console variables are released on destruction  
+ <a href="../../d5/d29/structIConsoleManager.html#details">更多...</a></p>
+
+<p><code>#include &lt;IConsoleManager.h&gt;</code></p>
+
+<p>被 FConsoleManager 继承.</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ac55366e3dc693ef8a4f79cfb6ef417f0"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#ac55366e3dc693ef8a4f79cfb6ef417f0">AddConsoleHistoryEntry</a> (const TCHAR *Key, const TCHAR *Input)=0</td></tr>
+<tr class="separator:ac55366e3dc693ef8a4f79cfb6ef417f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c780a1b656217e961cd88a748ef4a19"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a5c780a1b656217e961cd88a748ef4a19">CallAllConsoleVariableSinks</a> ()=0</td></tr>
+<tr class="memdesc:a5c780a1b656217e961cd88a748ef4a19"><td class="mdescLeft">&#160;</td><td class="mdescRight">The sinks are only called if a change has been done since the last time Should be called in very few points:  <a href="../../d5/d29/structIConsoleManager.html#a5c780a1b656217e961cd88a748ef4a19">更多...</a><br /></td></tr>
+<tr class="separator:a5c780a1b656217e961cd88a748ef4a19"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51a51b2cf7be81dc1c6360560a6c3b60"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d7/d0d/classIConsoleObject.html">IConsoleObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a51a51b2cf7be81dc1c6360560a6c3b60">FindConsoleObject</a> (const TCHAR *Name, bool bTrackFrequentCalls=true) const =0</td></tr>
+<tr class="memdesc:a51a51b2cf7be81dc1c6360560a6c3b60"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a console variable or command  <a href="../../d5/d29/structIConsoleManager.html#a51a51b2cf7be81dc1c6360560a6c3b60">更多...</a><br /></td></tr>
+<tr class="separator:a51a51b2cf7be81dc1c6360560a6c3b60"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a6ddb4f1cd55fcabb191a3da9cbf42f"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a1a6ddb4f1cd55fcabb191a3da9cbf42f">FindConsoleVariable</a> (const TCHAR *Name, bool bTrackFrequentCalls=true) const =0</td></tr>
+<tr class="memdesc:a1a6ddb4f1cd55fcabb191a3da9cbf42f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a console variable  <a href="../../d5/d29/structIConsoleManager.html#a1a6ddb4f1cd55fcabb191a3da9cbf42f">更多...</a><br /></td></tr>
+<tr class="separator:a1a6ddb4f1cd55fcabb191a3da9cbf42f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38a69bf71a078f5d89882441385fca89"><td class="memItemLeft" align="right" valign="top">TConsoleVariableData&lt; float &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a38a69bf71a078f5d89882441385fca89">FindTConsoleVariableDataFloat</a> (const TCHAR *Name) const</td></tr>
+<tr class="memdesc:a38a69bf71a078f5d89882441385fca89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a typed console variable (faster access to the value, no virtual function call)  <a href="../../d5/d29/structIConsoleManager.html#a38a69bf71a078f5d89882441385fca89">更多...</a><br /></td></tr>
+<tr class="separator:a38a69bf71a078f5d89882441385fca89"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3367ca4dc3b4bb67b85d7efa8225d644"><td class="memItemLeft" align="right" valign="top">TConsoleVariableData&lt; int32 &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a3367ca4dc3b4bb67b85d7efa8225d644">FindTConsoleVariableDataInt</a> (const TCHAR *Name) const</td></tr>
+<tr class="memdesc:a3367ca4dc3b4bb67b85d7efa8225d644"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a typed console variable (faster access to the value, no virtual function call)  <a href="../../d5/d29/structIConsoleManager.html#a3367ca4dc3b4bb67b85d7efa8225d644">更多...</a><br /></td></tr>
+<tr class="separator:a3367ca4dc3b4bb67b85d7efa8225d644"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab8a5307ca7c6c40f2bf0608254ce4242"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#ab8a5307ca7c6c40f2bf0608254ce4242">ForEachConsoleObjectThatContains</a> (const FConsoleObjectVisitor &amp;Visitor, const TCHAR *ThatContains) const =0</td></tr>
+<tr class="memdesc:ab8a5307ca7c6c40f2bf0608254ce4242"><td class="mdescLeft">&#160;</td><td class="mdescRight">Not case sensitive, does not guarantee that <a class="el" href="../../d5/d29/structIConsoleManager.html#ae969558a57462152ce79060baf7984e3" title="Unregisters a console object, if that object was registered.">UnregisterConsoleObject()</a> will work in the loop  <a href="../../d5/d29/structIConsoleManager.html#ab8a5307ca7c6c40f2bf0608254ce4242">更多...</a><br /></td></tr>
+<tr class="separator:ab8a5307ca7c6c40f2bf0608254ce4242"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a96f402605b19aa204199aa915fc28921"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a96f402605b19aa204199aa915fc28921">ForEachConsoleObjectThatStartsWith</a> (const FConsoleObjectVisitor &amp;Visitor, const TCHAR *ThatStartsWith=TEXT(&quot;&quot;)) const =0</td></tr>
+<tr class="memdesc:a96f402605b19aa204199aa915fc28921"><td class="mdescLeft">&#160;</td><td class="mdescRight">Iterate in O(n), not case sensitive, does not guarantee that <a class="el" href="../../d5/d29/structIConsoleManager.html#ae969558a57462152ce79060baf7984e3" title="Unregisters a console object, if that object was registered.">UnregisterConsoleObject()</a> will work in the loop  <a href="../../d5/d29/structIConsoleManager.html#a96f402605b19aa204199aa915fc28921">更多...</a><br /></td></tr>
+<tr class="separator:a96f402605b19aa204199aa915fc28921"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a237fbec2c32a8cb9981b1b8cab8d2f5e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a237fbec2c32a8cb9981b1b8cab8d2f5e">IsNameRegistered</a> (const TCHAR *Name) const =0</td></tr>
+<tr class="memdesc:a237fbec2c32a8cb9981b1b8cab8d2f5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if a name (command or variable) has been registered with the console manager  <a href="../../d5/d29/structIConsoleManager.html#a237fbec2c32a8cb9981b1b8cab8d2f5e">更多...</a><br /></td></tr>
+<tr class="separator:a237fbec2c32a8cb9981b1b8cab8d2f5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c5d85f76436a2e5b4dcb5243b9f9f11"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a1c5d85f76436a2e5b4dcb5243b9f9f11">ProcessUserConsoleInput</a> (const TCHAR *Input, FOutputDevice &amp;Ar, <a class="el" href="../../dc/db2/classUWorld.html">UWorld</a> *InWorld)=0</td></tr>
+<tr class="memdesc:a1c5d85f76436a2e5b4dcb5243b9f9f11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Process user input e.g.  <a href="../../d5/d29/structIConsoleManager.html#a1c5d85f76436a2e5b4dcb5243b9f9f11">更多...</a><br /></td></tr>
+<tr class="separator:a1c5d85f76436a2e5b4dcb5243b9f9f11"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a80bc0fefce443deebcd40d17812c1dfe"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a80bc0fefce443deebcd40d17812c1dfe">RegisterConsoleCommand</a> (const TCHAR *Name, const TCHAR *Help, const FConsoleCommandDelegate &amp;Command, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:a80bc0fefce443deebcd40d17812c1dfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a console command that takes no arguments  <a href="../../d5/d29/structIConsoleManager.html#a80bc0fefce443deebcd40d17812c1dfe">更多...</a><br /></td></tr>
+<tr class="separator:a80bc0fefce443deebcd40d17812c1dfe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a78e5d75510712d435226949d7f35333f"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a78e5d75510712d435226949d7f35333f">RegisterConsoleCommand</a> (const TCHAR *Name, const TCHAR *Help, const FConsoleCommandWithArgsDelegate &amp;Command, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:a78e5d75510712d435226949d7f35333f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a console command that takes arguments  <a href="../../d5/d29/structIConsoleManager.html#a78e5d75510712d435226949d7f35333f">更多...</a><br /></td></tr>
+<tr class="separator:a78e5d75510712d435226949d7f35333f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab9410e94f12dd903fcd91290d4dbd857"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#ab9410e94f12dd903fcd91290d4dbd857">RegisterConsoleCommand</a> (const TCHAR *Name, const TCHAR *Help, const FConsoleCommandWithOutputDeviceDelegate &amp;Command, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:ab9410e94f12dd903fcd91290d4dbd857"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a console command that takes arguments  <a href="../../d5/d29/structIConsoleManager.html#ab9410e94f12dd903fcd91290d4dbd857">更多...</a><br /></td></tr>
+<tr class="separator:ab9410e94f12dd903fcd91290d4dbd857"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa4c0bd2c9559d6a4d7dd8e8836f10973"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#aa4c0bd2c9559d6a4d7dd8e8836f10973">RegisterConsoleCommand</a> (const TCHAR *Name, const TCHAR *Help, const FConsoleCommandWithWorldAndArgsDelegate &amp;Command, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:aa4c0bd2c9559d6a4d7dd8e8836f10973"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a console command that takes arguments  <a href="../../d5/d29/structIConsoleManager.html#aa4c0bd2c9559d6a4d7dd8e8836f10973">更多...</a><br /></td></tr>
+<tr class="separator:aa4c0bd2c9559d6a4d7dd8e8836f10973"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7da79bbd57bd6ccaa6d5d4c15a30e90f"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a7da79bbd57bd6ccaa6d5d4c15a30e90f">RegisterConsoleCommand</a> (const TCHAR *Name, const TCHAR *Help, const FConsoleCommandWithWorldArgsAndOutputDeviceDelegate &amp;Command, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:a7da79bbd57bd6ccaa6d5d4c15a30e90f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a console command that takes arguments  <a href="../../d5/d29/structIConsoleManager.html#a7da79bbd57bd6ccaa6d5d4c15a30e90f">更多...</a><br /></td></tr>
+<tr class="separator:a7da79bbd57bd6ccaa6d5d4c15a30e90f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e014605d6102210bd82768d4ee3d162"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a9e014605d6102210bd82768d4ee3d162">RegisterConsoleCommand</a> (const TCHAR *Name, const TCHAR *Help, const FConsoleCommandWithWorldDelegate &amp;Command, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:a9e014605d6102210bd82768d4ee3d162"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a console command that takes arguments  <a href="../../d5/d29/structIConsoleManager.html#a9e014605d6102210bd82768d4ee3d162">更多...</a><br /></td></tr>
+<tr class="separator:a9e014605d6102210bd82768d4ee3d162"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0fbdc7c572a0828935841613c6458ee3"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a0fbdc7c572a0828935841613c6458ee3">RegisterConsoleCommand</a> (const TCHAR *Name, const TCHAR *Help, uint32 Flags=(uint32) ECVF_Default)=0</td></tr>
+<tr class="memdesc:a0fbdc7c572a0828935841613c6458ee3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a console command that is handles by an Exec functions (for auto completion)  <a href="../../d5/d29/structIConsoleManager.html#a0fbdc7c572a0828935841613c6458ee3">更多...</a><br /></td></tr>
+<tr class="separator:a0fbdc7c572a0828935841613c6458ee3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10b0a90b833dc14470d838ff0c38db34"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a10b0a90b833dc14470d838ff0c38db34">RegisterConsoleVariable</a> (const TCHAR *Name, bool DefaultValue, const TCHAR *Help, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:a10b0a90b833dc14470d838ff0c38db34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a bool console variable  <a href="../../d5/d29/structIConsoleManager.html#a10b0a90b833dc14470d838ff0c38db34">更多...</a><br /></td></tr>
+<tr class="separator:a10b0a90b833dc14470d838ff0c38db34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af2b16820c131f2ab1d46084ddeb28dcb"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#af2b16820c131f2ab1d46084ddeb28dcb">RegisterConsoleVariable</a> (const TCHAR *Name, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;DefaultValue, const TCHAR *Help, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:af2b16820c131f2ab1d46084ddeb28dcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a string console variable  <a href="../../d5/d29/structIConsoleManager.html#af2b16820c131f2ab1d46084ddeb28dcb">更多...</a><br /></td></tr>
+<tr class="separator:af2b16820c131f2ab1d46084ddeb28dcb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8bab3c360343c7ebc0d429501c52400"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#ad8bab3c360343c7ebc0d429501c52400">RegisterConsoleVariable</a> (const TCHAR *Name, const TCHAR *DefaultValue, const TCHAR *Help, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:ad8bab3c360343c7ebc0d429501c52400"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a string console variable  <a href="../../d5/d29/structIConsoleManager.html#ad8bab3c360343c7ebc0d429501c52400">更多...</a><br /></td></tr>
+<tr class="separator:ad8bab3c360343c7ebc0d429501c52400"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7142a5ff5c4a0cc61fd172879f1db31f"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a7142a5ff5c4a0cc61fd172879f1db31f">RegisterConsoleVariable</a> (const TCHAR *Name, float DefaultValue, const TCHAR *Help, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:a7142a5ff5c4a0cc61fd172879f1db31f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a float console variable  <a href="../../d5/d29/structIConsoleManager.html#a7142a5ff5c4a0cc61fd172879f1db31f">更多...</a><br /></td></tr>
+<tr class="separator:a7142a5ff5c4a0cc61fd172879f1db31f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a704d3d6c2d2cb3804815d06b328e9246"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a704d3d6c2d2cb3804815d06b328e9246">RegisterConsoleVariable</a> (const TCHAR *Name, int32 DefaultValue, const TCHAR *Help, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:a704d3d6c2d2cb3804815d06b328e9246"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a int console variable  <a href="../../d5/d29/structIConsoleManager.html#a704d3d6c2d2cb3804815d06b328e9246">更多...</a><br /></td></tr>
+<tr class="separator:a704d3d6c2d2cb3804815d06b328e9246"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acbce325f65af4c6543a34b71cbec6371"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#acbce325f65af4c6543a34b71cbec6371">RegisterConsoleVariableBitRef</a> (const TCHAR *CVarName, const TCHAR *FlagName, uint32 BitNumber, uint8 *Force0MaskPtr, uint8 *Force1MaskPtr, const TCHAR *Help, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:acbce325f65af4c6543a34b71cbec6371"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a reference to a show flag variable  <a href="../../d5/d29/structIConsoleManager.html#acbce325f65af4c6543a34b71cbec6371">更多...</a><br /></td></tr>
+<tr class="separator:acbce325f65af4c6543a34b71cbec6371"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a446d74b9ca8e719180d9ab04a500f846"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a446d74b9ca8e719180d9ab04a500f846">RegisterConsoleVariableRef</a> (const TCHAR *Name, bool &amp;RefValue, const TCHAR *Help, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:a446d74b9ca8e719180d9ab04a500f846"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a reference to a bool console variable  <a href="../../d5/d29/structIConsoleManager.html#a446d74b9ca8e719180d9ab04a500f846">更多...</a><br /></td></tr>
+<tr class="separator:a446d74b9ca8e719180d9ab04a500f846"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49ffd8a720995232072161b33c54db6f"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a49ffd8a720995232072161b33c54db6f">RegisterConsoleVariableRef</a> (const TCHAR *Name, float &amp;RefValue, const TCHAR *Help, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:a49ffd8a720995232072161b33c54db6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a reference to a float console variable  <a href="../../d5/d29/structIConsoleManager.html#a49ffd8a720995232072161b33c54db6f">更多...</a><br /></td></tr>
+<tr class="separator:a49ffd8a720995232072161b33c54db6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c66e59b46f92f6d4b779084b09c87f1"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a0c66e59b46f92f6d4b779084b09c87f1">RegisterConsoleVariableRef</a> (const TCHAR *Name, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;RefValue, const TCHAR *Help, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:a0c66e59b46f92f6d4b779084b09c87f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a reference to a string console variable  <a href="../../d5/d29/structIConsoleManager.html#a0c66e59b46f92f6d4b779084b09c87f1">更多...</a><br /></td></tr>
+<tr class="separator:a0c66e59b46f92f6d4b779084b09c87f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd8778264aaa4c2c1b40e80ed649318b"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#abd8778264aaa4c2c1b40e80ed649318b">RegisterConsoleVariableRef</a> (const TCHAR *Name, int32 &amp;RefValue, const TCHAR *Help, uint32 Flags=ECVF_Default)=0</td></tr>
+<tr class="memdesc:abd8778264aaa4c2c1b40e80ed649318b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a reference to a int console variable  <a href="../../d5/d29/structIConsoleManager.html#abd8778264aaa4c2c1b40e80ed649318b">更多...</a><br /></td></tr>
+<tr class="separator:abd8778264aaa4c2c1b40e80ed649318b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af62de6875fa697d4c5c18e6f15eb1c53"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d6/d7e/classFConsoleVariableSinkHandle.html">FConsoleVariableSinkHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#af62de6875fa697d4c5c18e6f15eb1c53">RegisterConsoleVariableSink_Handle</a> (const FConsoleCommandDelegate &amp;Command)=0</td></tr>
+<tr class="memdesc:af62de6875fa697d4c5c18e6f15eb1c53"><td class="mdescLeft">&#160;</td><td class="mdescRight">The registered command is executed at few defined points (see CallAllConsoleVariableSinks)  <a href="../../d5/d29/structIConsoleManager.html#af62de6875fa697d4c5c18e6f15eb1c53">更多...</a><br /></td></tr>
+<tr class="separator:af62de6875fa697d4c5c18e6f15eb1c53"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49f6082d4d9a351d7f41187eac2507ea"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a49f6082d4d9a351d7f41187eac2507ea">UnregisterConsoleObject</a> (const TCHAR *Name, bool bKeepState=true)=0</td></tr>
+<tr class="memdesc:a49f6082d4d9a351d7f41187eac2507ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregisters a console variable or command by name, if an object of that name was registered.  <a href="../../d5/d29/structIConsoleManager.html#a49f6082d4d9a351d7f41187eac2507ea">更多...</a><br /></td></tr>
+<tr class="separator:a49f6082d4d9a351d7f41187eac2507ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae969558a57462152ce79060baf7984e3"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#ae969558a57462152ce79060baf7984e3">UnregisterConsoleObject</a> (<a class="el" href="../../d7/d0d/classIConsoleObject.html">IConsoleObject</a> *ConsoleObject, bool bKeepState=true)=0</td></tr>
+<tr class="memdesc:ae969558a57462152ce79060baf7984e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregisters a console object, if that object was registered.  <a href="../../d5/d29/structIConsoleManager.html#ae969558a57462152ce79060baf7984e3">更多...</a><br /></td></tr>
+<tr class="separator:ae969558a57462152ce79060baf7984e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17e999b7fc6d24fc64b7dfa07bb72cf8"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d29/structIConsoleManager.html#a17e999b7fc6d24fc64b7dfa07bb72cf8">UnregisterConsoleVariableSink_Handle</a> (<a class="el" href="../../d6/d7e/classFConsoleVariableSinkHandle.html">FConsoleVariableSinkHandle</a> Handle)=0</td></tr>
+<tr class="memdesc:a17e999b7fc6d24fc64b7dfa07bb72cf8"><td class="mdescLeft">&#160;</td><td class="mdescRight">The registered command is executed at few defined points (see CallAllConsoleVariableSinks)  <a href="../../d5/d29/structIConsoleManager.html#a17e999b7fc6d24fc64b7dfa07bb72cf8">更多...</a><br /></td></tr>
+<tr class="separator:a17e999b7fc6d24fc64b7dfa07bb72cf8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a793b0ff615f0bada18fbf4b2b906f26b"><td class="memItemLeft" align="right" valign="top"><a id="a793b0ff615f0bada18fbf4b2b906f26b" name="a793b0ff615f0bada18fbf4b2b906f26b"></a>
+static FORCEINLINE <a class="el" href="../../d5/d29/structIConsoleManager.html">IConsoleManager</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>Get</b> ()</td></tr>
+<tr class="memdesc:a793b0ff615f0bada18fbf4b2b906f26b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the singleton for the console manager <br /></td></tr>
+<tr class="separator:a793b0ff615f0bada18fbf4b2b906f26b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >handles console commands and variables, registered console variables are released on destruction </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ac55366e3dc693ef8a4f79cfb6ef417f0" name="ac55366e3dc693ef8a4f79cfb6ef417f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac55366e3dc693ef8a4f79cfb6ef417f0">&#9670;&#160;</a></span>AddConsoleHistoryEntry()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IConsoleManager::AddConsoleHistoryEntry </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Input</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Input</td><td>- must not be 0 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5c780a1b656217e961cd88a748ef4a19" name="a5c780a1b656217e961cd88a748ef4a19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c780a1b656217e961cd88a748ef4a19">&#9670;&#160;</a></span>CallAllConsoleVariableSinks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IConsoleManager::CallAllConsoleVariableSinks </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The sinks are only called if a change has been done since the last time Should be called in very few points: </p>
+<ul>
+<li>after ini file loading</li>
+<li>after user console input</li>
+<li>user initiated a console variable change (it needs to be clear to user that a cvar can change e.g. game options menu)</li>
+<li>beginning of Tick (to catch stray Set() calls, which are usually bad) </li>
+</ul>
+
+</div>
+</div>
+<a id="a51a51b2cf7be81dc1c6360560a6c3b60" name="a51a51b2cf7be81dc1c6360560a6c3b60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51a51b2cf7be81dc1c6360560a6c3b60">&#9670;&#160;</a></span>FindConsoleObject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d7/d0d/classIConsoleObject.html">IConsoleObject</a> * IConsoleManager::FindConsoleObject </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bTrackFrequentCalls</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find a console variable or command </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>0 if the object wasn't found </dd></dl>
+
+</div>
+</div>
+<a id="a1a6ddb4f1cd55fcabb191a3da9cbf42f" name="a1a6ddb4f1cd55fcabb191a3da9cbf42f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a6ddb4f1cd55fcabb191a3da9cbf42f">&#9670;&#160;</a></span>FindConsoleVariable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> * IConsoleManager::FindConsoleVariable </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bTrackFrequentCalls</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find a console variable </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>0 if the object wasn't found </dd></dl>
+
+</div>
+</div>
+<a id="a38a69bf71a078f5d89882441385fca89" name="a38a69bf71a078f5d89882441385fca89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38a69bf71a078f5d89882441385fca89">&#9670;&#160;</a></span>FindTConsoleVariableDataFloat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TConsoleVariableData&lt; float &gt; * IConsoleManager::FindTConsoleVariableDataFloat </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find a typed console variable (faster access to the value, no virtual function call) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>0 if the object wasn't found </dd></dl>
+
+</div>
+</div>
+<a id="a3367ca4dc3b4bb67b85d7efa8225d644" name="a3367ca4dc3b4bb67b85d7efa8225d644"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3367ca4dc3b4bb67b85d7efa8225d644">&#9670;&#160;</a></span>FindTConsoleVariableDataInt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">TConsoleVariableData&lt; int32 &gt; * IConsoleManager::FindTConsoleVariableDataInt </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find a typed console variable (faster access to the value, no virtual function call) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>0 if the object wasn't found </dd></dl>
+
+</div>
+</div>
+<a id="ab8a5307ca7c6c40f2bf0608254ce4242" name="ab8a5307ca7c6c40f2bf0608254ce4242"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8a5307ca7c6c40f2bf0608254ce4242">&#9670;&#160;</a></span>ForEachConsoleObjectThatContains()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IConsoleManager::ForEachConsoleObjectThatContains </td>
+          <td>(</td>
+          <td class="paramtype">const FConsoleObjectVisitor &amp;&#160;</td>
+          <td class="paramname"><em>Visitor</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>ThatContains</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Not case sensitive, does not guarantee that <a class="el" href="../../d5/d29/structIConsoleManager.html#ae969558a57462152ce79060baf7984e3" title="Unregisters a console object, if that object was registered.">UnregisterConsoleObject()</a> will work in the loop </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Visitor</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">ThatContains</td><td>must not be 0 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a96f402605b19aa204199aa915fc28921" name="a96f402605b19aa204199aa915fc28921"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96f402605b19aa204199aa915fc28921">&#9670;&#160;</a></span>ForEachConsoleObjectThatStartsWith()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IConsoleManager::ForEachConsoleObjectThatStartsWith </td>
+          <td>(</td>
+          <td class="paramtype">const FConsoleObjectVisitor &amp;&#160;</td>
+          <td class="paramname"><em>Visitor</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>ThatStartsWith</em> = <code>TEXT(&quot;&quot;)</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Iterate in O(n), not case sensitive, does not guarantee that <a class="el" href="../../d5/d29/structIConsoleManager.html#ae969558a57462152ce79060baf7984e3" title="Unregisters a console object, if that object was registered.">UnregisterConsoleObject()</a> will work in the loop </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Visitor</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">ThatStartsWith</td><td>must not be 0 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a237fbec2c32a8cb9981b1b8cab8d2f5e" name="a237fbec2c32a8cb9981b1b8cab8d2f5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a237fbec2c32a8cb9981b1b8cab8d2f5e">&#9670;&#160;</a></span>IsNameRegistered()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IConsoleManager::IsNameRegistered </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check if a name (command or variable) has been registered with the console manager </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>- Name to check. Must not be 0 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1c5d85f76436a2e5b4dcb5243b9f9f11" name="a1c5d85f76436a2e5b4dcb5243b9f9f11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c5d85f76436a2e5b4dcb5243b9f9f11">&#9670;&#160;</a></span>ProcessUserConsoleInput()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IConsoleManager::ProcessUserConsoleInput </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Input</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FOutputDevice &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dc/db2/classUWorld.html">UWorld</a> *&#160;</td>
+          <td class="paramname"><em>InWorld</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Process user input e.g. </p>
+<p >"MyCVar" to get the current value of the console variable "MyCVar -5.2" to set the value to -5.2 "MyCVar ?" to get the help text </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Input</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Ar</td><td>archive </td></tr>
+    <tr><td class="paramname">InWorld</td><td>world context </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the command was recognized </dd></dl>
+
+</div>
+</div>
+<a id="a80bc0fefce443deebcd40d17812c1dfe" name="a80bc0fefce443deebcd40d17812c1dfe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80bc0fefce443deebcd40d17812c1dfe">&#9670;&#160;</a></span>RegisterConsoleCommand() <span class="overload">[1/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> * IConsoleManager::RegisterConsoleCommand </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FConsoleCommandDelegate &amp;&#160;</td>
+          <td class="paramname"><em>Command</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Register a console command that takes no arguments </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>The name of this command (must not be nullptr) </td></tr>
+    <tr><td class="paramname">Help</td><td>Help text for this command </td></tr>
+    <tr><td class="paramname">Command</td><td>The user function to call when this command is executed </td></tr>
+    <tr><td class="paramname">Flags</td><td>Optional flags bitmask </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a78e5d75510712d435226949d7f35333f" name="a78e5d75510712d435226949d7f35333f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78e5d75510712d435226949d7f35333f">&#9670;&#160;</a></span>RegisterConsoleCommand() <span class="overload">[2/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> * IConsoleManager::RegisterConsoleCommand </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FConsoleCommandWithArgsDelegate &amp;&#160;</td>
+          <td class="paramname"><em>Command</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Register a console command that takes arguments </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>The name of this command (must not be nullptr) </td></tr>
+    <tr><td class="paramname">Help</td><td>Help text for this command </td></tr>
+    <tr><td class="paramname">Command</td><td>The user function to call when this command is executed </td></tr>
+    <tr><td class="paramname">Flags</td><td>Optional flags bitmask </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab9410e94f12dd903fcd91290d4dbd857" name="ab9410e94f12dd903fcd91290d4dbd857"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9410e94f12dd903fcd91290d4dbd857">&#9670;&#160;</a></span>RegisterConsoleCommand() <span class="overload">[3/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> * IConsoleManager::RegisterConsoleCommand </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FConsoleCommandWithOutputDeviceDelegate &amp;&#160;</td>
+          <td class="paramname"><em>Command</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Register a console command that takes arguments </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>The name of this command (must not be nullptr) </td></tr>
+    <tr><td class="paramname">Help</td><td>Help text for this command </td></tr>
+    <tr><td class="paramname">Command</td><td>The user function to call when this command is executed </td></tr>
+    <tr><td class="paramname">Flags</td><td>Optional flags bitmask </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa4c0bd2c9559d6a4d7dd8e8836f10973" name="aa4c0bd2c9559d6a4d7dd8e8836f10973"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4c0bd2c9559d6a4d7dd8e8836f10973">&#9670;&#160;</a></span>RegisterConsoleCommand() <span class="overload">[4/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> * IConsoleManager::RegisterConsoleCommand </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FConsoleCommandWithWorldAndArgsDelegate &amp;&#160;</td>
+          <td class="paramname"><em>Command</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Register a console command that takes arguments </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>The name of this command (must not be nullptr) </td></tr>
+    <tr><td class="paramname">Help</td><td>Help text for this command </td></tr>
+    <tr><td class="paramname">Command</td><td>The user function to call when this command is executed </td></tr>
+    <tr><td class="paramname">Flags</td><td>Optional flags bitmask </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7da79bbd57bd6ccaa6d5d4c15a30e90f" name="a7da79bbd57bd6ccaa6d5d4c15a30e90f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7da79bbd57bd6ccaa6d5d4c15a30e90f">&#9670;&#160;</a></span>RegisterConsoleCommand() <span class="overload">[5/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> * IConsoleManager::RegisterConsoleCommand </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FConsoleCommandWithWorldArgsAndOutputDeviceDelegate &amp;&#160;</td>
+          <td class="paramname"><em>Command</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Register a console command that takes arguments </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>The name of this command (must not be nullptr) </td></tr>
+    <tr><td class="paramname">Help</td><td>Help text for this command </td></tr>
+    <tr><td class="paramname">Command</td><td>The user function to call when this command is executed </td></tr>
+    <tr><td class="paramname">Flags</td><td>Optional flags bitmask </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9e014605d6102210bd82768d4ee3d162" name="a9e014605d6102210bd82768d4ee3d162"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e014605d6102210bd82768d4ee3d162">&#9670;&#160;</a></span>RegisterConsoleCommand() <span class="overload">[6/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> * IConsoleManager::RegisterConsoleCommand </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FConsoleCommandWithWorldDelegate &amp;&#160;</td>
+          <td class="paramname"><em>Command</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Register a console command that takes arguments </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>The name of this command (must not be nullptr) </td></tr>
+    <tr><td class="paramname">Help</td><td>Help text for this command </td></tr>
+    <tr><td class="paramname">Command</td><td>The user function to call when this command is executed </td></tr>
+    <tr><td class="paramname">Flags</td><td>Optional flags bitmask </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0fbdc7c572a0828935841613c6458ee3" name="a0fbdc7c572a0828935841613c6458ee3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0fbdc7c572a0828935841613c6458ee3">&#9670;&#160;</a></span>RegisterConsoleCommand() <span class="overload">[7/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../db/d28/structIConsoleCommand.html">IConsoleCommand</a> * IConsoleManager::RegisterConsoleCommand </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>(uint32)&#160;ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Register a console command that is handles by an Exec functions (for auto completion) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>The name of this command (must not be nullptr) </td></tr>
+    <tr><td class="paramname">Help</td><td>Help text for this command </td></tr>
+    <tr><td class="paramname">Flags</td><td>Optional flags bitmask </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a10b0a90b833dc14470d838ff0c38db34" name="a10b0a90b833dc14470d838ff0c38db34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10b0a90b833dc14470d838ff0c38db34">&#9670;&#160;</a></span>RegisterConsoleVariable() <span class="overload">[1/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> * IConsoleManager::RegisterConsoleVariable </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>DefaultValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a bool console variable </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Help</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Flags</td><td>bitmask combined from EConsoleVariableFlags </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af2b16820c131f2ab1d46084ddeb28dcb" name="af2b16820c131f2ab1d46084ddeb28dcb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2b16820c131f2ab1d46084ddeb28dcb">&#9670;&#160;</a></span>RegisterConsoleVariable() <span class="overload">[2/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> * IConsoleManager::RegisterConsoleVariable </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>DefaultValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a string console variable </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Help</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Flags</td><td>bitmask combined from EConsoleVariableFlags </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad8bab3c360343c7ebc0d429501c52400" name="ad8bab3c360343c7ebc0d429501c52400"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8bab3c360343c7ebc0d429501c52400">&#9670;&#160;</a></span>RegisterConsoleVariable() <span class="overload">[3/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> * IConsoleManager::RegisterConsoleVariable </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>DefaultValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a string console variable </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Help</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Flags</td><td>bitmask combined from EConsoleVariableFlags </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7142a5ff5c4a0cc61fd172879f1db31f" name="a7142a5ff5c4a0cc61fd172879f1db31f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7142a5ff5c4a0cc61fd172879f1db31f">&#9670;&#160;</a></span>RegisterConsoleVariable() <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> * IConsoleManager::RegisterConsoleVariable </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DefaultValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a float console variable </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Help</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Flags</td><td>bitmask combined from EConsoleVariableFlags </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a704d3d6c2d2cb3804815d06b328e9246" name="a704d3d6c2d2cb3804815d06b328e9246"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a704d3d6c2d2cb3804815d06b328e9246">&#9670;&#160;</a></span>RegisterConsoleVariable() <span class="overload">[5/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> * IConsoleManager::RegisterConsoleVariable </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>DefaultValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a int console variable </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Help</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Flags</td><td>bitmask combined from EConsoleVariableFlags </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="acbce325f65af4c6543a34b71cbec6371" name="acbce325f65af4c6543a34b71cbec6371"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acbce325f65af4c6543a34b71cbec6371">&#9670;&#160;</a></span>RegisterConsoleVariableBitRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> * IConsoleManager::RegisterConsoleVariableBitRef </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>CVarName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>FlagName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>BitNumber</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8 *&#160;</td>
+          <td class="paramname"><em>Force0MaskPtr</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8 *&#160;</td>
+          <td class="paramname"><em>Force1MaskPtr</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a reference to a show flag variable </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">CVarName</td><td>must not be 0, e.g. "Show.PostProcessing" </td></tr>
+    <tr><td class="paramname">FlagName</td><td>must not be 0, e.g. "PostProcessing" </td></tr>
+    <tr><td class="paramname">BitNumber</td><td>in the memory defined by Force0MaskPtr and Force1MaskPtr </td></tr>
+    <tr><td class="paramname">Force0MaskPtr</td><td>memory that contains the bits that should be forced to 0 </td></tr>
+    <tr><td class="paramname">Force1MaskPtr</td><td>memory that contains the bits that should be forced to 1 </td></tr>
+    <tr><td class="paramname">Help</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Flags</td><td>bitmask combined from EConsoleVariableFlags </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a446d74b9ca8e719180d9ab04a500f846" name="a446d74b9ca8e719180d9ab04a500f846"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a446d74b9ca8e719180d9ab04a500f846">&#9670;&#160;</a></span>RegisterConsoleVariableRef() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> * IConsoleManager::RegisterConsoleVariableRef </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;&#160;</td>
+          <td class="paramname"><em>RefValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a reference to a bool console variable </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Help</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Flags</td><td>bitmask combined from EConsoleVariableFlags </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a49ffd8a720995232072161b33c54db6f" name="a49ffd8a720995232072161b33c54db6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49ffd8a720995232072161b33c54db6f">&#9670;&#160;</a></span>RegisterConsoleVariableRef() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> * IConsoleManager::RegisterConsoleVariableRef </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;&#160;</td>
+          <td class="paramname"><em>RefValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a reference to a float console variable </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Help</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Flags</td><td>bitmask combined from EConsoleVariableFlags </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0c66e59b46f92f6d4b779084b09c87f1" name="a0c66e59b46f92f6d4b779084b09c87f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c66e59b46f92f6d4b779084b09c87f1">&#9670;&#160;</a></span>RegisterConsoleVariableRef() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> * IConsoleManager::RegisterConsoleVariableRef </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>RefValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a reference to a string console variable </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Help</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Flags</td><td>bitmask combined from EConsoleVariableFlags </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="abd8778264aaa4c2c1b40e80ed649318b" name="abd8778264aaa4c2c1b40e80ed649318b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd8778264aaa4c2c1b40e80ed649318b">&#9670;&#160;</a></span>RegisterConsoleVariableRef() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d22/classIConsoleVariable.html">IConsoleVariable</a> * IConsoleManager::RegisterConsoleVariableRef </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>RefValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Help</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ECVF_Default</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a reference to a int console variable </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Help</td><td>must not be 0 </td></tr>
+    <tr><td class="paramname">Flags</td><td>bitmask combined from EConsoleVariableFlags </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af62de6875fa697d4c5c18e6f15eb1c53" name="af62de6875fa697d4c5c18e6f15eb1c53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af62de6875fa697d4c5c18e6f15eb1c53">&#9670;&#160;</a></span>RegisterConsoleVariableSink_Handle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d6/d7e/classFConsoleVariableSinkHandle.html">FConsoleVariableSinkHandle</a> IConsoleManager::RegisterConsoleVariableSink_Handle </td>
+          <td>(</td>
+          <td class="paramtype">const FConsoleCommandDelegate &amp;&#160;</td>
+          <td class="paramname"><em>Command</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The registered command is executed at few defined points (see CallAllConsoleVariableSinks) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Command</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a49f6082d4d9a351d7f41187eac2507ea" name="a49f6082d4d9a351d7f41187eac2507ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49f6082d4d9a351d7f41187eac2507ea">&#9670;&#160;</a></span>UnregisterConsoleObject() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IConsoleManager::UnregisterConsoleObject </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bKeepState</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Unregisters a console variable or command by name, if an object of that name was registered. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Name</td><td>- name of object to remove </td></tr>
+    <tr><td class="paramname">bKeepState</td><td>if the current state is kept in memory until a cvar with the same name is registered </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ae969558a57462152ce79060baf7984e3" name="ae969558a57462152ce79060baf7984e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae969558a57462152ce79060baf7984e3">&#9670;&#160;</a></span>UnregisterConsoleObject() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IConsoleManager::UnregisterConsoleObject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d0d/classIConsoleObject.html">IConsoleObject</a> *&#160;</td>
+          <td class="paramname"><em>ConsoleObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bKeepState</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Unregisters a console object, if that object was registered. </p>
+<p >O(n), n is the console object count</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ConsoleObject</td><td>- object to remove </td></tr>
+    <tr><td class="paramname">bKeepState</td><td>if the current state is kept in memory until a cvar with the same name is registered </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a17e999b7fc6d24fc64b7dfa07bb72cf8" name="a17e999b7fc6d24fc64b7dfa07bb72cf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17e999b7fc6d24fc64b7dfa07bb72cf8">&#9670;&#160;</a></span>UnregisterConsoleVariableSink_Handle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IConsoleManager::UnregisterConsoleVariableSink_Handle </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d6/d7e/classFConsoleVariableSinkHandle.html">FConsoleVariableSinkHandle</a>&#160;</td>
+          <td class="paramname"><em>Handle</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The registered command is executed at few defined points (see CallAllConsoleVariableSinks) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Command</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>IConsoleManager.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

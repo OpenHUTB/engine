@@ -1,0 +1,376 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FFastArraySerializer结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../d0/dd0/structFFastArraySerializer-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FFastArraySerializer结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Base struct for wrapping the array used in Fast <a class="el" href="../../d4/d52/classTArray.html" title="Templated dynamic array">TArray</a> Replication  
+ <a href="../../d1/dc5/structFFastArraySerializer.html#details">更多...</a></p>
+
+<p><code>#include &lt;NetSerialization.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aa37315ed7f13bea0872d61a098cdef57"><td class="memItemLeft" align="right" valign="top"><a id="aa37315ed7f13bea0872d61a098cdef57" name="aa37315ed7f13bea0872d61a098cdef57"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>MarkArrayDirty</b> ()</td></tr>
+<tr class="memdesc:aa37315ed7f13bea0872d61a098cdef57"><td class="mdescLeft">&#160;</td><td class="mdescRight">This must be called if you just remove something from the array <br /></td></tr>
+<tr class="separator:aa37315ed7f13bea0872d61a098cdef57"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5dbed9b16dc13884a2db8e1c0a63a1e1"><td class="memItemLeft" align="right" valign="top"><a id="a5dbed9b16dc13884a2db8e1c0a63a1e1" name="a5dbed9b16dc13884a2db8e1c0a63a1e1"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>MarkItemDirty</b> (<a class="el" href="../../df/d25/structFFastArraySerializerItem.html">FFastArraySerializerItem</a> &amp;Item)</td></tr>
+<tr class="memdesc:a5dbed9b16dc13884a2db8e1c0a63a1e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">This must be called if you add or change an item in the array <br /></td></tr>
+<tr class="separator:a5dbed9b16dc13884a2db8e1c0a63a1e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d813e0af918672cab3299c05f5d9631"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/dc5/structFFastArraySerializer.html#a6d813e0af918672cab3299c05f5d9631">PostReplicatedAdd</a> (const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; int32 &gt; &amp;AddedIndices, int32 FinalSize)</td></tr>
+<tr class="memdesc:a6d813e0af918672cab3299c05f5d9631"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called after adding all new elements and after the elements themselves are notified.  <a href="../../d1/dc5/structFFastArraySerializer.html#a6d813e0af918672cab3299c05f5d9631">更多...</a><br /></td></tr>
+<tr class="separator:a6d813e0af918672cab3299c05f5d9631"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a1d6a7212e516dbcc69a44ad3c825fe"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/dc5/structFFastArraySerializer.html#a0a1d6a7212e516dbcc69a44ad3c825fe">PostReplicatedChange</a> (const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; int32 &gt; &amp;ChangedIndices, int32 FinalSize)</td></tr>
+<tr class="memdesc:a0a1d6a7212e516dbcc69a44ad3c825fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called after updating all existing elements with new data and after the elements themselves are notified.  <a href="../../d1/dc5/structFFastArraySerializer.html#a0a1d6a7212e516dbcc69a44ad3c825fe">更多...</a><br /></td></tr>
+<tr class="separator:a0a1d6a7212e516dbcc69a44ad3c825fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6539ab280ded3aa546ccbd454665646e"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/dc5/structFFastArraySerializer.html#a6539ab280ded3aa546ccbd454665646e">PreReplicatedRemove</a> (const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; int32 &gt; &amp;RemovedIndices, int32 FinalSize)</td></tr>
+<tr class="memdesc:a6539ab280ded3aa546ccbd454665646e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called before removing elements and after the elements themselves are notified.  <a href="../../d1/dc5/structFFastArraySerializer.html#a6539ab280ded3aa546ccbd454665646e">更多...</a><br /></td></tr>
+<tr class="separator:a6539ab280ded3aa546ccbd454665646e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad446a704f24af2e8207ffd6658d85341"><td class="memTemplParams" colspan="2">template&lt;typename Type , typename SerializerType &gt; </td></tr>
+<tr class="memitem:ad446a704f24af2e8207ffd6658d85341"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d1/dc5/structFFastArraySerializer.html#ad446a704f24af2e8207ffd6658d85341">ShouldWriteFastArrayItem</a> (const Type &amp;Item, const bool bIsWritingOnClient) const</td></tr>
+<tr class="memdesc:ad446a704f24af2e8207ffd6658d85341"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper function for FastArrayDeltaSerialize to consolidate the logic of whether to consider writing an item in a fast <a class="el" href="../../d4/d52/classTArray.html" title="Templated dynamic array">TArray</a> during network serialization.  <a href="../../d1/dc5/structFFastArraySerializer.html#ad446a704f24af2e8207ffd6658d85341">更多...</a><br /></td></tr>
+<tr class="separator:ad446a704f24af2e8207ffd6658d85341"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:af5b380cb0b73b1882c716404fe5fc206"><td class="memTemplParams" colspan="2">template&lt;typename Type , typename SerializerType &gt; </td></tr>
+<tr class="memitem:af5b380cb0b73b1882c716404fe5fc206"><td class="memTemplItemLeft" align="right" valign="top">static bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d1/dc5/structFFastArraySerializer.html#af5b380cb0b73b1882c716404fe5fc206">FastArrayDeltaSerialize</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; Type &gt; &amp;Items, <a class="el" href="../../d0/dea/structFNetDeltaSerializeInfo.html">FNetDeltaSerializeInfo</a> &amp;Parms, SerializerType &amp;ArraySerializer)</td></tr>
+<tr class="memdesc:af5b380cb0b73b1882c716404fe5fc206"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs "standard" delta serialization on the items in the FastArraySerializer.  <a href="../../d1/dc5/structFFastArraySerializer.html#af5b380cb0b73b1882c716404fe5fc206">更多...</a><br /></td></tr>
+<tr class="separator:af5b380cb0b73b1882c716404fe5fc206"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:a46385c42d6c42406994740813d3f6053"><td class="memItemLeft" align="right" valign="top"><a id="a46385c42d6c42406994740813d3f6053" name="a46385c42d6c42406994740813d3f6053"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>ArrayReplicationKey</b></td></tr>
+<tr class="memdesc:a46385c42d6c42406994740813d3f6053"><td class="mdescLeft">&#160;</td><td class="mdescRight">Counter used to track array replication. <br /></td></tr>
+<tr class="separator:a46385c42d6c42406994740813d3f6053"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a99e0b84b9615ba68e292faf05a2583ed"><td class="memItemLeft" align="right" valign="top"><a id="a99e0b84b9615ba68e292faf05a2583ed" name="a99e0b84b9615ba68e292faf05a2583ed"></a>
+<a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; int32, <a class="el" href="../../dd/d61/structFFastArraySerializerGuidReferences.html">FFastArraySerializerGuidReferences</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GuidReferencesMap</b></td></tr>
+<tr class="memdesc:a99e0b84b9615ba68e292faf05a2583ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of items that need to be re-serialized when the referenced objects are mapped <br /></td></tr>
+<tr class="separator:a99e0b84b9615ba68e292faf05a2583ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe3d6c72c40db448859d11b53b66541e"><td class="memItemLeft" align="right" valign="top"><a id="abe3d6c72c40db448859d11b53b66541e" name="abe3d6c72c40db448859d11b53b66541e"></a>
+<a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; int32, <a class="el" href="../../d8/da9/classTMap.html">FGuidReferencesMap</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GuidReferencesMap_StructDelta</b></td></tr>
+<tr class="memdesc:abe3d6c72c40db448859d11b53b66541e"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of items that need to be re-serialized when the referenced objects are mapped. <br /></td></tr>
+<tr class="separator:abe3d6c72c40db448859d11b53b66541e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a376ec0a10858d8b803226796aab01499"><td class="memItemLeft" align="right" valign="top"><a id="a376ec0a10858d8b803226796aab01499" name="a376ec0a10858d8b803226796aab01499"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>IDCounter</b></td></tr>
+<tr class="memdesc:a376ec0a10858d8b803226796aab01499"><td class="mdescLeft">&#160;</td><td class="mdescRight">Counter used to assign IDs to new elements. <br /></td></tr>
+<tr class="separator:a376ec0a10858d8b803226796aab01499"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a98ff4a6d75fe30bb8f63a0b3c99c0575"><td class="memItemLeft" align="right" valign="top"><a id="a98ff4a6d75fe30bb8f63a0b3c99c0575" name="a98ff4a6d75fe30bb8f63a0b3c99c0575"></a>
+<a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; int32, int32 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ItemMap</b></td></tr>
+<tr class="memdesc:a98ff4a6d75fe30bb8f63a0b3c99c0575"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maps Element ReplicationID to Array Index. <br /></td></tr>
+<tr class="separator:a98ff4a6d75fe30bb8f63a0b3c99c0575"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Base struct for wrapping the array used in Fast <a class="el" href="../../d4/d52/classTArray.html" title="Templated dynamic array">TArray</a> Replication </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="af5b380cb0b73b1882c716404fe5fc206" name="af5b380cb0b73b1882c716404fe5fc206"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5b380cb0b73b1882c716404fe5fc206">&#9670;&#160;</a></span>FastArrayDeltaSerialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Type , typename SerializerType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FFastArraySerializer::FastArrayDeltaSerialize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; Type &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Items</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/dea/structFNetDeltaSerializeInfo.html">FNetDeltaSerializeInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>Parms</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SerializerType &amp;&#160;</td>
+          <td class="paramname"><em>ArraySerializer</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Performs "standard" delta serialization on the items in the FastArraySerializer. </p>
+<p >The function that implements Fast <a class="el" href="../../d4/d52/classTArray.html" title="Templated dynamic array">TArray</a> Replication <br  />
+</p>
+<p >This method relies more on the <a class="el" href="../../d0/d43/classINetSerializeCB.html" title="An interface for handling serialization of Structs for networking.">INetSerializeCB</a> interface and custom logic and sends all properties that aren't marked as SkipRep, regardless of whether or not they've changed. This will be less CPU intensive, but require more bandwidth.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Items</td><td>Array of items owned by ArraySerializer. </td></tr>
+    <tr><td class="paramname">Parms</td><td>Set of parms that dictate what serialization will do / return. </td></tr>
+    <tr><td class="paramname">ArraySerializer</td><td>The typed subclass of <a class="el" href="../../d1/dc5/structFFastArraySerializer.html" title="Base struct for wrapping the array used in Fast TArray Replication">FFastArraySerializer</a> that we're serializing. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6d813e0af918672cab3299c05f5d9631" name="a6d813e0af918672cab3299c05f5d9631"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d813e0af918672cab3299c05f5d9631">&#9670;&#160;</a></span>PostReplicatedAdd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FFastArraySerializer::PostReplicatedAdd </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; int32 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>AddedIndices</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>FinalSize</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called after adding all new elements and after the elements themselves are notified. </p>
+<p >The indices are valid for this function call only!</p>
+<p >NOTE: intentionally not virtual; invoked via templated code, </p><dl class="section see"><dt>参见</dt><dd>FExampleItemEntry </dd></dl>
+
+</div>
+</div>
+<a id="a0a1d6a7212e516dbcc69a44ad3c825fe" name="a0a1d6a7212e516dbcc69a44ad3c825fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a1d6a7212e516dbcc69a44ad3c825fe">&#9670;&#160;</a></span>PostReplicatedChange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FFastArraySerializer::PostReplicatedChange </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; int32 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>ChangedIndices</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>FinalSize</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called after updating all existing elements with new data and after the elements themselves are notified. </p>
+<p >The indices are valid for this function call only!</p>
+<p >NOTE: intentionally not virtual; invoked via templated code, </p><dl class="section see"><dt>参见</dt><dd>FExampleItemEntry </dd></dl>
+
+</div>
+</div>
+<a id="a6539ab280ded3aa546ccbd454665646e" name="a6539ab280ded3aa546ccbd454665646e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6539ab280ded3aa546ccbd454665646e">&#9670;&#160;</a></span>PreReplicatedRemove()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FFastArraySerializer::PreReplicatedRemove </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; int32 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>RemovedIndices</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>FinalSize</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called before removing elements and after the elements themselves are notified. </p>
+<p >The indices are valid for this function call only!</p>
+<p >NOTE: intentionally not virtual; invoked via templated code, </p><dl class="section see"><dt>参见</dt><dd>FExampleItemEntry </dd></dl>
+
+</div>
+</div>
+<a id="ad446a704f24af2e8207ffd6658d85341" name="ad446a704f24af2e8207ffd6658d85341"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad446a704f24af2e8207ffd6658d85341">&#9670;&#160;</a></span>ShouldWriteFastArrayItem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Type , typename SerializerType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FFastArraySerializer::ShouldWriteFastArrayItem </td>
+          <td>(</td>
+          <td class="paramtype">const Type &amp;&#160;</td>
+          <td class="paramname"><em>Item</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>bIsWritingOnClient</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Helper function for FastArrayDeltaSerialize to consolidate the logic of whether to consider writing an item in a fast <a class="el" href="../../d4/d52/classTArray.html" title="Templated dynamic array">TArray</a> during network serialization. </p>
+<p >For client replay recording, we don't want to write any items that have been added to the array predictively. </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>NetSerialization.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

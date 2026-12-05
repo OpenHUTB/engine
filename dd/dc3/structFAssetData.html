@@ -1,0 +1,521 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FAssetData结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../d9/dd3/structFAssetData-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FAssetData结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A struct to hold important information about an assets found by the Asset Registry This struct is transient and should never be serialized  
+ <a href="../../dd/dc3/structFAssetData.html#details">更多...</a></p>
+
+<p><code>#include &lt;AssetData.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ab9b9bc1026ec71ec2559ec5b1a802c6f"><td class="memItemLeft" align="right" valign="top"><a id="ab9b9bc1026ec71ec2559ec5b1a802c6f" name="ab9b9bc1026ec71ec2559ec5b1a802c6f"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FAssetData</b> ()=default</td></tr>
+<tr class="memdesc:ab9b9bc1026ec71ec2559ec5b1a802c6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor <br /></td></tr>
+<tr class="separator:ab9b9bc1026ec71ec2559ec5b1a802c6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48889db0b133a50f7da56c9818cdc70d"><td class="memItemLeft" align="right" valign="top"><a id="a48889db0b133a50f7da56c9818cdc70d" name="a48889db0b133a50f7da56c9818cdc70d"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FAssetData</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InLongPackageName, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InObjectPath, <a class="el" href="../../d0/d53/classFName.html">FName</a> InAssetClass, <a class="el" href="../../d6/de3/classFAssetDataTagMap.html">FAssetDataTagMap</a> InTags=<a class="el" href="../../d6/de3/classFAssetDataTagMap.html">FAssetDataTagMap</a>(), <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt; InChunkIDs=<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt;(), uint32 InPackageFlags=0)</td></tr>
+<tr class="memdesc:a48889db0b133a50f7da56c9818cdc70d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with a long package name and a full object path which might not be part of the package this asset is in. <br /></td></tr>
+<tr class="separator:a48889db0b133a50f7da56c9818cdc70d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a683edf6a0a8a25da2478024b97dcdf43"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dc3/structFAssetData.html#a683edf6a0a8a25da2478024b97dcdf43">FAssetData</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *InAsset, bool bAllowBlueprintClass=false)</td></tr>
+<tr class="memdesc:a683edf6a0a8a25da2478024b97dcdf43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor taking a <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a>.  <a href="../../dd/dc3/structFAssetData.html#a683edf6a0a8a25da2478024b97dcdf43">更多...</a><br /></td></tr>
+<tr class="separator:a683edf6a0a8a25da2478024b97dcdf43"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0f4148c19f698c175e3fdd6b0219f1d2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dc3/structFAssetData.html#a0f4148c19f698c175e3fdd6b0219f1d2">FAssetData</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> InPackageName, <a class="el" href="../../d0/d53/classFName.html">FName</a> InPackagePath, <a class="el" href="../../d0/d53/classFName.html">FName</a> InAssetName, <a class="el" href="../../d0/d53/classFName.html">FName</a> InAssetClass, <a class="el" href="../../d6/de3/classFAssetDataTagMap.html">FAssetDataTagMap</a> InTags=<a class="el" href="../../d6/de3/classFAssetDataTagMap.html">FAssetDataTagMap</a>(), <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt; InChunkIDs=<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt;(), uint32 InPackageFlags=0)</td></tr>
+<tr class="memdesc:a0f4148c19f698c175e3fdd6b0219f1d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor building the ObjectPath in the form of InPackageName.InAssetName.  <a href="../../dd/dc3/structFAssetData.html#a0f4148c19f698c175e3fdd6b0219f1d2">更多...</a><br /></td></tr>
+<tr class="separator:a0f4148c19f698c175e3fdd6b0219f1d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae36e7c53928af44117437d13bba8d683"><td class="memItemLeft" align="right" valign="top"><a id="ae36e7c53928af44117437d13bba8d683" name="ae36e7c53928af44117437d13bba8d683"></a>
+<a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>FastGetAsset</b> (bool bLoad=false) const</td></tr>
+<tr class="memdesc:ae36e7c53928af44117437d13bba8d683"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the asset <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> if it is loaded or loads the asset if it is unloaded then returns the result <br /></td></tr>
+<tr class="separator:ae36e7c53928af44117437d13bba8d683"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a108a2ed273ca3c0a10fdebe6aa91e652"><td class="memItemLeft" align="right" valign="top"><a id="a108a2ed273ca3c0a10fdebe6aa91e652" name="a108a2ed273ca3c0a10fdebe6aa91e652"></a>
+<a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetAsset</b> () const</td></tr>
+<tr class="memdesc:a108a2ed273ca3c0a10fdebe6aa91e652"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the asset <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> if it is loaded or loads the asset if it is unloaded then returns the result <br /></td></tr>
+<tr class="separator:a108a2ed273ca3c0a10fdebe6aa91e652"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac55b25254a58ef15c109f37b2bb66dc0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dc3/structFAssetData.html#ac55b25254a58ef15c109f37b2bb66dc0">GetClass</a> () const</td></tr>
+<tr class="memdesc:ac55b25254a58ef15c109f37b2bb66dc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the class <a class="el" href="../../d4/d77/classUClass.html" title="An object class.">UClass</a> if it is loaded.  <a href="../../dd/dc3/structFAssetData.html#ac55b25254a58ef15c109f37b2bb66dc0">更多...</a><br /></td></tr>
+<tr class="separator:ac55b25254a58ef15c109f37b2bb66dc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae97651ac2a4ec77c52ffe1353cd5f10c"><td class="memItemLeft" align="right" valign="top"><a id="ae97651ac2a4ec77c52ffe1353cd5f10c" name="ae97651ac2a4ec77c52ffe1353cd5f10c"></a>
+<a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetExportTextName</b> () const</td></tr>
+<tr class="memdesc:ae97651ac2a4ec77c52ffe1353cd5f10c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the name for the asset in the form: Class'ObjectPath' <br /></td></tr>
+<tr class="separator:ae97651ac2a4ec77c52ffe1353cd5f10c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa76bd9b74984e448feb7a459a614488b"><td class="memItemLeft" align="right" valign="top"><a id="aa76bd9b74984e448feb7a459a614488b" name="aa76bd9b74984e448feb7a459a614488b"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>GetExportTextName</b> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutExportTextName) const</td></tr>
+<tr class="memdesc:aa76bd9b74984e448feb7a459a614488b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Populates OutExportTextName with the name for the asset in the form: Class'ObjectPath' <br /></td></tr>
+<tr class="separator:aa76bd9b74984e448feb7a459a614488b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a069a347a62ad068465ccf1da585b31bf"><td class="memItemLeft" align="right" valign="top"><a id="a069a347a62ad068465ccf1da585b31bf" name="a069a347a62ad068465ccf1da585b31bf"></a>
+<a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetFullName</b> () const</td></tr>
+<tr class="memdesc:a069a347a62ad068465ccf1da585b31bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the full name for the asset in the form: Class ObjectPath <br /></td></tr>
+<tr class="separator:a069a347a62ad068465ccf1da585b31bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a286d18aaac271fb62bd3eba0c7d61413"><td class="memItemLeft" align="right" valign="top"><a id="a286d18aaac271fb62bd3eba0c7d61413" name="a286d18aaac271fb62bd3eba0c7d61413"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>GetFullName</b> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutFullName) const</td></tr>
+<tr class="memdesc:a286d18aaac271fb62bd3eba0c7d61413"><td class="mdescLeft">&#160;</td><td class="mdescRight">Populates OutFullName with the full name for the asset in the form: Class ObjectPath <br /></td></tr>
+<tr class="separator:a286d18aaac271fb62bd3eba0c7d61413"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1f30ca978d2efdaee06a835cc8a45b41"><td class="memItemLeft" align="right" valign="top"><a id="a1f30ca978d2efdaee06a835cc8a45b41" name="a1f30ca978d2efdaee06a835cc8a45b41"></a>
+<a class="el" href="../../d6/d42/structFPrimaryAssetId.html">FPrimaryAssetId</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetPrimaryAssetId</b> () const</td></tr>
+<tr class="memdesc:a1f30ca978d2efdaee06a835cc8a45b41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets primary asset id of this data <br /></td></tr>
+<tr class="separator:a1f30ca978d2efdaee06a835cc8a45b41"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab9f854c784e8e9a6ffe8c1800ffde3db"><td class="memTemplParams" colspan="2"><a id="ab9f854c784e8e9a6ffe8c1800ffde3db" name="ab9f854c784e8e9a6ffe8c1800ffde3db"></a>
+template&lt;typename ValueType &gt; </td></tr>
+<tr class="memitem:ab9f854c784e8e9a6ffe8c1800ffde3db"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><b>GetTagValue</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTagName, ValueType &amp;OutTagValue) const</td></tr>
+<tr class="memdesc:ab9f854c784e8e9a6ffe8c1800ffde3db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Try and get the value associated with the given tag as a type converted value <br /></td></tr>
+<tr class="separator:ab9f854c784e8e9a6ffe8c1800ffde3db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45da1b34753059655585802a4baef797"><td class="memTemplParams" colspan="2"><a id="a45da1b34753059655585802a4baef797" name="a45da1b34753059655585802a4baef797"></a>
+template&lt;typename ValueType &gt; </td></tr>
+<tr class="memitem:a45da1b34753059655585802a4baef797"><td class="memTemplItemLeft" align="right" valign="top">ValueType&#160;</td><td class="memTemplItemRight" valign="bottom"><b>GetTagValueRef</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InTagName) const</td></tr>
+<tr class="memdesc:a45da1b34753059655585802a4baef797"><td class="mdescLeft">&#160;</td><td class="mdescRight">Try and get the value associated with the given tag as a type converted value, or an empty value if it doesn't exist <br /></td></tr>
+<tr class="separator:a45da1b34753059655585802a4baef797"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25dc532ed9c85693a2d8683ccfa743f5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dc3/structFAssetData.html#a25dc532ed9c85693a2d8683ccfa743f5">HasAllPackageFlags</a> (uint32 FlagsToCheck) const</td></tr>
+<tr class="memdesc:a25dc532ed9c85693a2d8683ccfa743f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to check whether all of the passed flags are set in the cached asset package flags.  <a href="../../dd/dc3/structFAssetData.html#a25dc532ed9c85693a2d8683ccfa743f5">更多...</a><br /></td></tr>
+<tr class="separator:a25dc532ed9c85693a2d8683ccfa743f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10a5049860a26315a47ad56d423bc64d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dc3/structFAssetData.html#a10a5049860a26315a47ad56d423bc64d">HasAnyPackageFlags</a> (uint32 FlagsToCheck) const</td></tr>
+<tr class="memdesc:a10a5049860a26315a47ad56d423bc64d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to check whether the any of the passed flags are set in the cached asset package flags.  <a href="../../dd/dc3/structFAssetData.html#a10a5049860a26315a47ad56d423bc64d">更多...</a><br /></td></tr>
+<tr class="separator:a10a5049860a26315a47ad56d423bc64d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d186231c826c2073bc9e12eb6374823"><td class="memItemLeft" align="right" valign="top"><a id="a1d186231c826c2073bc9e12eb6374823" name="a1d186231c826c2073bc9e12eb6374823"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsAssetLoaded</b> () const</td></tr>
+<tr class="memdesc:a1d186231c826c2073bc9e12eb6374823"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the asset is loaded <br /></td></tr>
+<tr class="separator:a1d186231c826c2073bc9e12eb6374823"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38858e7527d82a38b618fad177f72c18"><td class="memItemLeft" align="right" valign="top"><a id="a38858e7527d82a38b618fad177f72c18" name="a38858e7527d82a38b618fad177f72c18"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsRedirector</b> () const</td></tr>
+<tr class="memdesc:a38858e7527d82a38b618fad177f72c18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the this asset is a redirector. <br /></td></tr>
+<tr class="separator:a38858e7527d82a38b618fad177f72c18"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13ae3e682626dc3116722f848b0f31cb"><td class="memItemLeft" align="right" valign="top"><a id="a13ae3e682626dc3116722f848b0f31cb" name="a13ae3e682626dc3116722f848b0f31cb"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsUAsset</b> () const</td></tr>
+<tr class="memdesc:a13ae3e682626dc3116722f848b0f31cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this is the primary asset in a package, true for maps and assets but false for secondary objects like class redirectors <br /></td></tr>
+<tr class="separator:a13ae3e682626dc3116722f848b0f31cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcdb816ccb1c10231e1bdf4cf85f1ce4"><td class="memItemLeft" align="right" valign="top"><a id="adcdb816ccb1c10231e1bdf4cf85f1ce4" name="adcdb816ccb1c10231e1bdf4cf85f1ce4"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsValid</b> () const</td></tr>
+<tr class="memdesc:adcdb816ccb1c10231e1bdf4cf85f1ce4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks to see if this AssetData refers to an asset or is NULL <br /></td></tr>
+<tr class="separator:adcdb816ccb1c10231e1bdf4cf85f1ce4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a27dbb58d846d7df0bbd54a2d04e5038d"><td class="memItemLeft" align="right" valign="top"><a id="a27dbb58d846d7df0bbd54a2d04e5038d" name="a27dbb58d846d7df0bbd54a2d04e5038d"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>operator==</b> (const <a class="el" href="../../dd/dc3/structFAssetData.html">FAssetData</a> &amp;Other) const</td></tr>
+<tr class="memdesc:a27dbb58d846d7df0bbd54a2d04e5038d"><td class="mdescLeft">&#160;</td><td class="mdescRight">FAssetDatas are equal if their object paths match <br /></td></tr>
+<tr class="separator:a27dbb58d846d7df0bbd54a2d04e5038d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9cb683ddbcaef20b4b2efbf0b3cdf2b6"><td class="memItemLeft" align="right" valign="top"><a id="a9cb683ddbcaef20b4b2efbf0b3cdf2b6" name="a9cb683ddbcaef20b4b2efbf0b3cdf2b6"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>PrintAssetData</b> () const</td></tr>
+<tr class="memdesc:a9cb683ddbcaef20b4b2efbf0b3cdf2b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints the details of the asset to the log <br /></td></tr>
+<tr class="separator:a9cb683ddbcaef20b4b2efbf0b3cdf2b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a289cd2441e315533212fbb20a3dc7af1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dc3/structFAssetData.html#a289cd2441e315533212fbb20a3dc7af1">SerializeForCache</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar)</td></tr>
+<tr class="memdesc:a289cd2441e315533212fbb20a3dc7af1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serialize as part of the registry cache.  <a href="../../dd/dc3/structFAssetData.html#a289cd2441e315533212fbb20a3dc7af1">更多...</a><br /></td></tr>
+<tr class="separator:a289cd2441e315533212fbb20a3dc7af1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe094539a5d1f55d375a76f0f5821c41"><td class="memItemLeft" align="right" valign="top"><a id="abe094539a5d1f55d375a76f0f5821c41" name="abe094539a5d1f55d375a76f0f5821c41"></a>
+<a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ToSoftObjectPath</b> () const</td></tr>
+<tr class="memdesc:abe094539a5d1f55d375a76f0f5821c41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert to a SoftObjectPath for loading <br /></td></tr>
+<tr class="separator:abe094539a5d1f55d375a76f0f5821c41"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a9b9364ca9d22f1eb3a4a1609bd83989a"><td class="memItemLeft" align="right" valign="top"><a id="a9b9364ca9d22f1eb3a4a1609bd83989a" name="a9b9364ca9d22f1eb3a4a1609bd83989a"></a>
+static const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><b>GetCollectionTagPrefix</b> ()</td></tr>
+<tr class="memdesc:a9b9364ca9d22f1eb3a4a1609bd83989a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The prefix used for collection entries inside TagsAndValues <br /></td></tr>
+<tr class="separator:a9b9364ca9d22f1eb3a4a1609bd83989a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ade655ce2c38e18c1a692a9db766f70"><td class="memTemplParams" colspan="2"><a id="a5ade655ce2c38e18c1a692a9db766f70" name="a5ade655ce2c38e18c1a692a9db766f70"></a>
+template&lt;class T &gt; </td></tr>
+<tr class="memitem:a5ade655ce2c38e18c1a692a9db766f70"><td class="memTemplItemLeft" align="right" valign="top">static T *&#160;</td><td class="memTemplItemRight" valign="bottom"><b>GetFirstAsset</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../dd/dc3/structFAssetData.html">FAssetData</a> &gt; &amp;Assets)</td></tr>
+<tr class="memdesc:a5ade655ce2c38e18c1a692a9db766f70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience template for finding first asset of a class <br /></td></tr>
+<tr class="separator:a5ade655ce2c38e18c1a692a9db766f70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8588960753fc1c4eadc0fe108680ae8b"><td class="memItemLeft" align="right" valign="top"><a id="a8588960753fc1c4eadc0fe108680ae8b" name="a8588960753fc1c4eadc0fe108680ae8b"></a>
+static <a class="el" href="../../dd/dc3/structFAssetData.html">FAssetData</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetFirstAssetDataOfClass</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../dd/dc3/structFAssetData.html">FAssetData</a> &gt; &amp;Assets, const <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *DesiredClass)</td></tr>
+<tr class="memdesc:a8588960753fc1c4eadc0fe108680ae8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the first <a class="el" href="../../dd/dc3/structFAssetData.html" title="A struct to hold important information about an assets found by the Asset Registry This struct is tra...">FAssetData</a> of a particular class from an Array of <a class="el" href="../../dd/dc3/structFAssetData.html" title="A struct to hold important information about an assets found by the Asset Registry This struct is tra...">FAssetData</a> <br /></td></tr>
+<tr class="separator:a8588960753fc1c4eadc0fe108680ae8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:af8f1e2af24f21a10c95fc7cdae16dd92"><td class="memItemLeft" align="right" valign="top"><a id="af8f1e2af24f21a10c95fc7cdae16dd92" name="af8f1e2af24f21a10c95fc7cdae16dd92"></a>
+<a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><b>AssetClass</b></td></tr>
+<tr class="memdesc:af8f1e2af24f21a10c95fc7cdae16dd92"><td class="mdescLeft">&#160;</td><td class="mdescRight">The name of the asset's class <br /></td></tr>
+<tr class="separator:af8f1e2af24f21a10c95fc7cdae16dd92"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a295cd903886d5a5130551d284b90cefe"><td class="memItemLeft" align="right" valign="top"><a id="a295cd903886d5a5130551d284b90cefe" name="a295cd903886d5a5130551d284b90cefe"></a>
+<a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><b>AssetName</b></td></tr>
+<tr class="memdesc:a295cd903886d5a5130551d284b90cefe"><td class="mdescLeft">&#160;</td><td class="mdescRight">The name of the asset without the package <br /></td></tr>
+<tr class="separator:a295cd903886d5a5130551d284b90cefe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a384fea7ddece5952962b8ffc28ba8687"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dc3/structFAssetData.html#a384fea7ddece5952962b8ffc28ba8687">ChunkIDs</a></td></tr>
+<tr class="memdesc:a384fea7ddece5952962b8ffc28ba8687"><td class="mdescLeft">&#160;</td><td class="mdescRight">The IDs of the pakchunks this asset is located in for streaming install.  <a href="../../dd/dc3/structFAssetData.html#a384fea7ddece5952962b8ffc28ba8687">更多...</a><br /></td></tr>
+<tr class="separator:a384fea7ddece5952962b8ffc28ba8687"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a530caf795e7fa70b917c2cfe05962d6f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dc3/structFAssetData.html#a530caf795e7fa70b917c2cfe05962d6f">ObjectPath</a></td></tr>
+<tr class="memdesc:a530caf795e7fa70b917c2cfe05962d6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The object path for the asset in the form PackageName.AssetName.  <a href="../../dd/dc3/structFAssetData.html#a530caf795e7fa70b917c2cfe05962d6f">更多...</a><br /></td></tr>
+<tr class="separator:a530caf795e7fa70b917c2cfe05962d6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a401e79d57eea084ccfe9753b63be538f"><td class="memItemLeft" align="right" valign="top"><a id="a401e79d57eea084ccfe9753b63be538f" name="a401e79d57eea084ccfe9753b63be538f"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>PackageFlags</b> = 0</td></tr>
+<tr class="memdesc:a401e79d57eea084ccfe9753b63be538f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asset package flags <br /></td></tr>
+<tr class="separator:a401e79d57eea084ccfe9753b63be538f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a040103ec0d0a9b88dedb2c11186946d4"><td class="memItemLeft" align="right" valign="top"><a id="a040103ec0d0a9b88dedb2c11186946d4" name="a040103ec0d0a9b88dedb2c11186946d4"></a>
+<a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><b>PackageName</b></td></tr>
+<tr class="memdesc:a040103ec0d0a9b88dedb2c11186946d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">The name of the package in which the asset is found, this is the full long package name such as /Game/Path/Package <br /></td></tr>
+<tr class="separator:a040103ec0d0a9b88dedb2c11186946d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c812296b328ab33b3dfa94110160208"><td class="memItemLeft" align="right" valign="top"><a id="a4c812296b328ab33b3dfa94110160208" name="a4c812296b328ab33b3dfa94110160208"></a>
+<a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><b>PackagePath</b></td></tr>
+<tr class="memdesc:a4c812296b328ab33b3dfa94110160208"><td class="mdescLeft">&#160;</td><td class="mdescRight">The path to the package in which the asset is found, this is /Game/Path with the Package stripped off <br /></td></tr>
+<tr class="separator:a4c812296b328ab33b3dfa94110160208"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a534c0801f9a6b0f69d9fa3885258e69e"><td class="memItemLeft" align="right" valign="top"><a id="a534c0801f9a6b0f69d9fa3885258e69e" name="a534c0801f9a6b0f69d9fa3885258e69e"></a>
+<a class="el" href="../../df/d78/classFAssetDataTagMapSharedView.html">FAssetDataTagMapSharedView</a>&#160;</td><td class="memItemRight" valign="bottom"><b>TagsAndValues</b></td></tr>
+<tr class="memdesc:a534c0801f9a6b0f69d9fa3885258e69e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The map of values for properties that were marked AssetRegistrySearchable or added by GetAssetRegistryTags <br /></td></tr>
+<tr class="separator:a534c0801f9a6b0f69d9fa3885258e69e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A struct to hold important information about an assets found by the Asset Registry This struct is transient and should never be serialized </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a0f4148c19f698c175e3fdd6b0219f1d2" name="a0f4148c19f698c175e3fdd6b0219f1d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f4148c19f698c175e3fdd6b0219f1d2">&#9670;&#160;</a></span>FAssetData() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FAssetData::FAssetData </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InPackageName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InPackagePath</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InAssetName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InAssetClass</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d6/de3/classFAssetDataTagMap.html">FAssetDataTagMap</a>&#160;</td>
+          <td class="paramname"><em>InTags</em> = <code><a class="el" href="../../d6/de3/classFAssetDataTagMap.html">FAssetDataTagMap</a>()</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt;&#160;</td>
+          <td class="paramname"><em>InChunkIDs</em> = <code><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt;int32&gt;()</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InPackageFlags</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructor building the ObjectPath in the form of InPackageName.InAssetName. </p>
+<p >does not work for object outer-ed to a different package. </p>
+
+</div>
+</div>
+<a id="a683edf6a0a8a25da2478024b97dcdf43" name="a683edf6a0a8a25da2478024b97dcdf43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a683edf6a0a8a25da2478024b97dcdf43">&#9670;&#160;</a></span>FAssetData() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FAssetData::FAssetData </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>InAsset</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bAllowBlueprintClass</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructor taking a <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a>. </p>
+<p >By default trying to create one for a blueprint class will create one for the <a class="el" href="../../dd/de1/classUBlueprint.html" title="Blueprints are special assets that provide an intuitive, node-based interface that can be used to cre...">UBlueprint</a> instead, but this can be overridden </p>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="ac55b25254a58ef15c109f37b2bb66dc0" name="ac55b25254a58ef15c109f37b2bb66dc0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac55b25254a58ef15c109f37b2bb66dc0">&#9670;&#160;</a></span>GetClass()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> * FAssetData::GetClass </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the class <a class="el" href="../../d4/d77/classUClass.html" title="An object class.">UClass</a> if it is loaded. </p>
+<p >It is not possible to load the class if it is unloaded since we only have the short name. </p>
+
+</div>
+</div>
+<a id="a25dc532ed9c85693a2d8683ccfa743f5" name="a25dc532ed9c85693a2d8683ccfa743f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25dc532ed9c85693a2d8683ccfa743f5">&#9670;&#160;</a></span>HasAllPackageFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FAssetData::HasAllPackageFlags </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>FlagsToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Used to check whether all of the passed flags are set in the cached asset package flags. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FlagsToCheck</td><td>Package flags to check for </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if all of the passed in flags are set (including no flags passed in), false otherwise </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../da/d4a/classUPackage.html#affe9b3748744df073a5271a7e0a4589c" title="Used to safely check whether all of the passed in flags are set.">UPackage::HasAllPackagesFlags</a> </dd></dl>
+
+</div>
+</div>
+<a id="a10a5049860a26315a47ad56d423bc64d" name="a10a5049860a26315a47ad56d423bc64d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10a5049860a26315a47ad56d423bc64d">&#9670;&#160;</a></span>HasAnyPackageFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FAssetData::HasAnyPackageFlags </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>FlagsToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Used to check whether the any of the passed flags are set in the cached asset package flags. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FlagsToCheck</td><td>Package flags to check for </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if any of the passed in flag are set, false otherwise </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../da/d4a/classUPackage.html#a76b17e67474073d56129e0782d19ba78" title="Used to safely check whether the passed in flag is set.">UPackage::HasAnyPackageFlags</a> </dd></dl>
+
+</div>
+</div>
+<a id="a289cd2441e315533212fbb20a3dc7af1" name="a289cd2441e315533212fbb20a3dc7af1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a289cd2441e315533212fbb20a3dc7af1">&#9670;&#160;</a></span>SerializeForCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FAssetData::SerializeForCache </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serialize as part of the registry cache. </p>
+<p >This is not meant to be serialized as part of a package so it does not handle versions normally To version this data change <a class="el" href="../../de/de9/structFAssetRegistryVersion.html" title="Version used for serializing asset registry caches, both runtime and editor">FAssetRegistryVersion</a> </p>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a384fea7ddece5952962b8ffc28ba8687" name="a384fea7ddece5952962b8ffc28ba8687"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a384fea7ddece5952962b8ffc28ba8687">&#9670;&#160;</a></span>ChunkIDs</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt;int32&gt; FAssetData::ChunkIDs</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The IDs of the pakchunks this asset is located in for streaming install. </p>
+<p >Empty if not assigned to a chunk </p>
+
+</div>
+</div>
+<a id="a530caf795e7fa70b917c2cfe05962d6f" name="a530caf795e7fa70b917c2cfe05962d6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a530caf795e7fa70b917c2cfe05962d6f">&#9670;&#160;</a></span>ObjectPath</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d0/d53/classFName.html">FName</a> FAssetData::ObjectPath</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The object path for the asset in the form PackageName.AssetName. </p>
+<p >Only top level objects in a package can have AssetData </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>CoreUObject/Public/AssetRegistry/AssetData.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

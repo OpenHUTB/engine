@@ -1,0 +1,531 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FStreamableManager结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d1/d82/structFStreamableManager-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FStreamableManager结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A native class for managing streaming assets in and keeping them in memory.  
+ <a href="../../d8/df5/structFStreamableManager.html#details">更多...</a></p>
+
+<p><code>#include &lt;StreamableManager.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FStreamableManager 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d8/df5/structFStreamableManager.png" usemap="#FStreamableManager_map" alt=""/>
+  <map id="FStreamableManager_map" name="FStreamableManager_map">
+<area href="../../d1/d9e/classFGCObject.html" title="This class provides common registration for garbage collection for non-UObject classes." alt="FGCObject" shape="rect" coords="0,0,134,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a26aaee63b4c8ac3f89e5bd1da5b8d5b9"><td class="memItemLeft" align="right" valign="top"><a id="a26aaee63b4c8ac3f89e5bd1da5b8d5b9" name="a26aaee63b4c8ac3f89e5bd1da5b8d5b9"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddReferencedObjects</b> (<a class="el" href="../../d9/d05/classFReferenceCollector.html">FReferenceCollector</a> &amp;Collector) override</td></tr>
+<tr class="memdesc:a26aaee63b4c8ac3f89e5bd1da5b8d5b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add referenced objects to stop them from GCing <br /></td></tr>
+<tr class="separator:a26aaee63b4c8ac3f89e5bd1da5b8d5b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2950fcfb23f7786e389c52a8154f35d5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/df5/structFStreamableManager.html#a2950fcfb23f7786e389c52a8154f35d5">CreateCombinedHandle</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt; &gt; &amp;ChildHandles, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;DebugName=TEXT(&quot;CreateCombinedHandle&quot;))</td></tr>
+<tr class="memdesc:a2950fcfb23f7786e389c52a8154f35d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a combined handle, which will wait for other handles to complete before completing.  <a href="../../d8/df5/structFStreamableManager.html#a2950fcfb23f7786e389c52a8154f35d5">更多...</a><br /></td></tr>
+<tr class="separator:a2950fcfb23f7786e389c52a8154f35d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17449094fca7826e15d16c1398994c1f"><td class="memItemLeft" align="right" valign="top"><a id="a17449094fca7826e15d16c1398994c1f" name="a17449094fca7826e15d16c1398994c1f"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FStreamableManager</b> (const <a class="el" href="../../d8/df5/structFStreamableManager.html">FStreamableManager</a> &amp;)=delete</td></tr>
+<tr class="memdesc:a17449094fca7826e15d16c1398994c1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Not safe to copy or duplicate <br /></td></tr>
+<tr class="separator:a17449094fca7826e15d16c1398994c1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac49a853e630715ded527a49e478beac7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/df5/structFStreamableManager.html#ac49a853e630715ded527a49e478beac7">GetActiveHandles</a> (const <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;Target, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt; &gt; &amp;HandleList, bool bOnlyManagedHandles=false) const</td></tr>
+<tr class="memdesc:ac49a853e630715ded527a49e478beac7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets list of handles that are directly referencing this asset, returns true if any found.  <a href="../../d8/df5/structFStreamableManager.html#ac49a853e630715ded527a49e478beac7">更多...</a><br /></td></tr>
+<tr class="separator:ac49a853e630715ded527a49e478beac7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee758f1e50ea39ecca3dfad3c17c9190"><td class="memItemLeft" align="right" valign="top"><a id="aee758f1e50ea39ecca3dfad3c17c9190" name="aee758f1e50ea39ecca3dfad3c17c9190"></a>
+const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetManagerName</b> () const</td></tr>
+<tr class="memdesc:aee758f1e50ea39ecca3dfad3c17c9190"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the debug name for this manager <br /></td></tr>
+<tr class="separator:aee758f1e50ea39ecca3dfad3c17c9190"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb2b293ac6e0fbb8bb36d8f1e9a773ff"><td class="memItemLeft" align="right" valign="top"><a id="adb2b293ac6e0fbb8bb36d8f1e9a773ff" name="adb2b293ac6e0fbb8bb36d8f1e9a773ff"></a>
+virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetReferencerName</b> () const override</td></tr>
+<tr class="memdesc:adb2b293ac6e0fbb8bb36d8f1e9a773ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use this method to report a name for your referencer. <br /></td></tr>
+<tr class="separator:adb2b293ac6e0fbb8bb36d8f1e9a773ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a475671079636d8ab2017c1986c5514c2"><td class="memItemLeft" align="right" valign="top"><a id="a475671079636d8ab2017c1986c5514c2" name="a475671079636d8ab2017c1986c5514c2"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetReferencerPropertyName</b> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutPropertyName) const override</td></tr>
+<tr class="memdesc:a475671079636d8ab2017c1986c5514c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use this method to report how the specified object is referenced, if necessary <br /></td></tr>
+<tr class="separator:a475671079636d8ab2017c1986c5514c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b59da21315e2941961209f3d3fef8f1"><td class="memItemLeft" align="right" valign="top"><a id="a9b59da21315e2941961209f3d3fef8f1" name="a9b59da21315e2941961209f3d3fef8f1"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsAsyncLoadComplete</b> (const <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;Target) const</td></tr>
+<tr class="memdesc:a9b59da21315e2941961209f3d3fef8f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if all pending async loads have finished for this target <br /></td></tr>
+<tr class="separator:a9b59da21315e2941961209f3d3fef8f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6eeb0da0f29e12e76df9597a88520c80"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/df5/structFStreamableManager.html#a6eeb0da0f29e12e76df9597a88520c80">LoadSynchronous</a> (const <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;Target, bool bManageActiveHandle=false, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt; *RequestHandlePointer=nullptr)</td></tr>
+<tr class="memdesc:a6eeb0da0f29e12e76df9597a88520c80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Synchronously load the referred asset and return the loaded object, or nullptr if it can't be found.  <a href="../../d8/df5/structFStreamableManager.html#a6eeb0da0f29e12e76df9597a88520c80">更多...</a><br /></td></tr>
+<tr class="separator:a6eeb0da0f29e12e76df9597a88520c80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f503323d2c6b6d9aaad729f282bf63b"><td class="memTemplParams" colspan="2"><a id="a5f503323d2c6b6d9aaad729f282bf63b" name="a5f503323d2c6b6d9aaad729f282bf63b"></a>
+template&lt;typename T &gt; </td></tr>
+<tr class="memitem:a5f503323d2c6b6d9aaad729f282bf63b"><td class="memTemplItemLeft" align="right" valign="top">T *&#160;</td><td class="memTemplItemRight" valign="bottom"><b>LoadSynchronous</b> (const <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;Target, bool bManageActiveHandle=false, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt; *RequestHandlePointer=nullptr)</td></tr>
+<tr class="memdesc:a5f503323d2c6b6d9aaad729f282bf63b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Typed wrappers <br /></td></tr>
+<tr class="separator:a5f503323d2c6b6d9aaad729f282bf63b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9fe3567a02846196a9f366b739bac589"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/df5/structFStreamableManager.html#a9fe3567a02846196a9f366b739bac589">RequestAsyncLoad</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &gt; TargetsToStream, FStreamableDelegate DelegateToCall=FStreamableDelegate(), TAsyncLoadPriority Priority=DefaultAsyncLoadPriority, bool bManageActiveHandle=false, bool bStartStalled=false, <a class="el" href="../../df/dc0/classFString.html">FString</a> DebugName=TEXT(&quot;RequestAsyncLoad ArrayDelegate&quot;))</td></tr>
+<tr class="memdesc:a9fe3567a02846196a9f366b739bac589"><td class="mdescLeft">&#160;</td><td class="mdescRight">This is the primary streamable operation.  <a href="../../d8/df5/structFStreamableManager.html#a9fe3567a02846196a9f366b739bac589">更多...</a><br /></td></tr>
+<tr class="separator:a9fe3567a02846196a9f366b739bac589"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8c3f6c71acf9977be361e2871a4964bc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/df5/structFStreamableManager.html#a8c3f6c71acf9977be361e2871a4964bc">RequestAsyncLoad</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &gt; TargetsToStream, <a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void()&gt; &amp;&amp;Callback, TAsyncLoadPriority Priority=DefaultAsyncLoadPriority, bool bManageActiveHandle=false, bool bStartStalled=false, <a class="el" href="../../df/dc0/classFString.html">FString</a> DebugName=TEXT(&quot;RequestAsyncLoad ArrayLambda&quot;))</td></tr>
+<tr class="memdesc:a8c3f6c71acf9977be361e2871a4964bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lambda Wrappers.  <a href="../../d8/df5/structFStreamableManager.html#a8c3f6c71acf9977be361e2871a4964bc">更多...</a><br /></td></tr>
+<tr class="separator:a8c3f6c71acf9977be361e2871a4964bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a074b8cfe778d5ee394467d1e2975a030"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/df5/structFStreamableManager.html#a074b8cfe778d5ee394467d1e2975a030">RequestSyncLoad</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &gt; TargetsToStream, bool bManageActiveHandle=false, <a class="el" href="../../df/dc0/classFString.html">FString</a> DebugName=TEXT(&quot;RequestSyncLoad Array&quot;))</td></tr>
+<tr class="memdesc:a074b8cfe778d5ee394467d1e2975a030"><td class="mdescLeft">&#160;</td><td class="mdescRight">Synchronously load a set of assets, and return a handle.  <a href="../../d8/df5/structFStreamableManager.html#a074b8cfe778d5ee394467d1e2975a030">更多...</a><br /></td></tr>
+<tr class="separator:a074b8cfe778d5ee394467d1e2975a030"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a369092943a2f4c8bc099a9d111f207a4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/df5/structFStreamableManager.html#a369092943a2f4c8bc099a9d111f207a4">ResolveRedirects</a> (const <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;Target) const</td></tr>
+<tr class="memdesc:a369092943a2f4c8bc099a9d111f207a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks for any redirectors that were previously loaded, and returns the redirected target if found.  <a href="../../d8/df5/structFStreamableManager.html#a369092943a2f4c8bc099a9d111f207a4">更多...</a><br /></td></tr>
+<tr class="separator:a369092943a2f4c8bc099a9d111f207a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2394abb0a09e64d993ac4634471a0cfc"><td class="memItemLeft" align="right" valign="top"><a id="a2394abb0a09e64d993ac4634471a0cfc" name="a2394abb0a09e64d993ac4634471a0cfc"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetManagerName</b> (<a class="el" href="../../df/dc0/classFString.html">FString</a> InName)</td></tr>
+<tr class="memdesc:a2394abb0a09e64d993ac4634471a0cfc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Modifies the debug name of this manager, used for debugging GC references <br /></td></tr>
+<tr class="separator:a2394abb0a09e64d993ac4634471a0cfc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a83174358671688051db2d7173c3740"><td class="memItemLeft" align="right" valign="top"><a id="a6a83174358671688051db2d7173c3740" name="a6a83174358671688051db2d7173c3740"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Unload</b> (const <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;Target)</td></tr>
+<tr class="memdesc:a6a83174358671688051db2d7173c3740"><td class="mdescLeft">&#160;</td><td class="mdescRight">This will release any managed active handles pointing to the target soft object path, even if they include other requested assets in the same load <br /></td></tr>
+<tr class="separator:a6a83174358671688051db2d7173c3740"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classFGCObject"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classFGCObject')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d1/d9e/classFGCObject.html">FGCObject</a></td></tr>
+<tr class="memitem:a1189bba040b07de8b5e172a4998ad42a inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d9e/classFGCObject.html#a1189bba040b07de8b5e172a4998ad42a">AddReferencedObjects</a> (<a class="el" href="../../d9/d05/classFReferenceCollector.html">FReferenceCollector</a> &amp;Collector)=0</td></tr>
+<tr class="memdesc:a1189bba040b07de8b5e172a4998ad42a inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pure virtual that must be overloaded by the inheriting class.  <a href="../../d1/d9e/classFGCObject.html#a1189bba040b07de8b5e172a4998ad42a">更多...</a><br /></td></tr>
+<tr class="separator:a1189bba040b07de8b5e172a4998ad42a inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e3ce7a82b8f2d1c6f1cb74ac89d5761 inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a9e3ce7a82b8f2d1c6f1cb74ac89d5761" name="a9e3ce7a82b8f2d1c6f1cb74ac89d5761"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FGCObject</b> (<a class="el" href="../../d1/d9e/classFGCObject.html">FGCObject</a> &amp;&amp;)</td></tr>
+<tr class="memdesc:a9e3ce7a82b8f2d1c6f1cb74ac89d5761 inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move constructor <br /></td></tr>
+<tr class="separator:a9e3ce7a82b8f2d1c6f1cb74ac89d5761 inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1785586f576b8ca7e84967694624ccc4 inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a1785586f576b8ca7e84967694624ccc4" name="a1785586f576b8ca7e84967694624ccc4"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FGCObject</b> (<a class="el" href="../../d1/d9e/classFGCObject.html">FGCObject</a> const &amp;)</td></tr>
+<tr class="memdesc:a1785586f576b8ca7e84967694624ccc4 inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy constructor <br /></td></tr>
+<tr class="separator:a1785586f576b8ca7e84967694624ccc4 inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ebd0be5265ef55210676dc337e5e354 inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a4ebd0be5265ef55210676dc337e5e354" name="a4ebd0be5265ef55210676dc337e5e354"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FGCObject</b> (void)</td></tr>
+<tr class="memdesc:a4ebd0be5265ef55210676dc337e5e354 inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells the global object that forwards AddReferencedObjects calls on to objects that a new object is requiring AddReferencedObjects call. <br /></td></tr>
+<tr class="separator:a4ebd0be5265ef55210676dc337e5e354 inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcfd514b7a7507431d19c4b305feff1a inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="adcfd514b7a7507431d19c4b305feff1a" name="adcfd514b7a7507431d19c4b305feff1a"></a>
+virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetReferencerName</b> () const</td></tr>
+<tr class="memdesc:adcfd514b7a7507431d19c4b305feff1a inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use this method to report a name for your referencer. <br /></td></tr>
+<tr class="separator:adcfd514b7a7507431d19c4b305feff1a inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b972073a327ebe7d4cfe480bfdbdf61 inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a3b972073a327ebe7d4cfe480bfdbdf61" name="a3b972073a327ebe7d4cfe480bfdbdf61"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetReferencerPropertyName</b> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutPropertyName) const</td></tr>
+<tr class="memdesc:a3b972073a327ebe7d4cfe480bfdbdf61 inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use this method to report how the specified object is referenced, if necessary <br /></td></tr>
+<tr class="separator:a3b972073a327ebe7d4cfe480bfdbdf61 inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4659abf1672fb6f7f5110ec1c28ed123 inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a4659abf1672fb6f7f5110ec1c28ed123" name="a4659abf1672fb6f7f5110ec1c28ed123"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FGCObject</b> (void)</td></tr>
+<tr class="memdesc:a4659abf1672fb6f7f5110ec1c28ed123 inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes this instance from the global referencer's list <br /></td></tr>
+<tr class="separator:a4659abf1672fb6f7f5110ec1c28ed123 inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+额外继承的成员函数</h2></td></tr>
+<tr class="inherit_header pub_static_methods_classFGCObject"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classFGCObject')"><img src="../../closed.png" alt="-"/>&#160;静态 Public 成员函数 继承自 <a class="el" href="../../d1/d9e/classFGCObject.html">FGCObject</a></td></tr>
+<tr class="memitem:ad396e272cb4484eb7c29679e2168d8f2 inherit pub_static_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="ad396e272cb4484eb7c29679e2168d8f2" name="ad396e272cb4484eb7c29679e2168d8f2"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>StaticInit</b> (void)</td></tr>
+<tr class="memdesc:ad396e272cb4484eb7c29679e2168d8f2 inherit pub_static_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the global object referencer and adds it to the root set. <br /></td></tr>
+<tr class="separator:ad396e272cb4484eb7c29679e2168d8f2 inherit pub_static_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_static_attribs_classFGCObject"><td colspan="2" onclick="javascript:toggleInherit('pub_static_attribs_classFGCObject')"><img src="../../closed.png" alt="-"/>&#160;静态 Public 属性 继承自 <a class="el" href="../../d1/d9e/classFGCObject.html">FGCObject</a></td></tr>
+<tr class="memitem:a1bf203feb7a8e711418bdae875238fe7 inherit pub_static_attribs_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a1bf203feb7a8e711418bdae875238fe7" name="a1bf203feb7a8e711418bdae875238fe7"></a>
+static <a class="el" href="../../de/d83/classUGCObjectReferencer.html">UGCObjectReferencer</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GGCObjectReferencer</b></td></tr>
+<tr class="memdesc:a1bf203feb7a8e711418bdae875238fe7 inherit pub_static_attribs_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">The static object referencer object that is shared across all garbage collectible non-UObject objects. <br /></td></tr>
+<tr class="separator:a1bf203feb7a8e711418bdae875238fe7 inherit pub_static_attribs_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A native class for managing streaming assets in and keeping them in memory. </p>
+<p >AssetManager is the global singleton version of this with blueprint access </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a2950fcfb23f7786e389c52a8154f35d5" name="a2950fcfb23f7786e389c52a8154f35d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2950fcfb23f7786e389c52a8154f35d5">&#9670;&#160;</a></span>CreateCombinedHandle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt; FStreamableManager::CreateCombinedHandle </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>ChildHandles</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>DebugName</em> = <code>TEXT(&quot;CreateCombinedHandle&quot;)</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates a combined handle, which will wait for other handles to complete before completing. </p>
+<p >The child handles will be held as hard references as long as this handle is active.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ChildHandles</td><td>List of handles to wrap into this one </td></tr>
+    <tr><td class="paramname">DebugName</td><td>Name of this handle, will be reported in debug tools </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ac49a853e630715ded527a49e478beac7" name="ac49a853e630715ded527a49e478beac7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac49a853e630715ded527a49e478beac7">&#9670;&#160;</a></span>GetActiveHandles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FStreamableManager::GetActiveHandles </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;&#160;</td>
+          <td class="paramname"><em>Target</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>HandleList</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bOnlyManagedHandles</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets list of handles that are directly referencing this asset, returns true if any found. </p>
+<p >Combined Handles will not be returned by this function.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Target</td><td>Asset to get active handles for </td></tr>
+    <tr><td class="paramname">HandleList</td><td>Fill in list of active handles </td></tr>
+    <tr><td class="paramname">bOnlyManagedHandles</td><td>If true, only return handles that are managed by this manager, other active handles are skipped </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6eeb0da0f29e12e76df9597a88520c80" name="a6eeb0da0f29e12e76df9597a88520c80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6eeb0da0f29e12e76df9597a88520c80">&#9670;&#160;</a></span>LoadSynchronous()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/def/classUObject.html">UObject</a> * FStreamableManager::LoadSynchronous </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;&#160;</td>
+          <td class="paramname"><em>Target</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bManageActiveHandle</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt; *&#160;</td>
+          <td class="paramname"><em>RequestHandlePointer</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Synchronously load the referred asset and return the loaded object, or nullptr if it can't be found. </p>
+<p >This can be very slow and may stall the game thread for several seconds.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Target</td><td>Specific asset to load off disk </td></tr>
+    <tr><td class="paramname">bManageActiveHandle</td><td>If true, the manager will keep the streamable handle active until explicitly released </td></tr>
+    <tr><td class="paramname">RequestHandlePointer</td><td>If non-null, this will set the handle to the handle used to make this request. This useful for later releasing the handle </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9fe3567a02846196a9f366b739bac589" name="a9fe3567a02846196a9f366b739bac589"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fe3567a02846196a9f366b739bac589">&#9670;&#160;</a></span>RequestAsyncLoad() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt; FStreamableManager::RequestAsyncLoad </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &gt;&#160;</td>
+          <td class="paramname"><em>TargetsToStream</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FStreamableDelegate&#160;</td>
+          <td class="paramname"><em>DelegateToCall</em> = <code>FStreamableDelegate()</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TAsyncLoadPriority&#160;</td>
+          <td class="paramname"><em>Priority</em> = <code>DefaultAsyncLoadPriority</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bManageActiveHandle</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bStartStalled</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td>
+          <td class="paramname"><em>DebugName</em> = <code>TEXT(&quot;RequestAsyncLoad&#160;ArrayDelegate&quot;)</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>This is the primary streamable operation. </p>
+<p >Requests streaming of one or more target objects. When complete, a delegate function is called. Returns a Streamable Handle.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TargetsToStream</td><td>Assets to load off disk </td></tr>
+    <tr><td class="paramname">DelegateToCall</td><td>Delegate to call when load finishes. Will be called on the next tick if asset is already loaded, or many seconds later </td></tr>
+    <tr><td class="paramname">Priority</td><td>Priority to pass to the streaming system, higher priority will be loaded first </td></tr>
+    <tr><td class="paramname">bManageActiveHandle</td><td>If true, the manager will keep the streamable handle active until explicitly released </td></tr>
+    <tr><td class="paramname">bStartStalled</td><td>If true, the handle will start in a stalled state and will not attempt to actually async load until StartStalledHandle is called on it </td></tr>
+    <tr><td class="paramname">DebugName</td><td>Name of this handle, will be reported in debug tools </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8c3f6c71acf9977be361e2871a4964bc" name="a8c3f6c71acf9977be361e2871a4964bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c3f6c71acf9977be361e2871a4964bc">&#9670;&#160;</a></span>RequestAsyncLoad() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt; FStreamableManager::RequestAsyncLoad </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &gt;&#160;</td>
+          <td class="paramname"><em>TargetsToStream</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void()&gt; &amp;&amp;&#160;</td>
+          <td class="paramname"><em>Callback</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TAsyncLoadPriority&#160;</td>
+          <td class="paramname"><em>Priority</em> = <code>DefaultAsyncLoadPriority</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bManageActiveHandle</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bStartStalled</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td>
+          <td class="paramname"><em>DebugName</em> = <code>TEXT(&quot;RequestAsyncLoad&#160;ArrayLambda&quot;)</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lambda Wrappers. </p>
+<p >Be aware that Callback may go off multiple seconds in the future. </p>
+
+</div>
+</div>
+<a id="a074b8cfe778d5ee394467d1e2975a030" name="a074b8cfe778d5ee394467d1e2975a030"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a074b8cfe778d5ee394467d1e2975a030">&#9670;&#160;</a></span>RequestSyncLoad()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d25/structFStreamableHandle.html">FStreamableHandle</a> &gt; FStreamableManager::RequestSyncLoad </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &gt;&#160;</td>
+          <td class="paramname"><em>TargetsToStream</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bManageActiveHandle</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td>
+          <td class="paramname"><em>DebugName</em> = <code>TEXT(&quot;RequestSyncLoad&#160;Array&quot;)</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Synchronously load a set of assets, and return a handle. </p>
+<p >This can be very slow and may stall the game thread for several seconds.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TargetsToStream</td><td>Assets to load off disk </td></tr>
+    <tr><td class="paramname">bManageActiveHandle</td><td>If true, the manager will keep the streamable handle active until explicitly released </td></tr>
+    <tr><td class="paramname">DebugName</td><td>Name of this handle, will be reported in debug tools </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a369092943a2f4c8bc099a9d111f207a4" name="a369092943a2f4c8bc099a9d111f207a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a369092943a2f4c8bc099a9d111f207a4">&#9670;&#160;</a></span>ResolveRedirects()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> FStreamableManager::ResolveRedirects </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;&#160;</td>
+          <td class="paramname"><em>Target</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks for any redirectors that were previously loaded, and returns the redirected target if found. </p>
+<p >This will not handle redirects that it doesn't yet know about </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>StreamableManager.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

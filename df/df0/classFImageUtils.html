@@ -1,0 +1,955 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FImageUtils类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d0/df8/classFImageUtils-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FImageUtils类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Class of static image utility functions.  
+ <a href="../../df/df0/classFImageUtils.html#details">更多...</a></p>
+
+<p><code>#include &lt;ImageUtils.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a5438fbc23bdcac27296732320a403147"><td class="memItemLeft" align="right" valign="top">static ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#a5438fbc23bdcac27296732320a403147">CompressImageArray</a> (int32 ImageWidth, int32 ImageHeight, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;SrcData, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint8 &gt; &amp;DstData)</td></tr>
+<tr class="memdesc:a5438fbc23bdcac27296732320a403147"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compress image to .png uint8 array.  <a href="../../df/df0/classFImageUtils.html#a5438fbc23bdcac27296732320a403147">更多...</a><br /></td></tr>
+<tr class="separator:a5438fbc23bdcac27296732320a403147"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc6eb7c01f92da4a5abaa88eb538b748"><td class="memItemLeft" align="right" valign="top">static ENGINE_API UTexture2D *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#afc6eb7c01f92da4a5abaa88eb538b748">CreateCheckerboardTexture</a> (FColor ColorOne=FColor(64, 64, 64), FColor ColorTwo=FColor(128, 128, 128), int32 CheckerSize=32)</td></tr>
+<tr class="memdesc:afc6eb7c01f92da4a5abaa88eb538b748"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a new UTexture2D with a checkerboard pattern.  <a href="../../df/df0/classFImageUtils.html#afc6eb7c01f92da4a5abaa88eb538b748">更多...</a><br /></td></tr>
+<tr class="separator:afc6eb7c01f92da4a5abaa88eb538b748"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a59d5ea24faa91db273f90266f73b1dad"><td class="memItemLeft" align="right" valign="top">static ENGINE_API UTexture2D *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#a59d5ea24faa91db273f90266f73b1dad">CreateTexture2D</a> (int32 SrcWidth, int32 SrcHeight, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;SrcData, <a class="el" href="../../df/def/classUObject.html">UObject</a> *Outer, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Name, const EObjectFlags &amp;Flags, const <a class="el" href="../../d5/d74/structFCreateTexture2DParameters.html">FCreateTexture2DParameters</a> &amp;InParams)</td></tr>
+<tr class="memdesc:a59d5ea24faa91db273f90266f73b1dad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a 2D texture from a array of raw color data.  <a href="../../df/df0/classFImageUtils.html#a59d5ea24faa91db273f90266f73b1dad">更多...</a><br /></td></tr>
+<tr class="separator:a59d5ea24faa91db273f90266f73b1dad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a497b9a102e7437205b099b344dfb825c"><td class="memItemLeft" align="right" valign="top">static ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#a497b9a102e7437205b099b344dfb825c">CropAndScaleImage</a> (int32 SrcWidth, int32 SrcHeight, int32 DesiredWidth, int32 DesiredHeight, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;SrcData, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;DstData)</td></tr>
+<tr class="memdesc:a497b9a102e7437205b099b344dfb825c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crops, and scales an image from a raw image array.  <a href="../../df/df0/classFImageUtils.html#a497b9a102e7437205b099b344dfb825c">更多...</a><br /></td></tr>
+<tr class="separator:a497b9a102e7437205b099b344dfb825c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea0e15ec3672a0f4fc91f6e811e9ca0f"><td class="memItemLeft" align="right" valign="top">static ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#aea0e15ec3672a0f4fc91f6e811e9ca0f">ExportRenderTarget2DAsHDR</a> (<a class="el" href="../../de/d72/classUTextureRenderTarget2D.html">UTextureRenderTarget2D</a> *TexRT, <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar)</td></tr>
+<tr class="memdesc:aea0e15ec3672a0f4fc91f6e811e9ca0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exports a <a class="el" href="../../de/d72/classUTextureRenderTarget2D.html" title="TextureRenderTarget2D">UTextureRenderTarget2D</a> as an HDR image on the disk.  <a href="../../df/df0/classFImageUtils.html#aea0e15ec3672a0f4fc91f6e811e9ca0f">更多...</a><br /></td></tr>
+<tr class="separator:aea0e15ec3672a0f4fc91f6e811e9ca0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ac2c9c7563345f67707033b6380337e"><td class="memItemLeft" align="right" valign="top">static ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#a0ac2c9c7563345f67707033b6380337e">ExportRenderTarget2DAsPNG</a> (<a class="el" href="../../de/d72/classUTextureRenderTarget2D.html">UTextureRenderTarget2D</a> *TexRT, <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar)</td></tr>
+<tr class="memdesc:a0ac2c9c7563345f67707033b6380337e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exports a <a class="el" href="../../de/d72/classUTextureRenderTarget2D.html" title="TextureRenderTarget2D">UTextureRenderTarget2D</a> as an HDR image on the disk.  <a href="../../df/df0/classFImageUtils.html#a0ac2c9c7563345f67707033b6380337e">更多...</a><br /></td></tr>
+<tr class="separator:a0ac2c9c7563345f67707033b6380337e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26b053b79c701aeb3e6ac7208d79d7a0"><td class="memItemLeft" align="right" valign="top">static ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#a26b053b79c701aeb3e6ac7208d79d7a0">ExportRenderTargetCubeAsHDR</a> (<a class="el" href="../../d0/dc7/classUTextureRenderTargetCube.html">UTextureRenderTargetCube</a> *TexRT, <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar)</td></tr>
+<tr class="memdesc:a26b053b79c701aeb3e6ac7208d79d7a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exports a <a class="el" href="../../d0/dc7/classUTextureRenderTargetCube.html" title="TextureRenderTargetCube">UTextureRenderTargetCube</a> as an HDR image on the disk.  <a href="../../df/df0/classFImageUtils.html#a26b053b79c701aeb3e6ac7208d79d7a0">更多...</a><br /></td></tr>
+<tr class="separator:a26b053b79c701aeb3e6ac7208d79d7a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a418475faffa47f43703241a63f514c3a"><td class="memItemLeft" align="right" valign="top">static ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#a418475faffa47f43703241a63f514c3a">ExportTexture2DAsHDR</a> (UTexture2D *TexRT, <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar)</td></tr>
+<tr class="memdesc:a418475faffa47f43703241a63f514c3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exports a UTexture2D as an HDR image on the disk.  <a href="../../df/df0/classFImageUtils.html#a418475faffa47f43703241a63f514c3a">更多...</a><br /></td></tr>
+<tr class="separator:a418475faffa47f43703241a63f514c3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a03ea0533ccca3e6331d725a516ec67aa"><td class="memItemLeft" align="right" valign="top">static ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#a03ea0533ccca3e6331d725a516ec67aa">ExportTextureCubeAsHDR</a> (UTextureCube *TexRT, <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar)</td></tr>
+<tr class="memdesc:a03ea0533ccca3e6331d725a516ec67aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exports a UTextureCube as an HDR image on the disk.  <a href="../../df/df0/classFImageUtils.html#a03ea0533ccca3e6331d725a516ec67aa">更多...</a><br /></td></tr>
+<tr class="separator:a03ea0533ccca3e6331d725a516ec67aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8274a8669f9928b81d7447d73a188602"><td class="memItemLeft" align="right" valign="top">static ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#a8274a8669f9928b81d7447d73a188602">ImageResize</a> (int32 SrcWidth, int32 SrcHeight, const TArray64&lt; <a class="el" href="../../d5/dd9/structFLinearColor.html">FLinearColor</a> &gt; &amp;SrcData, int32 DstWidth, int32 DstHeight, TArray64&lt; <a class="el" href="../../d5/dd9/structFLinearColor.html">FLinearColor</a> &gt; &amp;DstData)</td></tr>
+<tr class="memdesc:a8274a8669f9928b81d7447d73a188602"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resizes the given image using a simple average filter and stores it in the destination array.  <a href="../../df/df0/classFImageUtils.html#a8274a8669f9928b81d7447d73a188602">更多...</a><br /></td></tr>
+<tr class="separator:a8274a8669f9928b81d7447d73a188602"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c0dce1fcea1d36de6d01a5c573e2c21"><td class="memItemLeft" align="right" valign="top">static ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#a0c0dce1fcea1d36de6d01a5c573e2c21">ImageResize</a> (int32 SrcWidth, int32 SrcHeight, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;SrcData, int32 DstWidth, int32 DstHeight, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;DstData, bool bLinearSpace)</td></tr>
+<tr class="memdesc:a0c0dce1fcea1d36de6d01a5c573e2c21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resizes the given image using a simple average filter and stores it in the destination array.  <a href="../../df/df0/classFImageUtils.html#a0c0dce1fcea1d36de6d01a5c573e2c21">更多...</a><br /></td></tr>
+<tr class="separator:a0c0dce1fcea1d36de6d01a5c573e2c21"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a660649a913824219e82436090911d2cc"><td class="memItemLeft" align="right" valign="top">static ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#a660649a913824219e82436090911d2cc">ImageResize</a> (int32 SrcWidth, int32 SrcHeight, const TArrayView64&lt; const <a class="el" href="../../d5/dd9/structFLinearColor.html">FLinearColor</a> &gt; &amp;SrcData, int32 DstWidth, int32 DstHeight, const TArrayView64&lt; <a class="el" href="../../d5/dd9/structFLinearColor.html">FLinearColor</a> &gt; &amp;DstData)</td></tr>
+<tr class="memdesc:a660649a913824219e82436090911d2cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resizes the given image using a simple average filter and stores it in the destination array.  <a href="../../df/df0/classFImageUtils.html#a660649a913824219e82436090911d2cc">更多...</a><br /></td></tr>
+<tr class="separator:a660649a913824219e82436090911d2cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab68877fd36eca677cfe3d48bebbcbe11"><td class="memItemLeft" align="right" valign="top">static ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df0/classFImageUtils.html#ab68877fd36eca677cfe3d48bebbcbe11">ImageResize</a> (int32 SrcWidth, int32 SrcHeight, const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FColor &gt; &amp;SrcData, int32 DstWidth, int32 DstHeight, const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; FColor &gt; &amp;DstData, bool bLinearSpace)</td></tr>
+<tr class="memdesc:ab68877fd36eca677cfe3d48bebbcbe11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resizes the given image using a simple average filter and stores it in the destination array.  <a href="../../df/df0/classFImageUtils.html#ab68877fd36eca677cfe3d48bebbcbe11">更多...</a><br /></td></tr>
+<tr class="separator:ab68877fd36eca677cfe3d48bebbcbe11"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac256b9e61fd7981cfaf19bf22a8c70e0"><td class="memItemLeft" align="right" valign="top"><a id="ac256b9e61fd7981cfaf19bf22a8c70e0" name="ac256b9e61fd7981cfaf19bf22a8c70e0"></a>
+static ENGINE_API UTexture2D *&#160;</td><td class="memItemRight" valign="bottom"><b>ImportBufferAsTexture2D</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint8 &gt; &amp;Buffer)</td></tr>
+<tr class="memdesc:ac256b9e61fd7981cfaf19bf22a8c70e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imports a texture a buffer and creates Texture2D from it <br /></td></tr>
+<tr class="separator:ac256b9e61fd7981cfaf19bf22a8c70e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9742059d4aaa81cb68fe5c8b6ffe687b"><td class="memItemLeft" align="right" valign="top"><a id="a9742059d4aaa81cb68fe5c8b6ffe687b" name="a9742059d4aaa81cb68fe5c8b6ffe687b"></a>
+static ENGINE_API UTexture2D *&#160;</td><td class="memItemRight" valign="bottom"><b>ImportFileAsTexture2D</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Filename)</td></tr>
+<tr class="memdesc:a9742059d4aaa81cb68fe5c8b6ffe687b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imports a texture file from disk and creates Texture2D from it <br /></td></tr>
+<tr class="separator:a9742059d4aaa81cb68fe5c8b6ffe687b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Class of static image utility functions. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a5438fbc23bdcac27296732320a403147" name="a5438fbc23bdcac27296732320a403147"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5438fbc23bdcac27296732320a403147">&#9670;&#160;</a></span>CompressImageArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API void FImageUtils::CompressImageArray </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>ImageWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>ImageHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;&#160;</td>
+          <td class="paramname"><em>SrcData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint8 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>DstData</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Compress image to .png uint8 array. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ImageHeight</td><td>Source image width. </td></tr>
+    <tr><td class="paramname">ImageWidth</td><td>Source image height. </td></tr>
+    <tr><td class="paramname">SrcData</td><td>Raw image array. </td></tr>
+    <tr><td class="paramname">DstData</td><td>compressed image array. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afc6eb7c01f92da4a5abaa88eb538b748" name="afc6eb7c01f92da4a5abaa88eb538b748"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc6eb7c01f92da4a5abaa88eb538b748">&#9670;&#160;</a></span>CreateCheckerboardTexture()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API UTexture2D * FImageUtils::CreateCheckerboardTexture </td>
+          <td>(</td>
+          <td class="paramtype">FColor&#160;</td>
+          <td class="paramname"><em>ColorOne</em> = <code>FColor(64,&#160;64,&#160;64)</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FColor&#160;</td>
+          <td class="paramname"><em>ColorTwo</em> = <code>FColor(128,&#160;128,&#160;128)</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>CheckerSize</em> = <code>32</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a new UTexture2D with a checkerboard pattern. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ColorOne</td><td>The color of half of the squares. </td></tr>
+    <tr><td class="paramname">ColorTwo</td><td>The color of the other half of the squares. </td></tr>
+    <tr><td class="paramname">CheckerSize</td><td>The size in pixels of each checker square. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a59d5ea24faa91db273f90266f73b1dad" name="a59d5ea24faa91db273f90266f73b1dad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59d5ea24faa91db273f90266f73b1dad">&#9670;&#160;</a></span>CreateTexture2D()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API UTexture2D * FImageUtils::CreateTexture2D </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;&#160;</td>
+          <td class="paramname"><em>SrcData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Outer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>Name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const EObjectFlags &amp;&#160;</td>
+          <td class="paramname"><em>Flags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d5/d74/structFCreateTexture2DParameters.html">FCreateTexture2DParameters</a> &amp;&#160;</td>
+          <td class="paramname"><em>InParams</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a 2D texture from a array of raw color data. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SrcWidth</td><td>Source image width. </td></tr>
+    <tr><td class="paramname">SrcHeight</td><td>Source image height. </td></tr>
+    <tr><td class="paramname">SrcData</td><td>Source image data. </td></tr>
+    <tr><td class="paramname">Outer</td><td>Outer for the texture object. </td></tr>
+    <tr><td class="paramname">Name</td><td>Name for the texture object. </td></tr>
+    <tr><td class="paramname">Flags</td><td>Object flags for the texture object. </td></tr>
+    <tr><td class="paramname">InParams</td><td>Params about how to set up the texture. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns a pointer to the constructed 2D texture object. </dd></dl>
+
+</div>
+</div>
+<a id="a497b9a102e7437205b099b344dfb825c" name="a497b9a102e7437205b099b344dfb825c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a497b9a102e7437205b099b344dfb825c">&#9670;&#160;</a></span>CropAndScaleImage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API void FImageUtils::CropAndScaleImage </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>DesiredWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>DesiredHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;&#160;</td>
+          <td class="paramname"><em>SrcData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;&#160;</td>
+          <td class="paramname"><em>DstData</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Crops, and scales an image from a raw image array. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SrcWidth</td><td>Source image width. </td></tr>
+    <tr><td class="paramname">SrcHeight</td><td>Source image height. </td></tr>
+    <tr><td class="paramname">DesiredWidth</td><td>Desired Width. </td></tr>
+    <tr><td class="paramname">DesiredHeight</td><td>Desired Height. </td></tr>
+    <tr><td class="paramname">SrcData</td><td>Raw image array. </td></tr>
+    <tr><td class="paramname">DstData</td><td>compressed image array. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aea0e15ec3672a0f4fc91f6e811e9ca0f" name="aea0e15ec3672a0f4fc91f6e811e9ca0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea0e15ec3672a0f4fc91f6e811e9ca0f">&#9670;&#160;</a></span>ExportRenderTarget2DAsHDR()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API bool FImageUtils::ExportRenderTarget2DAsHDR </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/d72/classUTextureRenderTarget2D.html">UTextureRenderTarget2D</a> *&#160;</td>
+          <td class="paramname"><em>TexRT</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Exports a <a class="el" href="../../de/d72/classUTextureRenderTarget2D.html" title="TextureRenderTarget2D">UTextureRenderTarget2D</a> as an HDR image on the disk. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TexRT</td><td>The render target to export </td></tr>
+    <tr><td class="paramname">Ar</td><td>Archive to fill with data. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Export operation success or failure. </dd></dl>
+
+</div>
+</div>
+<a id="a0ac2c9c7563345f67707033b6380337e" name="a0ac2c9c7563345f67707033b6380337e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ac2c9c7563345f67707033b6380337e">&#9670;&#160;</a></span>ExportRenderTarget2DAsPNG()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API bool FImageUtils::ExportRenderTarget2DAsPNG </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/d72/classUTextureRenderTarget2D.html">UTextureRenderTarget2D</a> *&#160;</td>
+          <td class="paramname"><em>TexRT</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Exports a <a class="el" href="../../de/d72/classUTextureRenderTarget2D.html" title="TextureRenderTarget2D">UTextureRenderTarget2D</a> as an HDR image on the disk. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TexRT</td><td>The render target to export </td></tr>
+    <tr><td class="paramname">Ar</td><td>Archive to fill with data. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Export operation success or failure. </dd></dl>
+
+</div>
+</div>
+<a id="a26b053b79c701aeb3e6ac7208d79d7a0" name="a26b053b79c701aeb3e6ac7208d79d7a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26b053b79c701aeb3e6ac7208d79d7a0">&#9670;&#160;</a></span>ExportRenderTargetCubeAsHDR()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API bool FImageUtils::ExportRenderTargetCubeAsHDR </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/dc7/classUTextureRenderTargetCube.html">UTextureRenderTargetCube</a> *&#160;</td>
+          <td class="paramname"><em>TexRT</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Exports a <a class="el" href="../../d0/dc7/classUTextureRenderTargetCube.html" title="TextureRenderTargetCube">UTextureRenderTargetCube</a> as an HDR image on the disk. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TexRT</td><td>The render target cube to export </td></tr>
+    <tr><td class="paramname">Ar</td><td>Archive to fill with data. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Export operation success or failure. </dd></dl>
+
+</div>
+</div>
+<a id="a418475faffa47f43703241a63f514c3a" name="a418475faffa47f43703241a63f514c3a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a418475faffa47f43703241a63f514c3a">&#9670;&#160;</a></span>ExportTexture2DAsHDR()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API bool FImageUtils::ExportTexture2DAsHDR </td>
+          <td>(</td>
+          <td class="paramtype">UTexture2D *&#160;</td>
+          <td class="paramname"><em>TexRT</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Exports a UTexture2D as an HDR image on the disk. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TexRT</td><td>The texture to export </td></tr>
+    <tr><td class="paramname">Ar</td><td>Archive to fill with data. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Export operation success or failure. </dd></dl>
+
+</div>
+</div>
+<a id="a03ea0533ccca3e6331d725a516ec67aa" name="a03ea0533ccca3e6331d725a516ec67aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03ea0533ccca3e6331d725a516ec67aa">&#9670;&#160;</a></span>ExportTextureCubeAsHDR()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API bool FImageUtils::ExportTextureCubeAsHDR </td>
+          <td>(</td>
+          <td class="paramtype">UTextureCube *&#160;</td>
+          <td class="paramname"><em>TexRT</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Exports a UTextureCube as an HDR image on the disk. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TexRT</td><td>The texture cube to export </td></tr>
+    <tr><td class="paramname">Ar</td><td>Archive to fill with data. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Export operation success or failure. </dd></dl>
+
+</div>
+</div>
+<a id="a8274a8669f9928b81d7447d73a188602" name="a8274a8669f9928b81d7447d73a188602"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8274a8669f9928b81d7447d73a188602">&#9670;&#160;</a></span>ImageResize() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API void FImageUtils::ImageResize </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TArray64&lt; <a class="el" href="../../d5/dd9/structFLinearColor.html">FLinearColor</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>SrcData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>DstWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>DstHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TArray64&lt; <a class="el" href="../../d5/dd9/structFLinearColor.html">FLinearColor</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>DstData</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Resizes the given image using a simple average filter and stores it in the destination array. </p>
+<p >This version constrains aspect ratio.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SrcWidth</td><td>Source image width. </td></tr>
+    <tr><td class="paramname">SrcHeight</td><td>Source image height. </td></tr>
+    <tr><td class="paramname">SrcData</td><td>Source image data. </td></tr>
+    <tr><td class="paramname">DstWidth</td><td>Destination image width. </td></tr>
+    <tr><td class="paramname">DstHeight</td><td>Destination image height. </td></tr>
+    <tr><td class="paramname">DstData</td><td>Destination image data. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0c0dce1fcea1d36de6d01a5c573e2c21" name="a0c0dce1fcea1d36de6d01a5c573e2c21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c0dce1fcea1d36de6d01a5c573e2c21">&#9670;&#160;</a></span>ImageResize() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API void FImageUtils::ImageResize </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;&#160;</td>
+          <td class="paramname"><em>SrcData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>DstWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>DstHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FColor &gt; &amp;&#160;</td>
+          <td class="paramname"><em>DstData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bLinearSpace</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Resizes the given image using a simple average filter and stores it in the destination array. </p>
+<p >This version constrains aspect ratio.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SrcWidth</td><td>Source image width. </td></tr>
+    <tr><td class="paramname">SrcHeight</td><td>Source image height. </td></tr>
+    <tr><td class="paramname">SrcData</td><td>Source image data. </td></tr>
+    <tr><td class="paramname">DstWidth</td><td>Destination image width. </td></tr>
+    <tr><td class="paramname">DstHeight</td><td>Destination image height. </td></tr>
+    <tr><td class="paramname">DstData</td><td>Destination image data. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a660649a913824219e82436090911d2cc" name="a660649a913824219e82436090911d2cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a660649a913824219e82436090911d2cc">&#9670;&#160;</a></span>ImageResize() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API void FImageUtils::ImageResize </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TArrayView64&lt; const <a class="el" href="../../d5/dd9/structFLinearColor.html">FLinearColor</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>SrcData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>DstWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>DstHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TArrayView64&lt; <a class="el" href="../../d5/dd9/structFLinearColor.html">FLinearColor</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>DstData</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Resizes the given image using a simple average filter and stores it in the destination array. </p>
+<p >This version constrains aspect ratio. Accepts TArrayViews but requires that DstData be pre-sized appropriately</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SrcWidth</td><td>Source image width. </td></tr>
+    <tr><td class="paramname">SrcHeight</td><td>Source image height. </td></tr>
+    <tr><td class="paramname">SrcData</td><td>Source image data. </td></tr>
+    <tr><td class="paramname">DstWidth</td><td>Destination image width. </td></tr>
+    <tr><td class="paramname">DstHeight</td><td>Destination image height. </td></tr>
+    <tr><td class="paramname">DstData</td><td>Destination image data. (must already be sized to DstWidth*DstHeight) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab68877fd36eca677cfe3d48bebbcbe11" name="ab68877fd36eca677cfe3d48bebbcbe11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab68877fd36eca677cfe3d48bebbcbe11">&#9670;&#160;</a></span>ImageResize() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static ENGINE_API void FImageUtils::ImageResize </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SrcHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const FColor &gt; &amp;&#160;</td>
+          <td class="paramname"><em>SrcData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>DstWidth</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>DstHeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; FColor &gt; &amp;&#160;</td>
+          <td class="paramname"><em>DstData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bLinearSpace</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Resizes the given image using a simple average filter and stores it in the destination array. </p>
+<p >This version constrains aspect ratio. Accepts TArrayViews but requires that DstData be pre-sized appropriately</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SrcWidth</td><td>Source image width. </td></tr>
+    <tr><td class="paramname">SrcHeight</td><td>Source image height. </td></tr>
+    <tr><td class="paramname">SrcData</td><td>Source image data. </td></tr>
+    <tr><td class="paramname">DstWidth</td><td>Destination image width. </td></tr>
+    <tr><td class="paramname">DstHeight</td><td>Destination image height. </td></tr>
+    <tr><td class="paramname">DstData</td><td>Destination image data. (must already be sized to DstWidth*DstHeight) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ImageUtils.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

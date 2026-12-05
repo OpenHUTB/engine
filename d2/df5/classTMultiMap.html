@@ -1,0 +1,931 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: TMultiMap&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt; 模板类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d4/da9/classTMultiMap-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">TMultiMap&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt; 模板类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A <a class="el" href="../../d8/dad/classTMapBase.html" title="The base class of maps from keys to values.">TMapBase</a> specialization that allows multiple values to be associated with each key.  
+ <a href="../../d2/df5/classTMultiMap.html#details">更多...</a></p>
+
+<p><code>#include &lt;Map.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 TMultiMap&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt; 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d2/df5/classTMultiMap.png" usemap="#TMultiMap_3C_20KeyType_2C_20ValueType_2C_20SetAllocator_2C_20KeyFuncs_20_3E_map" alt=""/>
+  <map id="TMultiMap_3C_20KeyType_2C_20ValueType_2C_20SetAllocator_2C_20KeyFuncs_20_3E_map" name="TMultiMap_3C_20KeyType_2C_20ValueType_2C_20SetAllocator_2C_20KeyFuncs_20_3E_map">
+<area href="../../de/df5/classTSortableMapBase.html" title="The base type of sortable maps." alt="TSortableMapBase&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;" shape="rect" coords="0,56,407,80"/>
+<area href="../../d8/dad/classTMapBase.html" title="The base class of maps from keys to values." alt="TMapBase&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;" shape="rect" coords="0,0,407,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ac37637e9ed2d034929fd628342300138"><td class="memItemLeft" align="right" valign="top">FORCEINLINE ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/df5/classTMultiMap.html#ac37637e9ed2d034929fd628342300138">AddUnique</a> (const KeyType &amp;InKey, const ValueType &amp;InValue)</td></tr>
+<tr class="memdesc:ac37637e9ed2d034929fd628342300138"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a key-value association to the map.  <a href="../../d2/df5/classTMultiMap.html#ac37637e9ed2d034929fd628342300138">更多...</a><br /></td></tr>
+<tr class="separator:ac37637e9ed2d034929fd628342300138"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4871662d195176727f8f3015368325d7"><td class="memTemplParams" colspan="2">template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:a4871662d195176727f8f3015368325d7"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d2/df5/classTMultiMap.html#a4871662d195176727f8f3015368325d7">Append</a> (const <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;OtherMultiMap)</td></tr>
+<tr class="memdesc:a4871662d195176727f8f3015368325d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add all items from another map to our map (if any keys are in both, the value from the other map wins).  <a href="../../d2/df5/classTMultiMap.html#a4871662d195176727f8f3015368325d7">更多...</a><br /></td></tr>
+<tr class="separator:a4871662d195176727f8f3015368325d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a9d97a58a7a6e55b89227f639ef741f"><td class="memTemplParams" colspan="2">template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:a1a9d97a58a7a6e55b89227f639ef741f"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d2/df5/classTMultiMap.html#a1a9d97a58a7a6e55b89227f639ef741f">Append</a> (<a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;&amp;OtherMultiMap)</td></tr>
+<tr class="memdesc:a1a9d97a58a7a6e55b89227f639ef741f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move all items from another map into our map (if any keys are in both, the value from the other map wins) and empty the other map.  <a href="../../d2/df5/classTMultiMap.html#a1a9d97a58a7a6e55b89227f639ef741f">更多...</a><br /></td></tr>
+<tr class="separator:a1a9d97a58a7a6e55b89227f639ef741f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad97f0a5227018a43848de9a67f4796da"><td class="memTemplParams" colspan="2">template&lt;typename InitKeyType , typename InitValueType &gt; </td></tr>
+<tr class="memitem:ad97f0a5227018a43848de9a67f4796da"><td class="memTemplItemLeft" align="right" valign="top">ValueType &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d2/df5/classTMultiMap.html#ad97f0a5227018a43848de9a67f4796da">EmplaceUnique</a> (InitKeyType &amp;&amp;InKey, InitValueType &amp;&amp;InValue)</td></tr>
+<tr class="memdesc:ad97f0a5227018a43848de9a67f4796da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a key-value association to the map.  <a href="../../d2/df5/classTMultiMap.html#ad97f0a5227018a43848de9a67f4796da">更多...</a><br /></td></tr>
+<tr class="separator:ad97f0a5227018a43848de9a67f4796da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ed20d57733289ddadbbce974fb96611"><td class="memItemLeft" align="right" valign="top">ValueType *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/df5/classTMultiMap.html#a4ed20d57733289ddadbbce974fb96611">FindPair</a> (KeyInitType Key, ValueInitType Value)</td></tr>
+<tr class="memdesc:a4ed20d57733289ddadbbce974fb96611"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find an association between a specified key and value.  <a href="../../d2/df5/classTMultiMap.html#a4ed20d57733289ddadbbce974fb96611">更多...</a><br /></td></tr>
+<tr class="separator:a4ed20d57733289ddadbbce974fb96611"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab4e5c046024caa4c0687a893e59d2a89"><td class="memItemLeft" align="right" valign="top">FORCEINLINE const ValueType *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/df5/classTMultiMap.html#ab4e5c046024caa4c0687a893e59d2a89">FindPair</a> (KeyInitType Key, ValueInitType Value) const</td></tr>
+<tr class="memdesc:ab4e5c046024caa4c0687a893e59d2a89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find an association between a specified key and value.  <a href="../../d2/df5/classTMultiMap.html#ab4e5c046024caa4c0687a893e59d2a89">更多...</a><br /></td></tr>
+<tr class="separator:ab4e5c046024caa4c0687a893e59d2a89"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd9603ef7f2fbe226143f1e995aa7a54"><td class="memTemplParams" colspan="2">template&lt;typename Allocator &gt; </td></tr>
+<tr class="memitem:abd9603ef7f2fbe226143f1e995aa7a54"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d2/df5/classTMultiMap.html#abd9603ef7f2fbe226143f1e995aa7a54">MultiFind</a> (KeyInitType Key, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; ValueType, Allocator &gt; &amp;OutValues, bool bMaintainOrder=false) const</td></tr>
+<tr class="memdesc:abd9603ef7f2fbe226143f1e995aa7a54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds all values associated with the specified key.  <a href="../../d2/df5/classTMultiMap.html#abd9603ef7f2fbe226143f1e995aa7a54">更多...</a><br /></td></tr>
+<tr class="separator:abd9603ef7f2fbe226143f1e995aa7a54"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30fde5b29974feaa4eb95fbb3c18c800"><td class="memTemplParams" colspan="2">template&lt;typename Allocator &gt; </td></tr>
+<tr class="memitem:a30fde5b29974feaa4eb95fbb3c18c800"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d2/df5/classTMultiMap.html#a30fde5b29974feaa4eb95fbb3c18c800">MultiFindPointer</a> (KeyInitType Key, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; const ValueType *, Allocator &gt; &amp;OutValues, bool bMaintainOrder=false) const</td></tr>
+<tr class="memdesc:a30fde5b29974feaa4eb95fbb3c18c800"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds all values associated with the specified key.  <a href="../../d2/df5/classTMultiMap.html#a30fde5b29974feaa4eb95fbb3c18c800">更多...</a><br /></td></tr>
+<tr class="separator:a30fde5b29974feaa4eb95fbb3c18c800"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f08bc9277c208c20ee3f0da76bcd04f"><td class="memItemLeft" align="right" valign="top"><a id="a2f08bc9277c208c20ee3f0da76bcd04f" name="a2f08bc9277c208c20ee3f0da76bcd04f"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>Num</b> (KeyInitType Key) const</td></tr>
+<tr class="memdesc:a2f08bc9277c208c20ee3f0da76bcd04f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of values within this map associated with the specified key <br /></td></tr>
+<tr class="separator:a2f08bc9277c208c20ee3f0da76bcd04f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc6ba49d0d2ae0f630cc0705b15f1376"><td class="memTemplParams" colspan="2"><a id="abc6ba49d0d2ae0f630cc0705b15f1376" name="abc6ba49d0d2ae0f630cc0705b15f1376"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:abc6ba49d0d2ae0f630cc0705b15f1376"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>operator=</b> (const <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;Other)</td></tr>
+<tr class="memdesc:abc6ba49d0d2ae0f630cc0705b15f1376"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assignment operator for copying elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:abc6ba49d0d2ae0f630cc0705b15f1376"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa17462ea78d4a7211f42355d0fb387e9"><td class="memItemLeft" align="right" valign="top"><a id="aa17462ea78d4a7211f42355d0fb387e9" name="aa17462ea78d4a7211f42355d0fb387e9"></a>
+<a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (std::initializer_list&lt; <a class="el" href="../../d1/df4/classTPairInitializer.html">TPairInitializer</a>&lt; const KeyType &amp;, const ValueType &amp; &gt; &gt; InitList)</td></tr>
+<tr class="memdesc:aa17462ea78d4a7211f42355d0fb387e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assignment operator which gets its elements from a native initializer list <br /></td></tr>
+<tr class="separator:aa17462ea78d4a7211f42355d0fb387e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a76af8a9e2b12b4e498f0254317d6cacd"><td class="memTemplParams" colspan="2"><a id="a76af8a9e2b12b4e498f0254317d6cacd" name="a76af8a9e2b12b4e498f0254317d6cacd"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:a76af8a9e2b12b4e498f0254317d6cacd"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>operator=</b> (<a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;&amp;Other)</td></tr>
+<tr class="memdesc:a76af8a9e2b12b4e498f0254317d6cacd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assignment operator for moving elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:a76af8a9e2b12b4e498f0254317d6cacd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:accf4680e079ad0e60ca51723a482e8b6"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/df5/classTMultiMap.html#accf4680e079ad0e60ca51723a482e8b6">Remove</a> (KeyConstPointerType InKey)</td></tr>
+<tr class="memdesc:accf4680e079ad0e60ca51723a482e8b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all value associations for a key.  <a href="../../d2/df5/classTMultiMap.html#accf4680e079ad0e60ca51723a482e8b6">更多...</a><br /></td></tr>
+<tr class="separator:accf4680e079ad0e60ca51723a482e8b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b8211fce995ee0e74da4f0a7b053c9d"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/df5/classTMultiMap.html#a9b8211fce995ee0e74da4f0a7b053c9d">Remove</a> (KeyInitType InKey, ValueInitType InValue)</td></tr>
+<tr class="memdesc:a9b8211fce995ee0e74da4f0a7b053c9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove associations between the specified key and value from the map.  <a href="../../d2/df5/classTMultiMap.html#a9b8211fce995ee0e74da4f0a7b053c9d">更多...</a><br /></td></tr>
+<tr class="separator:a9b8211fce995ee0e74da4f0a7b053c9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ec94fb048d6ec0274dd127a2fe1c56c"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/df5/classTMultiMap.html#a3ec94fb048d6ec0274dd127a2fe1c56c">RemoveSingle</a> (KeyInitType InKey, ValueInitType InValue)</td></tr>
+<tr class="memdesc:a3ec94fb048d6ec0274dd127a2fe1c56c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the first association between the specified key and value from the map.  <a href="../../d2/df5/classTMultiMap.html#a3ec94fb048d6ec0274dd127a2fe1c56c">更多...</a><br /></td></tr>
+<tr class="separator:a3ec94fb048d6ec0274dd127a2fe1c56c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a881882321c6a4b7d79ebe368956dab54"><td class="memTemplParams" colspan="2"><a id="a881882321c6a4b7d79ebe368956dab54" name="a881882321c6a4b7d79ebe368956dab54"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:a881882321c6a4b7d79ebe368956dab54"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>TMultiMap</b> (const <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;Other)</td></tr>
+<tr class="memdesc:a881882321c6a4b7d79ebe368956dab54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor for copying elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:a881882321c6a4b7d79ebe368956dab54"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a459cdcba1fe277663afe169a9ba2b157"><td class="memItemLeft" align="right" valign="top"><a id="a459cdcba1fe277663afe169a9ba2b157" name="a459cdcba1fe277663afe169a9ba2b157"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TMultiMap</b> (std::initializer_list&lt; <a class="el" href="../../d1/df4/classTPairInitializer.html">TPairInitializer</a>&lt; const KeyType &amp;, const ValueType &amp; &gt; &gt; InitList)</td></tr>
+<tr class="memdesc:a459cdcba1fe277663afe169a9ba2b157"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor which gets its elements from a native initializer list <br /></td></tr>
+<tr class="separator:a459cdcba1fe277663afe169a9ba2b157"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a078a0f83281dfeeec294b01c9d33d802"><td class="memTemplParams" colspan="2"><a id="a078a0f83281dfeeec294b01c9d33d802" name="a078a0f83281dfeeec294b01c9d33d802"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:a078a0f83281dfeeec294b01c9d33d802"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>TMultiMap</b> (<a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;&amp;Other)</td></tr>
+<tr class="memdesc:a078a0f83281dfeeec294b01c9d33d802"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor for moving elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:a078a0f83281dfeeec294b01c9d33d802"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classTSortableMapBase"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classTSortableMapBase')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../de/df5/classTSortableMapBase.html">TSortableMapBase&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;</a></td></tr>
+<tr class="memitem:a85ceed77b5293dde4c0f0aa15c0b606c inherit pub_methods_classTSortableMapBase"><td class="memTemplParams" colspan="2">template&lt;typename PREDICATE_CLASS &gt; </td></tr>
+<tr class="memitem:a85ceed77b5293dde4c0f0aa15c0b606c inherit pub_methods_classTSortableMapBase"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../de/df5/classTSortableMapBase.html#a85ceed77b5293dde4c0f0aa15c0b606c">KeySort</a> (const PREDICATE_CLASS &amp;Predicate)</td></tr>
+<tr class="memdesc:a85ceed77b5293dde4c0f0aa15c0b606c inherit pub_methods_classTSortableMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sorts the pairs array using each pair's Key as the sort criteria, then rebuilds the map's hash.  <a href="../../de/df5/classTSortableMapBase.html#a85ceed77b5293dde4c0f0aa15c0b606c">更多...</a><br /></td></tr>
+<tr class="separator:a85ceed77b5293dde4c0f0aa15c0b606c inherit pub_methods_classTSortableMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac34aedc4b329fe8b496cd533224151e2 inherit pub_methods_classTSortableMapBase"><td class="memTemplParams" colspan="2">template&lt;typename PREDICATE_CLASS &gt; </td></tr>
+<tr class="memitem:ac34aedc4b329fe8b496cd533224151e2 inherit pub_methods_classTSortableMapBase"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../de/df5/classTSortableMapBase.html#ac34aedc4b329fe8b496cd533224151e2">KeyStableSort</a> (const PREDICATE_CLASS &amp;Predicate)</td></tr>
+<tr class="memdesc:ac34aedc4b329fe8b496cd533224151e2 inherit pub_methods_classTSortableMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stable sorts the pairs array using each pair's Key as the sort criteria, then rebuilds the map's hash.  <a href="../../de/df5/classTSortableMapBase.html#ac34aedc4b329fe8b496cd533224151e2">更多...</a><br /></td></tr>
+<tr class="separator:ac34aedc4b329fe8b496cd533224151e2 inherit pub_methods_classTSortableMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1472021295b66ae2908e572733f5cd05 inherit pub_methods_classTSortableMapBase"><td class="memTemplParams" colspan="2">template&lt;typename PREDICATE_CLASS &gt; </td></tr>
+<tr class="memitem:a1472021295b66ae2908e572733f5cd05 inherit pub_methods_classTSortableMapBase"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../de/df5/classTSortableMapBase.html#a1472021295b66ae2908e572733f5cd05">ValueSort</a> (const PREDICATE_CLASS &amp;Predicate)</td></tr>
+<tr class="memdesc:a1472021295b66ae2908e572733f5cd05 inherit pub_methods_classTSortableMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sorts the pairs array using each pair's Value as the sort criteria, then rebuilds the map's hash.  <a href="../../de/df5/classTSortableMapBase.html#a1472021295b66ae2908e572733f5cd05">更多...</a><br /></td></tr>
+<tr class="separator:a1472021295b66ae2908e572733f5cd05 inherit pub_methods_classTSortableMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67871d1b965b16b21fe48abe2c669d58 inherit pub_methods_classTSortableMapBase"><td class="memTemplParams" colspan="2">template&lt;typename PREDICATE_CLASS &gt; </td></tr>
+<tr class="memitem:a67871d1b965b16b21fe48abe2c669d58 inherit pub_methods_classTSortableMapBase"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../de/df5/classTSortableMapBase.html#a67871d1b965b16b21fe48abe2c669d58">ValueStableSort</a> (const PREDICATE_CLASS &amp;Predicate)</td></tr>
+<tr class="memdesc:a67871d1b965b16b21fe48abe2c669d58 inherit pub_methods_classTSortableMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stable sorts the pairs array using each pair's Value as the sort criteria, then rebuilds the map's hash.  <a href="../../de/df5/classTSortableMapBase.html#a67871d1b965b16b21fe48abe2c669d58">更多...</a><br /></td></tr>
+<tr class="separator:a67871d1b965b16b21fe48abe2c669d58 inherit pub_methods_classTSortableMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classTMapBase"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classTMapBase')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d8/dad/classTMapBase.html">TMapBase&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;</a></td></tr>
+<tr class="memitem:a32aaf40cdf54b30f9c764e52ee8abae0 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a32aaf40cdf54b30f9c764e52ee8abae0">Add</a> (const KeyType &amp;InKey)</td></tr>
+<tr class="memdesc:a32aaf40cdf54b30f9c764e52ee8abae0 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set a default value associated with a key.  <a href="../../d8/dad/classTMapBase.html#a32aaf40cdf54b30f9c764e52ee8abae0">更多...</a><br /></td></tr>
+<tr class="separator:a32aaf40cdf54b30f9c764e52ee8abae0 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6c17a873cb8e66fa9f53299d2317978 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#ac6c17a873cb8e66fa9f53299d2317978">Add</a> (const KeyType &amp;InKey, const ValueType &amp;InValue)</td></tr>
+<tr class="memdesc:ac6c17a873cb8e66fa9f53299d2317978 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the value associated with a key.  <a href="../../d8/dad/classTMapBase.html#ac6c17a873cb8e66fa9f53299d2317978">更多...</a><br /></td></tr>
+<tr class="separator:ac6c17a873cb8e66fa9f53299d2317978 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ae771a8ffde472312499e6120e7fd1e inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a0ae771a8ffde472312499e6120e7fd1e">Add</a> (const TTuple&lt; KeyType, ValueType &gt; &amp;InKeyValue)</td></tr>
+<tr class="memdesc:a0ae771a8ffde472312499e6120e7fd1e inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the value associated with a key.  <a href="../../d8/dad/classTMapBase.html#a0ae771a8ffde472312499e6120e7fd1e">更多...</a><br /></td></tr>
+<tr class="separator:a0ae771a8ffde472312499e6120e7fd1e inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae913c1ab53fb9ae25ffc1c50892d32bb inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="ae913c1ab53fb9ae25ffc1c50892d32bb" name="ae913c1ab53fb9ae25ffc1c50892d32bb"></a>
+FORCEINLINE ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>AddByHash</b> (uint32 KeyHash, const KeyType &amp;InKey)</td></tr>
+<tr class="memdesc:ae913c1ab53fb9ae25ffc1c50892d32bb inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">See Add() and class documentation section on ByHash() functions <br /></td></tr>
+<tr class="separator:ae913c1ab53fb9ae25ffc1c50892d32bb inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10136d89a3352b9b29087292c84812c4 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="a10136d89a3352b9b29087292c84812c4" name="a10136d89a3352b9b29087292c84812c4"></a>
+FORCEINLINE ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>AddByHash</b> (uint32 KeyHash, const KeyType &amp;InKey, const ValueType &amp;InValue)</td></tr>
+<tr class="memdesc:a10136d89a3352b9b29087292c84812c4 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">See Add() and class documentation section on ByHash() functions <br /></td></tr>
+<tr class="separator:a10136d89a3352b9b29087292c84812c4 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a80bfb9649b0bcd4f157912d5e0922058 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="a80bfb9649b0bcd4f157912d5e0922058" name="a80bfb9649b0bcd4f157912d5e0922058"></a>
+FORCEINLINE <a class="el" href="../../d1/d23/classTMapBase_1_1TBaseIterator.html">TRangedForIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>begin</b> ()</td></tr>
+<tr class="memdesc:a80bfb9649b0bcd4f157912d5e0922058 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">DO NOT USE DIRECTLY STL-like iterators to enable range-based for loop support. <br /></td></tr>
+<tr class="separator:a80bfb9649b0bcd4f157912d5e0922058 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad027d29880b21c67b1ccf710e7e7b724 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="ad027d29880b21c67b1ccf710e7e7b724" name="ad027d29880b21c67b1ccf710e7e7b724"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>Compact</b> ()</td></tr>
+<tr class="memdesc:ad027d29880b21c67b1ccf710e7e7b724 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compacts the pair set to remove holes <br /></td></tr>
+<tr class="separator:ad027d29880b21c67b1ccf710e7e7b724 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac218e7a1de982432023b85ab27679d39 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#ac218e7a1de982432023b85ab27679d39">CompactStable</a> ()</td></tr>
+<tr class="memdesc:ac218e7a1de982432023b85ab27679d39 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compacts the pair set to remove holes.  <a href="../../d8/dad/classTMapBase.html#ac218e7a1de982432023b85ab27679d39">更多...</a><br /></td></tr>
+<tr class="separator:ac218e7a1de982432023b85ab27679d39 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1bc3e77953405aed56b4245cedf5d42f inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a1bc3e77953405aed56b4245cedf5d42f">Contains</a> (KeyConstPointerType Key) const</td></tr>
+<tr class="memdesc:a1bc3e77953405aed56b4245cedf5d42f inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if map contains the specified key.  <a href="../../d8/dad/classTMapBase.html#a1bc3e77953405aed56b4245cedf5d42f">更多...</a><br /></td></tr>
+<tr class="separator:a1bc3e77953405aed56b4245cedf5d42f inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae242092173c07bff91e6e0ea4128db1b inherit pub_methods_classTMapBase"><td class="memTemplParams" colspan="2"><a id="ae242092173c07bff91e6e0ea4128db1b" name="ae242092173c07bff91e6e0ea4128db1b"></a>
+template&lt;typename ComparableKey &gt; </td></tr>
+<tr class="memitem:ae242092173c07bff91e6e0ea4128db1b inherit pub_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memTemplItemRight" valign="bottom"><b>ContainsByHash</b> (uint32 KeyHash, const ComparableKey &amp;Key) const</td></tr>
+<tr class="memdesc:ae242092173c07bff91e6e0ea4128db1b inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">See <a class="el" href="../../d8/dad/classTMapBase.html#a1bc3e77953405aed56b4245cedf5d42f" title="Check if map contains the specified key.">Contains()</a> and class documentation section on ByHash() functions <br /></td></tr>
+<tr class="separator:ae242092173c07bff91e6e0ea4128db1b inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa24d00e2e35b5ed8b27f5870fb2746a1 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#aa24d00e2e35b5ed8b27f5870fb2746a1">CountBytes</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar) const</td></tr>
+<tr class="memdesc:aa24d00e2e35b5ed8b27f5870fb2746a1 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Track the container's memory use through an archive.  <a href="../../d8/dad/classTMapBase.html#aa24d00e2e35b5ed8b27f5870fb2746a1">更多...</a><br /></td></tr>
+<tr class="separator:aa24d00e2e35b5ed8b27f5870fb2746a1 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a78b2a32f0ff7aa3fc50f0e0144dee145 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="a78b2a32f0ff7aa3fc50f0e0144dee145" name="a78b2a32f0ff7aa3fc50f0e0144dee145"></a>
+FORCEINLINE <a class="el" href="../../d2/d94/classTMapBase_1_1TConstIterator.html">TConstIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CreateConstIterator</b> () const</td></tr>
+<tr class="memdesc:a78b2a32f0ff7aa3fc50f0e0144dee145 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a const iterator over all the pairs in this map <br /></td></tr>
+<tr class="separator:a78b2a32f0ff7aa3fc50f0e0144dee145 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51352059bb720c4984af017fb506bcbd inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="a51352059bb720c4984af017fb506bcbd" name="a51352059bb720c4984af017fb506bcbd"></a>
+FORCEINLINE <a class="el" href="../../d5/dc4/classTMapBase_1_1TConstKeyIterator.html">TConstKeyIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CreateConstKeyIterator</b> (KeyInitType InKey) const</td></tr>
+<tr class="memdesc:a51352059bb720c4984af017fb506bcbd inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a const iterator over the values associated with a specified key in a map <br /></td></tr>
+<tr class="separator:a51352059bb720c4984af017fb506bcbd inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40c3148f94b00bbb976dbc49a4a9aa2e inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="a40c3148f94b00bbb976dbc49a4a9aa2e" name="a40c3148f94b00bbb976dbc49a4a9aa2e"></a>
+FORCEINLINE <a class="el" href="../../d3/dfd/classTMapBase_1_1TIterator.html">TIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CreateIterator</b> ()</td></tr>
+<tr class="memdesc:a40c3148f94b00bbb976dbc49a4a9aa2e inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an iterator over all the pairs in this map <br /></td></tr>
+<tr class="separator:a40c3148f94b00bbb976dbc49a4a9aa2e inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94f6a71da72cb70ecc49d01e6bfbfa5d inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="a94f6a71da72cb70ecc49d01e6bfbfa5d" name="a94f6a71da72cb70ecc49d01e6bfbfa5d"></a>
+FORCEINLINE <a class="el" href="../../d4/d09/classTMapBase_1_1TKeyIterator.html">TKeyIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CreateKeyIterator</b> (KeyInitType InKey)</td></tr>
+<tr class="memdesc:a94f6a71da72cb70ecc49d01e6bfbfa5d inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an iterator over the values associated with a specified key in a map <br /></td></tr>
+<tr class="separator:a94f6a71da72cb70ecc49d01e6bfbfa5d inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea8aec26a1938a66e0a9d314aac26b3e inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#aea8aec26a1938a66e0a9d314aac26b3e">Dump</a> (FOutputDevice &amp;Ar)</td></tr>
+<tr class="memdesc:aea8aec26a1938a66e0a9d314aac26b3e inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Describes the map's contents through an output device.  <a href="../../d8/dad/classTMapBase.html#aea8aec26a1938a66e0a9d314aac26b3e">更多...</a><br /></td></tr>
+<tr class="separator:aea8aec26a1938a66e0a9d314aac26b3e inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a418c4a6422088bdd8a36a80a3a326d inherit pub_methods_classTMapBase"><td class="memTemplParams" colspan="2">template&lt;typename InitKeyType &gt; </td></tr>
+<tr class="memitem:a9a418c4a6422088bdd8a36a80a3a326d inherit pub_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">ValueType &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a9a418c4a6422088bdd8a36a80a3a326d">Emplace</a> (InitKeyType &amp;&amp;InKey)</td></tr>
+<tr class="memdesc:a9a418c4a6422088bdd8a36a80a3a326d inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set a default value associated with a key.  <a href="../../d8/dad/classTMapBase.html#a9a418c4a6422088bdd8a36a80a3a326d">更多...</a><br /></td></tr>
+<tr class="separator:a9a418c4a6422088bdd8a36a80a3a326d inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aedf2f4b6ff746fae0226902fbbff08f7 inherit pub_methods_classTMapBase"><td class="memTemplParams" colspan="2">template&lt;typename InitKeyType , typename InitValueType &gt; </td></tr>
+<tr class="memitem:aedf2f4b6ff746fae0226902fbbff08f7 inherit pub_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">ValueType &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#aedf2f4b6ff746fae0226902fbbff08f7">Emplace</a> (InitKeyType &amp;&amp;InKey, InitValueType &amp;&amp;InValue)</td></tr>
+<tr class="memdesc:aedf2f4b6ff746fae0226902fbbff08f7 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the value associated with a key.  <a href="../../d8/dad/classTMapBase.html#aedf2f4b6ff746fae0226902fbbff08f7">更多...</a><br /></td></tr>
+<tr class="separator:aedf2f4b6ff746fae0226902fbbff08f7 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a19813270eb59bcb488ba3660c7256e65 inherit pub_methods_classTMapBase"><td class="memTemplParams" colspan="2"><a id="a19813270eb59bcb488ba3660c7256e65" name="a19813270eb59bcb488ba3660c7256e65"></a>
+template&lt;typename InitKeyType &gt; </td></tr>
+<tr class="memitem:a19813270eb59bcb488ba3660c7256e65 inherit pub_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">ValueType &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>EmplaceByHash</b> (uint32 KeyHash, InitKeyType &amp;&amp;InKey)</td></tr>
+<tr class="memdesc:a19813270eb59bcb488ba3660c7256e65 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">See <a class="el" href="../../d8/dad/classTMapBase.html#aedf2f4b6ff746fae0226902fbbff08f7" title="Sets the value associated with a key.">Emplace()</a> and class documentation section on ByHash() functions <br /></td></tr>
+<tr class="separator:a19813270eb59bcb488ba3660c7256e65 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3512beb7013468b57ddbc6775269c533 inherit pub_methods_classTMapBase"><td class="memTemplParams" colspan="2"><a id="a3512beb7013468b57ddbc6775269c533" name="a3512beb7013468b57ddbc6775269c533"></a>
+template&lt;typename InitKeyType , typename InitValueType &gt; </td></tr>
+<tr class="memitem:a3512beb7013468b57ddbc6775269c533 inherit pub_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">ValueType &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>EmplaceByHash</b> (uint32 KeyHash, InitKeyType &amp;&amp;InKey, InitValueType &amp;&amp;InValue)</td></tr>
+<tr class="memdesc:a3512beb7013468b57ddbc6775269c533 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">See <a class="el" href="../../d8/dad/classTMapBase.html#aedf2f4b6ff746fae0226902fbbff08f7" title="Sets the value associated with a key.">Emplace()</a> and class documentation section on ByHash() functions <br /></td></tr>
+<tr class="separator:a3512beb7013468b57ddbc6775269c533 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4363844a8d792be88d141a61d2bf7fb4 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a4363844a8d792be88d141a61d2bf7fb4">Empty</a> (int32 ExpectedNumElements=0)</td></tr>
+<tr class="memdesc:a4363844a8d792be88d141a61d2bf7fb4 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all elements from the map.  <a href="../../d8/dad/classTMapBase.html#a4363844a8d792be88d141a61d2bf7fb4">更多...</a><br /></td></tr>
+<tr class="separator:a4363844a8d792be88d141a61d2bf7fb4 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e25fd58981a008a6973a5695b915333 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE ValueType *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a1e25fd58981a008a6973a5695b915333">Find</a> (KeyConstPointerType Key)</td></tr>
+<tr class="memdesc:a1e25fd58981a008a6973a5695b915333 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the value associated with a specified key.  <a href="../../d8/dad/classTMapBase.html#a1e25fd58981a008a6973a5695b915333">更多...</a><br /></td></tr>
+<tr class="separator:a1e25fd58981a008a6973a5695b915333 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a562f8284526586a9531492dd215c4b59 inherit pub_methods_classTMapBase"><td class="memTemplParams" colspan="2"><a id="a562f8284526586a9531492dd215c4b59" name="a562f8284526586a9531492dd215c4b59"></a>
+template&lt;typename ComparableKey &gt; </td></tr>
+<tr class="memitem:a562f8284526586a9531492dd215c4b59 inherit pub_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE ValueType *&#160;</td><td class="memTemplItemRight" valign="bottom"><b>FindByHash</b> (uint32 KeyHash, const ComparableKey &amp;Key)</td></tr>
+<tr class="memdesc:a562f8284526586a9531492dd215c4b59 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">See Find() and class documentation section on ByHash() functions <br /></td></tr>
+<tr class="separator:a562f8284526586a9531492dd215c4b59 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adef420a16045288dfe039bd48369935a inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#adef420a16045288dfe039bd48369935a">FindChecked</a> (KeyConstPointerType Key)</td></tr>
+<tr class="memdesc:adef420a16045288dfe039bd48369935a inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a reference to the value associated with a specified key.  <a href="../../d8/dad/classTMapBase.html#adef420a16045288dfe039bd48369935a">更多...</a><br /></td></tr>
+<tr class="separator:adef420a16045288dfe039bd48369935a inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1b88c9d713a2fa48aaecccd596c517b inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE const ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#ab1b88c9d713a2fa48aaecccd596c517b">FindChecked</a> (KeyConstPointerType Key) const</td></tr>
+<tr class="memdesc:ab1b88c9d713a2fa48aaecccd596c517b inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a reference to the value associated with a specified key.  <a href="../../d8/dad/classTMapBase.html#ab1b88c9d713a2fa48aaecccd596c517b">更多...</a><br /></td></tr>
+<tr class="separator:ab1b88c9d713a2fa48aaecccd596c517b inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c36ccd0ed217f27a6bc93aa2e510f3f inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">const KeyType *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a1c36ccd0ed217f27a6bc93aa2e510f3f">FindKey</a> (ValueInitType Value) const</td></tr>
+<tr class="memdesc:a1c36ccd0ed217f27a6bc93aa2e510f3f inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the key associated with the specified value.  <a href="../../d8/dad/classTMapBase.html#a1c36ccd0ed217f27a6bc93aa2e510f3f">更多...</a><br /></td></tr>
+<tr class="separator:a1c36ccd0ed217f27a6bc93aa2e510f3f inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad29b334f3b98ea66e445656d0dba02e7 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#ad29b334f3b98ea66e445656d0dba02e7">FindOrAdd</a> (const KeyType &amp;Key)</td></tr>
+<tr class="memdesc:ad29b334f3b98ea66e445656d0dba02e7 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the value associated with a specified key, or if none exists, adds a value using the default constructor.  <a href="../../d8/dad/classTMapBase.html#ad29b334f3b98ea66e445656d0dba02e7">更多...</a><br /></td></tr>
+<tr class="separator:ad29b334f3b98ea66e445656d0dba02e7 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6521b1c322f57b6cdaf492a34c81fdbf inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a6521b1c322f57b6cdaf492a34c81fdbf">FindOrAdd</a> (const KeyType &amp;Key, const ValueType &amp;Value)</td></tr>
+<tr class="memdesc:a6521b1c322f57b6cdaf492a34c81fdbf inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the value associated with a specified key, or if none exists, adds a value using the default constructor.  <a href="../../d8/dad/classTMapBase.html#a6521b1c322f57b6cdaf492a34c81fdbf">更多...</a><br /></td></tr>
+<tr class="separator:a6521b1c322f57b6cdaf492a34c81fdbf inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac1c336c8469673ded493643e4cefd3b4 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="ac1c336c8469673ded493643e4cefd3b4" name="ac1c336c8469673ded493643e4cefd3b4"></a>
+FORCEINLINE ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>FindOrAddByHash</b> (uint32 KeyHash, const KeyType &amp;Key)</td></tr>
+<tr class="memdesc:ac1c336c8469673ded493643e4cefd3b4 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">See <a class="el" href="../../d8/dad/classTMapBase.html#ad29b334f3b98ea66e445656d0dba02e7" title="Find the value associated with a specified key, or if none exists, adds a value using the default con...">FindOrAdd()</a> and class documentation section on ByHash() functions <br /></td></tr>
+<tr class="separator:ac1c336c8469673ded493643e4cefd3b4 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65ad48f274021bda2d41f91f31fa8a2f inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="a65ad48f274021bda2d41f91f31fa8a2f" name="a65ad48f274021bda2d41f91f31fa8a2f"></a>
+FORCEINLINE ValueType &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>FindOrAddByHash</b> (uint32 KeyHash, const KeyType &amp;Key, const ValueType &amp;Value)</td></tr>
+<tr class="memdesc:a65ad48f274021bda2d41f91f31fa8a2f inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">See <a class="el" href="../../d8/dad/classTMapBase.html#ad29b334f3b98ea66e445656d0dba02e7" title="Find the value associated with a specified key, or if none exists, adds a value using the default con...">FindOrAdd()</a> and class documentation section on ByHash() functions <br /></td></tr>
+<tr class="separator:a65ad48f274021bda2d41f91f31fa8a2f inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2c3eb64008c11588104e5dc7595bf5c5 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE ValueType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a2c3eb64008c11588104e5dc7595bf5c5">FindRef</a> (KeyConstPointerType Key) const</td></tr>
+<tr class="memdesc:a2c3eb64008c11588104e5dc7595bf5c5 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the value associated with a specified key.  <a href="../../d8/dad/classTMapBase.html#a2c3eb64008c11588104e5dc7595bf5c5">更多...</a><br /></td></tr>
+<tr class="separator:a2c3eb64008c11588104e5dc7595bf5c5 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3032330fb22e686f83a2e46a987f1796 inherit pub_methods_classTMapBase"><td class="memTemplParams" colspan="2">template&lt;typename Allocator &gt; </td></tr>
+<tr class="memitem:a3032330fb22e686f83a2e46a987f1796 inherit pub_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a3032330fb22e686f83a2e46a987f1796">GenerateKeyArray</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; KeyType, Allocator &gt; &amp;OutArray) const</td></tr>
+<tr class="memdesc:a3032330fb22e686f83a2e46a987f1796 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate an array from the keys in this map.  <a href="../../d8/dad/classTMapBase.html#a3032330fb22e686f83a2e46a987f1796">更多...</a><br /></td></tr>
+<tr class="separator:a3032330fb22e686f83a2e46a987f1796 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a261a012462a0f5c6a418d12eefbcc43d inherit pub_methods_classTMapBase"><td class="memTemplParams" colspan="2">template&lt;typename Allocator &gt; </td></tr>
+<tr class="memitem:a261a012462a0f5c6a418d12eefbcc43d inherit pub_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a261a012462a0f5c6a418d12eefbcc43d">GenerateValueArray</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; ValueType, Allocator &gt; &amp;OutArray) const</td></tr>
+<tr class="memdesc:a261a012462a0f5c6a418d12eefbcc43d inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate an array from the values in this map.  <a href="../../d8/dad/classTMapBase.html#a261a012462a0f5c6a418d12eefbcc43d">更多...</a><br /></td></tr>
+<tr class="separator:a261a012462a0f5c6a418d12eefbcc43d inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeeea47c099fb02874699f352986930f8 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#aeeea47c099fb02874699f352986930f8">GetAllocatedSize</a> () const</td></tr>
+<tr class="memdesc:aeeea47c099fb02874699f352986930f8 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper function to return the amount of memory allocated by this container .  <a href="../../d8/dad/classTMapBase.html#aeeea47c099fb02874699f352986930f8">更多...</a><br /></td></tr>
+<tr class="separator:aeeea47c099fb02874699f352986930f8 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa255faa70da5216a492c0a59f1293d79 inherit pub_methods_classTMapBase"><td class="memTemplParams" colspan="2">template&lt;typename Allocator &gt; </td></tr>
+<tr class="memitem:aa255faa70da5216a492c0a59f1293d79 inherit pub_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">int32&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#aa255faa70da5216a492c0a59f1293d79">GetKeys</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; KeyType, Allocator &gt; &amp;OutKeys) const</td></tr>
+<tr class="memdesc:aa255faa70da5216a492c0a59f1293d79 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the unique keys contained within this map.  <a href="../../d8/dad/classTMapBase.html#aa255faa70da5216a492c0a59f1293d79">更多...</a><br /></td></tr>
+<tr class="separator:aa255faa70da5216a492c0a59f1293d79 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2c783b8ae31ae3db740837789ee231f1 inherit pub_methods_classTMapBase"><td class="memTemplParams" colspan="2">template&lt;typename Allocator &gt; </td></tr>
+<tr class="memitem:a2c783b8ae31ae3db740837789ee231f1 inherit pub_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">int32&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a2c783b8ae31ae3db740837789ee231f1">GetKeys</a> (<a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; KeyType, Allocator &gt; &amp;OutKeys) const</td></tr>
+<tr class="memdesc:a2c783b8ae31ae3db740837789ee231f1 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the unique keys contained within this map.  <a href="../../d8/dad/classTMapBase.html#a2c783b8ae31ae3db740837789ee231f1">更多...</a><br /></td></tr>
+<tr class="separator:a2c783b8ae31ae3db740837789ee231f1 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab3bfeb512cd70734cd34e17582475a36 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#ab3bfeb512cd70734cd34e17582475a36">Num</a> () const</td></tr>
+<tr class="separator:ab3bfeb512cd70734cd34e17582475a36 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaef875a0f7ad45763d96fb119eb621cc inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#aaef875a0f7ad45763d96fb119eb621cc">OrderIndependentCompareEqual</a> (const <a class="el" href="../../d8/dad/classTMapBase.html">TMapBase</a> &amp;Other) const</td></tr>
+<tr class="memdesc:aaef875a0f7ad45763d96fb119eb621cc inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compare this map with another for equality.  <a href="../../d8/dad/classTMapBase.html#aaef875a0f7ad45763d96fb119eb621cc">更多...</a><br /></td></tr>
+<tr class="separator:aaef875a0f7ad45763d96fb119eb621cc inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a9d3d800a92bdb8b959c15c45391a3c inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dad/classTMapBase.html#a7a9d3d800a92bdb8b959c15c45391a3c">Remove</a> (KeyConstPointerType InKey)</td></tr>
+<tr class="memdesc:a7a9d3d800a92bdb8b959c15c45391a3c inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all value associations for a key.  <a href="../../d8/dad/classTMapBase.html#a7a9d3d800a92bdb8b959c15c45391a3c">更多...</a><br /></td></tr>
+<tr class="separator:a7a9d3d800a92bdb8b959c15c45391a3c inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad3c0c6ea0c733fd453522156c301380f inherit pub_methods_classTMapBase"><td class="memTemplParams" colspan="2"><a id="ad3c0c6ea0c733fd453522156c301380f" name="ad3c0c6ea0c733fd453522156c301380f"></a>
+template&lt;typename ComparableKey &gt; </td></tr>
+<tr class="memitem:ad3c0c6ea0c733fd453522156c301380f inherit pub_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memTemplItemRight" valign="bottom"><b>RemoveByHash</b> (uint32 KeyHash, const ComparableKey &amp;Key)</td></tr>
+<tr class="memdesc:ad3c0c6ea0c733fd453522156c301380f inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">See Remove() and class documentation section on ByHash() functions <br /></td></tr>
+<tr class="separator:ad3c0c6ea0c733fd453522156c301380f inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4618c85ab026babf4ee71ef048010ac1 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="a4618c85ab026babf4ee71ef048010ac1" name="a4618c85ab026babf4ee71ef048010ac1"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>Reserve</b> (int32 Number)</td></tr>
+<tr class="memdesc:a4618c85ab026babf4ee71ef048010ac1 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Preallocates enough memory to contain Number elements <br /></td></tr>
+<tr class="separator:a4618c85ab026babf4ee71ef048010ac1 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afbbe0a79b6b5f2f5767245295c88821d inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="afbbe0a79b6b5f2f5767245295c88821d" name="afbbe0a79b6b5f2f5767245295c88821d"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>Reset</b> ()</td></tr>
+<tr class="memdesc:afbbe0a79b6b5f2f5767245295c88821d inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Efficiently empties out the map but preserves all allocations and capacities <br /></td></tr>
+<tr class="separator:afbbe0a79b6b5f2f5767245295c88821d inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a435776a75a0237196147a14d7f1ebbe5 inherit pub_methods_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="a435776a75a0237196147a14d7f1ebbe5" name="a435776a75a0237196147a14d7f1ebbe5"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>Shrink</b> ()</td></tr>
+<tr class="memdesc:a435776a75a0237196147a14d7f1ebbe5 inherit pub_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shrinks the pair set to avoid slack. <br /></td></tr>
+<tr class="separator:a435776a75a0237196147a14d7f1ebbe5 inherit pub_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+额外继承的成员函数</h2></td></tr>
+<tr class="inherit_header pro_methods_classTSortableMapBase"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classTSortableMapBase')"><img src="../../closed.png" alt="-"/>&#160;Protected 成员函数 继承自 <a class="el" href="../../de/df5/classTSortableMapBase.html">TSortableMapBase&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;</a></td></tr>
+<tr class="memitem:a943541d1d90090a13481aed710e16d99 inherit pro_methods_classTSortableMapBase"><td class="memTemplParams" colspan="2"><a id="a943541d1d90090a13481aed710e16d99" name="a943541d1d90090a13481aed710e16d99"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:a943541d1d90090a13481aed710e16d99 inherit pro_methods_classTSortableMapBase"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../de/df5/classTSortableMapBase.html">TSortableMapBase</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>operator=</b> (const <a class="el" href="../../de/df5/classTSortableMapBase.html">TSortableMapBase</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;Other)</td></tr>
+<tr class="memdesc:a943541d1d90090a13481aed710e16d99 inherit pro_methods_classTSortableMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assignment operator for copying elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:a943541d1d90090a13481aed710e16d99 inherit pro_methods_classTSortableMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ba1a8cd8e498680e59e45519bb4a08c inherit pro_methods_classTSortableMapBase"><td class="memTemplParams" colspan="2"><a id="a0ba1a8cd8e498680e59e45519bb4a08c" name="a0ba1a8cd8e498680e59e45519bb4a08c"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:a0ba1a8cd8e498680e59e45519bb4a08c inherit pro_methods_classTSortableMapBase"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../de/df5/classTSortableMapBase.html">TSortableMapBase</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>operator=</b> (<a class="el" href="../../de/df5/classTSortableMapBase.html">TSortableMapBase</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;&amp;Other)</td></tr>
+<tr class="memdesc:a0ba1a8cd8e498680e59e45519bb4a08c inherit pro_methods_classTSortableMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assignment operator for moving elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:a0ba1a8cd8e498680e59e45519bb4a08c inherit pro_methods_classTSortableMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae24f4e56ddc55066328ae27e646773ca inherit pro_methods_classTSortableMapBase"><td class="memTemplParams" colspan="2"><a id="ae24f4e56ddc55066328ae27e646773ca" name="ae24f4e56ddc55066328ae27e646773ca"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:ae24f4e56ddc55066328ae27e646773ca inherit pro_methods_classTSortableMapBase"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>TSortableMapBase</b> (const <a class="el" href="../../de/df5/classTSortableMapBase.html">TSortableMapBase</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;Other)</td></tr>
+<tr class="memdesc:ae24f4e56ddc55066328ae27e646773ca inherit pro_methods_classTSortableMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor for copying elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:ae24f4e56ddc55066328ae27e646773ca inherit pro_methods_classTSortableMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a84e4767008e2b34b663e7c590a4076 inherit pro_methods_classTSortableMapBase"><td class="memTemplParams" colspan="2"><a id="a3a84e4767008e2b34b663e7c590a4076" name="a3a84e4767008e2b34b663e7c590a4076"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:a3a84e4767008e2b34b663e7c590a4076 inherit pro_methods_classTSortableMapBase"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>TSortableMapBase</b> (<a class="el" href="../../de/df5/classTSortableMapBase.html">TSortableMapBase</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;&amp;Other)</td></tr>
+<tr class="memdesc:a3a84e4767008e2b34b663e7c590a4076 inherit pro_methods_classTSortableMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor for moving elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:a3a84e4767008e2b34b663e7c590a4076 inherit pro_methods_classTSortableMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_methods_classTMapBase"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classTMapBase')"><img src="../../closed.png" alt="-"/>&#160;Protected 成员函数 继承自 <a class="el" href="../../d8/dad/classTMapBase.html">TMapBase&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;</a></td></tr>
+<tr class="memitem:a87a1531c4b83067eb231fc31e2d0d542 inherit pro_methods_classTMapBase"><td class="memTemplParams" colspan="2"><a id="a87a1531c4b83067eb231fc31e2d0d542" name="a87a1531c4b83067eb231fc31e2d0d542"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:a87a1531c4b83067eb231fc31e2d0d542 inherit pro_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d8/dad/classTMapBase.html">TMapBase</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>operator=</b> (const <a class="el" href="../../d8/dad/classTMapBase.html">TMapBase</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;Other)</td></tr>
+<tr class="memdesc:a87a1531c4b83067eb231fc31e2d0d542 inherit pro_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assignment operator for copying elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:a87a1531c4b83067eb231fc31e2d0d542 inherit pro_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af056a2a337383d5336c6812c32a84c85 inherit pro_methods_classTMapBase"><td class="memTemplParams" colspan="2"><a id="af056a2a337383d5336c6812c32a84c85" name="af056a2a337383d5336c6812c32a84c85"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:af056a2a337383d5336c6812c32a84c85 inherit pro_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d8/dad/classTMapBase.html">TMapBase</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>operator=</b> (<a class="el" href="../../d8/dad/classTMapBase.html">TMapBase</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;&amp;Other)</td></tr>
+<tr class="memdesc:af056a2a337383d5336c6812c32a84c85 inherit pro_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assignment operator for moving elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:af056a2a337383d5336c6812c32a84c85 inherit pro_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee60ba091b8a5153839c103471a3064c inherit pro_methods_classTMapBase"><td class="memTemplParams" colspan="2"><a id="aee60ba091b8a5153839c103471a3064c" name="aee60ba091b8a5153839c103471a3064c"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:aee60ba091b8a5153839c103471a3064c inherit pro_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>TMapBase</b> (const <a class="el" href="../../d8/dad/classTMapBase.html">TMapBase</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;Other)</td></tr>
+<tr class="memdesc:aee60ba091b8a5153839c103471a3064c inherit pro_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor for copying elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:aee60ba091b8a5153839c103471a3064c inherit pro_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa62a16e3e74be7ff17f733ae1c1807b7 inherit pro_methods_classTMapBase"><td class="memTemplParams" colspan="2"><a id="aa62a16e3e74be7ff17f733ae1c1807b7" name="aa62a16e3e74be7ff17f733ae1c1807b7"></a>
+template&lt;typename OtherSetAllocator &gt; </td></tr>
+<tr class="memitem:aa62a16e3e74be7ff17f733ae1c1807b7 inherit pro_methods_classTMapBase"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>TMapBase</b> (<a class="el" href="../../d8/dad/classTMapBase.html">TMapBase</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;&amp;Other)</td></tr>
+<tr class="memdesc:aa62a16e3e74be7ff17f733ae1c1807b7 inherit pro_methods_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor for moving elements from a <a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> with a different SetAllocator <br /></td></tr>
+<tr class="separator:aa62a16e3e74be7ff17f733ae1c1807b7 inherit pro_methods_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_attribs_classTMapBase"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classTMapBase')"><img src="../../closed.png" alt="-"/>&#160;Protected 属性 继承自 <a class="el" href="../../d8/dad/classTMapBase.html">TMapBase&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;</a></td></tr>
+<tr class="memitem:a23998f8ee823fdd8a56ab667b8cb8441 inherit pro_attribs_classTMapBase"><td class="memItemLeft" align="right" valign="top"><a id="a23998f8ee823fdd8a56ab667b8cb8441" name="a23998f8ee823fdd8a56ab667b8cb8441"></a>
+<a class="el" href="../../d5/d15/classTSet.html">ElementSetType</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Pairs</b></td></tr>
+<tr class="memdesc:a23998f8ee823fdd8a56ab667b8cb8441 inherit pro_attribs_classTMapBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">A set of the key-value pairs in the map. <br /></td></tr>
+<tr class="separator:a23998f8ee823fdd8a56ab667b8cb8441 inherit pro_attribs_classTMapBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename KeyType, typename ValueType, typename SetAllocator, typename KeyFuncs&gt;<br />
+class TMultiMap&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;</div><p >A <a class="el" href="../../d8/dad/classTMapBase.html" title="The base class of maps from keys to values.">TMapBase</a> specialization that allows multiple values to be associated with each key. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ac37637e9ed2d034929fd628342300138" name="ac37637e9ed2d034929fd628342300138"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac37637e9ed2d034929fd628342300138">&#9670;&#160;</a></span>AddUnique()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename SetAllocator , typename KeyFuncs &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE ValueType &amp; <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;::AddUnique </td>
+          <td>(</td>
+          <td class="paramtype">const KeyType &amp;&#160;</td>
+          <td class="paramname"><em>InKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const ValueType &amp;&#160;</td>
+          <td class="paramname"><em>InValue</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a key-value association to the map. </p>
+<p >The association doesn't replace any of the key's existing associations. However, if both the key and value match an existing association in the map, no new association is made and the existing association's value is returned.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InKey</td><td>The key to associate. </td></tr>
+    <tr><td class="paramname">InValue</td><td>The value to associate. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A reference to the value as stored in the map; the reference is only valid until the next change to any key in the map. </dd></dl>
+
+</div>
+</div>
+<a id="a4871662d195176727f8f3015368325d7" name="a4871662d195176727f8f3015368325d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4871662d195176727f8f3015368325d7">&#9670;&#160;</a></span>Append() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename SetAllocator , typename KeyFuncs &gt; </div>
+<div class="memtemplate">
+template&lt;typename OtherSetAllocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;::Append </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OtherMultiMap</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add all items from another map to our map (if any keys are in both, the value from the other map wins). </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OtherMultiMap</td><td>The other map of items to add. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1a9d97a58a7a6e55b89227f639ef741f" name="a1a9d97a58a7a6e55b89227f639ef741f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a9d97a58a7a6e55b89227f639ef741f">&#9670;&#160;</a></span>Append() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename SetAllocator , typename KeyFuncs &gt; </div>
+<div class="memtemplate">
+template&lt;typename OtherSetAllocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;::Append </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, OtherSetAllocator, KeyFuncs &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"><em>OtherMultiMap</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Move all items from another map into our map (if any keys are in both, the value from the other map wins) and empty the other map. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OtherMultiMap</td><td>The other map of items to move the elements from. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad97f0a5227018a43848de9a67f4796da" name="ad97f0a5227018a43848de9a67f4796da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad97f0a5227018a43848de9a67f4796da">&#9670;&#160;</a></span>EmplaceUnique()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename SetAllocator , typename KeyFuncs &gt; </div>
+<div class="memtemplate">
+template&lt;typename InitKeyType , typename InitValueType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ValueType &amp; <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;::EmplaceUnique </td>
+          <td>(</td>
+          <td class="paramtype">InitKeyType &amp;&amp;&#160;</td>
+          <td class="paramname"><em>InKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">InitValueType &amp;&amp;&#160;</td>
+          <td class="paramname"><em>InValue</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a key-value association to the map. </p>
+<p >The association doesn't replace any of the key's existing associations. However, if both key and value match an existing association in the map, no new association is made and the existing association's value is returned.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InKey</td><td>The key to associate. </td></tr>
+    <tr><td class="paramname">InValue</td><td>The value to associate. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A reference to the value as stored in the map; the reference is only valid until the next change to any key in the map. </dd></dl>
+
+</div>
+</div>
+<a id="a4ed20d57733289ddadbbce974fb96611" name="a4ed20d57733289ddadbbce974fb96611"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ed20d57733289ddadbbce974fb96611">&#9670;&#160;</a></span>FindPair() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename SetAllocator , typename KeyFuncs &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ValueType * <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;::FindPair </td>
+          <td>(</td>
+          <td class="paramtype">KeyInitType&#160;</td>
+          <td class="paramname"><em>Key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ValueInitType&#160;</td>
+          <td class="paramname"><em>Value</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find an association between a specified key and value. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key to find. </td></tr>
+    <tr><td class="paramname">Value</td><td>The value to find. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>If the map contains a matching association, a pointer to the value in the map is returned. Otherwise nullptr is returned. The pointer is only valid as long as the map isn't changed. </dd></dl>
+
+</div>
+</div>
+<a id="ab4e5c046024caa4c0687a893e59d2a89" name="ab4e5c046024caa4c0687a893e59d2a89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4e5c046024caa4c0687a893e59d2a89">&#9670;&#160;</a></span>FindPair() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename SetAllocator , typename KeyFuncs &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE const ValueType * <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;::FindPair </td>
+          <td>(</td>
+          <td class="paramtype">KeyInitType&#160;</td>
+          <td class="paramname"><em>Key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ValueInitType&#160;</td>
+          <td class="paramname"><em>Value</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find an association between a specified key and value. </p>
+<p >(const)</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key to find. </td></tr>
+    <tr><td class="paramname">Value</td><td>The value to find. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>If the map contains a matching association, a pointer to the value in the map is returned. Otherwise nullptr is returned. The pointer is only valid as long as the map isn't changed. </dd></dl>
+
+</div>
+</div>
+<a id="abd9603ef7f2fbe226143f1e995aa7a54" name="abd9603ef7f2fbe226143f1e995aa7a54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd9603ef7f2fbe226143f1e995aa7a54">&#9670;&#160;</a></span>MultiFind()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename SetAllocator , typename KeyFuncs &gt; </div>
+<div class="memtemplate">
+template&lt;typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;::MultiFind </td>
+          <td>(</td>
+          <td class="paramtype">KeyInitType&#160;</td>
+          <td class="paramname"><em>Key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; ValueType, Allocator &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutValues</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bMaintainOrder</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds all values associated with the specified key. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key to find associated values for. </td></tr>
+    <tr><td class="paramname">OutValues</td><td>Upon return, contains the values associated with the key. </td></tr>
+    <tr><td class="paramname">bMaintainOrder</td><td>true if the Values array should be in the same order as the map's pairs. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a30fde5b29974feaa4eb95fbb3c18c800" name="a30fde5b29974feaa4eb95fbb3c18c800"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30fde5b29974feaa4eb95fbb3c18c800">&#9670;&#160;</a></span>MultiFindPointer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename SetAllocator , typename KeyFuncs &gt; </div>
+<div class="memtemplate">
+template&lt;typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;::MultiFindPointer </td>
+          <td>(</td>
+          <td class="paramtype">KeyInitType&#160;</td>
+          <td class="paramname"><em>Key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; const ValueType *, Allocator &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutValues</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bMaintainOrder</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds all values associated with the specified key. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Key</td><td>The key to find associated values for. </td></tr>
+    <tr><td class="paramname">OutValues</td><td>Upon return, contains pointers to the values associated with the key. Pointers are only valid until the next change to any key in the map. </td></tr>
+    <tr><td class="paramname">bMaintainOrder</td><td>true if the Values array should be in the same order as the map's pairs. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="accf4680e079ad0e60ca51723a482e8b6" name="accf4680e079ad0e60ca51723a482e8b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accf4680e079ad0e60ca51723a482e8b6">&#9670;&#160;</a></span>Remove() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename SetAllocator , typename KeyFuncs &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int32 <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;::Remove </td>
+          <td>(</td>
+          <td class="paramtype">KeyConstPointerType&#160;</td>
+          <td class="paramname"><em>InKey</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove all value associations for a key. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InKey</td><td>The key to remove associated values for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The number of values that were associated with the key. </dd></dl>
+
+</div>
+</div>
+<a id="a9b8211fce995ee0e74da4f0a7b053c9d" name="a9b8211fce995ee0e74da4f0a7b053c9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b8211fce995ee0e74da4f0a7b053c9d">&#9670;&#160;</a></span>Remove() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename SetAllocator , typename KeyFuncs &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;::Remove </td>
+          <td>(</td>
+          <td class="paramtype">KeyInitType&#160;</td>
+          <td class="paramname"><em>InKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ValueInitType&#160;</td>
+          <td class="paramname"><em>InValue</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove associations between the specified key and value from the map. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InKey</td><td>The key part of the pair to remove. </td></tr>
+    <tr><td class="paramname">InValue</td><td>The value part of the pair to remove. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The number of associations removed. </dd></dl>
+
+</div>
+</div>
+<a id="a3ec94fb048d6ec0274dd127a2fe1c56c" name="a3ec94fb048d6ec0274dd127a2fe1c56c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ec94fb048d6ec0274dd127a2fe1c56c">&#9670;&#160;</a></span>RemoveSingle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename KeyType , typename ValueType , typename SetAllocator , typename KeyFuncs &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 <a class="el" href="../../d2/df5/classTMultiMap.html">TMultiMap</a>&lt; KeyType, ValueType, SetAllocator, KeyFuncs &gt;::RemoveSingle </td>
+          <td>(</td>
+          <td class="paramtype">KeyInitType&#160;</td>
+          <td class="paramname"><em>InKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ValueInitType&#160;</td>
+          <td class="paramname"><em>InValue</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove the first association between the specified key and value from the map. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InKey</td><td>The key part of the pair to remove. </td></tr>
+    <tr><td class="paramname">InValue</td><td>The value part of the pair to remove. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The number of associations removed. </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>Core/Public/Containers/Map.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

@@ -1,0 +1,842 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IProjectManager类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../df/d1f/classIProjectManager-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IProjectManager类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>ProjectAndPluginManager manages available code and content extensions (both loaded and not loaded.)  
+ <a href="../../d5/d18/classIProjectManager.html#details">更多...</a></p>
+
+<p><code>#include &lt;IProjectManager.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a793eda1280b808b47c4e81f86db79176"><td class="memItemLeft" align="right" valign="top"><a id="a793eda1280b808b47c4e81f86db79176" name="a793eda1280b808b47c4e81f86db79176"></a>
+virtual PROJECTS_API void&#160;</td><td class="memItemRight" valign="bottom"><b>AddSuppressProjectFileWrite</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InName)=0</td></tr>
+<tr class="memdesc:a793eda1280b808b47c4e81f86db79176"><td class="mdescLeft">&#160;</td><td class="mdescRight">Suppress project file writes. <br /></td></tr>
+<tr class="separator:a793eda1280b808b47c4e81f86db79176"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6b9ccdb4dc2f4faefe1508d7400a57fa"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a6b9ccdb4dc2f4faefe1508d7400a57fa">CheckModuleCompatibility</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;OutIncompatibleModules)=0</td></tr>
+<tr class="memdesc:a6b9ccdb4dc2f4faefe1508d7400a57fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the modules for a project are up to date  <a href="../../d5/d18/classIProjectManager.html#a6b9ccdb4dc2f4faefe1508d7400a57fa">更多...</a><br /></td></tr>
+<tr class="separator:a6b9ccdb4dc2f4faefe1508d7400a57fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab33027487da18471135b1350ff1209c7"><td class="memItemLeft" align="right" valign="top"><a id="ab33027487da18471135b1350ff1209c7" name="ab33027487da18471135b1350ff1209c7"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearSupportedTargetPlatformsForCurrentProject</b> ()=0</td></tr>
+<tr class="memdesc:ab33027487da18471135b1350ff1209c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the list of supported target platforms for the current project <br /></td></tr>
+<tr class="separator:ab33027487da18471135b1350ff1209c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a244a691d9e3b83d33027002b54afbc67"><td class="memItemLeft" align="right" valign="top"><a id="a244a691d9e3b83d33027002b54afbc67" name="a244a691d9e3b83d33027002b54afbc67"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearSupportedTargetPlatformsForProject</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;FilePath)=0</td></tr>
+<tr class="memdesc:a244a691d9e3b83d33027002b54afbc67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the list of supported target platforms for the target project <br /></td></tr>
+<tr class="separator:a244a691d9e3b83d33027002b54afbc67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5edaa275be7a1e5e68e691a244f7c719"><td class="memItemLeft" align="right" valign="top"><a id="a5edaa275be7a1e5e68e691a244f7c719" name="a5edaa275be7a1e5e68e691a244f7c719"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>DECLARE_EVENT_TwoParams</b> (<a class="el" href="../../d5/d18/classIProjectManager.html">IProjectManager</a>, FLoadingModulesForPhaseEvent, <a class="el" href="../../d3/d85/namespaceELoadingPhase.html#a41586dde2991f855725692c1d7456f38">ELoadingPhase::Type</a>, bool)</td></tr>
+<tr class="memdesc:a5edaa275be7a1e5e68e691a244f7c719"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback for when modules for when <a class="el" href="../../d5/d18/classIProjectManager.html#aaf6f85e28ac1a6ccd8f14a0da07dfbb2" title="Loads all modules for the currently loaded project in the specified loading phase">LoadModulesForProject()</a> completes loading for a specific phase. <br /></td></tr>
+<tr class="separator:a5edaa275be7a1e5e68e691a244f7c719"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2edfaa5732c4e6a8ee890d75d93f7ef"><td class="memItemLeft" align="right" valign="top"><a id="ab2edfaa5732c4e6a8ee890d75d93f7ef" name="ab2edfaa5732c4e6a8ee890d75d93f7ef"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>DECLARE_MULTICAST_DELEGATE</b> (FOnTargetPlatformsForCurrentProjectChangedEvent)</td></tr>
+<tr class="memdesc:ab2edfaa5732c4e6a8ee890d75d93f7ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the target platforms for the current project are changed <br /></td></tr>
+<tr class="separator:ab2edfaa5732c4e6a8ee890d75d93f7ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75df29e8a9fa45a5e788306934db5540"><td class="memItemLeft" align="right" valign="top"><a id="a75df29e8a9fa45a5e788306934db5540" name="a75df29e8a9fa45a5e788306934db5540"></a>
+virtual const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetAdditionalPluginDirectories</b> () const =0</td></tr>
+<tr class="memdesc:a75df29e8a9fa45a5e788306934db5540"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the list of additional directories to be scanned for plugins (aside from the engine and project plugin directories). <br /></td></tr>
+<tr class="separator:a75df29e8a9fa45a5e788306934db5540"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a827ec60bdd1136e2f7303e69de71fbf1"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a827ec60bdd1136e2f7303e69de71fbf1">GetAutoLoadProjectFileName</a> ()=0</td></tr>
+<tr class="memdesc:a827ec60bdd1136e2f7303e69de71fbf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the name of the text file that contains the most recently loaded filename.  <a href="../../d5/d18/classIProjectManager.html#a827ec60bdd1136e2f7303e69de71fbf1">更多...</a><br /></td></tr>
+<tr class="separator:a827ec60bdd1136e2f7303e69de71fbf1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6afb76cfabe8ae9ffebf48a24ed598c3"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="../../d4/d3b/structFProjectDescriptor.html">FProjectDescriptor</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a6afb76cfabe8ae9ffebf48a24ed598c3">GetCurrentProject</a> () const =0</td></tr>
+<tr class="memdesc:a6afb76cfabe8ae9ffebf48a24ed598c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the current project descriptor.  <a href="../../d5/d18/classIProjectManager.html#a6afb76cfabe8ae9ffebf48a24ed598c3">更多...</a><br /></td></tr>
+<tr class="separator:a6afb76cfabe8ae9ffebf48a24ed598c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0ae15912e34259cc1a864a8b619b6fc"><td class="memItemLeft" align="right" valign="top"><a id="aa0ae15912e34259cc1a864a8b619b6fc" name="aa0ae15912e34259cc1a864a8b619b6fc"></a>
+virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d3/d14/structFModuleContextInfo.html">FModuleContextInfo</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetCurrentProjectModuleContextInfos</b> ()=0</td></tr>
+<tr class="memdesc:aa0ae15912e34259cc1a864a8b619b6fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access array used to cache current project's list of module context infos <br /></td></tr>
+<tr class="separator:aa0ae15912e34259cc1a864a8b619b6fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a56e23aed7ef822beb1324716eed17091"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a56e23aed7ef822beb1324716eed17091">HasDefaultPluginSettings</a> () const =0</td></tr>
+<tr class="memdesc:a56e23aed7ef822beb1324716eed17091"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the current project has default settings for plugins (ie.  <a href="../../d5/d18/classIProjectManager.html#a56e23aed7ef822beb1324716eed17091">更多...</a><br /></td></tr>
+<tr class="separator:a56e23aed7ef822beb1324716eed17091"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5a2937f7f67a8bac93ba04cef5d99a0e"><td class="memItemLeft" align="right" valign="top"><a id="a5a2937f7f67a8bac93ba04cef5d99a0e" name="a5a2937f7f67a8bac93ba04cef5d99a0e"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsCurrentProjectDirty</b> () const =0</td></tr>
+<tr class="memdesc:a5a2937f7f67a8bac93ba04cef5d99a0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the current loaded project has been modified but not saved to disk <br /></td></tr>
+<tr class="separator:a5a2937f7f67a8bac93ba04cef5d99a0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a514b8c0b5dd2ebc7e19a1dfd2326c0a5"><td class="memItemLeft" align="right" valign="top">virtual PROJECTS_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a514b8c0b5dd2ebc7e19a1dfd2326c0a5">IsEnterpriseProject</a> ()=0</td></tr>
+<tr class="memdesc:a514b8c0b5dd2ebc7e19a1dfd2326c0a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the enterprise flag value on the current project  <a href="../../d5/d18/classIProjectManager.html#a514b8c0b5dd2ebc7e19a1dfd2326c0a5">更多...</a><br /></td></tr>
+<tr class="separator:a514b8c0b5dd2ebc7e19a1dfd2326c0a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75f647837df6d6cabb3cf2275f8640ca"><td class="memItemLeft" align="right" valign="top"><a id="a75f647837df6d6cabb3cf2275f8640ca" name="a75f647837df6d6cabb3cf2275f8640ca"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsSuppressingProjectFileWrite</b> () const =0</td></tr>
+<tr class="memdesc:a75f647837df6d6cabb3cf2275f8640ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if project file write should be suppressed. <br /></td></tr>
+<tr class="separator:a75f647837df6d6cabb3cf2275f8640ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf6f85e28ac1a6ccd8f14a0da07dfbb2"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#aaf6f85e28ac1a6ccd8f14a0da07dfbb2">LoadModulesForProject</a> (const <a class="el" href="../../d3/d85/namespaceELoadingPhase.html#a41586dde2991f855725692c1d7456f38">ELoadingPhase::Type</a> LoadingPhase)=0</td></tr>
+<tr class="memdesc:aaf6f85e28ac1a6ccd8f14a0da07dfbb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads all modules for the currently loaded project in the specified loading phase  <a href="../../d5/d18/classIProjectManager.html#aaf6f85e28ac1a6ccd8f14a0da07dfbb2">更多...</a><br /></td></tr>
+<tr class="separator:aaf6f85e28ac1a6ccd8f14a0da07dfbb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4e5d0df3eadc22c7d8b94676ff2dc2f"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#ad4e5d0df3eadc22c7d8b94676ff2dc2f">LoadProjectFile</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ProjectFile)=0</td></tr>
+<tr class="memdesc:ad4e5d0df3eadc22c7d8b94676ff2dc2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the specified project file.  <a href="../../d5/d18/classIProjectManager.html#ad4e5d0df3eadc22c7d8b94676ff2dc2f">更多...</a><br /></td></tr>
+<tr class="separator:ad4e5d0df3eadc22c7d8b94676ff2dc2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a43573388f7d28d8151326231f7abb450"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a43573388f7d28d8151326231f7abb450">QueryStatusForCurrentProject</a> (<a class="el" href="../../d8/d1c/classFProjectStatus.html">FProjectStatus</a> &amp;OutProjectStatus) const =0</td></tr>
+<tr class="memdesc:a43573388f7d28d8151326231f7abb450"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets status about the current project  <a href="../../d5/d18/classIProjectManager.html#a43573388f7d28d8151326231f7abb450">更多...</a><br /></td></tr>
+<tr class="separator:a43573388f7d28d8151326231f7abb450"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a327851aa1bda07cc6a9c6ae92a04ad92"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a327851aa1bda07cc6a9c6ae92a04ad92">QueryStatusForProject</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;FilePath, <a class="el" href="../../d8/d1c/classFProjectStatus.html">FProjectStatus</a> &amp;OutProjectStatus) const =0</td></tr>
+<tr class="memdesc:a327851aa1bda07cc6a9c6ae92a04ad92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets status about the specified project  <a href="../../d5/d18/classIProjectManager.html#a327851aa1bda07cc6a9c6ae92a04ad92">更多...</a><br /></td></tr>
+<tr class="separator:a327851aa1bda07cc6a9c6ae92a04ad92"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a976074fc9f07bd493af654d51d55fc36"><td class="memItemLeft" align="right" valign="top"><a id="a976074fc9f07bd493af654d51d55fc36" name="a976074fc9f07bd493af654d51d55fc36"></a>
+virtual PROJECTS_API void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveSuppressProjectFileWrite</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InName)=0</td></tr>
+<tr class="memdesc:a976074fc9f07bd493af654d51d55fc36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes suppression of project file writes. <br /></td></tr>
+<tr class="separator:a976074fc9f07bd493af654d51d55fc36"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab307c9c0c7d59e070fd247eafdbf5877"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#ab307c9c0c7d59e070fd247eafdbf5877">SaveCurrentProjectToDisk</a> (FText &amp;OutFailReason)=0</td></tr>
+<tr class="memdesc:ab307c9c0c7d59e070fd247eafdbf5877"><td class="mdescLeft">&#160;</td><td class="mdescRight">Saves the current project to the project path  <a href="../../d5/d18/classIProjectManager.html#ab307c9c0c7d59e070fd247eafdbf5877">更多...</a><br /></td></tr>
+<tr class="separator:ab307c9c0c7d59e070fd247eafdbf5877"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa88cb6cac822e08ced3cc30390c1cfe4"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#aa88cb6cac822e08ced3cc30390c1cfe4">SetIsEnterpriseProject</a> (bool bValue)=0</td></tr>
+<tr class="memdesc:aa88cb6cac822e08ced3cc30390c1cfe4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the enterprise flag value on the current project  <a href="../../d5/d18/classIProjectManager.html#aa88cb6cac822e08ced3cc30390c1cfe4">更多...</a><br /></td></tr>
+<tr class="separator:aa88cb6cac822e08ced3cc30390c1cfe4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0da46ce1cdf10f9979aafdebc0d611f"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#aa0da46ce1cdf10f9979aafdebc0d611f">SetPluginEnabled</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;PluginName, bool bEnabled, FText &amp;OutFailReason)=0</td></tr>
+<tr class="memdesc:aa0da46ce1cdf10f9979aafdebc0d611f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets whether a plugin is enabled for the current project configuration.  <a href="../../d5/d18/classIProjectManager.html#aa0da46ce1cdf10f9979aafdebc0d611f">更多...</a><br /></td></tr>
+<tr class="separator:aa0da46ce1cdf10f9979aafdebc0d611f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a43933f0fa41719acfdd4ede4fdadfa7e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a43933f0fa41719acfdd4ede4fdadfa7e">SignSampleProject</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;FilePath, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Category, FText &amp;OutFailReason)=0</td></tr>
+<tr class="memdesc:a43933f0fa41719acfdd4ede4fdadfa7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the project's EpicSampleNameHash (based on its filename) and category, then saves the file to disk.  <a href="../../d5/d18/classIProjectManager.html#a43933f0fa41719acfdd4ede4fdadfa7e">更多...</a><br /></td></tr>
+<tr class="separator:a43933f0fa41719acfdd4ede4fdadfa7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f9ef12576593f6da217e037c73a4bfc"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a5f9ef12576593f6da217e037c73a4bfc">UpdateAdditionalPluginDirectory</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Dir, const bool bAddOrRemove)=0</td></tr>
+<tr class="memdesc:a5f9ef12576593f6da217e037c73a4bfc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates a directory to be scanned for plugins (added or removed)  <a href="../../d5/d18/classIProjectManager.html#a5f9ef12576593f6da217e037c73a4bfc">更多...</a><br /></td></tr>
+<tr class="separator:a5f9ef12576593f6da217e037c73a4bfc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a01f3e34dfb9257230906644fba824f94"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a01f3e34dfb9257230906644fba824f94">UpdateSupportedTargetPlatformsForCurrentProject</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;InPlatformName, const bool bIsSupported)=0</td></tr>
+<tr class="memdesc:a01f3e34dfb9257230906644fba824f94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the list of supported target platforms for the current project based upon the parameters provided  <a href="../../d5/d18/classIProjectManager.html#a01f3e34dfb9257230906644fba824f94">更多...</a><br /></td></tr>
+<tr class="separator:a01f3e34dfb9257230906644fba824f94"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a206c44574a48cf2f6e5dd9aec6e6513d"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a206c44574a48cf2f6e5dd9aec6e6513d">UpdateSupportedTargetPlatformsForProject</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;FilePath, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;InPlatformName, const bool bIsSupported)=0</td></tr>
+<tr class="memdesc:a206c44574a48cf2f6e5dd9aec6e6513d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the list of supported target platforms for the target project based upon the parameters provided  <a href="../../d5/d18/classIProjectManager.html#a206c44574a48cf2f6e5dd9aec6e6513d">更多...</a><br /></td></tr>
+<tr class="separator:a206c44574a48cf2f6e5dd9aec6e6513d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a3e3a76232e43b8d38510d3b4cf6b0989"><td class="memItemLeft" align="right" valign="top">static PROJECTS_API <a class="el" href="../../d5/d18/classIProjectManager.html">IProjectManager</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classIProjectManager.html#a3e3a76232e43b8d38510d3b4cf6b0989">Get</a> ()</td></tr>
+<tr class="memdesc:a3e3a76232e43b8d38510d3b4cf6b0989"><td class="mdescLeft">&#160;</td><td class="mdescRight">Static: Access singleton instance  <a href="../../d5/d18/classIProjectManager.html#a3e3a76232e43b8d38510d3b4cf6b0989">更多...</a><br /></td></tr>
+<tr class="separator:a3e3a76232e43b8d38510d3b4cf6b0989"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >ProjectAndPluginManager manages available code and content extensions (both loaded and not loaded.) </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a6b9ccdb4dc2f4faefe1508d7400a57fa" name="a6b9ccdb4dc2f4faefe1508d7400a57fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b9ccdb4dc2f4faefe1508d7400a57fa">&#9670;&#160;</a></span>CheckModuleCompatibility()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IProjectManager::CheckModuleCompatibility </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutIncompatibleModules</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if the modules for a project are up to date </p>
+<dl class="section return"><dt>返回</dt><dd>false if UBT needs to be run to recompile modules for a project. </dd></dl>
+
+</div>
+</div>
+<a id="a3e3a76232e43b8d38510d3b4cf6b0989" name="a3e3a76232e43b8d38510d3b4cf6b0989"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e3a76232e43b8d38510d3b4cf6b0989">&#9670;&#160;</a></span>Get()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static PROJECTS_API <a class="el" href="../../d5/d18/classIProjectManager.html">IProjectManager</a> &amp; IProjectManager::Get </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Static: Access singleton instance </p>
+<dl class="section return"><dt>返回</dt><dd>Reference to the singleton object </dd></dl>
+
+</div>
+</div>
+<a id="a827ec60bdd1136e2f7303e69de71fbf1" name="a827ec60bdd1136e2f7303e69de71fbf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a827ec60bdd1136e2f7303e69de71fbf1">&#9670;&#160;</a></span>GetAutoLoadProjectFileName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp; IProjectManager::GetAutoLoadProjectFileName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the name of the text file that contains the most recently loaded filename. </p>
+<p >This is NOT the name of the recently loaded .uproject file.</p>
+<dl class="section return"><dt>返回</dt><dd>File name. </dd></dl>
+
+</div>
+</div>
+<a id="a6afb76cfabe8ae9ffebf48a24ed598c3" name="a6afb76cfabe8ae9ffebf48a24ed598c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6afb76cfabe8ae9ffebf48a24ed598c3">&#9670;&#160;</a></span>GetCurrentProject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="../../d4/d3b/structFProjectDescriptor.html">FProjectDescriptor</a> * IProjectManager::GetCurrentProject </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the current project descriptor. </p>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the currently loaded project descriptor. NULL if none is loaded. </dd></dl>
+
+</div>
+</div>
+<a id="a56e23aed7ef822beb1324716eed17091" name="a56e23aed7ef822beb1324716eed17091"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56e23aed7ef822beb1324716eed17091">&#9670;&#160;</a></span>HasDefaultPluginSettings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IProjectManager::HasDefaultPluginSettings </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks whether the current project has default settings for plugins (ie. </p>
+<p >does not enable any new plugins, or disable any default plugins)</p>
+<dl class="section return"><dt>返回</dt><dd>True if the project has the default plugin settings. </dd></dl>
+
+</div>
+</div>
+<a id="a514b8c0b5dd2ebc7e19a1dfd2326c0a5" name="a514b8c0b5dd2ebc7e19a1dfd2326c0a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a514b8c0b5dd2ebc7e19a1dfd2326c0a5">&#9670;&#160;</a></span>IsEnterpriseProject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual PROJECTS_API bool IProjectManager::IsEnterpriseProject </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the enterprise flag value on the current project </p>
+<dl class="section return"><dt>返回</dt><dd>True if the project is an Enterprise project </dd></dl>
+
+</div>
+</div>
+<a id="aaf6f85e28ac1a6ccd8f14a0da07dfbb2" name="aaf6f85e28ac1a6ccd8f14a0da07dfbb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf6f85e28ac1a6ccd8f14a0da07dfbb2">&#9670;&#160;</a></span>LoadModulesForProject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IProjectManager::LoadModulesForProject </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d3/d85/namespaceELoadingPhase.html#a41586dde2991f855725692c1d7456f38">ELoadingPhase::Type</a>&#160;</td>
+          <td class="paramname"><em>LoadingPhase</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Loads all modules for the currently loaded project in the specified loading phase </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">LoadingPhase</td><td>Which loading phase we're loading modules from. Only modules that are configured to be loaded at the specified loading phase will be loaded during this call. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad4e5d0df3eadc22c7d8b94676ff2dc2f" name="ad4e5d0df3eadc22c7d8b94676ff2dc2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad4e5d0df3eadc22c7d8b94676ff2dc2f">&#9670;&#160;</a></span>LoadProjectFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IProjectManager::LoadProjectFile </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>ProjectFile</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Loads the specified project file. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ProjectFile</td><td>- The project file to load.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the project was loaded successfully, false otherwise.</dd></dl>
+<dl class="section see"><dt>参见</dt><dd>GetLoadedGameProjectFile </dd></dl>
+
+</div>
+</div>
+<a id="a43573388f7d28d8151326231f7abb450" name="a43573388f7d28d8151326231f7abb450"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43573388f7d28d8151326231f7abb450">&#9670;&#160;</a></span>QueryStatusForCurrentProject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IProjectManager::QueryStatusForCurrentProject </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/d1c/classFProjectStatus.html">FProjectStatus</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutProjectStatus</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets status about the current project </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutProjectStatus</td><td>The status for the project.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the file was successfully open and read </dd></dl>
+
+</div>
+</div>
+<a id="a327851aa1bda07cc6a9c6ae92a04ad92" name="a327851aa1bda07cc6a9c6ae92a04ad92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a327851aa1bda07cc6a9c6ae92a04ad92">&#9670;&#160;</a></span>QueryStatusForProject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IProjectManager::QueryStatusForProject </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>FilePath</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d1c/classFProjectStatus.html">FProjectStatus</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutProjectStatus</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets status about the specified project </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FilePath</td><td>The filepath where the project is stored. </td></tr>
+    <tr><td class="paramname">OutProjectStatus</td><td>The status for the project.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the file was successfully open and read </dd></dl>
+
+</div>
+</div>
+<a id="ab307c9c0c7d59e070fd247eafdbf5877" name="ab307c9c0c7d59e070fd247eafdbf5877"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab307c9c0c7d59e070fd247eafdbf5877">&#9670;&#160;</a></span>SaveCurrentProjectToDisk()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IProjectManager::SaveCurrentProjectToDisk </td>
+          <td>(</td>
+          <td class="paramtype">FText &amp;&#160;</td>
+          <td class="paramname"><em>OutFailReason</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Saves the current project to the project path </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutFailReason</td><td>On failure, gives an error message </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the project was saved successfully </dd></dl>
+
+</div>
+</div>
+<a id="aa88cb6cac822e08ced3cc30390c1cfe4" name="aa88cb6cac822e08ced3cc30390c1cfe4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa88cb6cac822e08ced3cc30390c1cfe4">&#9670;&#160;</a></span>SetIsEnterpriseProject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IProjectManager::SetIsEnterpriseProject </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bValue</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the enterprise flag value on the current project </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bValue</td><td>The value to set the enterprise flag to </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa0da46ce1cdf10f9979aafdebc0d611f" name="aa0da46ce1cdf10f9979aafdebc0d611f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0da46ce1cdf10f9979aafdebc0d611f">&#9670;&#160;</a></span>SetPluginEnabled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IProjectManager::SetPluginEnabled </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>PluginName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bEnabled</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FText &amp;&#160;</td>
+          <td class="paramname"><em>OutFailReason</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets whether a plugin is enabled for the current project configuration. </p>
+<p >Potentially updates the current project descriptor, but does not save to disk and may require restarting to load it. </p><dl class="section note"><dt>注解</dt><dd>Use <a class="el" href="../../d5/d18/classIProjectManager.html#a5a2937f7f67a8bac93ba04cef5d99a0e" title="Checks whether the current loaded project has been modified but not saved to disk">IsCurrentProjectDirty()</a> to tell whether the project was actually modified.</dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PluginName</td><td>Name of the plugin </td></tr>
+    <tr><td class="paramname">bEnabled</td><td>Whether to enable or disable the plugin </td></tr>
+    <tr><td class="paramname">OutFailReason</td><td>On failure, gives an error message </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>False on failure to update the current project descriptor. </dd></dl>
+
+</div>
+</div>
+<a id="a43933f0fa41719acfdd4ede4fdadfa7e" name="a43933f0fa41719acfdd4ede4fdadfa7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43933f0fa41719acfdd4ede4fdadfa7e">&#9670;&#160;</a></span>SignSampleProject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IProjectManager::SignSampleProject </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>FilePath</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>Category</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FText &amp;&#160;</td>
+          <td class="paramname"><em>OutFailReason</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the project's EpicSampleNameHash (based on its filename) and category, then saves the file to disk. </p>
+<p >This marks the project as a sample and fixes its filename so that it isn't mistaken for a sample if a copy of the file is made.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FilePath</td><td>The filepath where the sample project is stored. </td></tr>
+    <tr><td class="paramname">Category</td><td>Category to place the sample in </td></tr>
+    <tr><td class="paramname">OutFailReason</td><td>When returning false, this provides a display reason why the file could not be created.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the file was successfully updated and saved to disk </dd></dl>
+
+</div>
+</div>
+<a id="a5f9ef12576593f6da217e037c73a4bfc" name="a5f9ef12576593f6da217e037c73a4bfc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f9ef12576593f6da217e037c73a4bfc">&#9670;&#160;</a></span>UpdateAdditionalPluginDirectory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IProjectManager::UpdateAdditionalPluginDirectory </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>Dir</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>bAddOrRemove</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Updates a directory to be scanned for plugins (added or removed) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Dir</td><td>the directory to scan </td></tr>
+    <tr><td class="paramname">bAddOrRemove</td><td>whether to add or remove the directory </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the plugin directory list was changed. </dd></dl>
+
+</div>
+</div>
+<a id="a01f3e34dfb9257230906644fba824f94" name="a01f3e34dfb9257230906644fba824f94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01f3e34dfb9257230906644fba824f94">&#9670;&#160;</a></span>UpdateSupportedTargetPlatformsForCurrentProject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IProjectManager::UpdateSupportedTargetPlatformsForCurrentProject </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>InPlatformName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>bIsSupported</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Update the list of supported target platforms for the current project based upon the parameters provided </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InPlatformName</td><td>Name of the platform to target (eg, WindowsNoEditor) </td></tr>
+    <tr><td class="paramname">bIsSupported</td><td>true if the platform should be supported by this project, false if it should not </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a206c44574a48cf2f6e5dd9aec6e6513d" name="a206c44574a48cf2f6e5dd9aec6e6513d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a206c44574a48cf2f6e5dd9aec6e6513d">&#9670;&#160;</a></span>UpdateSupportedTargetPlatformsForProject()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IProjectManager::UpdateSupportedTargetPlatformsForProject </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>FilePath</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>InPlatformName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>bIsSupported</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Update the list of supported target platforms for the target project based upon the parameters provided </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FilePath</td><td>The filepath where the project is stored. </td></tr>
+    <tr><td class="paramname">InPlatformName</td><td>Name of the platform to target (eg, WindowsNoEditor) </td></tr>
+    <tr><td class="paramname">bIsSupported</td><td>true if the platform should be supported by this project, false if it should not </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IProjectManager.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

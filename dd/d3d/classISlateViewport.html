@@ -1,0 +1,1474 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: ISlateViewport类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../dd/d6b/classISlateViewport-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">ISlateViewport类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Viewport implementation interface that is used by SViewport when it needs to draw and processes input.  
+ <a href="../../dd/d3d/classISlateViewport.html#details">更多...</a></p>
+
+<p><code>#include &lt;RenderingCommon.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 ISlateViewport 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../dd/d3d/classISlateViewport.png" usemap="#ISlateViewport_map" alt=""/>
+  <map id="ISlateViewport_map" name="ISlateViewport_map">
+<area href="../../d6/de5/classFMovieViewport.html" title="This viewport is a simple interface for the loading to use to display the video textures." alt="FMovieViewport" shape="rect" coords="0,56,142,80"/>
+<area href="../../dc/d87/classFSceneViewport.html" title="A viewport for use with Slate SViewport widgets." alt="FSceneViewport" shape="rect" coords="152,56,294,80"/>
+<area href="../../d6/d11/classFWebBrowserViewport.html" title="A Slate viewport to display a Web Browser Window" alt="FWebBrowserViewport" shape="rect" coords="304,56,446,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ae3e81dffbed8b49c0acc1a53bf3eeb9a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#ae3e81dffbed8b49c0acc1a53bf3eeb9a">AllowScaling</a> () const</td></tr>
+<tr class="memdesc:ae3e81dffbed8b49c0acc1a53bf3eeb9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the viewport contents should be scaled or not.  <a href="../../dd/d3d/classISlateViewport.html#ae3e81dffbed8b49c0acc1a53bf3eeb9a">更多...</a><br /></td></tr>
+<tr class="separator:ae3e81dffbed8b49c0acc1a53bf3eeb9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e6aab272e4626749ed071af64809789"><td class="memItemLeft" align="right" valign="top"><a id="a8e6aab272e4626749ed071af64809789" name="a8e6aab272e4626749ed071af64809789"></a>
+virtual <a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetSize</b> () const =0</td></tr>
+<tr class="memdesc:a8e6aab272e4626749ed071af64809789"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the size of the viewport <br  />
+ <br /></td></tr>
+<tr class="separator:a8e6aab272e4626749ed071af64809789"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a113f9a83a4c4f0e2ddb8ba8c95aa2960"><td class="memItemLeft" align="right" valign="top"><a id="a113f9a83a4c4f0e2ddb8ba8c95aa2960" name="a113f9a83a4c4f0e2ddb8ba8c95aa2960"></a>
+virtual <a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetSoftwareCursorPosition</b> () const</td></tr>
+<tr class="memdesc:a113f9a83a4c4f0e2ddb8ba8c95aa2960"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the current position of the software cursor <br /></td></tr>
+<tr class="separator:a113f9a83a4c4f0e2ddb8ba8c95aa2960"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6dc6b9752a8d43cdd2283ecf6cdd8941"><td class="memItemLeft" align="right" valign="top">virtual class <a class="el" href="../../dd/dae/classFSlateShaderResource.html">FSlateShaderResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a6dc6b9752a8d43cdd2283ecf6cdd8941">GetViewportRenderTargetTexture</a> () const =0</td></tr>
+<tr class="memdesc:a6dc6b9752a8d43cdd2283ecf6cdd8941"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a slate texture used to draw the rendered viewport in Slate.  <a href="../../dd/d3d/classISlateViewport.html#a6dc6b9752a8d43cdd2283ecf6cdd8941">更多...</a><br /></td></tr>
+<tr class="separator:a6dc6b9752a8d43cdd2283ecf6cdd8941"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a960bb183b25b0d42924f15e1590aedbd"><td class="memItemLeft" align="right" valign="top"><a id="a960bb183b25b0d42924f15e1590aedbd" name="a960bb183b25b0d42924f15e1590aedbd"></a>
+virtual <a class="el" href="../../da/d84/classTWeakPtr.html">TWeakPtr</a>&lt; <a class="el" href="../../dd/de2/classSWidget.html">SWidget</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetWidget</b> ()</td></tr>
+<tr class="memdesc:a960bb183b25b0d42924f15e1590aedbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the <a class="el" href="../../dd/de2/classSWidget.html" title="HOW TO DEPRECATE SLATE_ATTRIBUTES">SWidget</a> associated with this viewport <br /></td></tr>
+<tr class="separator:a960bb183b25b0d42924f15e1590aedbd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa37b86ba30a62f54ccd27dd7d0ff45b6"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#aa37b86ba30a62f54ccd27dd7d0ff45b6">HandleNavigation</a> (const uint32 InUserIndex, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../dd/de2/classSWidget.html">SWidget</a> &gt; InDestination)</td></tr>
+<tr class="memdesc:aa37b86ba30a62f54ccd27dd7d0ff45b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Give the viewport an opportunity to override the navigation behavior.  <a href="../../dd/d3d/classISlateViewport.html#aa37b86ba30a62f54ccd27dd7d0ff45b6">更多...</a><br /></td></tr>
+<tr class="separator:aa37b86ba30a62f54ccd27dd7d0ff45b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab983634a847c2c64f1fe18f3cc114801"><td class="memItemLeft" align="right" valign="top"><a id="ab983634a847c2c64f1fe18f3cc114801" name="ab983634a847c2c64f1fe18f3cc114801"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsSoftwareCursorVisible</b> () const</td></tr>
+<tr class="memdesc:ab983634a847c2c64f1fe18f3cc114801"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether the software cursor is currently visible <br /></td></tr>
+<tr class="separator:ab983634a847c2c64f1fe18f3cc114801"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26eecb986724ecbf5da8b9ecf5b8e795"><td class="memItemLeft" align="right" valign="top"><a id="a26eecb986724ecbf5da8b9ecf5b8e795" name="a26eecb986724ecbf5da8b9ecf5b8e795"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsViewportTextureAlphaOnly</b> () const</td></tr>
+<tr class="memdesc:a26eecb986724ecbf5da8b9ecf5b8e795"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does the texture returned by GetViewportRenderTargetTexture only have an alpha channel? <br /></td></tr>
+<tr class="separator:a26eecb986724ecbf5da8b9ecf5b8e795"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2facfcb0e61490377b4f44c8a2b663a2"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a2facfcb0e61490377b4f44c8a2b663a2">OnAnalogValueChanged</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../d9/d56/structFAnalogInputEvent.html">FAnalogInputEvent</a> &amp;InAnalogInputEvent)</td></tr>
+<tr class="memdesc:a2facfcb0e61490377b4f44c8a2b663a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an analog value changes on a button that supports analog  <a href="../../dd/d3d/classISlateViewport.html#a2facfcb0e61490377b4f44c8a2b663a2">更多...</a><br /></td></tr>
+<tr class="separator:a2facfcb0e61490377b4f44c8a2b663a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a73dae03de7a55b1fe7c7188f7bb73a80"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../dc/d33/classFCursorReply.html">FCursorReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a73dae03de7a55b1fe7c7188f7bb73a80">OnCursorQuery</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;CursorEvent)</td></tr>
+<tr class="memdesc:a73dae03de7a55b1fe7c7188f7bb73a80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when Slate needs to know what the mouse cursor should be.  <a href="../../dd/d3d/classISlateViewport.html#a73dae03de7a55b1fe7c7188f7bb73a80">更多...</a><br /></td></tr>
+<tr class="separator:a73dae03de7a55b1fe7c7188f7bb73a80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad7e6c589ca54eb7a699749fc6ca91ba3"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#ad7e6c589ca54eb7a699749fc6ca91ba3">OnDrawViewport</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;AllottedGeometry, const <a class="el" href="../../db/d16/classFSlateRect.html">FSlateRect</a> &amp;MyCullingRect, class <a class="el" href="../../d0/d2e/classFSlateWindowElementList.html">FSlateWindowElementList</a> &amp;OutDrawElements, int32 LayerId, const <a class="el" href="../../dd/d09/classFWidgetStyle.html">FWidgetStyle</a> &amp;InWidgetStyle, bool bParentEnabled)</td></tr>
+<tr class="memdesc:ad7e6c589ca54eb7a699749fc6ca91ba3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by Slate when the viewport widget is drawn Implementers of this interface can use this method to perform custom per draw functionality.  <a href="../../dd/d3d/classISlateViewport.html#ad7e6c589ca54eb7a699749fc6ca91ba3">更多...</a><br /></td></tr>
+<tr class="separator:ad7e6c589ca54eb7a699749fc6ca91ba3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf0bfce90def1ad21e7243ed1f58e743"><td class="memItemLeft" align="right" valign="top"><a id="aaf0bfce90def1ad21e7243ed1f58e743" name="aaf0bfce90def1ad21e7243ed1f58e743"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>OnFinishedPointerInput</b> ()</td></tr>
+<tr class="memdesc:aaf0bfce90def1ad21e7243ed1f58e743"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called after all input for this frame is processed. <br /></td></tr>
+<tr class="separator:aaf0bfce90def1ad21e7243ed1f58e743"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a414f13e33b236ae2f62f791fec017188"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a414f13e33b236ae2f62f791fec017188">OnFocusLost</a> (const <a class="el" href="../../d8/dd4/structFFocusEvent.html">FFocusEvent</a> &amp;InFocusEvent)</td></tr>
+<tr class="memdesc:a414f13e33b236ae2f62f791fec017188"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the viewport loses keyboard focus.  <a href="../../dd/d3d/classISlateViewport.html#a414f13e33b236ae2f62f791fec017188">更多...</a><br /></td></tr>
+<tr class="separator:a414f13e33b236ae2f62f791fec017188"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4fa5a3728dc83e63d8012cadc5d1954"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#af4fa5a3728dc83e63d8012cadc5d1954">OnFocusReceived</a> (const <a class="el" href="../../d8/dd4/structFFocusEvent.html">FFocusEvent</a> &amp;InFocusEvent)</td></tr>
+<tr class="memdesc:af4fa5a3728dc83e63d8012cadc5d1954"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the viewport gains keyboard focus.  <a href="../../dd/d3d/classISlateViewport.html#af4fa5a3728dc83e63d8012cadc5d1954">更多...</a><br /></td></tr>
+<tr class="separator:af4fa5a3728dc83e63d8012cadc5d1954"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83c499fdf50f9803b0d929715f16f7f6"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a83c499fdf50f9803b0d929715f16f7f6">OnKeyChar</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../d1/dac/structFCharacterEvent.html">FCharacterEvent</a> &amp;InCharacterEvent)</td></tr>
+<tr class="memdesc:a83c499fdf50f9803b0d929715f16f7f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by Slate when a character key is pressed while the viewport has focus  <a href="../../dd/d3d/classISlateViewport.html#a83c499fdf50f9803b0d929715f16f7f6">更多...</a><br /></td></tr>
+<tr class="separator:a83c499fdf50f9803b0d929715f16f7f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a08edb6def1cbe6874709323d00df406a"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a08edb6def1cbe6874709323d00df406a">OnKeyDown</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/d7d/structFKeyEvent.html">FKeyEvent</a> &amp;InKeyEvent)</td></tr>
+<tr class="memdesc:a08edb6def1cbe6874709323d00df406a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by Slate when a key is pressed inside the viewport  <a href="../../dd/d3d/classISlateViewport.html#a08edb6def1cbe6874709323d00df406a">更多...</a><br /></td></tr>
+<tr class="separator:a08edb6def1cbe6874709323d00df406a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7dc4ded2e8468e4ad1d43080c70e8a5c"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a7dc4ded2e8468e4ad1d43080c70e8a5c">OnKeyUp</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/d7d/structFKeyEvent.html">FKeyEvent</a> &amp;InKeyEvent)</td></tr>
+<tr class="memdesc:a7dc4ded2e8468e4ad1d43080c70e8a5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by Slate when a key is released inside the viewport  <a href="../../dd/d3d/classISlateViewport.html#a7dc4ded2e8468e4ad1d43080c70e8a5c">更多...</a><br /></td></tr>
+<tr class="separator:a7dc4ded2e8468e4ad1d43080c70e8a5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a73d7c04bc73989fbdd0ddc1a64ae415c"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d7/d70/structTOptional.html">TOptional</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../dd/de2/classSWidget.html">SWidget</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a73d7c04bc73989fbdd0ddc1a64ae415c">OnMapCursor</a> (const <a class="el" href="../../dc/d33/classFCursorReply.html">FCursorReply</a> &amp;CursorReply)</td></tr>
+<tr class="memdesc:a73d7c04bc73989fbdd0ddc1a64ae415c"><td class="mdescLeft">&#160;</td><td class="mdescRight">After OnCursorQuery has specified a cursor type the system asks each widget under the mouse to map that cursor to a widget.  <a href="../../dd/d3d/classISlateViewport.html#a73d7c04bc73989fbdd0ddc1a64ae415c">更多...</a><br /></td></tr>
+<tr class="separator:a73d7c04bc73989fbdd0ddc1a64ae415c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3cd2faffb76db73be9b35388cb271c91"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a3cd2faffb76db73be9b35388cb271c91">OnMotionDetected</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dc/d17/structFMotionEvent.html">FMotionEvent</a> &amp;InMotionEvent)</td></tr>
+<tr class="memdesc:a3cd2faffb76db73be9b35388cb271c91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when motion is detected (controller or device) e.g.  <a href="../../dd/d3d/classISlateViewport.html#a3cd2faffb76db73be9b35388cb271c91">更多...</a><br /></td></tr>
+<tr class="separator:a3cd2faffb76db73be9b35388cb271c91"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa92962bcbacfe067855e9082dcbf4ad5"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#aa92962bcbacfe067855e9082dcbf4ad5">OnMouseButtonDoubleClick</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;InMyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;InMouseEvent)</td></tr>
+<tr class="memdesc:aa92962bcbacfe067855e9082dcbf4ad5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by Slate when the mouse wheel is used inside the viewport  <a href="../../dd/d3d/classISlateViewport.html#aa92962bcbacfe067855e9082dcbf4ad5">更多...</a><br /></td></tr>
+<tr class="separator:aa92962bcbacfe067855e9082dcbf4ad5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35139129dd919843cce3474ec9800cef"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a35139129dd919843cce3474ec9800cef">OnMouseButtonDown</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;MouseEvent)</td></tr>
+<tr class="memdesc:a35139129dd919843cce3474ec9800cef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by Slate when a mouse button is pressed inside the viewport  <a href="../../dd/d3d/classISlateViewport.html#a35139129dd919843cce3474ec9800cef">更多...</a><br /></td></tr>
+<tr class="separator:a35139129dd919843cce3474ec9800cef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a122dcb6838c79348663988e75c94cecc"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a122dcb6838c79348663988e75c94cecc">OnMouseButtonUp</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;MouseEvent)</td></tr>
+<tr class="memdesc:a122dcb6838c79348663988e75c94cecc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by Slate when a mouse button is released inside the viewport  <a href="../../dd/d3d/classISlateViewport.html#a122dcb6838c79348663988e75c94cecc">更多...</a><br /></td></tr>
+<tr class="separator:a122dcb6838c79348663988e75c94cecc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87c9306a74cd9a004fe770edcdd92234"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a87c9306a74cd9a004fe770edcdd92234">OnMouseMove</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;MouseEvent)</td></tr>
+<tr class="memdesc:a87c9306a74cd9a004fe770edcdd92234"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by Slate when a mouse button is released inside the viewport  <a href="../../dd/d3d/classISlateViewport.html#a87c9306a74cd9a004fe770edcdd92234">更多...</a><br /></td></tr>
+<tr class="separator:a87c9306a74cd9a004fe770edcdd92234"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7478ed2b97a0b369a6fb762a00b3d8b5"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a7478ed2b97a0b369a6fb762a00b3d8b5">OnMouseWheel</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;MouseEvent)</td></tr>
+<tr class="memdesc:a7478ed2b97a0b369a6fb762a00b3d8b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by Slate when the mouse wheel is used inside the viewport  <a href="../../dd/d3d/classISlateViewport.html#a7478ed2b97a0b369a6fb762a00b3d8b5">更多...</a><br /></td></tr>
+<tr class="separator:a7478ed2b97a0b369a6fb762a00b3d8b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad0d2addd2cc4719f85759d0ebc2545ad"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/d71/classFNavigationReply.html">FNavigationReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#ad0d2addd2cc4719f85759d0ebc2545ad">OnNavigation</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../d0/d5b/structFNavigationEvent.html">FNavigationEvent</a> &amp;InNavigationEvent)</td></tr>
+<tr class="memdesc:ad0d2addd2cc4719f85759d0ebc2545ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when navigation is requested e.g.  <a href="../../dd/d3d/classISlateViewport.html#ad0d2addd2cc4719f85759d0ebc2545ad">更多...</a><br /></td></tr>
+<tr class="separator:ad0d2addd2cc4719f85759d0ebc2545ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b89c01a8b214f6ce24a96014650c6fc"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d3/d3c/classFPopupMethodReply.html">FPopupMethodReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a2b89c01a8b214f6ce24a96014650c6fc">OnQueryPopupMethod</a> () const</td></tr>
+<tr class="memdesc:a2b89c01a8b214f6ce24a96014650c6fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to figure out whether we can make new windows for popups within this viewport.  <a href="../../dd/d3d/classISlateViewport.html#a2b89c01a8b214f6ce24a96014650c6fc">更多...</a><br /></td></tr>
+<tr class="separator:a2b89c01a8b214f6ce24a96014650c6fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afdded1da7f088b05de27a8ca4040fa50"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d7/d70/structTOptional.html">TOptional</a>&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#afdded1da7f088b05de27a8ca4040fa50">OnQueryShowFocus</a> (const EFocusCause InFocusCause) const</td></tr>
+<tr class="memdesc:afdded1da7f088b05de27a8ca4040fa50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to determine if we should render the focus brush.  <a href="../../dd/d3d/classISlateViewport.html#afdded1da7f088b05de27a8ca4040fa50">更多...</a><br /></td></tr>
+<tr class="separator:afdded1da7f088b05de27a8ca4040fa50"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2895d1ee771b57e56824e3c120fc3944"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a2895d1ee771b57e56824e3c120fc3944">OnRequestWindowClose</a> ()</td></tr>
+<tr class="memdesc:a2895d1ee771b57e56824e3c120fc3944"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the top level window associated with the viewport has been requested to close.  <a href="../../dd/d3d/classISlateViewport.html#a2895d1ee771b57e56824e3c120fc3944">更多...</a><br /></td></tr>
+<tr class="separator:a2895d1ee771b57e56824e3c120fc3944"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac3649552312a0a692165837b2adb13da"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#ac3649552312a0a692165837b2adb13da">OnTouchEnded</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;InTouchEvent)</td></tr>
+<tr class="memdesc:ac3649552312a0a692165837b2adb13da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a touchpad touch is ended (finger lifted)  <a href="../../dd/d3d/classISlateViewport.html#ac3649552312a0a692165837b2adb13da">更多...</a><br /></td></tr>
+<tr class="separator:ac3649552312a0a692165837b2adb13da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3f022c6c8f176d596331c98cc130745"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#ae3f022c6c8f176d596331c98cc130745">OnTouchFirstMove</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;InTouchEvent)</td></tr>
+<tr class="memdesc:ae3f022c6c8f176d596331c98cc130745"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a touchpad touch has first moved after initial press  <a href="../../dd/d3d/classISlateViewport.html#ae3f022c6c8f176d596331c98cc130745">更多...</a><br /></td></tr>
+<tr class="separator:ae3f022c6c8f176d596331c98cc130745"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adbfbf152c752988df9c610ee54ea6f55"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#adbfbf152c752988df9c610ee54ea6f55">OnTouchForceChanged</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;InTouchEvent)</td></tr>
+<tr class="memdesc:adbfbf152c752988df9c610ee54ea6f55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a touchpad touch force changes, but may or may not have moved  <a href="../../dd/d3d/classISlateViewport.html#adbfbf152c752988df9c610ee54ea6f55">更多...</a><br /></td></tr>
+<tr class="separator:adbfbf152c752988df9c610ee54ea6f55"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a08264f47b38aeb63dde9e4cbb21f2a43"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a08264f47b38aeb63dde9e4cbb21f2a43">OnTouchGesture</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;InGestureEvent)</td></tr>
+<tr class="memdesc:a08264f47b38aeb63dde9e4cbb21f2a43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called on a touchpad gesture event  <a href="../../dd/d3d/classISlateViewport.html#a08264f47b38aeb63dde9e4cbb21f2a43">更多...</a><br /></td></tr>
+<tr class="separator:a08264f47b38aeb63dde9e4cbb21f2a43"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad804a31fbbc7f9cd435636afc545a93d"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#ad804a31fbbc7f9cd435636afc545a93d">OnTouchMoved</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;InTouchEvent)</td></tr>
+<tr class="memdesc:ad804a31fbbc7f9cd435636afc545a93d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a touchpad touch is moved (finger moved)  <a href="../../dd/d3d/classISlateViewport.html#ad804a31fbbc7f9cd435636afc545a93d">更多...</a><br /></td></tr>
+<tr class="separator:ad804a31fbbc7f9cd435636afc545a93d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14ee0f6b8c9128e3755bed2bf1cb8869"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d3d/classISlateViewport.html#a14ee0f6b8c9128e3755bed2bf1cb8869">OnTouchStarted</a> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;InTouchEvent)</td></tr>
+<tr class="memdesc:a14ee0f6b8c9128e3755bed2bf1cb8869"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a touchpad touch is started (finger down)  <a href="../../dd/d3d/classISlateViewport.html#a14ee0f6b8c9128e3755bed2bf1cb8869">更多...</a><br /></td></tr>
+<tr class="separator:a14ee0f6b8c9128e3755bed2bf1cb8869"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac4381dd9e1362454939b78277d2a835f"><td class="memItemLeft" align="right" valign="top"><a id="ac4381dd9e1362454939b78277d2a835f" name="ac4381dd9e1362454939b78277d2a835f"></a>
+virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><b>OnViewportActivated</b> (const <a class="el" href="../../de/d9e/classFWindowActivateEvent.html">FWindowActivateEvent</a> &amp;InActivateEvent)</td></tr>
+<tr class="memdesc:ac4381dd9e1362454939b78277d2a835f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the viewports top level window is being Activated <br /></td></tr>
+<tr class="separator:ac4381dd9e1362454939b78277d2a835f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e6f0755a49a9d02999f7f2c9eb08ade"><td class="memItemLeft" align="right" valign="top"><a id="a9e6f0755a49a9d02999f7f2c9eb08ade" name="a9e6f0755a49a9d02999f7f2c9eb08ade"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>OnViewportClosed</b> ()</td></tr>
+<tr class="memdesc:a9e6f0755a49a9d02999f7f2c9eb08ade"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the viewport has been requested to close. <br /></td></tr>
+<tr class="separator:a9e6f0755a49a9d02999f7f2c9eb08ade"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af112cb6c78640882dd0d6958b6474e1b"><td class="memItemLeft" align="right" valign="top"><a id="af112cb6c78640882dd0d6958b6474e1b" name="af112cb6c78640882dd0d6958b6474e1b"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>OnViewportDeactivated</b> (const <a class="el" href="../../de/d9e/classFWindowActivateEvent.html">FWindowActivateEvent</a> &amp;InActivateEvent)</td></tr>
+<tr class="memdesc:af112cb6c78640882dd0d6958b6474e1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the viewports top level window is being Deactivated <br /></td></tr>
+<tr class="separator:af112cb6c78640882dd0d6958b6474e1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a7db5f84b94b91fc64837017bc902f3"><td class="memItemLeft" align="right" valign="top"><a id="a0a7db5f84b94b91fc64837017bc902f3" name="a0a7db5f84b94b91fc64837017bc902f3"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>RequiresVsync</b> () const =0</td></tr>
+<tr class="memdesc:a0a7db5f84b94b91fc64837017bc902f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the viewport should be vsynced. <br /></td></tr>
+<tr class="separator:a0a7db5f84b94b91fc64837017bc902f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b78bddc74471be035e553aae71dd8dc"><td class="memItemLeft" align="right" valign="top"><a id="a8b78bddc74471be035e553aae71dd8dc" name="a8b78bddc74471be035e553aae71dd8dc"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Tick</b> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;AllottedGeometry, double InCurrentTime, float DeltaTime)</td></tr>
+<tr class="memdesc:a8b78bddc74471be035e553aae71dd8dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs any ticking necessary by this handle <br  />
+ <br /></td></tr>
+<tr class="separator:a8b78bddc74471be035e553aae71dd8dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Viewport implementation interface that is used by SViewport when it needs to draw and processes input. </p>
+<p ><br  />
+ </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ae3e81dffbed8b49c0acc1a53bf3eeb9a" name="ae3e81dffbed8b49c0acc1a53bf3eeb9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3e81dffbed8b49c0acc1a53bf3eeb9a">&#9670;&#160;</a></span>AllowScaling()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISlateViewport::AllowScaling </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the viewport contents should be scaled or not. </p>
+<p >Defaults to true. </p>
+
+</div>
+</div>
+<a id="a6dc6b9752a8d43cdd2283ecf6cdd8941" name="a6dc6b9752a8d43cdd2283ecf6cdd8941"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dc6b9752a8d43cdd2283ecf6cdd8941">&#9670;&#160;</a></span>GetViewportRenderTargetTexture()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual class <a class="el" href="../../dd/dae/classFSlateShaderResource.html">FSlateShaderResource</a> * ISlateViewport::GetViewportRenderTargetTexture </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a slate texture used to draw the rendered viewport in Slate. </p>
+<p ><br  />
+ </p>
+
+<p>在 <a class="el" href="../../dc/d87/classFSceneViewport.html#affe6fe8ff77c842b9021ba57d9cbc0e2">FSceneViewport</a>, <a class="el" href="../../d6/de5/classFMovieViewport.html#a60c1020bde68434f8a1f1f42e721c44e">FMovieViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#adb7b952bd45de834074d28ef6c70f17b">FWebBrowserViewport</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="aa37b86ba30a62f54ccd27dd7d0ff45b6" name="aa37b86ba30a62f54ccd27dd7d0ff45b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa37b86ba30a62f54ccd27dd7d0ff45b6">&#9670;&#160;</a></span>HandleNavigation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISlateViewport::HandleNavigation </td>
+          <td>(</td>
+          <td class="paramtype">const uint32&#160;</td>
+          <td class="paramname"><em>InUserIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../dd/de2/classSWidget.html">SWidget</a> &gt;&#160;</td>
+          <td class="paramname"><em>InDestination</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Give the viewport an opportunity to override the navigation behavior. </p>
+<p >This is called after all the navigation event bubbling is complete and we know a destination.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InDestination</td><td>The destination widget </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>whether we handled the navigation </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#aae0b2066284577087ea92fd1fc6e91b4">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a2facfcb0e61490377b4f44c8a2b663a2" name="a2facfcb0e61490377b4f44c8a2b663a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2facfcb0e61490377b4f44c8a2b663a2">&#9670;&#160;</a></span>OnAnalogValueChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnAnalogValueChanged </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d56/structFAnalogInputEvent.html">FAnalogInputEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InAnalogInputEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when an analog value changes on a button that supports analog </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MyGeometry</td><td>The Geometry of the widget receiving the event </td></tr>
+    <tr><td class="paramname">InAnalogInputEvent</td><td>Analog input event </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns whether the event was handled, along with other possible actions </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a811b647cd5afcdc5c4c4ff8022ecbe32">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a73dae03de7a55b1fe7c7188f7bb73a80" name="a73dae03de7a55b1fe7c7188f7bb73a80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73dae03de7a55b1fe7c7188f7bb73a80">&#9670;&#160;</a></span>OnCursorQuery()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../dc/d33/classFCursorReply.html">FCursorReply</a> ISlateViewport::OnCursorQuery </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>CursorEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when Slate needs to know what the mouse cursor should be. </p>
+<dl class="section return"><dt>返回</dt><dd><a class="el" href="../../dc/d33/classFCursorReply.html#aed4d84f85e822e8cf322323b2585cc04" title="Makes a NULL response meaning no prefersce.">FCursorReply::Unhandled()</a> if the event is not handled; <a class="el" href="../../dc/d33/classFCursorReply.html#aff154a073e2aeef0e76a3d36c9a5a421" title="Respond with a specific cursor.">FCursorReply::Cursor()</a> otherwise. </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a2d983f6a3f42cd9e00385a0d0b64c421">FSceneViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#ac9a236bb9708ae10fc32492b857b8dd6">FWebBrowserViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="ad7e6c589ca54eb7a699749fc6ca91ba3" name="ad7e6c589ca54eb7a699749fc6ca91ba3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7e6c589ca54eb7a699749fc6ca91ba3">&#9670;&#160;</a></span>OnDrawViewport()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ISlateViewport::OnDrawViewport </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>AllottedGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../db/d16/classFSlateRect.html">FSlateRect</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyCullingRect</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">class <a class="el" href="../../d0/d2e/classFSlateWindowElementList.html">FSlateWindowElementList</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutDrawElements</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>LayerId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/d09/classFWidgetStyle.html">FWidgetStyle</a> &amp;&#160;</td>
+          <td class="paramname"><em>InWidgetStyle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bParentEnabled</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by Slate when the viewport widget is drawn Implementers of this interface can use this method to perform custom per draw functionality. </p>
+<p >This is only called if the widget is visible</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">AllottedGeometry</td><td>The geometry of the viewport widget </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a355a170561e9767d3d6241d5517cadda">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a414f13e33b236ae2f62f791fec017188" name="a414f13e33b236ae2f62f791fec017188"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a414f13e33b236ae2f62f791fec017188">&#9670;&#160;</a></span>OnFocusLost()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ISlateViewport::OnFocusLost </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/dd4/structFFocusEvent.html">FFocusEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFocusEvent</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when the viewport loses keyboard focus. </p>
+<p ><br  />
+</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFocusEvent</td><td>Information about what caused the viewport to lose focus </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#affb0e692378cede69a5f0df2ad584a2c">FSceneViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#ae5b076bffaed392e6e1b34d77ea1fad7">FWebBrowserViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="af4fa5a3728dc83e63d8012cadc5d1954" name="af4fa5a3728dc83e63d8012cadc5d1954"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4fa5a3728dc83e63d8012cadc5d1954">&#9670;&#160;</a></span>OnFocusReceived()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnFocusReceived </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/dd4/structFFocusEvent.html">FFocusEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFocusEvent</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when the viewport gains keyboard focus. </p>
+<p ><br  />
+</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFocusEvent</td><td>Information about what caused the viewport to gain focus </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a7f56e1f23f4213bf3241753863ee54d4">FSceneViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#a3c6e1d9b6b1b5748418ec73d30f27148">FWebBrowserViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a83c499fdf50f9803b0d929715f16f7f6" name="a83c499fdf50f9803b0d929715f16f7f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83c499fdf50f9803b0d929715f16f7f6">&#9670;&#160;</a></span>OnKeyChar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnKeyChar </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d1/dac/structFCharacterEvent.html">FCharacterEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InCharacterEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by Slate when a character key is pressed while the viewport has focus </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MyGeometry</td><td>Information about the location and size of the viewport </td></tr>
+    <tr><td class="paramname">MouseEvent</td><td>Information about the character that was pressed</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the event was handled along with possible requests for the system to take action. </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a2b3466174bb72a30d46f0f8a7c0c7345">FSceneViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#a2f4009d8fdccbb57c031f0833f9f08a5">FWebBrowserViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a08edb6def1cbe6874709323d00df406a" name="a08edb6def1cbe6874709323d00df406a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08edb6def1cbe6874709323d00df406a">&#9670;&#160;</a></span>OnKeyDown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnKeyDown </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/d7d/structFKeyEvent.html">FKeyEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InKeyEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by Slate when a key is pressed inside the viewport </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MyGeometry</td><td>Information about the location and size of the viewport </td></tr>
+    <tr><td class="paramname">MouseEvent</td><td>Information about the key event</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the event was handled along with possible requests for the system to take action. </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a0eaa3af5ff6bd203fe013aa05ca8c51f">FSceneViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#ab7751cbdfdcc8a2f2ebd69ff749e5e3c">FWebBrowserViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a7dc4ded2e8468e4ad1d43080c70e8a5c" name="a7dc4ded2e8468e4ad1d43080c70e8a5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7dc4ded2e8468e4ad1d43080c70e8a5c">&#9670;&#160;</a></span>OnKeyUp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnKeyUp </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/d7d/structFKeyEvent.html">FKeyEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InKeyEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by Slate when a key is released inside the viewport </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MyGeometry</td><td>Information about the location and size of the viewport </td></tr>
+    <tr><td class="paramname">MouseEvent</td><td>Information about the key event</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the event was handled along with possible requests for the system to take action. </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#ac47c523e021a709b932fb5b53219db81">FSceneViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#af459645bbff5d626da933fc4f0affebd">FWebBrowserViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a73d7c04bc73989fbdd0ddc1a64ae415c" name="a73d7c04bc73989fbdd0ddc1a64ae415c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73d7c04bc73989fbdd0ddc1a64ae415c">&#9670;&#160;</a></span>OnMapCursor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d7/d70/structTOptional.html">TOptional</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../dd/de2/classSWidget.html">SWidget</a> &gt; &gt; ISlateViewport::OnMapCursor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dc/d33/classFCursorReply.html">FCursorReply</a> &amp;&#160;</td>
+          <td class="paramname"><em>CursorReply</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>After OnCursorQuery has specified a cursor type the system asks each widget under the mouse to map that cursor to a widget. </p>
+<p >This event is bubbled.</p>
+<dl class="section return"><dt>返回</dt><dd>TOptional&lt;TSharedRef&lt;SWidget&gt;&gt;() if you don't have a mapping otherwise return the Widget to show. </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a21a6398d09d8a4e6913ff3eb75f19450">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a3cd2faffb76db73be9b35388cb271c91" name="a3cd2faffb76db73be9b35388cb271c91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cd2faffb76db73be9b35388cb271c91">&#9670;&#160;</a></span>OnMotionDetected()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnMotionDetected </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dc/d17/structFMotionEvent.html">FMotionEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InMotionEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when motion is detected (controller or device) e.g. </p>
+<p >Someone tilts or shakes their controller.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InMotionEvent</td><td>The motion event generated </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a3ad6d5ee5a79decf88fca245addc29a3">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="aa92962bcbacfe067855e9082dcbf4ad5" name="aa92962bcbacfe067855e9082dcbf4ad5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa92962bcbacfe067855e9082dcbf4ad5">&#9670;&#160;</a></span>OnMouseButtonDoubleClick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnMouseButtonDoubleClick </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>InMyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InMouseEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by Slate when the mouse wheel is used inside the viewport </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MyGeometry</td><td>Information about the location and size of the viewport </td></tr>
+    <tr><td class="paramname">MouseEvent</td><td>Information about the mouse event</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the event was handled along with possible requests for the system to take action. </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a305eeb4b1dfa0ec75d1efda3655889eb">FSceneViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#ad3f65e9d23c4c2b54326d45f15578db7">FWebBrowserViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a35139129dd919843cce3474ec9800cef" name="a35139129dd919843cce3474ec9800cef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35139129dd919843cce3474ec9800cef">&#9670;&#160;</a></span>OnMouseButtonDown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnMouseButtonDown </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>MouseEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by Slate when a mouse button is pressed inside the viewport </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MyGeometry</td><td>Information about the location and size of the viewport </td></tr>
+    <tr><td class="paramname">MouseEvent</td><td>Information about the mouse event</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the event was handled along with possible requests for the system to take action. </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a5c7cad3b2b565d5e2adbc428d7dacec1">FSceneViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#a4782be6930f6ca70693bc7d8e6497435">FWebBrowserViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a122dcb6838c79348663988e75c94cecc" name="a122dcb6838c79348663988e75c94cecc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a122dcb6838c79348663988e75c94cecc">&#9670;&#160;</a></span>OnMouseButtonUp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnMouseButtonUp </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>MouseEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by Slate when a mouse button is released inside the viewport </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MyGeometry</td><td>Information about the location and size of the viewport </td></tr>
+    <tr><td class="paramname">MouseEvent</td><td>Information about the mouse event</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the event was handled along with possible requests for the system to take action. </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a3c68ebc4bbf52f2aabcb9dc0f8366ab8">FSceneViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#a5ac112260c56e973fa893e7e0cebbe16">FWebBrowserViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a87c9306a74cd9a004fe770edcdd92234" name="a87c9306a74cd9a004fe770edcdd92234"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87c9306a74cd9a004fe770edcdd92234">&#9670;&#160;</a></span>OnMouseMove()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnMouseMove </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>MouseEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by Slate when a mouse button is released inside the viewport </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MyGeometry</td><td>Information about the location and size of the viewport </td></tr>
+    <tr><td class="paramname">MouseEvent</td><td>Information about the mouse event</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the event was handled along with possible requests for the system to take action. </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a0c04f8ab32e7055766dd0b2847f76666">FSceneViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#a758dbe0ef2c17ed776c9fc675da2c8bf">FWebBrowserViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a7478ed2b97a0b369a6fb762a00b3d8b5" name="a7478ed2b97a0b369a6fb762a00b3d8b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7478ed2b97a0b369a6fb762a00b3d8b5">&#9670;&#160;</a></span>OnMouseWheel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnMouseWheel </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>MouseEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by Slate when the mouse wheel is used inside the viewport </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MyGeometry</td><td>Information about the location and size of the viewport </td></tr>
+    <tr><td class="paramname">MouseEvent</td><td>Information about the mouse event</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the event was handled along with possible requests for the system to take action. </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a9ab58557bd60d8d9f8a5219b20854f5a">FSceneViewport</a> , 以及 <a class="el" href="../../d6/d11/classFWebBrowserViewport.html#ae45fef1869f194b05da929c19f570245">FWebBrowserViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="ad0d2addd2cc4719f85759d0ebc2545ad" name="ad0d2addd2cc4719f85759d0ebc2545ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0d2addd2cc4719f85759d0ebc2545ad">&#9670;&#160;</a></span>OnNavigation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/d71/classFNavigationReply.html">FNavigationReply</a> ISlateViewport::OnNavigation </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d5b/structFNavigationEvent.html">FNavigationEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InNavigationEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when navigation is requested e.g. </p>
+<p >Left Joystick, Direction Pad, Arrow Keys can generate navigation events.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InNavigationEvent</td><td>The navigation event generated </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2b89c01a8b214f6ce24a96014650c6fc" name="a2b89c01a8b214f6ce24a96014650c6fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b89c01a8b214f6ce24a96014650c6fc">&#9670;&#160;</a></span>OnQueryPopupMethod()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d3/d3c/classFPopupMethodReply.html">FPopupMethodReply</a> ISlateViewport::OnQueryPopupMethod </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called to figure out whether we can make new windows for popups within this viewport. </p>
+<p >Making windows allows us to have popups that go outside the parent window, but cannot be used in fullscreen and do not have per-pixel alpha. </p>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#ac5e6de371879d33a9c36811fc6d8b944">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="afdded1da7f088b05de27a8ca4040fa50" name="afdded1da7f088b05de27a8ca4040fa50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdded1da7f088b05de27a8ca4040fa50">&#9670;&#160;</a></span>OnQueryShowFocus()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d7/d70/structTOptional.html">TOptional</a>&lt; bool &gt; ISlateViewport::OnQueryShowFocus </td>
+          <td>(</td>
+          <td class="paramtype">const EFocusCause&#160;</td>
+          <td class="paramname"><em>InFocusCause</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called to determine if we should render the focus brush. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFocusCause</td><td>The cause of focus </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a30637931b73799ea5f641797acf3323a">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a2895d1ee771b57e56824e3c120fc3944" name="a2895d1ee771b57e56824e3c120fc3944"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2895d1ee771b57e56824e3c120fc3944">&#9670;&#160;</a></span>OnRequestWindowClose()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnRequestWindowClose </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when the top level window associated with the viewport has been requested to close. </p>
+<p >At this point, the viewport has not been closed and the operation may be canceled. This may not called from PIE, Editor Windows, on consoles, or before the game ends from other methods. This is only when the platform specific window is closed.</p>
+<dl class="section return"><dt>返回</dt><dd><a class="el" href="../../d1/d93/classFReply.html#af1dc4382b4be21e68dfe6454f34c791f" title="An event should return a FReply::Handled() to let the system know that an event was handled.">FReply::Handled</a> if the close event was consumed (and the window should remain open). </dd></dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a7fd26d9bb6fe9a0eea587a70bd2ab55b">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="ac3649552312a0a692165837b2adb13da" name="ac3649552312a0a692165837b2adb13da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3649552312a0a692165837b2adb13da">&#9670;&#160;</a></span>OnTouchEnded()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnTouchEnded </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InTouchEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a touchpad touch is ended (finger lifted) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ControllerEvent</td><td>The controller event generated </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a72fdadaf5bdf553cfd0c08d867a35a42">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="ae3f022c6c8f176d596331c98cc130745" name="ae3f022c6c8f176d596331c98cc130745"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3f022c6c8f176d596331c98cc130745">&#9670;&#160;</a></span>OnTouchFirstMove()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnTouchFirstMove </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InTouchEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a touchpad touch has first moved after initial press </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ControllerEvent</td><td>The controller event generated </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#aa45128d45dd9a03fcb5bd5cd88892670">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="adbfbf152c752988df9c610ee54ea6f55" name="adbfbf152c752988df9c610ee54ea6f55"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbfbf152c752988df9c610ee54ea6f55">&#9670;&#160;</a></span>OnTouchForceChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnTouchForceChanged </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InTouchEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a touchpad touch force changes, but may or may not have moved </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ControllerEvent</td><td>The controller event generated </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#ae1e8655138b124536d4cfcb4929030e7">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a08264f47b38aeb63dde9e4cbb21f2a43" name="a08264f47b38aeb63dde9e4cbb21f2a43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08264f47b38aeb63dde9e4cbb21f2a43">&#9670;&#160;</a></span>OnTouchGesture()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnTouchGesture </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InGestureEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called on a touchpad gesture event </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InGestureEvent</td><td>The touch event generated </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a378e9ea86e6aab8f45ce1b21f07d6fa4">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="ad804a31fbbc7f9cd435636afc545a93d" name="ad804a31fbbc7f9cd435636afc545a93d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad804a31fbbc7f9cd435636afc545a93d">&#9670;&#160;</a></span>OnTouchMoved()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnTouchMoved </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InTouchEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a touchpad touch is moved (finger moved) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ControllerEvent</td><td>The controller event generated </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#a633f5e43e20666759bd7939f0ca4dcef">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<a id="a14ee0f6b8c9128e3755bed2bf1cb8869" name="a14ee0f6b8c9128e3755bed2bf1cb8869"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14ee0f6b8c9128e3755bed2bf1cb8869">&#9670;&#160;</a></span>OnTouchStarted()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/d93/classFReply.html">FReply</a> ISlateViewport::OnTouchStarted </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>MyGeometry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;&#160;</td>
+          <td class="paramname"><em>InTouchEvent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a touchpad touch is started (finger down) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ControllerEvent</td><td>The controller event generated </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../dc/d87/classFSceneViewport.html#aa14aa9706f34c1601a85cafef54f5555">FSceneViewport</a> 重载.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>RenderingCommon.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

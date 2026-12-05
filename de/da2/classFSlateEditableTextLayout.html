@@ -1,0 +1,644 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FSlateEditableTextLayout类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../d8/da6/classFSlateEditableTextLayout-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FSlateEditableTextLayout类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Class to handle the cached layout of SEditableText/SMultiLineEditableText by proxying around a FTextLayout  
+ <a href="../../de/da2/classFSlateEditableTextLayout.html#details">更多...</a></p>
+
+<p><code>#include &lt;SlateEditableTextLayout.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a8ab7949819e008b84f4c4b272c08357d"><td class="memItemLeft" align="right" valign="top"><a id="a8ab7949819e008b84f4c4b272c08357d" name="a8ab7949819e008b84f4c4b272c08357d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AdvanceSearch</b> (const bool InReverse=false)</td></tr>
+<tr class="memdesc:a8ab7949819e008b84f4c4b272c08357d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advance the current search to the next match (does nothing if not currently searching) <br /></td></tr>
+<tr class="separator:a8ab7949819e008b84f4c4b272c08357d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a77ee7760c95ad28a0245b9a53d577819"><td class="memItemLeft" align="right" valign="top"><a id="a77ee7760c95ad28a0245b9a53d577819" name="a77ee7760c95ad28a0245b9a53d577819"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>AnyTextSelected</b> () const</td></tr>
+<tr class="memdesc:a77ee7760c95ad28a0245b9a53d577819"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query to see if any text is selected within the document <br /></td></tr>
+<tr class="separator:a77ee7760c95ad28a0245b9a53d577819"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa78c1dd66d6fdcdf67355ecf90da0efe"><td class="memItemLeft" align="right" valign="top"><a id="aa78c1dd66d6fdcdf67355ecf90da0efe" name="aa78c1dd66d6fdcdf67355ecf90da0efe"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ApplyToSelection</b> (const FRunInfo &amp;InRunInfo, const <a class="el" href="../../da/d78/structFTextBlockStyle.html">FTextBlockStyle</a> &amp;InStyle)</td></tr>
+<tr class="memdesc:aa78c1dd66d6fdcdf67355ecf90da0efe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply the given style to the currently selected text (or insert a new run at the current cursor position if no text is selected) <br /></td></tr>
+<tr class="separator:aa78c1dd66d6fdcdf67355ecf90da0efe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e157aaee8497aea39c1b94bff901fe5"><td class="memItemLeft" align="right" valign="top"><a id="a1e157aaee8497aea39c1b94bff901fe5" name="a1e157aaee8497aea39c1b94bff901fe5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>BeginEditTransation</b> ()</td></tr>
+<tr class="memdesc:a1e157aaee8497aea39c1b94bff901fe5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to begin an undoable editable text transaction <br /></td></tr>
+<tr class="separator:a1e157aaee8497aea39c1b94bff901fe5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a79b691ae5c51c187467da749baab1aec"><td class="memItemLeft" align="right" valign="top"><a id="a79b691ae5c51c187467da749baab1aec" name="a79b691ae5c51c187467da749baab1aec"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>BeginSearch</b> (const FText &amp;InSearchText, const <a class="el" href="../../d5/d55/namespaceESearchCase.html#a7afb48e1e5976046a160b5180cb3ea42">ESearchCase::Type</a> InSearchCase=<a class="el" href="../../d5/d55/namespaceESearchCase.html#a7afb48e1e5976046a160b5180cb3ea42a35f2ba1f9592444701622e9b14ec4df0">ESearchCase::IgnoreCase</a>, const bool InReverse=false)</td></tr>
+<tr class="memdesc:a79b691ae5c51c187467da749baab1aec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Begin a new text search (this is called automatically when BoundSearchText changes) <br /></td></tr>
+<tr class="separator:a79b691ae5c51c187467da749baab1aec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a57e54640317dbeeec53c2adc720178d7"><td class="memItemLeft" align="right" valign="top"><a id="a57e54640317dbeeec53c2adc720178d7" name="a57e54640317dbeeec53c2adc720178d7"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanExecuteCopy</b> () const</td></tr>
+<tr class="memdesc:a57e54640317dbeeec53c2adc720178d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we able to copy the currently selected text? <br /></td></tr>
+<tr class="separator:a57e54640317dbeeec53c2adc720178d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c159a09bd36e8e95abc06ab59362622"><td class="memItemLeft" align="right" valign="top"><a id="a6c159a09bd36e8e95abc06ab59362622" name="a6c159a09bd36e8e95abc06ab59362622"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanExecuteCut</b> () const</td></tr>
+<tr class="memdesc:a6c159a09bd36e8e95abc06ab59362622"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we able to cut the currently selected text? <br /></td></tr>
+<tr class="separator:a6c159a09bd36e8e95abc06ab59362622"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a293389f31cacd74f7249b50fce718ad2"><td class="memItemLeft" align="right" valign="top"><a id="a293389f31cacd74f7249b50fce718ad2" name="a293389f31cacd74f7249b50fce718ad2"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanExecuteDelete</b> () const</td></tr>
+<tr class="memdesc:a293389f31cacd74f7249b50fce718ad2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we able to delete the currently selected text? <br /></td></tr>
+<tr class="separator:a293389f31cacd74f7249b50fce718ad2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33d5e87391bba59c87531202ecd1c48c"><td class="memItemLeft" align="right" valign="top"><a id="a33d5e87391bba59c87531202ecd1c48c" name="a33d5e87391bba59c87531202ecd1c48c"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanExecutePaste</b> () const</td></tr>
+<tr class="memdesc:a33d5e87391bba59c87531202ecd1c48c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we able to paste the text from the clipboard into this document? <br /></td></tr>
+<tr class="separator:a33d5e87391bba59c87531202ecd1c48c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa3224b847ceba5386eab7f7019384c45"><td class="memItemLeft" align="right" valign="top"><a id="aa3224b847ceba5386eab7f7019384c45" name="aa3224b847ceba5386eab7f7019384c45"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanExecuteRedo</b> () const</td></tr>
+<tr class="memdesc:aa3224b847ceba5386eab7f7019384c45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we currently able to execute a redo action? <br /></td></tr>
+<tr class="separator:aa3224b847ceba5386eab7f7019384c45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afced36ed04baf0dd416353ad29400090"><td class="memItemLeft" align="right" valign="top"><a id="afced36ed04baf0dd416353ad29400090" name="afced36ed04baf0dd416353ad29400090"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanExecuteSelectAll</b> () const</td></tr>
+<tr class="memdesc:afced36ed04baf0dd416353ad29400090"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we able to execute the "Select All" command? <br /></td></tr>
+<tr class="separator:afced36ed04baf0dd416353ad29400090"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb655c7885ad3c0f1cda45d6a5a58e81"><td class="memItemLeft" align="right" valign="top"><a id="abb655c7885ad3c0f1cda45d6a5a58e81" name="abb655c7885ad3c0f1cda45d6a5a58e81"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanExecuteUndo</b> () const</td></tr>
+<tr class="memdesc:abb655c7885ad3c0f1cda45d6a5a58e81"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we currently able to execute an undo action? <br /></td></tr>
+<tr class="separator:abb655c7885ad3c0f1cda45d6a5a58e81"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46516df395bec50e15abea0e452d7dcc"><td class="memItemLeft" align="right" valign="top"><a id="a46516df395bec50e15abea0e452d7dcc" name="a46516df395bec50e15abea0e452d7dcc"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearSelection</b> ()</td></tr>
+<tr class="memdesc:a46516df395bec50e15abea0e452d7dcc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the active text selection <br /></td></tr>
+<tr class="separator:a46516df395bec50e15abea0e452d7dcc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a144a7291aa3b0a0747dd6364cd70ed98"><td class="memItemLeft" align="right" valign="top"><a id="a144a7291aa3b0a0747dd6364cd70ed98" name="a144a7291aa3b0a0747dd6364cd70ed98"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearUndoStates</b> ()</td></tr>
+<tr class="memdesc:a144a7291aa3b0a0747dd6364cd70ed98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the current undo stack <br /></td></tr>
+<tr class="separator:a144a7291aa3b0a0747dd6364cd70ed98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ea2dc6dece25b6373ae14479066c909"><td class="memItemLeft" align="right" valign="top"><a id="a4ea2dc6dece25b6373ae14479066c909" name="a4ea2dc6dece25b6373ae14479066c909"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CopySelectedTextToClipboard</b> ()</td></tr>
+<tr class="memdesc:a4ea2dc6dece25b6373ae14479066c909"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy the currently selected text and place it on the clipboard <br /></td></tr>
+<tr class="separator:a4ea2dc6dece25b6373ae14479066c909"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a189b9ae2d47d86962c5c2ac92af69a06"><td class="memItemLeft" align="right" valign="top"><a id="a189b9ae2d47d86962c5c2ac92af69a06" name="a189b9ae2d47d86962c5c2ac92af69a06"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CutSelectedTextToClipboard</b> ()</td></tr>
+<tr class="memdesc:a189b9ae2d47d86962c5c2ac92af69a06"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cut the currently selected text and place it on the clipboard <br /></td></tr>
+<tr class="separator:a189b9ae2d47d86962c5c2ac92af69a06"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0355197e76cf2e3801d0e5d9a8590018"><td class="memItemLeft" align="right" valign="top"><a id="a0355197e76cf2e3801d0e5d9a8590018" name="a0355197e76cf2e3801d0e5d9a8590018"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>DeleteSelectedText</b> ()</td></tr>
+<tr class="memdesc:a0355197e76cf2e3801d0e5d9a8590018"><td class="mdescLeft">&#160;</td><td class="mdescRight">Delete any currently selected text <br /></td></tr>
+<tr class="separator:a0355197e76cf2e3801d0e5d9a8590018"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3aa40390e04bd9b481be31f7ca472107"><td class="memItemLeft" align="right" valign="top"><a id="a3aa40390e04bd9b481be31f7ca472107" name="a3aa40390e04bd9b481be31f7ca472107"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>EndEditTransaction</b> ()</td></tr>
+<tr class="memdesc:a3aa40390e04bd9b481be31f7ca472107"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to end an undoable editable text transaction <br /></td></tr>
+<tr class="separator:a3aa40390e04bd9b481be31f7ca472107"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9043a75dec29cdce9c489d7b8849bc83"><td class="memItemLeft" align="right" valign="top"><a id="a9043a75dec29cdce9c489d7b8849bc83" name="a9043a75dec29cdce9c489d7b8849bc83"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ForceRefreshTextLayout</b> (const FText &amp;CurrentText)</td></tr>
+<tr class="memdesc:a9043a75dec29cdce9c489d7b8849bc83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force the text layout to be updated from the marshaller <br /></td></tr>
+<tr class="separator:a9043a75dec29cdce9c489d7b8849bc83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aff84aa5c0c8fbd427d212bdb52b88925"><td class="memItemLeft" align="right" valign="top"><a id="aff84aa5c0c8fbd427d212bdb52b88925" name="aff84aa5c0c8fbd427d212bdb52b88925"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetAutoWrapText</b> () const</td></tr>
+<tr class="memdesc:aff84aa5c0c8fbd427d212bdb52b88925"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether or not we are auto wrapping text <br /></td></tr>
+<tr class="separator:aff84aa5c0c8fbd427d212bdb52b88925"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f94e75f1df39cb9c93b51dfbafb4ec1"><td class="memItemLeft" align="right" valign="top"><a id="a6f94e75f1df39cb9c93b51dfbafb4ec1" name="a6f94e75f1df39cb9c93b51dfbafb4ec1"></a>
+TCHAR&#160;</td><td class="memItemRight" valign="bottom"><b>GetCharacterAt</b> (const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;Location) const</td></tr>
+<tr class="memdesc:a6f94e75f1df39cb9c93b51dfbafb4ec1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the character at Location <br /></td></tr>
+<tr class="separator:a6f94e75f1df39cb9c93b51dfbafb4ec1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af65c7e0242f9edbe1f6b89a1928a4afb"><td class="memItemLeft" align="right" valign="top"><a id="af65c7e0242f9edbe1f6b89a1928a4afb" name="af65c7e0242f9edbe1f6b89a1928a4afb"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>GetComputedWrappingWidth</b> () const</td></tr>
+<tr class="memdesc:af65c7e0242f9edbe1f6b89a1928a4afb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the computed wrap location for this layout <br /></td></tr>
+<tr class="separator:af65c7e0242f9edbe1f6b89a1928a4afb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a77aea11696e7bb6f9353827d920cb5c4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/da2/classFSlateEditableTextLayout.html#a77aea11696e7bb6f9353827d920cb5c4">GetCurrentTextLine</a> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutTextLine) const</td></tr>
+<tr class="memdesc:a77aea11696e7bb6f9353827d920cb5c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fill OutTextLine with the text line where the current cursor location is at  <a href="../../de/da2/classFSlateEditableTextLayout.html#a77aea11696e7bb6f9353827d920cb5c4">更多...</a><br /></td></tr>
+<tr class="separator:a77aea11696e7bb6f9353827d920cb5c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0131f0f669bba903170186fcf0e30f55"><td class="memItemLeft" align="right" valign="top"><a id="a0131f0f669bba903170186fcf0e30f55" name="a0131f0f669bba903170186fcf0e30f55"></a>
+FText&#160;</td><td class="memItemRight" valign="bottom"><b>GetEditableText</b> () const</td></tr>
+<tr class="memdesc:a0131f0f669bba903170186fcf0e30f55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the current editable text for this text block Note: We don't store text in this form (it's stored as lines in the text layout) so every call to this function has to reconstruct it <br /></td></tr>
+<tr class="separator:a0131f0f669bba903170186fcf0e30f55"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a943980bfb147f3c81cba34e983eedef9"><td class="memItemLeft" align="right" valign="top"><a id="a943980bfb147f3c81cba34e983eedef9" name="a943980bfb147f3c81cba34e983eedef9"></a>
+FText&#160;</td><td class="memItemRight" valign="bottom"><b>GetPlainText</b> () const</td></tr>
+<tr class="memdesc:a943980bfb147f3c81cba34e983eedef9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the plain text string without rich-text formatting <br /></td></tr>
+<tr class="separator:a943980bfb147f3c81cba34e983eedef9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb7c12e7ab02bb52b0acdf9162b7ff58"><td class="memItemLeft" align="right" valign="top"><a id="adb7c12e7ab02bb52b0acdf9162b7ff58" name="adb7c12e7ab02bb52b0acdf9162b7ff58"></a>
+<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; const IRun &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetRunUnderCursor</b> () const</td></tr>
+<tr class="memdesc:adb7c12e7ab02bb52b0acdf9162b7ff58"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the run currently under the cursor, or null if there is no run currently under the cursor <br /></td></tr>
+<tr class="separator:adb7c12e7ab02bb52b0acdf9162b7ff58"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab3f8026edcb7ae95eafaad16972fe080"><td class="memItemLeft" align="right" valign="top"><a id="ab3f8026edcb7ae95eafaad16972fe080" name="ab3f8026edcb7ae95eafaad16972fe080"></a>
+<a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetScrollOffset</b> () const</td></tr>
+<tr class="memdesc:ab3f8026edcb7ae95eafaad16972fe080"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the absolute scroll offset value <br /></td></tr>
+<tr class="separator:ab3f8026edcb7ae95eafaad16972fe080"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85772979a86551cb6dcb73facf65d2ff"><td class="memItemLeft" align="right" valign="top"><a id="a85772979a86551cb6dcb73facf65d2ff" name="a85772979a86551cb6dcb73facf65d2ff"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; const IRun &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetSelectedRuns</b> () const</td></tr>
+<tr class="memdesc:a85772979a86551cb6dcb73facf65d2ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the runs currently that are current selected, some of which may be only partially selected <br /></td></tr>
+<tr class="separator:a85772979a86551cb6dcb73facf65d2ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9be8310261b866340f44e1f62395492a"><td class="memItemLeft" align="right" valign="top"><a id="a9be8310261b866340f44e1f62395492a" name="a9be8310261b866340f44e1f62395492a"></a>
+FText&#160;</td><td class="memItemRight" valign="bottom"><b>GetSelectedText</b> () const</td></tr>
+<tr class="memdesc:a9be8310261b866340f44e1f62395492a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the currently selected text <br /></td></tr>
+<tr class="separator:a9be8310261b866340f44e1f62395492a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:accda250a5fa4ce3513aedffb2da936d3"><td class="memItemLeft" align="right" valign="top"><a id="accda250a5fa4ce3513aedffb2da936d3" name="accda250a5fa4ce3513aedffb2da936d3"></a>
+<a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../df/d44/classITextInputMethodContext.html">ITextInputMethodContext</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetTextInputMethodContext</b> () const</td></tr>
+<tr class="memdesc:accda250a5fa4ce3513aedffb2da936d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the IME context for this text layout <br /></td></tr>
+<tr class="separator:accda250a5fa4ce3513aedffb2da936d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9eed0cf65ff8b720d053ff5a72441991"><td class="memItemLeft" align="right" valign="top"><a id="a9eed0cf65ff8b720d053ff5a72441991" name="a9eed0cf65ff8b720d053ff5a72441991"></a>
+<a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; IVirtualKeyboardEntry &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetVirtualKeyboardEntry</b> () const</td></tr>
+<tr class="memdesc:a9eed0cf65ff8b720d053ff5a72441991"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the virtual keyboard handler for this text layout <br /></td></tr>
+<tr class="separator:a9eed0cf65ff8b720d053ff5a72441991"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a238a939be5352ae0f05fe24a8226d564"><td class="memItemLeft" align="right" valign="top"><a id="a238a939be5352ae0f05fe24a8226d564" name="a238a939be5352ae0f05fe24a8226d564"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>GoTo</b> (const ETextLocation NewLocation)</td></tr>
+<tr class="memdesc:a238a939be5352ae0f05fe24a8226d564"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move the cursor specified location <br /></td></tr>
+<tr class="separator:a238a939be5352ae0f05fe24a8226d564"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36a95d2413f21fe3043ceddccef4232a"><td class="memItemLeft" align="right" valign="top"><a id="a36a95d2413f21fe3043ceddccef4232a" name="a36a95d2413f21fe3043ceddccef4232a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>GoTo</b> (const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;NewLocation)</td></tr>
+<tr class="memdesc:a36a95d2413f21fe3043ceddccef4232a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move the cursor to the given location in the document (will also scroll to this point) <br /></td></tr>
+<tr class="separator:a36a95d2413f21fe3043ceddccef4232a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af98a33bcd701bc09c11ee869184d56fb"><td class="memItemLeft" align="right" valign="top"><a id="af98a33bcd701bc09c11ee869184d56fb" name="af98a33bcd701bc09c11ee869184d56fb"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HandleBackspace</b> ()</td></tr>
+<tr class="memdesc:af98a33bcd701bc09c11ee869184d56fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle a backspace action acting on the current selection or at the cursor position <br /></td></tr>
+<tr class="separator:af98a33bcd701bc09c11ee869184d56fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae062f73869ad053f88563e81121d286d"><td class="memItemLeft" align="right" valign="top"><a id="ae062f73869ad053f88563e81121d286d" name="ae062f73869ad053f88563e81121d286d"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HandleCarriageReturn</b> (bool isRepeat)</td></tr>
+<tr class="memdesc:ae062f73869ad053f88563e81121d286d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle a carriage return action acting on the current selection or at the cursor position <br /></td></tr>
+<tr class="separator:ae062f73869ad053f88563e81121d286d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa008e3c31ac4190c636213c5fd293892"><td class="memItemLeft" align="right" valign="top"><a id="aa008e3c31ac4190c636213c5fd293892" name="aa008e3c31ac4190c636213c5fd293892"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HandleDelete</b> ()</td></tr>
+<tr class="memdesc:aa008e3c31ac4190c636213c5fd293892"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle a delete action acting on the current selection or at the cursor position <br /></td></tr>
+<tr class="separator:aa008e3c31ac4190c636213c5fd293892"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abef63c3a9b5b959436f2deb316f9836a"><td class="memItemLeft" align="right" valign="top"><a id="abef63c3a9b5b959436f2deb316f9836a" name="abef63c3a9b5b959436f2deb316f9836a"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HandleEscape</b> ()</td></tr>
+<tr class="memdesc:abef63c3a9b5b959436f2deb316f9836a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle an escape action acting on the current selection <br /></td></tr>
+<tr class="separator:abef63c3a9b5b959436f2deb316f9836a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e6ec2e5867af5adc9d99f54885e86c9"><td class="memItemLeft" align="right" valign="top"><a id="a8e6ec2e5867af5adc9d99f54885e86c9" name="a8e6ec2e5867af5adc9d99f54885e86c9"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HandleFocusLost</b> (const <a class="el" href="../../d8/dd4/structFFocusEvent.html">FFocusEvent</a> &amp;InFocusEvent)</td></tr>
+<tr class="memdesc:a8e6ec2e5867af5adc9d99f54885e86c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when our parent widget loses focus <br /></td></tr>
+<tr class="separator:a8e6ec2e5867af5adc9d99f54885e86c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a32173e5741f9dcceaf2141db378bf5a0"><td class="memItemLeft" align="right" valign="top"><a id="a32173e5741f9dcceaf2141db378bf5a0" name="a32173e5741f9dcceaf2141db378bf5a0"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HandleFocusReceived</b> (const <a class="el" href="../../d8/dd4/structFFocusEvent.html">FFocusEvent</a> &amp;InFocusEvent)</td></tr>
+<tr class="memdesc:a32173e5741f9dcceaf2141db378bf5a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when our parent widget receives focus <br /></td></tr>
+<tr class="separator:a32173e5741f9dcceaf2141db378bf5a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7a0ac9c48372f52be2da54937fd035d"><td class="memItemLeft" align="right" valign="top"><a id="ae7a0ac9c48372f52be2da54937fd035d" name="ae7a0ac9c48372f52be2da54937fd035d"></a>
+<a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><b>HandleKeyChar</b> (const <a class="el" href="../../d1/dac/structFCharacterEvent.html">FCharacterEvent</a> &amp;InCharacterEvent)</td></tr>
+<tr class="memdesc:ae7a0ac9c48372f52be2da54937fd035d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle an OnKeyChar event from our parent widget <br /></td></tr>
+<tr class="separator:ae7a0ac9c48372f52be2da54937fd035d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b174df71933b565dbf677ebbd0a2534"><td class="memItemLeft" align="right" valign="top"><a id="a9b174df71933b565dbf677ebbd0a2534" name="a9b174df71933b565dbf677ebbd0a2534"></a>
+<a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><b>HandleKeyDown</b> (const <a class="el" href="../../dd/d7d/structFKeyEvent.html">FKeyEvent</a> &amp;InKeyEvent)</td></tr>
+<tr class="memdesc:a9b174df71933b565dbf677ebbd0a2534"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle an OnKeyDown event from our parent widget <br /></td></tr>
+<tr class="separator:a9b174df71933b565dbf677ebbd0a2534"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af1512b82df5b2c85c541d34e692655f1"><td class="memItemLeft" align="right" valign="top"><a id="af1512b82df5b2c85c541d34e692655f1" name="af1512b82df5b2c85c541d34e692655f1"></a>
+<a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><b>HandleKeyUp</b> (const <a class="el" href="../../dd/d7d/structFKeyEvent.html">FKeyEvent</a> &amp;InKeyEvent)</td></tr>
+<tr class="memdesc:af1512b82df5b2c85c541d34e692655f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle an OnKeyUp event from our parent widget <br /></td></tr>
+<tr class="separator:af1512b82df5b2c85c541d34e692655f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcce304cc82b3e6f06f167fe1485800f"><td class="memItemLeft" align="right" valign="top"><a id="adcce304cc82b3e6f06f167fe1485800f" name="adcce304cc82b3e6f06f167fe1485800f"></a>
+<a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><b>HandleMouseButtonDoubleClick</b> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;InMyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;InMouseEvent)</td></tr>
+<tr class="memdesc:adcce304cc82b3e6f06f167fe1485800f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle an OnMouseButtonDoubleClick event from our parent widget <br /></td></tr>
+<tr class="separator:adcce304cc82b3e6f06f167fe1485800f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c9f3504040937fbea87fad99b3fc858"><td class="memItemLeft" align="right" valign="top"><a id="a6c9f3504040937fbea87fad99b3fc858" name="a6c9f3504040937fbea87fad99b3fc858"></a>
+<a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><b>HandleMouseButtonDown</b> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;InMouseEvent)</td></tr>
+<tr class="memdesc:a6c9f3504040937fbea87fad99b3fc858"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle an OnMouseButtonDown event from our parent widget <br /></td></tr>
+<tr class="separator:a6c9f3504040937fbea87fad99b3fc858"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab6a8c3c40d19ac5f53b0d35e0863bf08"><td class="memItemLeft" align="right" valign="top"><a id="ab6a8c3c40d19ac5f53b0d35e0863bf08" name="ab6a8c3c40d19ac5f53b0d35e0863bf08"></a>
+<a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><b>HandleMouseButtonUp</b> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;InMouseEvent)</td></tr>
+<tr class="memdesc:ab6a8c3c40d19ac5f53b0d35e0863bf08"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle an OnMouseButtonUp event from our parent widget <br /></td></tr>
+<tr class="separator:ab6a8c3c40d19ac5f53b0d35e0863bf08"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abee32540f0cf00a7dd9b11de0c720e67"><td class="memItemLeft" align="right" valign="top"><a id="abee32540f0cf00a7dd9b11de0c720e67" name="abee32540f0cf00a7dd9b11de0c720e67"></a>
+<a class="el" href="../../d1/d93/classFReply.html">FReply</a>&#160;</td><td class="memItemRight" valign="bottom"><b>HandleMouseMove</b> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;InMyGeometry, const <a class="el" href="../../dd/db1/structFPointerEvent.html">FPointerEvent</a> &amp;InMouseEvent)</td></tr>
+<tr class="memdesc:abee32540f0cf00a7dd9b11de0c720e67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle an OnMouseMove event from our parent widget <br /></td></tr>
+<tr class="separator:abee32540f0cf00a7dd9b11de0c720e67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae228b94a68211438d0a207c662bcf854"><td class="memItemLeft" align="right" valign="top"><a id="ae228b94a68211438d0a207c662bcf854" name="ae228b94a68211438d0a207c662bcf854"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HandleTypeChar</b> (const TCHAR InChar)</td></tr>
+<tr class="memdesc:ae228b94a68211438d0a207c662bcf854"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to handle a typing a character on the current selection or at the cursor position <br /></td></tr>
+<tr class="separator:ae228b94a68211438d0a207c662bcf854"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4b413cda68bce0f07feed554043f876"><td class="memItemLeft" align="right" valign="top"><a id="af4b413cda68bce0f07feed554043f876" name="af4b413cda68bce0f07feed554043f876"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasTextChangedFromOriginal</b> () const</td></tr>
+<tr class="memdesc:af4b413cda68bce0f07feed554043f876"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether the current text varies from the original <br /></td></tr>
+<tr class="separator:af4b413cda68bce0f07feed554043f876"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd7ce1a9076db13a0fbabad24c92ac76"><td class="memItemLeft" align="right" valign="top"><a id="abd7ce1a9076db13a0fbabad24c92ac76" name="abd7ce1a9076db13a0fbabad24c92ac76"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>InsertRunAtCursor</b> (<a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; IRun &gt; InRun)</td></tr>
+<tr class="memdesc:abd7ce1a9076db13a0fbabad24c92ac76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insert the given run at the current cursor position <br /></td></tr>
+<tr class="separator:abd7ce1a9076db13a0fbabad24c92ac76"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6fe0185a5c0f8e26dc97551c63908ed5"><td class="memItemLeft" align="right" valign="top"><a id="a6fe0185a5c0f8e26dc97551c63908ed5" name="a6fe0185a5c0f8e26dc97551c63908ed5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>InsertTextAtCursor</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InString)</td></tr>
+<tr class="memdesc:a6fe0185a5c0f8e26dc97551c63908ed5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insert the given text at the current cursor position, correctly taking into account new line characters <br /></td></tr>
+<tr class="separator:a6fe0185a5c0f8e26dc97551c63908ed5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6c000fb34884c625af1d520bdf13454"><td class="memItemLeft" align="right" valign="top"><a id="ac6c000fb34884c625af1d520bdf13454" name="ac6c000fb34884c625af1d520bdf13454"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsAtBeginningOfDocument</b> (const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;Location) const</td></tr>
+<tr class="memdesc:ac6c000fb34884c625af1d520bdf13454"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we at the beginning of all the text. <br /></td></tr>
+<tr class="separator:ac6c000fb34884c625af1d520bdf13454"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb24c5a0c17d127eb17d425277dfcb89"><td class="memItemLeft" align="right" valign="top"><a id="afb24c5a0c17d127eb17d425277dfcb89" name="afb24c5a0c17d127eb17d425277dfcb89"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsAtBeginningOfLine</b> (const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;Location) const</td></tr>
+<tr class="memdesc:afb24c5a0c17d127eb17d425277dfcb89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this location the beginning of a line <br /></td></tr>
+<tr class="separator:afb24c5a0c17d127eb17d425277dfcb89"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7cf40587eb56b75f912f88a478d59f5a"><td class="memItemLeft" align="right" valign="top"><a id="a7cf40587eb56b75f912f88a478d59f5a" name="a7cf40587eb56b75f912f88a478d59f5a"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsAtEndOfDocument</b> (const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;Location) const</td></tr>
+<tr class="memdesc:a7cf40587eb56b75f912f88a478d59f5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we at the end of all the text. <br /></td></tr>
+<tr class="separator:a7cf40587eb56b75f912f88a478d59f5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adfc6677297beecf9354aaaa6174633e4"><td class="memItemLeft" align="right" valign="top"><a id="adfc6677297beecf9354aaaa6174633e4" name="adfc6677297beecf9354aaaa6174633e4"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsAtEndOfLine</b> (const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;Location) const</td></tr>
+<tr class="memdesc:adfc6677297beecf9354aaaa6174633e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this location the end of a line. <br /></td></tr>
+<tr class="separator:adfc6677297beecf9354aaaa6174633e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad70d4572ad24ddbbc89719630eeb2e92"><td class="memItemLeft" align="right" valign="top"><a id="ad70d4572ad24ddbbc89719630eeb2e92" name="ad70d4572ad24ddbbc89719630eeb2e92"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsAtWordStart</b> (const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;Location) const</td></tr>
+<tr class="memdesc:ad70d4572ad24ddbbc89719630eeb2e92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we currently at the beginning of a word <br /></td></tr>
+<tr class="separator:ad70d4572ad24ddbbc89719630eeb2e92"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a70916970fe2c8054121d3439c75f76f6"><td class="memItemLeft" align="right" valign="top"><a id="a70916970fe2c8054121d3439c75f76f6" name="a70916970fe2c8054121d3439c75f76f6"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsTextSelectedAt</b> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a> &amp;ScreenSpacePosition) const</td></tr>
+<tr class="memdesc:a70916970fe2c8054121d3439c75f76f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query to see if the text under the given position is currently selected <br /></td></tr>
+<tr class="separator:a70916970fe2c8054121d3439c75f76f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af74f6b1e559bb2e4bd7e016c6a00ae1b"><td class="memItemLeft" align="right" valign="top"><a id="af74f6b1e559bb2e4bd7e016c6a00ae1b" name="af74f6b1e559bb2e4bd7e016c6a00ae1b"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsTextSelectedAt</b> (const <a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a> &amp;InLocalPosition) const</td></tr>
+<tr class="memdesc:af74f6b1e559bb2e4bd7e016c6a00ae1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query to see if the text under the given position is currently selected (the position is local to the text layout space) <br /></td></tr>
+<tr class="separator:af74f6b1e559bb2e4bd7e016c6a00ae1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aead9ef1e03b00deefeb64eaad5d205bd"><td class="memItemLeft" align="right" valign="top"><a id="aead9ef1e03b00deefeb64eaad5d205bd" name="aead9ef1e03b00deefeb64eaad5d205bd"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>JumpTo</b> (ETextLocation JumpLocation, ECursorAction Action)</td></tr>
+<tr class="memdesc:aead9ef1e03b00deefeb64eaad5d205bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Jump the cursor to the given location in the document <br /></td></tr>
+<tr class="separator:aead9ef1e03b00deefeb64eaad5d205bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abac15d1cf1697a2c8922a7286d002f9a"><td class="memItemLeft" align="right" valign="top"><a id="abac15d1cf1697a2c8922a7286d002f9a" name="abac15d1cf1697a2c8922a7286d002f9a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>MakeUndoState</b> (<a class="el" href="../../d8/d13/structSlateEditableTextTypes_1_1FUndoState.html">SlateEditableTextTypes::FUndoState</a> &amp;OutUndoState)</td></tr>
+<tr class="memdesc:abac15d1cf1697a2c8922a7286d002f9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create an undo state that reflects the current state of the document <br /></td></tr>
+<tr class="separator:abac15d1cf1697a2c8922a7286d002f9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afceec5fff2dc57cdf6cfb8fce0082ee2"><td class="memItemLeft" align="right" valign="top"><a id="afceec5fff2dc57cdf6cfb8fce0082ee2" name="afceec5fff2dc57cdf6cfb8fce0082ee2"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>MoveCursor</b> (const <a class="el" href="../../d2/d22/classFMoveCursor.html">FMoveCursor</a> &amp;InArgs)</td></tr>
+<tr class="memdesc:afceec5fff2dc57cdf6cfb8fce0082ee2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move the cursor in the document using the specified move method <br /></td></tr>
+<tr class="separator:afceec5fff2dc57cdf6cfb8fce0082ee2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2087edbb16af089c6aa0005370f3cc03"><td class="memItemLeft" align="right" valign="top"><a id="a2087edbb16af089c6aa0005370f3cc03" name="a2087edbb16af089c6aa0005370f3cc03"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>PasteTextFromClipboard</b> ()</td></tr>
+<tr class="memdesc:a2087edbb16af089c6aa0005370f3cc03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Paste the text from the clipboard into this document <br /></td></tr>
+<tr class="separator:a2087edbb16af089c6aa0005370f3cc03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab21ee059c6ef0736ea3a5cfa22abda46"><td class="memItemLeft" align="right" valign="top"><a id="ab21ee059c6ef0736ea3a5cfa22abda46" name="ab21ee059c6ef0736ea3a5cfa22abda46"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>PushUndoState</b> (const <a class="el" href="../../d8/d13/structSlateEditableTextTypes_1_1FUndoState.html">SlateEditableTextTypes::FUndoState</a> &amp;InUndoState)</td></tr>
+<tr class="memdesc:ab21ee059c6ef0736ea3a5cfa22abda46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Push the given undo state onto the undo stack <br /></td></tr>
+<tr class="separator:ab21ee059c6ef0736ea3a5cfa22abda46"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ec5f0b6a4985b7c0ee7e44966b0ead6"><td class="memItemLeft" align="right" valign="top"><a id="a1ec5f0b6a4985b7c0ee7e44966b0ead6" name="a1ec5f0b6a4985b7c0ee7e44966b0ead6"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Redo</b> ()</td></tr>
+<tr class="memdesc:a1ec5f0b6a4985b7c0ee7e44966b0ead6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Execute a redo action <br /></td></tr>
+<tr class="separator:a1ec5f0b6a4985b7c0ee7e44966b0ead6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aba9493bde52580ca28e75d5ff25d9636"><td class="memItemLeft" align="right" valign="top"><a id="aba9493bde52580ca28e75d5ff25d9636" name="aba9493bde52580ca28e75d5ff25d9636"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>Refresh</b> ()</td></tr>
+<tr class="memdesc:aba9493bde52580ca28e75d5ff25d9636"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refresh this editable text immediately, rather than wait for the usual caching mechanisms to take affect on the text Tick <br /></td></tr>
+<tr class="separator:aba9493bde52580ca28e75d5ff25d9636"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e7cfef3c69c253518b4feb5e4fd7074"><td class="memItemLeft" align="right" valign="top"><a id="a2e7cfef3c69c253518b4feb5e4fd7074" name="a2e7cfef3c69c253518b4feb5e4fd7074"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveCursorHighlight</b> ()</td></tr>
+<tr class="memdesc:a2e7cfef3c69c253518b4feb5e4fd7074"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove any active cursor highlights <br /></td></tr>
+<tr class="separator:a2e7cfef3c69c253518b4feb5e4fd7074"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5f6179c71f6eb1d8b19bd2a33246325"><td class="memItemLeft" align="right" valign="top"><a id="ae5f6179c71f6eb1d8b19bd2a33246325" name="ae5f6179c71f6eb1d8b19bd2a33246325"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RestoreOriginalText</b> ()</td></tr>
+<tr class="memdesc:ae5f6179c71f6eb1d8b19bd2a33246325"><td class="mdescLeft">&#160;</td><td class="mdescRight">Restores the text to the original state <br /></td></tr>
+<tr class="separator:ae5f6179c71f6eb1d8b19bd2a33246325"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab47ba72ed3180ad819c868a7095d0a29"><td class="memItemLeft" align="right" valign="top"><a id="ab47ba72ed3180ad819c868a7095d0a29" name="ab47ba72ed3180ad819c868a7095d0a29"></a>
+<a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ScanForWordBoundary</b> (const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;Location, int8 Direction) const</td></tr>
+<tr class="memdesc:ab47ba72ed3180ad819c868a7095d0a29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the closest word boundary <br /></td></tr>
+<tr class="separator:ab47ba72ed3180ad819c868a7095d0a29"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10745f926803f68582d3584093291045"><td class="memItemLeft" align="right" valign="top"><a id="a10745f926803f68582d3584093291045" name="a10745f926803f68582d3584093291045"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ScrollTo</b> (const ETextLocation NewLocation)</td></tr>
+<tr class="memdesc:a10745f926803f68582d3584093291045"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scroll to the given location in the document (without moving the cursor) <br /></td></tr>
+<tr class="separator:a10745f926803f68582d3584093291045"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af62c75e6aae0fba89d79ac89f4acc658"><td class="memItemLeft" align="right" valign="top"><a id="af62c75e6aae0fba89d79ac89f4acc658" name="af62c75e6aae0fba89d79ac89f4acc658"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ScrollTo</b> (const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;NewLocation)</td></tr>
+<tr class="memdesc:af62c75e6aae0fba89d79ac89f4acc658"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scroll to the given location in the document (without moving the cursor) <br /></td></tr>
+<tr class="separator:af62c75e6aae0fba89d79ac89f4acc658"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b5f2d65ba1f630114cc2b63cda5035b"><td class="memItemLeft" align="right" valign="top"><a id="a8b5f2d65ba1f630114cc2b63cda5035b" name="a8b5f2d65ba1f630114cc2b63cda5035b"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SelectAllText</b> ()</td></tr>
+<tr class="memdesc:a8b5f2d65ba1f630114cc2b63cda5035b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Select all the text in the document <br /></td></tr>
+<tr class="separator:a8b5f2d65ba1f630114cc2b63cda5035b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad08469dc8e525b7f5d32181b6a7b12e5"><td class="memItemLeft" align="right" valign="top"><a id="ad08469dc8e525b7f5d32181b6a7b12e5" name="ad08469dc8e525b7f5d32181b6a7b12e5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SelectWordAt</b> (const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;MyGeometry, const <a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a> &amp;ScreenSpacePosition)</td></tr>
+<tr class="memdesc:ad08469dc8e525b7f5d32181b6a7b12e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Select the word under the given position <br /></td></tr>
+<tr class="separator:ad08469dc8e525b7f5d32181b6a7b12e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6eba3466976e6e18d26171a581db8f22"><td class="memItemLeft" align="right" valign="top"><a id="a6eba3466976e6e18d26171a581db8f22" name="a6eba3466976e6e18d26171a581db8f22"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SelectWordAt</b> (const <a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a> &amp;InLocalPosition)</td></tr>
+<tr class="memdesc:a6eba3466976e6e18d26171a581db8f22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Select the word under the given position (the position is local to the text layout space) <br /></td></tr>
+<tr class="separator:a6eba3466976e6e18d26171a581db8f22"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab37547bfa97f19b7af0c5245f4aeb52c"><td class="memItemLeft" align="right" valign="top"><a id="ab37547bfa97f19b7af0c5245f4aeb52c" name="ab37547bfa97f19b7af0c5245f4aeb52c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetAutoWrapText</b> (const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; bool &gt; &amp;InAutoWrapText)</td></tr>
+<tr class="memdesc:ab37547bfa97f19b7af0c5245f4aeb52c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set whether to wrap text automatically based on the widget's computed horizontal space <br /></td></tr>
+<tr class="separator:ab37547bfa97f19b7af0c5245f4aeb52c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc8171412eeac7192e85245217c27ac7"><td class="memItemLeft" align="right" valign="top"><a id="afc8171412eeac7192e85245217c27ac7" name="afc8171412eeac7192e85245217c27ac7"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetCompositionBrush</b> (const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; const <a class="el" href="../../d4/d54/structFSlateBrush.html">FSlateBrush</a> * &gt; &amp;InCompositionBrush)</td></tr>
+<tr class="memdesc:afc8171412eeac7192e85245217c27ac7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the brush to use when drawing the composition highlight <br /></td></tr>
+<tr class="separator:afc8171412eeac7192e85245217c27ac7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad48146b3e52db2910172c18736dbffd1"><td class="memItemLeft" align="right" valign="top"><a id="ad48146b3e52db2910172c18736dbffd1" name="ad48146b3e52db2910172c18736dbffd1"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetCursorBrush</b> (const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; const <a class="el" href="../../d4/d54/structFSlateBrush.html">FSlateBrush</a> * &gt; &amp;InCursorBrush)</td></tr>
+<tr class="memdesc:ad48146b3e52db2910172c18736dbffd1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the brush to use when drawing the cursor <br /></td></tr>
+<tr class="separator:ad48146b3e52db2910172c18736dbffd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac86eabf0fbbb3130e2b56c86d4703a42"><td class="memItemLeft" align="right" valign="top"><a id="ac86eabf0fbbb3130e2b56c86d4703a42" name="ac86eabf0fbbb3130e2b56c86d4703a42"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetDebugSourceInfo</b> (const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;InDebugSourceInfo)</td></tr>
+<tr class="memdesc:ac86eabf0fbbb3130e2b56c86d4703a42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the information used to help identify who owns this text layout in the case of an error <br /></td></tr>
+<tr class="separator:ac86eabf0fbbb3130e2b56c86d4703a42"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf04e75576b239c46afd5538814beab5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/da2/classFSlateEditableTextLayout.html#acf04e75576b239c46afd5538814beab5">SetEditableText</a> (const FText &amp;TextToSet, const bool bForce=false)</td></tr>
+<tr class="memdesc:acf04e75576b239c46afd5538814beab5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the current editable text for this text block Note: Doesn't update the value of BoundText, nor does it call OnTextChanged  <a href="../../de/da2/classFSlateEditableTextLayout.html#acf04e75576b239c46afd5538814beab5">更多...</a><br /></td></tr>
+<tr class="separator:acf04e75576b239c46afd5538814beab5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aff133c191433920b67abfee9584824cd"><td class="memItemLeft" align="right" valign="top"><a id="aff133c191433920b67abfee9584824cd" name="aff133c191433920b67abfee9584824cd"></a>
+<a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a>&#160;</td><td class="memItemRight" valign="bottom"><b>SetHorizontalScrollFraction</b> (const float InScrollOffsetFraction)</td></tr>
+<tr class="memdesc:aff133c191433920b67abfee9584824cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the horizontal scroll amount from the given fraction <br /></td></tr>
+<tr class="separator:aff133c191433920b67abfee9584824cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae16c57066fd9ba27c98db60d44dbb222"><td class="memItemLeft" align="right" valign="top"><a id="ae16c57066fd9ba27c98db60d44dbb222" name="ae16c57066fd9ba27c98db60d44dbb222"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetJustification</b> (const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; ETextJustify::Type &gt; &amp;InJustification)</td></tr>
+<tr class="memdesc:ae16c57066fd9ba27c98db60d44dbb222"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set how the text should be aligned with the margin <br /></td></tr>
+<tr class="separator:ae16c57066fd9ba27c98db60d44dbb222"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a80530d38e4e440822735283d1521cde5"><td class="memItemLeft" align="right" valign="top"><a id="a80530d38e4e440822735283d1521cde5" name="a80530d38e4e440822735283d1521cde5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetLineHeightPercentage</b> (const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; float &gt; &amp;InLineHeightPercentage)</td></tr>
+<tr class="memdesc:a80530d38e4e440822735283d1521cde5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the amount to scale each lines height by <br /></td></tr>
+<tr class="separator:a80530d38e4e440822735283d1521cde5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcc916a655a59ad13d040ea8961c8710"><td class="memItemLeft" align="right" valign="top"><a id="adcc916a655a59ad13d040ea8961c8710" name="adcc916a655a59ad13d040ea8961c8710"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetMargin</b> (const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; <a class="el" href="../../d6/d5d/structFMargin.html">FMargin</a> &gt; &amp;InMargin)</td></tr>
+<tr class="memdesc:adcc916a655a59ad13d040ea8961c8710"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the amount of blank space left around the edges of text area <br /></td></tr>
+<tr class="separator:adcc916a655a59ad13d040ea8961c8710"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afab37f6ffbe24ef55a32f5ee38f268f8"><td class="memItemLeft" align="right" valign="top"><a id="afab37f6ffbe24ef55a32f5ee38f268f8" name="afab37f6ffbe24ef55a32f5ee38f268f8"></a>
+<a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a>&#160;</td><td class="memItemRight" valign="bottom"><b>SetScrollOffset</b> (const <a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a> &amp;InScrollOffset, const <a class="el" href="../../d2/d62/structFGeometry.html">FGeometry</a> &amp;InGeometry)</td></tr>
+<tr class="memdesc:afab37f6ffbe24ef55a32f5ee38f268f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the absolute scroll offset value <br /></td></tr>
+<tr class="separator:afab37f6ffbe24ef55a32f5ee38f268f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b3e2d82af97334fb193d00e0d0dc6c6"><td class="memItemLeft" align="right" valign="top"><a id="a5b3e2d82af97334fb193d00e0d0dc6c6" name="a5b3e2d82af97334fb193d00e0d0dc6c6"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetTextFlowDirection</b> (const <a class="el" href="../../d7/d70/structTOptional.html">TOptional</a>&lt; ETextFlowDirection &gt; &amp;InTextFlowDirection)</td></tr>
+<tr class="memdesc:a5b3e2d82af97334fb193d00e0d0dc6c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the text flow direction that the internal text layout should use <br /></td></tr>
+<tr class="separator:a5b3e2d82af97334fb193d00e0d0dc6c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8676f929256dfc33ae641e3fc126b84b"><td class="memItemLeft" align="right" valign="top"><a id="a8676f929256dfc33ae641e3fc126b84b" name="a8676f929256dfc33ae641e3fc126b84b"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetTextShapingMethod</b> (const <a class="el" href="../../d7/d70/structTOptional.html">TOptional</a>&lt; ETextShapingMethod &gt; &amp;InTextShapingMethod)</td></tr>
+<tr class="memdesc:a8676f929256dfc33ae641e3fc126b84b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the text shaping method that the internal text layout should use <br /></td></tr>
+<tr class="separator:a8676f929256dfc33ae641e3fc126b84b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad3e2be74c54974b23b11364fa82dce2f"><td class="memItemLeft" align="right" valign="top"><a id="ad3e2be74c54974b23b11364fa82dce2f" name="ad3e2be74c54974b23b11364fa82dce2f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetTextWrapping</b> (const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; float &gt; &amp;InWrapTextAt, const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; bool &gt; &amp;InAutoWrapText, const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; ETextWrappingPolicy &gt; &amp;InWrappingPolicy)</td></tr>
+<tr class="memdesc:ad3e2be74c54974b23b11364fa82dce2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the wrapping to use for this document <br /></td></tr>
+<tr class="separator:ad3e2be74c54974b23b11364fa82dce2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf4d9164f1f98088feba0b7cc3c4d2dd"><td class="memItemLeft" align="right" valign="top"><a id="acf4d9164f1f98088feba0b7cc3c4d2dd" name="acf4d9164f1f98088feba0b7cc3c4d2dd"></a>
+<a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a>&#160;</td><td class="memItemRight" valign="bottom"><b>SetVerticalScrollFraction</b> (const float InScrollOffsetFraction)</td></tr>
+<tr class="memdesc:acf4d9164f1f98088feba0b7cc3c4d2dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the vertical scroll amount from the given fraction <br /></td></tr>
+<tr class="separator:acf4d9164f1f98088feba0b7cc3c4d2dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe8024202769c6e4efa404b852330ec9"><td class="memItemLeft" align="right" valign="top"><a id="afe8024202769c6e4efa404b852330ec9" name="afe8024202769c6e4efa404b852330ec9"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetWrappingPolicy</b> (const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; ETextWrappingPolicy &gt; &amp;InWrappingPolicy)</td></tr>
+<tr class="memdesc:afe8024202769c6e4efa404b852330ec9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the wrapping policy to use <br /></td></tr>
+<tr class="separator:afe8024202769c6e4efa404b852330ec9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ff188d55b6661cc4a81c1164493e44e"><td class="memItemLeft" align="right" valign="top"><a id="a4ff188d55b6661cc4a81c1164493e44e" name="a4ff188d55b6661cc4a81c1164493e44e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetWrapTextAt</b> (const <a class="el" href="../../dd/dcd/classTAttribute.html">TAttribute</a>&lt; float &gt; &amp;InWrapTextAt)</td></tr>
+<tr class="memdesc:a4ff188d55b6661cc4a81c1164493e44e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set whether text wraps onto a new line when it's length exceeds this width; if this value is zero or negative, no wrapping occurs <br /></td></tr>
+<tr class="separator:a4ff188d55b6661cc4a81c1164493e44e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcf43f97f208d830bcac383da47f7a52"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/da2/classFSlateEditableTextLayout.html#adcf43f97f208d830bcac383da47f7a52">TranslatedLocation</a> (const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;CurrentLocation, int8 Direction) const</td></tr>
+<tr class="memdesc:adcf43f97f208d830bcac383da47f7a52"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given a location and a Direction to offset, return a new location.  <a href="../../de/da2/classFSlateEditableTextLayout.html#adcf43f97f208d830bcac383da47f7a52">更多...</a><br /></td></tr>
+<tr class="separator:adcf43f97f208d830bcac383da47f7a52"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf2b5695d1032693116adb9b0c6af29d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/da2/classFSlateEditableTextLayout.html#acf2b5695d1032693116adb9b0c6af29d">TranslateLocationVertical</a> (const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;Location, int32 NumLinesToMove, float GeometryScale, <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;OutCursorPosition, <a class="el" href="../../d7/d70/structTOptional.html">TOptional</a>&lt; SlateEditableTextTypes::ECursorAlignment &gt; &amp;OutCursorAlignment) const</td></tr>
+<tr class="memdesc:acf2b5695d1032693116adb9b0c6af29d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given a location and a Direction to offset, return a new location.  <a href="../../de/da2/classFSlateEditableTextLayout.html#acf2b5695d1032693116adb9b0c6af29d">更多...</a><br /></td></tr>
+<tr class="separator:acf2b5695d1032693116adb9b0c6af29d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2b929234acc99ff583a5148b396f59a"><td class="memItemLeft" align="right" valign="top"><a id="ab2b929234acc99ff583a5148b396f59a" name="ab2b929234acc99ff583a5148b396f59a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Undo</b> ()</td></tr>
+<tr class="memdesc:ab2b929234acc99ff583a5148b396f59a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Execute an undo action <br /></td></tr>
+<tr class="separator:ab2b929234acc99ff583a5148b396f59a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab83c0a5d6f4b4786f68f73cef2018dce"><td class="memItemLeft" align="right" valign="top"><a id="ab83c0a5d6f4b4786f68f73cef2018dce" name="ab83c0a5d6f4b4786f68f73cef2018dce"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateCursorHighlight</b> ()</td></tr>
+<tr class="memdesc:ab83c0a5d6f4b4786f68f73cef2018dce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the active cursor highlight based on the state of the text layout <br /></td></tr>
+<tr class="separator:ab83c0a5d6f4b4786f68f73cef2018dce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeebdfd38e51390cd4ba5cd92aa8c8e76"><td class="memItemLeft" align="right" valign="top"><a id="aeebdfd38e51390cd4ba5cd92aa8c8e76" name="aeebdfd38e51390cd4ba5cd92aa8c8e76"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdatePreferredCursorScreenOffsetInLine</b> ()</td></tr>
+<tr class="memdesc:aeebdfd38e51390cd4ba5cd92aa8c8e76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the preferred offset of the cursor, based on the current state of the text layout <br /></td></tr>
+<tr class="separator:aeebdfd38e51390cd4ba5cd92aa8c8e76"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:a3da4bdc1afe1b6943afc5ac6a793a212"><td class="memItemLeft" align="right" valign="top"><a id="a3da4bdc1afe1b6943afc5ac6a793a212" name="a3da4bdc1afe1b6943afc5ac6a793a212"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>FTextInputMethodContext</b></td></tr>
+<tr class="memdesc:a3da4bdc1afe1b6943afc5ac6a793a212"><td class="mdescLeft">&#160;</td><td class="mdescRight">Note: The IME interface for the multiline editable text uses the pre-flowed version of the string since the IME APIs are designed to work with flat strings This means we have to do a bit of juggling to convert between the two <br /></td></tr>
+<tr class="separator:a3da4bdc1afe1b6943afc5ac6a793a212"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a28f91c96e869da269433bdce5b2900d9"><td class="memItemLeft" align="right" valign="top"><a id="a28f91c96e869da269433bdce5b2900d9" name="a28f91c96e869da269433bdce5b2900d9"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>FVirtualKeyboardEntry</b></td></tr>
+<tr class="memdesc:a28f91c96e869da269433bdce5b2900d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual keyboard handler for an editable text layout <br /></td></tr>
+<tr class="separator:a28f91c96e869da269433bdce5b2900d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Class to handle the cached layout of SEditableText/SMultiLineEditableText by proxying around a FTextLayout </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a77aea11696e7bb6f9353827d920cb5c4" name="a77aea11696e7bb6f9353827d920cb5c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77aea11696e7bb6f9353827d920cb5c4">&#9670;&#160;</a></span>GetCurrentTextLine()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FSlateEditableTextLayout::GetCurrentTextLine </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutTextLine</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fill OutTextLine with the text line where the current cursor location is at </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutTextLine</td><td><a class="el" href="../../df/dc0/classFString.html" title="A dynamically sizeable string.">FString</a> of the line </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="acf04e75576b239c46afd5538814beab5" name="acf04e75576b239c46afd5538814beab5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf04e75576b239c46afd5538814beab5">&#9670;&#160;</a></span>SetEditableText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FSlateEditableTextLayout::SetEditableText </td>
+          <td>(</td>
+          <td class="paramtype">const FText &amp;&#160;</td>
+          <td class="paramname"><em>TextToSet</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>bForce</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets the current editable text for this text block Note: Doesn't update the value of BoundText, nor does it call OnTextChanged </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TextToSet</td><td>The new text to set in the internal TextLayout </td></tr>
+    <tr><td class="paramname">bForce</td><td>True to force the update, even if the text currently matches what's in the TextLayout</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the text was updated, false if the text wasn't update (because it was already up-to-date) </dd></dl>
+
+</div>
+</div>
+<a id="adcf43f97f208d830bcac383da47f7a52" name="adcf43f97f208d830bcac383da47f7a52"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcf43f97f208d830bcac383da47f7a52">&#9670;&#160;</a></span>TranslatedLocation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> FSlateEditableTextLayout::TranslatedLocation </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;&#160;</td>
+          <td class="paramname"><em>CurrentLocation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int8&#160;</td>
+          <td class="paramname"><em>Direction</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Given a location and a Direction to offset, return a new location. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Location</td><td>Cursor location from which to offset </td></tr>
+    <tr><td class="paramname">Direction</td><td>Positive means right, negative means left. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="acf2b5695d1032693116adb9b0c6af29d" name="acf2b5695d1032693116adb9b0c6af29d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf2b5695d1032693116adb9b0c6af29d">&#9670;&#160;</a></span>TranslateLocationVertical()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FSlateEditableTextLayout::TranslateLocationVertical </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;&#160;</td>
+          <td class="paramname"><em>Location</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>NumLinesToMove</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>GeometryScale</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d3e/structFTextLocation.html">FTextLocation</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutCursorPosition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d7/d70/structTOptional.html">TOptional</a>&lt; SlateEditableTextTypes::ECursorAlignment &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutCursorAlignment</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Given a location and a Direction to offset, return a new location. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Location</td><td>Cursor location from which to offset </td></tr>
+    <tr><td class="paramname">NumLinesToMove</td><td>Number of lines to move in a given direction. Positive means down, negative means up. </td></tr>
+    <tr><td class="paramname">GeometryScale</td><td>Geometry DPI scale at which the widget is being rendered </td></tr>
+    <tr><td class="paramname">OutCursorPosition</td><td>Fill with the updated cursor position. </td></tr>
+    <tr><td class="paramname">OutCursorAlignment</td><td>Optionally fill with a new cursor alignment (will be auto-calculated if not set). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>SlateEditableTextLayout.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

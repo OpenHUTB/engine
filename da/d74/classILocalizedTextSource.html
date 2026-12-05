@@ -1,0 +1,192 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: ILocalizedTextSource类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d2/d00/classILocalizedTextSource-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">ILocalizedTextSource类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for a localized text source.  
+ <a href="../../da/d74/classILocalizedTextSource.html#details">更多...</a></p>
+
+<p><code>#include &lt;ILocalizedTextSource.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:acd3aef10c43fe01227edbbf73db3066d"><td class="memItemLeft" align="right" valign="top"><a id="acd3aef10c43fe01227edbbf73db3066d" name="acd3aef10c43fe01227edbbf73db3066d"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>GetLocalizedCultureNames</b> (const ELocalizationLoadFlags InLoadFlags, <a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;OutLocalizedCultureNames)=0</td></tr>
+<tr class="memdesc:acd3aef10c43fe01227edbbf73db3066d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Populate a list of culture names that this localized text source has resource data for (ELocalizationLoadFlags controls which resources should be checked). <br /></td></tr>
+<tr class="separator:acd3aef10c43fe01227edbbf73db3066d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acbc5f1352dbbd0e83c6d772efded728a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d74/classILocalizedTextSource.html#acbc5f1352dbbd0e83c6d772efded728a">GetNativeCultureName</a> (const ELocalizedTextSourceCategory InCategory, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutNativeCultureName)=0</td></tr>
+<tr class="memdesc:acbc5f1352dbbd0e83c6d772efded728a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given a localization category, get the native culture for the category (if known).  <a href="../../da/d74/classILocalizedTextSource.html#acbc5f1352dbbd0e83c6d772efded728a">更多...</a><br /></td></tr>
+<tr class="separator:acbc5f1352dbbd0e83c6d772efded728a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae62e61d6d6975691e1d87f992ae27e70"><td class="memItemLeft" align="right" valign="top"><a id="ae62e61d6d6975691e1d87f992ae27e70" name="ae62e61d6d6975691e1d87f992ae27e70"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetPriority</b> () const</td></tr>
+<tr class="memdesc:ae62e61d6d6975691e1d87f992ae27e70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the priority of this source when building the complete list of translations to apply (higher numbers have a higher priority). <br /></td></tr>
+<tr class="separator:ae62e61d6d6975691e1d87f992ae27e70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab50b9fa35952b4d35ea8a3d0a8aa23d"><td class="memItemLeft" align="right" valign="top"><a id="aab50b9fa35952b4d35ea8a3d0a8aa23d" name="aab50b9fa35952b4d35ea8a3d0a8aa23d"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>LoadLocalizedResources</b> (const ELocalizationLoadFlags InLoadFlags, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; InPrioritizedCultures, <a class="el" href="../../d8/d3b/classFTextLocalizationResource.html">FTextLocalizationResource</a> &amp;InOutNativeResource, <a class="el" href="../../d8/d3b/classFTextLocalizationResource.html">FTextLocalizationResource</a> &amp;InOutLocalizedResource)=0</td></tr>
+<tr class="memdesc:aab50b9fa35952b4d35ea8a3d0a8aa23d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Load the localized resources from this localized text source for the given cultures into the given maps (ELocalizationLoadFlags controls which resources should be loaded). <br /></td></tr>
+<tr class="separator:aab50b9fa35952b4d35ea8a3d0a8aa23d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a50b31702d64eaa09e89c0e85950c67ef"><td class="memItemLeft" align="right" valign="top"><a id="a50b31702d64eaa09e89c0e85950c67ef" name="a50b31702d64eaa09e89c0e85950c67ef"></a>
+virtual EQueryLocalizedResourceResult&#160;</td><td class="memItemRight" valign="bottom"><b>QueryLocalizedResource</b> (const ELocalizationLoadFlags InLoadFlags, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; InPrioritizedCultures, const <a class="el" href="../../d4/dc6/classFTextId.html">FTextId</a> InTextId, <a class="el" href="../../d8/d3b/classFTextLocalizationResource.html">FTextLocalizationResource</a> &amp;InOutNativeResource, <a class="el" href="../../d8/d3b/classFTextLocalizationResource.html">FTextLocalizationResource</a> &amp;InOutLocalizedResource)</td></tr>
+<tr class="memdesc:a50b31702d64eaa09e89c0e85950c67ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query a localized resource from this localized text source for the given cultures and ID into the given maps (ELocalizationLoadFlags controls which resources should be queried). <br /></td></tr>
+<tr class="separator:a50b31702d64eaa09e89c0e85950c67ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a71061a7f94c5e1c9b42fe8442a94b939"><td class="memItemLeft" align="right" valign="top"><a id="a71061a7f94c5e1c9b42fe8442a94b939" name="a71061a7f94c5e1c9b42fe8442a94b939"></a>
+static FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>ShouldLoadAdditional</b> (const ELocalizationLoadFlags InLoadFlags)</td></tr>
+<tr class="memdesc:a71061a7f94c5e1c9b42fe8442a94b939"><td class="mdescLeft">&#160;</td><td class="mdescRight">Should we load additional (eg, plugin) data based on the given load flags and environment? <br /></td></tr>
+<tr class="separator:a71061a7f94c5e1c9b42fe8442a94b939"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af515eceb375e87dac9176d1624b1941e"><td class="memItemLeft" align="right" valign="top"><a id="af515eceb375e87dac9176d1624b1941e" name="af515eceb375e87dac9176d1624b1941e"></a>
+static FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>ShouldLoadEditor</b> (const ELocalizationLoadFlags InLoadFlags)</td></tr>
+<tr class="memdesc:af515eceb375e87dac9176d1624b1941e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Should we load editor data based on the given load flags and environment? <br /></td></tr>
+<tr class="separator:af515eceb375e87dac9176d1624b1941e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a04abb07e86e4c36411011e7a39820c61"><td class="memItemLeft" align="right" valign="top"><a id="a04abb07e86e4c36411011e7a39820c61" name="a04abb07e86e4c36411011e7a39820c61"></a>
+static FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>ShouldLoadEngine</b> (const ELocalizationLoadFlags InLoadFlags)</td></tr>
+<tr class="memdesc:a04abb07e86e4c36411011e7a39820c61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Should we load engine data based on the given load flags and environment? <br /></td></tr>
+<tr class="separator:a04abb07e86e4c36411011e7a39820c61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7260ad6c5ae4902493818d2067039a3"><td class="memItemLeft" align="right" valign="top"><a id="af7260ad6c5ae4902493818d2067039a3" name="af7260ad6c5ae4902493818d2067039a3"></a>
+static FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>ShouldLoadGame</b> (const ELocalizationLoadFlags InLoadFlags)</td></tr>
+<tr class="memdesc:af7260ad6c5ae4902493818d2067039a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Should we load game data based on the given load flags and environment? <br /></td></tr>
+<tr class="separator:af7260ad6c5ae4902493818d2067039a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8a1cb1aff6ba998e71fe26ab63a935e"><td class="memItemLeft" align="right" valign="top"><a id="ac8a1cb1aff6ba998e71fe26ab63a935e" name="ac8a1cb1aff6ba998e71fe26ab63a935e"></a>
+static FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>ShouldLoadNative</b> (const ELocalizationLoadFlags InLoadFlags)</td></tr>
+<tr class="memdesc:ac8a1cb1aff6ba998e71fe26ab63a935e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Should we load native data based on the given load flags and environment? <br /></td></tr>
+<tr class="separator:ac8a1cb1aff6ba998e71fe26ab63a935e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb72638168a5db8ae646c695903654e3"><td class="memItemLeft" align="right" valign="top"><a id="adb72638168a5db8ae646c695903654e3" name="adb72638168a5db8ae646c695903654e3"></a>
+static FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>ShouldLoadNativeGameData</b> (const ELocalizationLoadFlags InLoadFlags)</td></tr>
+<tr class="memdesc:adb72638168a5db8ae646c695903654e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Should we load native game data based on the given load flags and environment? <br /></td></tr>
+<tr class="separator:adb72638168a5db8ae646c695903654e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for a localized text source. </p>
+<p >These can be registered with the text localization manager, and provide an extensible way to inject localized text to UE4. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="acbc5f1352dbbd0e83c6d772efded728a" name="acbc5f1352dbbd0e83c6d772efded728a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acbc5f1352dbbd0e83c6d772efded728a">&#9670;&#160;</a></span>GetNativeCultureName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ILocalizedTextSource::GetNativeCultureName </td>
+          <td>(</td>
+          <td class="paramtype">const ELocalizedTextSourceCategory&#160;</td>
+          <td class="paramname"><em>InCategory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutNativeCultureName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Given a localization category, get the native culture for the category (if known). </p>
+<dl class="section return"><dt>返回</dt><dd>True if the native culture was populated, or false if the native culture is unknown. </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ILocalizedTextSource.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

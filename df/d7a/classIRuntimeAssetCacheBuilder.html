@@ -1,0 +1,405 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IRuntimeAssetCacheBuilder类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d5/def/classIRuntimeAssetCacheBuilder-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IRuntimeAssetCacheBuilder类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for runtime asset cache cache builders.  
+ <a href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#details">更多...</a></p>
+
+<p><code>#include &lt;RuntimeAssetCachePluginInterface.h&gt;</code></p>
+
+<p>被 URuntimeAssetCacheBuilder_ObjectBase 继承.</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ae6d11dcb40e7bb5b730213ebfc0c0b61"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d4/da0/structFVoidPtrParam.html">FVoidPtrParam</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#ae6d11dcb40e7bb5b730213ebfc0c0b61">Build</a> ()=0</td></tr>
+<tr class="memdesc:ae6d11dcb40e7bb5b730213ebfc0c0b61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does the work of creating serialized cache entry.  <a href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#ae6d11dcb40e7bb5b730213ebfc0c0b61">更多...</a><br /></td></tr>
+<tr class="separator:ae6d11dcb40e7bb5b730213ebfc0c0b61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6184e0292aa1c062b2ed2abafecd18eb"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a6184e0292aa1c062b2ed2abafecd18eb">CachedAssetVersionIsUpToDate</a> (int32 CachedAssetVersion)</td></tr>
+<tr class="memdesc:a6184e0292aa1c062b2ed2abafecd18eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if the cached asset is up to date.  <a href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a6184e0292aa1c062b2ed2abafecd18eb">更多...</a><br /></td></tr>
+<tr class="separator:a6184e0292aa1c062b2ed2abafecd18eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5a160b92dba289e3046094ce281a7dc3"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a5a160b92dba289e3046094ce281a7dc3">GetAssetUniqueName</a> () const =0</td></tr>
+<tr class="memdesc:a5a160b92dba289e3046094ce281a7dc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the name uniquely describing the asset.  <a href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a5a160b92dba289e3046094ce281a7dc3">更多...</a><br /></td></tr>
+<tr class="separator:a5a160b92dba289e3046094ce281a7dc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae35d744c4e906f8bda0ec5a55ec61c71"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#ae35d744c4e906f8bda0ec5a55ec61c71">GetAssetVersion</a> ()=0</td></tr>
+<tr class="memdesc:ae35d744c4e906f8bda0ec5a55ec61c71"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets asset version to rebuild cache if cached asset is too old.  <a href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#ae35d744c4e906f8bda0ec5a55ec61c71">更多...</a><br /></td></tr>
+<tr class="separator:ae35d744c4e906f8bda0ec5a55ec61c71"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65124152e85853ee198deb1b8a3f604f"><td class="memItemLeft" align="right" valign="top">virtual const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a65124152e85853ee198deb1b8a3f604f">GetBucketConfigName</a> () const =0</td></tr>
+<tr class="memdesc:a65124152e85853ee198deb1b8a3f604f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the builder type name.  <a href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a65124152e85853ee198deb1b8a3f604f">更多...</a><br /></td></tr>
+<tr class="separator:a65124152e85853ee198deb1b8a3f604f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa411defddfbdbc87cdd80c130b0d50bc"><td class="memItemLeft" align="right" valign="top">virtual const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#aa411defddfbdbc87cdd80c130b0d50bc">GetBuilderName</a> () const =0</td></tr>
+<tr class="memdesc:aa411defddfbdbc87cdd80c130b0d50bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the name of cache builder, this is used as part of the cache key.  <a href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#aa411defddfbdbc87cdd80c130b0d50bc">更多...</a><br /></td></tr>
+<tr class="separator:aa411defddfbdbc87cdd80c130b0d50bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c7309e99028dd261e7465fdedfea48d"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a5c7309e99028dd261e7465fdedfea48d">IsBuildThreadSafe</a> () const =0</td></tr>
+<tr class="memdesc:a5c7309e99028dd261e7465fdedfea48d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets whether Build function is threadsafe  <a href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a5c7309e99028dd261e7465fdedfea48d">更多...</a><br /></td></tr>
+<tr class="separator:a5c7309e99028dd261e7465fdedfea48d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10bfb1d0b2bb5b3eca7ee0a978cb2f75"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a10bfb1d0b2bb5b3eca7ee0a978cb2f75">SerializeData</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar, <a class="el" href="../../d4/da0/structFVoidPtrParam.html">FVoidPtrParam</a> InData)</td></tr>
+<tr class="memdesc:a10bfb1d0b2bb5b3eca7ee0a978cb2f75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes data into archive  <a href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a10bfb1d0b2bb5b3eca7ee0a978cb2f75">更多...</a><br /></td></tr>
+<tr class="separator:a10bfb1d0b2bb5b3eca7ee0a978cb2f75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a872a2fc142a2c3fad580c229dffdf575"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a872a2fc142a2c3fad580c229dffdf575">ShouldBuildAsynchronously</a> () const</td></tr>
+<tr class="memdesc:a872a2fc142a2c3fad580c229dffdf575"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets whether Build function must be called asynchronously.  <a href="../../df/d7a/classIRuntimeAssetCacheBuilder.html#a872a2fc142a2c3fad580c229dffdf575">更多...</a><br /></td></tr>
+<tr class="separator:a872a2fc142a2c3fad580c229dffdf575"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for runtime asset cache cache builders. </p>
+<p >This API will be called concurrently. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ae6d11dcb40e7bb5b730213ebfc0c0b61" name="ae6d11dcb40e7bb5b730213ebfc0c0b61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6d11dcb40e7bb5b730213ebfc0c0b61">&#9670;&#160;</a></span>Build()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d4/da0/structFVoidPtrParam.html">FVoidPtrParam</a> IRuntimeAssetCacheBuilder::Build </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Does the work of creating serialized cache entry. </p>
+<dl class="section return"><dt>返回</dt><dd>Pointer to contiguous memory block with serialized cache entry on success, nullptr otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a6184e0292aa1c062b2ed2abafecd18eb" name="a6184e0292aa1c062b2ed2abafecd18eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6184e0292aa1c062b2ed2abafecd18eb">&#9670;&#160;</a></span>CachedAssetVersionIsUpToDate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IRuntimeAssetCacheBuilder::CachedAssetVersionIsUpToDate </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>CachedAssetVersion</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check if the cached asset is up to date. </p>
+<p >If the current AssetVersion is greater than the cached AssetVersion, the cached asset will be re-built. </p><dl class="section return"><dt>返回</dt><dd>Whether the cached asset is good (return true) or needs to be rebuilt (return false). </dd></dl>
+
+</div>
+</div>
+<a id="a5a160b92dba289e3046094ce281a7dc3" name="a5a160b92dba289e3046094ce281a7dc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a160b92dba289e3046094ce281a7dc3">&#9670;&#160;</a></span>GetAssetUniqueName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> IRuntimeAssetCacheBuilder::GetAssetUniqueName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the name uniquely describing the asset. </p>
+<dl class="section return"><dt>返回</dt><dd>Asset unique name. </dd></dl>
+
+</div>
+</div>
+<a id="ae35d744c4e906f8bda0ec5a55ec61c71" name="ae35d744c4e906f8bda0ec5a55ec61c71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae35d744c4e906f8bda0ec5a55ec61c71">&#9670;&#160;</a></span>GetAssetVersion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 IRuntimeAssetCacheBuilder::GetAssetVersion </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets asset version to rebuild cache if cached asset is too old. </p>
+<dl class="section return"><dt>返回</dt><dd>Asset version. </dd></dl>
+
+</div>
+</div>
+<a id="a65124152e85853ee198deb1b8a3f604f" name="a65124152e85853ee198deb1b8a3f604f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65124152e85853ee198deb1b8a3f604f">&#9670;&#160;</a></span>GetBucketConfigName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const TCHAR * IRuntimeAssetCacheBuilder::GetBucketConfigName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the builder type name. </p>
+<p >This is used to categorize cached data to buckets. </p><dl class="section return"><dt>返回</dt><dd>Type name of builder. </dd></dl>
+
+</div>
+</div>
+<a id="aa411defddfbdbc87cdd80c130b0d50bc" name="aa411defddfbdbc87cdd80c130b0d50bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa411defddfbdbc87cdd80c130b0d50bc">&#9670;&#160;</a></span>GetBuilderName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const TCHAR * IRuntimeAssetCacheBuilder::GetBuilderName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the name of cache builder, this is used as part of the cache key. </p>
+<dl class="section return"><dt>返回</dt><dd>Name of cache builder </dd></dl>
+
+</div>
+</div>
+<a id="a5c7309e99028dd261e7465fdedfea48d" name="a5c7309e99028dd261e7465fdedfea48d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c7309e99028dd261e7465fdedfea48d">&#9670;&#160;</a></span>IsBuildThreadSafe()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IRuntimeAssetCacheBuilder::IsBuildThreadSafe </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets whether Build function is threadsafe </p>
+<dl class="section return"><dt>返回</dt><dd>true if Build is threadsafe, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a10bfb1d0b2bb5b3eca7ee0a978cb2f75" name="a10bfb1d0b2bb5b3eca7ee0a978cb2f75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10bfb1d0b2bb5b3eca7ee0a978cb2f75">&#9670;&#160;</a></span>SerializeData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IRuntimeAssetCacheBuilder::SerializeData </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/da0/structFVoidPtrParam.html">FVoidPtrParam</a>&#160;</td>
+          <td class="paramname"><em>InData</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes data into archive </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Ar</td><td>Archive to serialize to. </td></tr>
+    <tr><td class="paramname">InData</td><td>Data to serialize. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a872a2fc142a2c3fad580c229dffdf575" name="a872a2fc142a2c3fad580c229dffdf575"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a872a2fc142a2c3fad580c229dffdf575">&#9670;&#160;</a></span>ShouldBuildAsynchronously()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IRuntimeAssetCacheBuilder::ShouldBuildAsynchronously </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets whether Build function must be called asynchronously. </p>
+<dl class="section return"><dt>返回</dt><dd>true if Build should be called asynchronously, false otherwise. </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>RuntimeAssetCachePluginInterface.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

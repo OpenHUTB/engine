@@ -1,0 +1,597 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FTimecode结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../de/da5/structFTimecode-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FTimecode结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A timecode that stores time in HH:MM:SS format with the remainder of time represented by an integer frame count.  
+ <a href="../../da/d69/structFTimecode.html#details">更多...</a></p>
+
+<p><code>#include &lt;Timecode.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ab2c8e69e4fc372c8317068a8c0fe9801"><td class="memItemLeft" align="right" valign="top"><a id="ab2c8e69e4fc372c8317068a8c0fe9801" name="ab2c8e69e4fc372c8317068a8c0fe9801"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FTimecode</b> ()</td></tr>
+<tr class="memdesc:ab2c8e69e4fc372c8317068a8c0fe9801"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default construction for <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> purposes <br /></td></tr>
+<tr class="separator:ab2c8e69e4fc372c8317068a8c0fe9801"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac4ddf92ea080b5e7aed4797baf9072d4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d69/structFTimecode.html#ac4ddf92ea080b5e7aed4797baf9072d4">FTimecode</a> (double InSeconds, const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;InFrameRate, bool InbDropFrame, bool InbRollover)</td></tr>
+<tr class="memdesc:ac4ddf92ea080b5e7aed4797baf9072d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">User construction from a time in seconds  <a href="../../da/d69/structFTimecode.html#ac4ddf92ea080b5e7aed4797baf9072d4">更多...</a><br /></td></tr>
+<tr class="separator:ac4ddf92ea080b5e7aed4797baf9072d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a162e26d67d937d57a6f16dc78d16eca9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d69/structFTimecode.html#a162e26d67d937d57a6f16dc78d16eca9">FTimecode</a> (double InSeconds, const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;InFrameRate, bool InbRollover)</td></tr>
+<tr class="memdesc:a162e26d67d937d57a6f16dc78d16eca9"><td class="mdescLeft">&#160;</td><td class="mdescRight">User construction from a time in seconds  <a href="../../da/d69/structFTimecode.html#a162e26d67d937d57a6f16dc78d16eca9">更多...</a><br /></td></tr>
+<tr class="separator:a162e26d67d937d57a6f16dc78d16eca9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab6bbce5152d112db2cd1789447833e0c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d69/structFTimecode.html#ab6bbce5152d112db2cd1789447833e0c">FTimecode</a> (int32 InHours, int32 InMinutes, int32 InSeconds, int32 InFrames, bool InbDropFrame)</td></tr>
+<tr class="memdesc:ab6bbce5152d112db2cd1789447833e0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">User construction from a number of hours minutes seconds and frames.  <a href="../../da/d69/structFTimecode.html#ab6bbce5152d112db2cd1789447833e0c">更多...</a><br /></td></tr>
+<tr class="separator:ab6bbce5152d112db2cd1789447833e0c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65850ec0522eb4020ad736967a80f9d5"><td class="memItemLeft" align="right" valign="top"><a id="a65850ec0522eb4020ad736967a80f9d5" name="a65850ec0522eb4020ad736967a80f9d5"></a>
+<a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ToFrameNumber</b> (const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;InFrameRate) const</td></tr>
+<tr class="memdesc:a65850ec0522eb4020ad736967a80f9d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts this Timecode back into a Frame Number at the given framerate, taking into account if this is a drop-frame format timecode. <br /></td></tr>
+<tr class="separator:a65850ec0522eb4020ad736967a80f9d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e0a711f68ebe21e8da14aaedbe93406"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d69/structFTimecode.html#a5e0a711f68ebe21e8da14aaedbe93406">ToString</a> (bool bForceSignDisplay=false) const</td></tr>
+<tr class="memdesc:a5e0a711f68ebe21e8da14aaedbe93406"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the Qualified Timecode formatted in HH:MM:SS:FF or HH:MM:SS;FF depending on if this represents drop-frame timecode or not.  <a href="../../da/d69/structFTimecode.html#a5e0a711f68ebe21e8da14aaedbe93406">更多...</a><br /></td></tr>
+<tr class="separator:a5e0a711f68ebe21e8da14aaedbe93406"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad576bc64199dade23db2202324bc8368"><td class="memItemLeft" align="right" valign="top"><a id="ad576bc64199dade23db2202324bc8368" name="ad576bc64199dade23db2202324bc8368"></a>
+<a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ToTimespan</b> (const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;InFrameRate) const</td></tr>
+<tr class="memdesc:ad576bc64199dade23db2202324bc8368"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts this Timecode back into a timespan at the given framerate, taking into account if this is a drop-frame format timecode. <br /></td></tr>
+<tr class="separator:ad576bc64199dade23db2202324bc8368"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a25214cb7d8d27a1cd2cec9df33074e45"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/d69/structFTimecode.html">FTimecode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d69/structFTimecode.html#a25214cb7d8d27a1cd2cec9df33074e45">FromFrameNumber</a> (const <a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a> &amp;InFrameNumber, const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;InFrameRate)</td></tr>
+<tr class="memdesc:a25214cb7d8d27a1cd2cec9df33074e45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a <a class="el" href="../../da/d69/structFTimecode.html" title="A timecode that stores time in HH:MM:SS format with the remainder of time represented by an integer f...">FTimecode</a> from a specific frame number at the given frame rate.  <a href="../../da/d69/structFTimecode.html#a25214cb7d8d27a1cd2cec9df33074e45">更多...</a><br /></td></tr>
+<tr class="separator:a25214cb7d8d27a1cd2cec9df33074e45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc0b2f2f171951feeaf393c8c071553d"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/d69/structFTimecode.html">FTimecode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d69/structFTimecode.html#abc0b2f2f171951feeaf393c8c071553d">FromFrameNumber</a> (const <a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a> &amp;InFrameNumber, const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;InFrameRate, bool InbDropFrame)</td></tr>
+<tr class="memdesc:abc0b2f2f171951feeaf393c8c071553d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a <a class="el" href="../../da/d69/structFTimecode.html" title="A timecode that stores time in HH:MM:SS format with the remainder of time represented by an integer f...">FTimecode</a> from a specific frame number at the given frame rate.  <a href="../../da/d69/structFTimecode.html#abc0b2f2f171951feeaf393c8c071553d">更多...</a><br /></td></tr>
+<tr class="separator:abc0b2f2f171951feeaf393c8c071553d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abbd54c0af1b7968d82dbae64b6869f75"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/d69/structFTimecode.html">FTimecode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d69/structFTimecode.html#abbd54c0af1b7968d82dbae64b6869f75">FromTimespan</a> (const <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &amp;InTimespan, const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;InFrameRate, bool InbDropFrame, bool InbRollover)</td></tr>
+<tr class="memdesc:abbd54c0af1b7968d82dbae64b6869f75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a <a class="el" href="../../da/d69/structFTimecode.html" title="A timecode that stores time in HH:MM:SS format with the remainder of time represented by an integer f...">FTimecode</a> from a timespan at the given frame rate.  <a href="../../da/d69/structFTimecode.html#abbd54c0af1b7968d82dbae64b6869f75">更多...</a><br /></td></tr>
+<tr class="separator:abbd54c0af1b7968d82dbae64b6869f75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1265f03bd06c98b5eafb2f5afe83dfc3"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/d69/structFTimecode.html">FTimecode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d69/structFTimecode.html#a1265f03bd06c98b5eafb2f5afe83dfc3">FromTimespan</a> (const <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &amp;InTimespan, const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;InFrameRate, bool InbRollover)</td></tr>
+<tr class="memdesc:a1265f03bd06c98b5eafb2f5afe83dfc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a <a class="el" href="../../da/d69/structFTimecode.html" title="A timecode that stores time in HH:MM:SS format with the remainder of time represented by an integer f...">FTimecode</a> from a timespan at the given frame rate.  <a href="../../da/d69/structFTimecode.html#a1265f03bd06c98b5eafb2f5afe83dfc3">更多...</a><br /></td></tr>
+<tr class="separator:a1265f03bd06c98b5eafb2f5afe83dfc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a484f2458e6e7ae22ece2e0a304bec8a2"><td class="memItemLeft" align="right" valign="top"><a id="a484f2458e6e7ae22ece2e0a304bec8a2" name="a484f2458e6e7ae22ece2e0a304bec8a2"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsDropFormatTimecodeSupported</b> (const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;InFrameRate)</td></tr>
+<tr class="memdesc:a484f2458e6e7ae22ece2e0a304bec8a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drop frame is only support for frame rate of 29.97 or 59.94. <br /></td></tr>
+<tr class="separator:a484f2458e6e7ae22ece2e0a304bec8a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7fb70cff50b3a4b2fbc86a5db3861666"><td class="memItemLeft" align="right" valign="top"><a id="a7fb70cff50b3a4b2fbc86a5db3861666" name="a7fb70cff50b3a4b2fbc86a5db3861666"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>UseDropFormatTimecode</b> (const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;InFrameRate)</td></tr>
+<tr class="memdesc:a7fb70cff50b3a4b2fbc86a5db3861666"><td class="mdescLeft">&#160;</td><td class="mdescRight">If the frame rate support drop frame format and the app wish to use drop frame format by default. <br /></td></tr>
+<tr class="separator:a7fb70cff50b3a4b2fbc86a5db3861666"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0fc22b30548efbf56a07b081b91f8b85"><td class="memItemLeft" align="right" valign="top"><a id="a0fc22b30548efbf56a07b081b91f8b85" name="a0fc22b30548efbf56a07b081b91f8b85"></a>
+static CORE_API bool&#160;</td><td class="memItemRight" valign="bottom"><b>UseDropFormatTimecodeByDefaultWhenSupported</b> ()</td></tr>
+<tr class="memdesc:a0fc22b30548efbf56a07b081b91f8b85"><td class="mdescLeft">&#160;</td><td class="mdescRight">By default, should we generate a timecode in drop frame format when the frame rate does support it. <br /></td></tr>
+<tr class="separator:a0fc22b30548efbf56a07b081b91f8b85"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:aed1fa0af59904014aab264882280cc91"><td class="memItemLeft" align="right" valign="top"><a id="aed1fa0af59904014aab264882280cc91" name="aed1fa0af59904014aab264882280cc91"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>bDropFrameFormat</b></td></tr>
+<tr class="memdesc:aed1fa0af59904014aab264882280cc91"><td class="mdescLeft">&#160;</td><td class="mdescRight">If true, this Timecode represents a Drop Frame timecode used to account for fractional frame rates in NTSC play rates. <br /></td></tr>
+<tr class="separator:aed1fa0af59904014aab264882280cc91"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9cb15e83a11293367e3f4255be372971"><td class="memItemLeft" align="right" valign="top"><a id="a9cb15e83a11293367e3f4255be372971" name="a9cb15e83a11293367e3f4255be372971"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>Frames</b></td></tr>
+<tr class="memdesc:a9cb15e83a11293367e3f4255be372971"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many frames does this timecode represent <br /></td></tr>
+<tr class="separator:a9cb15e83a11293367e3f4255be372971"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad0365b5ebc721a88556991226d567192"><td class="memItemLeft" align="right" valign="top"><a id="ad0365b5ebc721a88556991226d567192" name="ad0365b5ebc721a88556991226d567192"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>Hours</b></td></tr>
+<tr class="memdesc:ad0365b5ebc721a88556991226d567192"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many hours does this timecode represent <br /></td></tr>
+<tr class="separator:ad0365b5ebc721a88556991226d567192"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac08a5bedb416b557b62888cb8d34e613"><td class="memItemLeft" align="right" valign="top"><a id="ac08a5bedb416b557b62888cb8d34e613" name="ac08a5bedb416b557b62888cb8d34e613"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>Minutes</b></td></tr>
+<tr class="memdesc:ac08a5bedb416b557b62888cb8d34e613"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many minutes does this timecode represent <br /></td></tr>
+<tr class="separator:ac08a5bedb416b557b62888cb8d34e613"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afce18ce421c4c84dd81f76b5d0a2a7bd"><td class="memItemLeft" align="right" valign="top"><a id="afce18ce421c4c84dd81f76b5d0a2a7bd" name="afce18ce421c4c84dd81f76b5d0a2a7bd"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>Seconds</b></td></tr>
+<tr class="memdesc:afce18ce421c4c84dd81f76b5d0a2a7bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many seconds does this timecode represent <br /></td></tr>
+<tr class="separator:afce18ce421c4c84dd81f76b5d0a2a7bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A timecode that stores time in HH:MM:SS format with the remainder of time represented by an integer frame count. </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="ab6bbce5152d112db2cd1789447833e0c" name="ab6bbce5152d112db2cd1789447833e0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6bbce5152d112db2cd1789447833e0c">&#9670;&#160;</a></span>FTimecode() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FTimecode::FTimecode </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InHours</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InMinutes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InSeconds</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InFrames</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InbDropFrame</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>User construction from a number of hours minutes seconds and frames. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InbDropFrame</td><td>- If true, this Timecode represents a "Drop Frame Timecode" format which skips the first frames of every minute (except those ending in multiples of 10) to account for drift when using a fractional NTSC framerate. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ac4ddf92ea080b5e7aed4797baf9072d4" name="ac4ddf92ea080b5e7aed4797baf9072d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4ddf92ea080b5e7aed4797baf9072d4">&#9670;&#160;</a></span>FTimecode() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FTimecode::FTimecode </td>
+          <td>(</td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>InSeconds</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFrameRate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InbDropFrame</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InbRollover</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>User construction from a time in seconds </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InbDropFrame</td><td>- If true, this Timecode represents a "Drop Frame Timecode" format which skips the first frames of every minute (except those ending in multiples of 10) to account for drift when using a fractional NTSC framerate. </td></tr>
+    <tr><td class="paramname">InbRollover</td><td>- If true, the hours will be the modulo of 24. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>注解</dt><dd>Be aware that the Cycles may not correspond to the System Time. See <a class="el" href="../../d3/da3/structFDateTime.html" title="Implements a date and time.">FDateTime</a> and "leap seconds". </dd></dl>
+
+</div>
+</div>
+<a id="a162e26d67d937d57a6f16dc78d16eca9" name="a162e26d67d937d57a6f16dc78d16eca9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a162e26d67d937d57a6f16dc78d16eca9">&#9670;&#160;</a></span>FTimecode() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FTimecode::FTimecode </td>
+          <td>(</td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>InSeconds</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFrameRate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InbRollover</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>User construction from a time in seconds </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InbRollover</td><td>- If true, the hours will be the modulo of 24. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>注解</dt><dd>Be aware that the Cycles may not correspond to the System Time. See <a class="el" href="../../d3/da3/structFDateTime.html" title="Implements a date and time.">FDateTime</a> and "leap seconds". </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a25214cb7d8d27a1cd2cec9df33074e45" name="a25214cb7d8d27a1cd2cec9df33074e45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25214cb7d8d27a1cd2cec9df33074e45">&#9670;&#160;</a></span>FromFrameNumber() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../da/d69/structFTimecode.html">FTimecode</a> FTimecode::FromFrameNumber </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFrameNumber</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFrameRate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a <a class="el" href="../../da/d69/structFTimecode.html" title="A timecode that stores time in HH:MM:SS format with the remainder of time represented by an integer f...">FTimecode</a> from a specific frame number at the given frame rate. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFrameNumber</td><td>- The frame number to convert into a timecode. This should already be converted to InFrameRate's resolution. </td></tr>
+    <tr><td class="paramname">InFrameRate</td><td>- The framerate that this timecode is based in. This should be the playback framerate as it is used to determine when the Frame value wraps over. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="abc0b2f2f171951feeaf393c8c071553d" name="abc0b2f2f171951feeaf393c8c071553d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc0b2f2f171951feeaf393c8c071553d">&#9670;&#160;</a></span>FromFrameNumber() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../da/d69/structFTimecode.html">FTimecode</a> FTimecode::FromFrameNumber </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d07/structFFrameNumber.html">FFrameNumber</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFrameNumber</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFrameRate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InbDropFrame</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a <a class="el" href="../../da/d69/structFTimecode.html" title="A timecode that stores time in HH:MM:SS format with the remainder of time represented by an integer f...">FTimecode</a> from a specific frame number at the given frame rate. </p>
+<p >Optionally supports creating a drop frame timecode, which drops certain timecode display numbers to help account for NTSC frame rates which are fractional.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFrameNumber</td><td>- The frame number to convert into a timecode. This should already be converted to InFrameRate's resolution. </td></tr>
+    <tr><td class="paramname">InFrameRate</td><td>- The framerate that this timecode is based in. This should be the playback framerate as it is used to determine when the Frame value wraps over. </td></tr>
+    <tr><td class="paramname">InbDropFrame</td><td>- If true, the returned timecode will drop the first two frames on every minute (except when Minute % 10 == 0) This is only valid for NTSC framerates (29.97, 59.94) and will assert if you try to create a drop-frame format from a non-valid framerate. All framerates can be represented when in non-drop frame format. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="abbd54c0af1b7968d82dbae64b6869f75" name="abbd54c0af1b7968d82dbae64b6869f75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abbd54c0af1b7968d82dbae64b6869f75">&#9670;&#160;</a></span>FromTimespan() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../da/d69/structFTimecode.html">FTimecode</a> FTimecode::FromTimespan </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &amp;&#160;</td>
+          <td class="paramname"><em>InTimespan</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFrameRate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InbDropFrame</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InbRollover</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a <a class="el" href="../../da/d69/structFTimecode.html" title="A timecode that stores time in HH:MM:SS format with the remainder of time represented by an integer f...">FTimecode</a> from a timespan at the given frame rate. </p>
+<p >Optionally supports creating a drop frame timecode, which drops certain timecode display numbers to help account for NTSC frame rates which are fractional.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFrameNumber</td><td>- The timespan to convert into a timecode. </td></tr>
+    <tr><td class="paramname">InFrameRate</td><td>- The framerate that this timecode is based in. This should be the playback framerate as it is used to determine when the Frame value wraps over. </td></tr>
+    <tr><td class="paramname">InbDropFrame</td><td>- If true, the returned timecode will drop the first two frames on every minute (except when Minute % 10 == 0) This is only valid for NTSC framerates (29.97, 59.94) and will assert if you try to create a drop-frame format from a non-valid framerate. All framerates can be represented when in non-drop frame format. </td></tr>
+    <tr><td class="paramname">InbRollover</td><td>- If true, the hours will be the modulo of 24. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1265f03bd06c98b5eafb2f5afe83dfc3" name="a1265f03bd06c98b5eafb2f5afe83dfc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1265f03bd06c98b5eafb2f5afe83dfc3">&#9670;&#160;</a></span>FromTimespan() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../da/d69/structFTimecode.html">FTimecode</a> FTimecode::FromTimespan </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> &amp;&#160;</td>
+          <td class="paramname"><em>InTimespan</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFrameRate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InbRollover</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a <a class="el" href="../../da/d69/structFTimecode.html" title="A timecode that stores time in HH:MM:SS format with the remainder of time represented by an integer f...">FTimecode</a> from a timespan at the given frame rate. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFrameNumber</td><td>- The timespan to convert into a timecode. </td></tr>
+    <tr><td class="paramname">InFrameRate</td><td>- The framerate that this timecode is based in. This should be the playback framerate as it is used to determine when the Frame value wraps over. </td></tr>
+    <tr><td class="paramname">InbRollover</td><td>- If true, the hours will be the modulo of 24. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5e0a711f68ebe21e8da14aaedbe93406" name="a5e0a711f68ebe21e8da14aaedbe93406"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e0a711f68ebe21e8da14aaedbe93406">&#9670;&#160;</a></span>ToString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/dc0/classFString.html">FString</a> FTimecode::ToString </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bForceSignDisplay</em> = <code>false</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the Qualified Timecode formatted in HH:MM:SS:FF or HH:MM:SS;FF depending on if this represents drop-frame timecode or not. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bForceSignDisplay</td><td>- Forces the timecode to be prepended with a positive or negative sign. Standard behavior is to only show the sign when the value is negative. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>Timecode.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

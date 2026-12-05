@@ -1,0 +1,795 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: UObjectBase类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../de/d05/classUObjectBase-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">UObjectBase类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Low level implementation of <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a>, should not be used directly in game code  
+ <a href="../../d9/dc4/classUObjectBase.html#details">更多...</a></p>
+
+<p><code>#include &lt;UObjectBase.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 UObjectBase 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d9/dc4/classUObjectBase.png" usemap="#UObjectBase_map" alt=""/>
+  <map id="UObjectBase_map" name="UObjectBase_map">
+<area href="../../d6/d7b/classUObjectBaseUtility.html" title="Provides utility functions for UObject, this class should not be used directly" alt="UObjectBaseUtility" shape="rect" coords="0,56,281,80"/>
+<area href="../../df/def/classUObject.html" title="The base class of all UE4 objects." alt="UObject" shape="rect" coords="0,112,281,136"/>
+<area href="../../d1/da4/classAActor.html" title="Actor is the base class for an Object that can be placed or spawned in a level." alt="AActor" shape="rect" coords="291,168,572,192"/>
+<area href="../../da/d71/classUAISubsystem.html" title="A class representing a common interface and behavior for AI subsystems" alt="UAISubsystem" shape="rect" coords="291,224,572,248"/>
+<area href="../../da/dbc/classUARDependencyHandler.html" title="Helper class that allows the user to explicitly request AR service installation and permission granti..." alt="UARDependencyHandler" shape="rect" coords="291,280,572,304"/>
+<area href="../../d0/d50/classUARGeoTrackingSupport.html" title="Interface class for Geo tracking related features." alt="UARGeoTrackingSupport" shape="rect" coords="291,336,572,360"/>
+<area href="../../df/db5/classUActorComponent.html" title="ActorComponent is the base class for components that define reusable behavior that can be added to di..." alt="UActorComponent" shape="rect" coords="291,392,572,416"/>
+<area href="../../dc/dee/classUActorComponentInstanceDataTransientOuter.html" title="Dummy class to use as an outer as we can instantiate a UObject since it is abstract class." alt="UActorComponentInstanceDataTransientOuter" shape="rect" coords="291,448,572,472"/>
+<area href="../../d1/dd6/classUAndroidRuntimeSettings.html" title="Implements the settings for the Android runtime platform." alt="UAndroidRuntimeSettings" shape="rect" coords="291,504,572,528"/>
+<area href="../../d3/da6/classUAssetExportTask.html" title="Contains data for a group of assets to import" alt="UAssetExportTask" shape="rect" coords="291,560,572,584"/>
+<area href="../../d4/dfc/classUAssetManager.html" title="A singleton UObject that is responsible for loading and unloading PrimaryAssets, and maintaining game..." alt="UAssetManager" shape="rect" coords="291,616,572,640"/>
+<area href="../../de/d92/classUAssetMappingTable.html" title="UAssetMappingTable : that has AssetMappingTableging data" alt="UAssetMappingTable" shape="rect" coords="291,672,572,696"/>
+<area href="../../db/d1d/classUAssetUserData.html" title="Object that can be subclassed to store custom data on Unreal asset objects." alt="UAssetUserData" shape="rect" coords="291,728,572,752"/>
+<area href="../../df/d48/classUAudioAnalyzerAsset.html" title="Interface for Audio Analyzer Assets." alt="UAudioAnalyzerAsset" shape="rect" coords="291,784,572,808"/>
+<area href="../../da/d73/classUAudioEndpointSettingsBase.html" title="This opaque class should be used for specifying settings for how audio should be send to an external ..." alt="UAudioEndpointSettingsBase" shape="rect" coords="291,840,572,864"/>
+<area href="../../d3/d8c/classUAutomationTestSettings.html" title="Implements the Editor&#39;s user settings." alt="UAutomationTestSettings" shape="rect" coords="291,896,572,920"/>
+<area href="../../db/d30/classUBlendProfile.html" title="A blend profile is a set of per-bone scales that can be used in transitions and blend lists to tweak ..." alt="UBlendProfile" shape="rect" coords="291,952,572,976"/>
+<area href="../../d5/dfe/classUBlueprintExtension.html" title="Per-instance extension object that can be added to UBlueprint::Extensions in order to augment built-i..." alt="UBlueprintExtension" shape="rect" coords="291,1008,572,1032"/>
+<area href="../../dd/da8/classUBlueprintRuntimeSettings.html" title="Implements the settings for the BlueprintRuntime module" alt="UBlueprintRuntimeSettings" shape="rect" coords="291,1064,572,1088"/>
+<area href="../../da/d27/classUBookmarkBase.html" title="Bookmarks are objects that can keep track of specific locations within a level or scene,..." alt="UBookmarkBase" shape="rect" coords="291,1120,572,1144"/>
+<area href="../../d3/dfe/classUBrushBuilder.html" title="Base class of UnrealEd brush builders." alt="UBrushBuilder" shape="rect" coords="291,1176,572,1200"/>
+<area href="../../da/daf/classUButtonStyleAsset.html" title="An asset describing a button&#39;s appearance." alt="UButtonStyleAsset" shape="rect" coords="291,1232,572,1256"/>
+<area href="../../d9/d4f/classUCameraAnim.html" title="A predefined animation to be played on a camera" alt="UCameraAnim" shape="rect" coords="291,1288,572,1312"/>
+<area href="../../d9/df7/classUCameraAnimInst.html" title="A CameraAnimInst is an active instance of a CameraAnim." alt="UCameraAnimInst" shape="rect" coords="291,1344,572,1368"/>
+<area href="../../dd/dbe/classUCameraModifier.html" title="A CameraModifier is a base class for objects that may adjust the final camera properties after being ..." alt="UCameraModifier" shape="rect" coords="291,1400,572,1424"/>
+<area href="../../d4/dd2/classUCameraShakeBase.html" title="A CameraShake is an asset that defines how to shake the camera in a particular way." alt="UCameraShakeBase" shape="rect" coords="291,1456,572,1480"/>
+<area href="../../d4/dac/classUCanvas.html" title="A drawing canvas." alt="UCanvas" shape="rect" coords="291,1512,572,1536"/>
+<area href="../../dd/dd2/classUChannel.html" title="Base class of communication channels." alt="UChannel" shape="rect" coords="291,1568,572,1592"/>
+<area href="../../d8/dbb/classUChaosPhysicalMaterial.html" title="Physical materials are used to define the response of a physical object when interacting dynamically ..." alt="UChaosPhysicalMaterial" shape="rect" coords="291,1624,572,1648"/>
+<area href="../../d4/d6d/classUChaosSolver.html" title="UChaosSolver (UObject)" alt="UChaosSolver" shape="rect" coords="291,1680,572,1704"/>
+<area href="../../d2/dda/classUChaosVehicles.html" title="UChaosVehicles (UObject)" alt="UChaosVehicles" shape="rect" coords="291,1736,572,1760"/>
+<area href="../../d4/d54/classUCheatManager.html" title="Cheat Manager is a central blueprint to implement test and debug code and actions that are not to shi..." alt="UCheatManager" shape="rect" coords="291,1792,572,1816"/>
+<area href="../../d1/db3/classUCheckBoxStyleAsset.html" title="An asset describing a CheckBox&#39;s appearance." alt="UCheckBoxStyleAsset" shape="rect" coords="291,1848,572,1872"/>
+<area href="../../de/d64/classUClothConfigBase.html" title="Base class for simulator specific simulation controls." alt="UClothConfigBase" shape="rect" coords="291,1904,572,1928"/>
+<area href="../../de/d9a/classUClothLODDataCommon__Legacy.html" title="Deprecated, legacy definition kept for backward compatibility only." alt="UClothLODDataCommon_Legacy" shape="rect" coords="291,1960,572,1984"/>
+<area href="../../d5/d2b/classUClothPhysicalMeshDataBase__Legacy.html" title="Deprecated, use FClothPhysicalMeshData instead." alt="UClothPhysicalMeshDataBase_Legacy" shape="rect" coords="291,2016,572,2040"/>
+<area href="../../df/dac/classUClothingAssetCustomData.html" title="Custom data wrapper for clothing assets." alt="UClothingAssetCustomData" shape="rect" coords="291,2072,572,2096"/>
+<area href="../../dc/d3d/classUClothingSimulationInteractor.html" title="If a clothing simulation is able to be interacted with at runtime then a derived interactor should be..." alt="UClothingSimulationInteractor" shape="rect" coords="291,2128,572,2152"/>
+<area href="../../d1/d83/classUCommandlet.html" title="Commandlet (command-line applet) class." alt="UCommandlet" shape="rect" coords="291,2184,572,2208"/>
+<area href="../../dc/d9d/classUConsole.html" title="A basic command line console that accepts most commands." alt="UConsole" shape="rect" coords="291,2240,572,2264"/>
+<area href="../../d7/da5/classUConsoleSettings.html" title="Implements the settings for the UConsole class." alt="UConsoleSettings" shape="rect" coords="291,2296,572,2320"/>
+<area href="../../d7/d3d/classUCrowdManagerBase.html" title="Base class for Crowd Managers." alt="UCrowdManagerBase" shape="rect" coords="291,2352,572,2376"/>
+<area href="../../da/de2/classUCurveBase.html" title="Defines a curve of interpolated points to evaluate over a given range" alt="UCurveBase" shape="rect" coords="291,2408,572,2432"/>
+<area href="../../d9/d52/classUCurveTable.html" title="Imported spreadsheet table as curves." alt="UCurveTable" shape="rect" coords="291,2464,572,2488"/>
+<area href="../../d0/dc1/classUDEPRECATED__ClothSharedSimConfigBase.html" title="These settings are shared between all instances on a skeletal mesh Deprecated, use UClothConfigBase i..." alt="UDEPRECATED_ClothSharedSimConfigBase" shape="rect" coords="291,2520,572,2544"/>
+<area href="../../dd/d03/classUDEPRECATED__PhysicalMaterialPropertyBase.html" title="This is the PhysicalMaterialPropertyBase which the PhysicalMaterial has." alt="UDEPRECATED_PhysicalMaterialPropertyBase" shape="rect" coords="291,2576,572,2600"/>
+<area href="../../d8/d11/classUDPICustomScalingRule.html" title="Custom Scaling Rules for Slate and UMG Widgets can be implemented by sub-classing from this class and..." alt="UDPICustomScalingRule" shape="rect" coords="291,2632,572,2656"/>
+<area href="../../d9/d9d/classUDamageType.html" title="A DamageType is intended to define and describe a particular form of damage and to provide an avenue ..." alt="UDamageType" shape="rect" coords="291,2688,572,2712"/>
+<area href="../../d3/dea/classUDataAsset.html" title="Base class for a simple asset containing data." alt="UDataAsset" shape="rect" coords="291,2744,572,2768"/>
+<area href="../../dc/d77/classUDataTable.html" title="Imported spreadsheet table." alt="UDataTable" shape="rect" coords="291,2800,572,2824"/>
+<area href="../../d3/db7/classUDefaultLevelSequenceInstanceData.html" title="Default instance data class that level sequences understand." alt="UDefaultLevelSequenceInstanceData" shape="rect" coords="291,2856,572,2880"/>
+<area href="../../d0/df9/classUDeveloperSettings.html" title="The base class of any auto discovered settings object." alt="UDeveloperSettings" shape="rect" coords="291,2912,572,2936"/>
+<area href="../../d1/d97/classUDeviceProfileManager.html" title="Implements a helper class that manages all profiles in the Device" alt="UDeviceProfileManager" shape="rect" coords="291,2968,572,2992"/>
+<area href="../../dc/df9/classUDialogueVoice.html" title="Playable sound object for spoken dialogue" alt="UDialogueVoice" shape="rect" coords="291,3024,572,3048"/>
+<area href="../../d3/db0/classUDragDropOperation.html" title="This class is the base drag drop operation for UMG, extend it to add additional data and add new func..." alt="UDragDropOperation" shape="rect" coords="291,3080,572,3104"/>
+<area href="../../dc/d76/classUEditableGameplayTagQuery.html" title="This is an editor-only representation of a query, designed to be editable with a typical property win..." alt="UEditableGameplayTagQuery" shape="rect" coords="291,3136,572,3160"/>
+<area href="../../d4/d34/classUEngine.html" title="Abstract base class of all Engine classes, responsible for management of systems critical to editor o..." alt="UEngine" shape="rect" coords="291,3192,572,3216"/>
+<area href="../../d9/d48/classUEngineCustomTimeStep.html" title="A CustomTimeStep control the Engine Framerate/Timestep." alt="UEngineCustomTimeStep" shape="rect" coords="291,3248,572,3272"/>
+<area href="../../df/d4c/classUEngineTypes.html" title="Utility class for engine types" alt="UEngineTypes" shape="rect" coords="291,3304,572,3328"/>
+<area href="../../d2/d86/classUExternalRpcRegistry.html" title="This class is designed to be a singleton that handles registry, maintenance, and cleanup of any REST ..." alt="UExternalRpcRegistry" shape="rect" coords="291,3360,572,3384"/>
+<area href="../../d7/d8a/classUFont.html" title="A font object, for use by Slate, UMG, and Canvas." alt="UFont" shape="rect" coords="291,3416,572,3440"/>
+<area href="../../db/d28/classUFontFace.html" title="A font face asset contains the raw payload data for a source TTF/OTF file as used by FreeType." alt="UFontFace" shape="rect" coords="291,3472,572,3496"/>
+<area href="../../d0/d27/classUFontImportOptions.html" title="Holds options for importing fonts." alt="UFontImportOptions" shape="rect" coords="291,3528,572,3552"/>
+<area href="../../df/d4c/classUForceFeedbackAttenuation.html" title="Wrapper class that can be created as an asset for force feedback attenuation properties which allows ..." alt="UForceFeedbackAttenuation" shape="rect" coords="291,3584,572,3608"/>
+<area href="../../dd/d56/classUForceFeedbackEffect.html" title="A predefined force-feedback effect to be played on a controller" alt="UForceFeedbackEffect" shape="rect" coords="291,3640,572,3664"/>
+<area href="../../de/d83/classUGCObjectReferencer.html" title="This nested class is used to provide a UObject interface between non UObject classes and the UObject ..." alt="UGCObjectReferencer" shape="rect" coords="291,3696,572,3720"/>
+<area href="../../d8/dc1/classUGameInstance.html" title="GameInstance: high-level manager object for an instance of the running game." alt="UGameInstance" shape="rect" coords="291,3752,572,3776"/>
+<area href="../../d6/d5b/classUGameNetworkManagerSettings.html" title="Holds the settings for the AGameNetworkManager class." alt="UGameNetworkManagerSettings" shape="rect" coords="291,3808,572,3832"/>
+<area href="../../d1/d67/classUGameUserSettings.html" title="Stores user settings for a game (for example graphics and sound settings), with the ability to save a..." alt="UGameUserSettings" shape="rect" coords="291,3864,572,3888"/>
+<area href="../../d8/da5/classUGameplayTagsList.html" title="Base class for storing a list of gameplay tags as an ini list." alt="UGameplayTagsList" shape="rect" coords="291,3920,572,3944"/>
+<area href="../../d2/dc3/classUGameplayTagsManager.html" title="Holds data about the tag dictionary, is in a singleton UObject" alt="UGameplayTagsManager" shape="rect" coords="291,3976,572,4000"/>
+<area href="../../d2/dbc/classUGeometryCollection.html" title="UGeometryCollectionObject (UObject)" alt="UGeometryCollection" shape="rect" coords="291,4032,572,4056"/>
+<area href="../../da/d6c/classUGizmoBaseFloatParameterSource.html" title="UGizmoBaseFloatParameterSource is a base implementation of IGizmoFloatParameterSource,..." alt="UGizmoBaseFloatParameterSource" shape="rect" coords="291,4088,572,4112"/>
+<area href="../../d6/d71/classUGizmoBaseTransformSource.html" title="UGizmoBaseTransformSource is a base implementation of IGizmoTransformSource that adds an OnTransformC..." alt="UGizmoBaseTransformSource" shape="rect" coords="291,4144,572,4168"/>
+<area href="../../d7/d2b/classUGizmoBaseVec2ParameterSource.html" title="UGizmoBaseVec2ParameterSource is a base implementation of IGizmoVec2ParameterSource,..." alt="UGizmoBaseVec2ParameterSource" shape="rect" coords="291,4200,572,4224"/>
+<area href="../../dc/d5c/classUGizmoComponentAxisSource.html" title="UGizmoComponentAxisSource is an IGizmoAxisSource implementation that provides one of the X/Y/Z axes o..." alt="UGizmoComponentAxisSource" shape="rect" coords="291,4256,572,4280"/>
+<area href="../../db/d4e/classUGizmoComponentHitTarget.html" title="UGizmoComponentHitTarget is an IGizmoClickTarget implementation that hit-tests a UPrimitiveComponent" alt="UGizmoComponentHitTarget" shape="rect" coords="291,4312,572,4336"/>
+<area href="../../d5/d95/classUGizmoConstantAxisSource.html" title="UGizmoConstantAxisSource is an IGizmoAxisSource implementation that internally stores the Origin and ..." alt="UGizmoConstantAxisSource" shape="rect" coords="291,4368,572,4392"/>
+<area href="../../db/da3/classUGizmoConstantFrameAxisSource.html" title="UGizmoConstantFrameAxisSource is an IGizmoAxisSource implementation that internally stores the Origin..." alt="UGizmoConstantFrameAxisSource" shape="rect" coords="291,4424,572,4448"/>
+<area href="../../df/d5a/classUGizmoLambdaHitTarget.html" title="UGizmoLambdaHitTarget is an IGizmoClickTarget implementation that forwards the hit-test function to a..." alt="UGizmoLambdaHitTarget" shape="rect" coords="291,4480,572,4504"/>
+<area href="../../dd/d19/classUGizmoLambdaStateTarget.html" title="UGizmoLambdaStateTarget is an implementation of IGizmoStateTarget that forwards calls to its interfac..." alt="UGizmoLambdaStateTarget" shape="rect" coords="291,4536,572,4560"/>
+<area href="../../d4/de0/classUGizmoNilStateTarget.html" title="UGizmoNilStateTarget is an implementation of IGizmoStateTarget that does nothing" alt="UGizmoNilStateTarget" shape="rect" coords="291,4592,572,4616"/>
+<area href="../../da/d3e/classUGizmoObjectModifyStateTarget.html" title="UGizmoObjectModifyStateTarget is an implementation of IGizmoStateTarget that opens and closes change ..." alt="UGizmoObjectModifyStateTarget" shape="rect" coords="291,4648,572,4672"/>
+<area href="../../d1/db3/classUGizmoTransformChangeStateTarget.html" title="UGizmoTransformChangeStateTarget is an implementation of IGizmoStateTarget that emits an FComponentWo..." alt="UGizmoTransformChangeStateTarget" shape="rect" coords="291,4704,572,4728"/>
+<area href="../../d8/d4b/classUGizmoWorldAxisSource.html" title="UGizmoWorldAxisSource is an IGizmoAxisSource that provides one of the World axes (ie X/Y/Z axes) base..." alt="UGizmoWorldAxisSource" shape="rect" coords="291,4760,572,4784"/>
+<area href="../../d0/df2/classUGraphNodeContextMenuContext.html" title="This is the context for GetContextMenuActions and GetNodeContextMenuActions calls." alt="UGraphNodeContextMenuContext" shape="rect" coords="291,4816,572,4840"/>
+<area href="../../da/d38/classUHLODProxy.html" title="This asset acts as a proxy to a static mesh for ALODActors to display" alt="UHLODProxy" shape="rect" coords="291,4872,572,4896"/>
+<area href="../../de/d30/classUHLODProxyDesc.html" title="Describe a LODActor" alt="UHLODProxyDesc" shape="rect" coords="291,4928,572,4952"/>
+<area href="../../dc/d1f/classUHandlerComponentFactory.html" title="A UObject alternative for loading HandlerComponents without strict module dependency" alt="UHandlerComponentFactory" shape="rect" coords="291,4984,572,5008"/>
+<area href="../../d3/de9/classUIOSRuntimeSettings.html" title="Implements the settings for the iOS target platform." alt="UIOSRuntimeSettings" shape="rect" coords="291,5040,572,5064"/>
+<area href="../../d2/dc1/classUInputBehavior.html" title="An InputBehavior implements a state machine for a user interaction." alt="UInputBehavior" shape="rect" coords="291,5096,572,5120"/>
+<area href="../../d6/df1/classUInputBehaviorSet.html" title="UInputBehaviorSet manages a set of UInputBehaviors, and provides various functions to query and forwa..." alt="UInputBehaviorSet" shape="rect" coords="291,5152,572,5176"/>
+<area href="../../d6/d3c/classUInputRouter.html" title="UInputRouter mediates between a higher-level input event source (eg like an FEdMode) and a set of Inp..." alt="UInputRouter" shape="rect" coords="291,5208,572,5232"/>
+<area href="../../dc/d22/classUInputSettings.html" title="Project wide settings for input handling" alt="UInputSettings" shape="rect" coords="291,5264,572,5288"/>
+<area href="../../d3/ddf/classUInteractionMechanic.html" title="A UInteractionMechanic implements a &quot;user interaction&quot;." alt="UInteractionMechanic" shape="rect" coords="291,5320,572,5344"/>
+<area href="../../d3/de5/classUInteractiveGizmo.html" title="UInteractiveGizmo is the base class for all Gizmos in the InteractiveToolsFramework." alt="UInteractiveGizmo" shape="rect" coords="291,5376,572,5400"/>
+<area href="../../de/dd7/classUInteractiveGizmoBuilder.html" title="A UInteractiveGizmoBuilder creates a new instance of an InteractiveGizmo (basically this is a Factory..." alt="UInteractiveGizmoBuilder" shape="rect" coords="291,5432,572,5456"/>
+<area href="../../d6/dfc/classUInteractiveGizmoManager.html" title="UInteractiveGizmoManager allows users of the Tools framework to create and operate Gizmo instances." alt="UInteractiveGizmoManager" shape="rect" coords="291,5488,572,5512"/>
+<area href="../../d4/d23/classUInteractiveTool.html" title="UInteractiveTool is the base class for all Tools in the InteractiveToolsFramework." alt="UInteractiveTool" shape="rect" coords="291,5544,572,5568"/>
+<area href="../../d8/d81/classUInteractiveToolBuilder.html" title="A UInteractiveToolBuilder creates a new instance of an InteractiveTool (basically this is a Factory)." alt="UInteractiveToolBuilder" shape="rect" coords="291,5600,572,5624"/>
+<area href="../../d6/d2c/classUInteractiveToolManager.html" title="UInteractiveToolManager allows users of the tools framework to create and operate Tool instances." alt="UInteractiveToolManager" shape="rect" coords="291,5656,572,5680"/>
+<area href="../../dd/da4/classUInteractiveToolPropertySet.html" title="A UInteractiveTool contains a set of UObjects that contain &quot;properties&quot; of the Tool,..." alt="UInteractiveToolPropertySet" shape="rect" coords="291,5712,572,5736"/>
+<area href="../../d9/d5b/classUInteractiveToolsContext.html" title="InteractiveToolsContext owns a ToolManager and an InputRouter." alt="UInteractiveToolsContext" shape="rect" coords="291,5768,572,5792"/>
+<area href="../../db/d24/classUInterface.html" title="Base class for all interfaces" alt="UInterface" shape="rect" coords="291,5824,572,5848"/>
+<area href="../../d6/df8/classUInterpData.html" title="Interpolation data, containing keyframe tracks, event tracks etc." alt="UInterpData" shape="rect" coords="291,5880,572,5904"/>
+<area href="../../d6/d5a/classUInterpFilter.html" title="InterpFilter: Filter class for filtering matinee groups." alt="UInterpFilter" shape="rect" coords="291,5936,572,5960"/>
+<area href="../../da/d88/classULevel.html" title="A Level is a collection of Actors (lights, volumes, mesh instances etc.)." alt="ULevel" shape="rect" coords="291,5992,572,6016"/>
+<area href="../../d3/d8e/classULevelActorContainer.html" title="Root object for all level actors" alt="ULevelActorContainer" shape="rect" coords="291,6048,572,6072"/>
+<area href="../../d5/dc9/classULevelStreaming.html" title="Abstract base class of container object encapsulating data required for streaming and providing inter..." alt="ULevelStreaming" shape="rect" coords="291,6104,572,6128"/>
+<area href="../../dc/d8b/classULightmappedSurfaceCollection.html" title="Collection of surfaces in a single static lighting mapping." alt="ULightmappedSurfaceCollection" shape="rect" coords="291,6160,572,6184"/>
+<area href="../../d5/d0f/classULightmassPrimitiveSettingsObject.html" title="Primitive settings for Lightmass" alt="ULightmassPrimitiveSettingsObject" shape="rect" coords="291,6216,572,6240"/>
+<area href="../../d5/db3/classULiveLinkController.html" title="Basic object to control a UObject live link frames" alt="ULiveLinkController" shape="rect" coords="291,6272,572,6296"/>
+<area href="../../d2/de0/classULiveLinkFrameInterpolationProcessor.html" title="Basic object to interpolate live link frames Inherit from it to do custom blending for your data type" alt="ULiveLinkFrameInterpolationProcessor" shape="rect" coords="291,6328,572,6352"/>
+<area href="../../d6/da7/classULiveLinkFramePreProcessor.html" title="Basic object to apply preprocessing to a live link frame." alt="ULiveLinkFramePreProcessor" shape="rect" coords="291,6384,572,6408"/>
+<area href="../../de/de6/classULiveLinkFrameTranslator.html" title="Basic object to translate data from one role to another" alt="ULiveLinkFrameTranslator" shape="rect" coords="291,6440,572,6464"/>
+<area href="../../dc/df8/classULiveLinkRole.html" title="Basic object to extend the meaning of incoming live link frames." alt="ULiveLinkRole" shape="rect" coords="291,6496,572,6520"/>
+<area href="../../d2/d0d/classULiveLinkSourceFactory.html" title="Base class of factory that creates Source." alt="ULiveLinkSourceFactory" shape="rect" coords="291,6552,572,6576"/>
+<area href="../../de/d53/classULiveLinkSourceSettings.html" title="Base class for live link source settings (can be replaced by sources themselves)" alt="ULiveLinkSourceSettings" shape="rect" coords="291,6608,572,6632"/>
+<area href="../../d4/d43/classULuminRuntimeSettings.html" title="IMPORTANT!! Add a default value for every new UPROPERTY in the ULuminRuntimeSettings class in &lt;Unreal..." alt="ULuminRuntimeSettings" shape="rect" coords="291,6664,572,6688"/>
+<area href="../../da/d25/classUMaterialFunctionInterface.html" title="A Material Function is a collection of material expressions that can be reused in different materials" alt="UMaterialFunctionInterface" shape="rect" coords="291,6720,572,6744"/>
+<area href="../../d6/ddb/classUMaterialParameterCollection.html" title="Asset class that contains a list of parameter names and their default values." alt="UMaterialParameterCollection" shape="rect" coords="291,6776,572,6800"/>
+<area href="../../d5/dc2/classUMaterialParameterCollectionInstance.html" title="Class that stores per-world instance parameter data for a given UMaterialParameterCollection resource..." alt="UMaterialParameterCollectionInstance" shape="rect" coords="291,6832,572,6856"/>
+<area href="../../d5/de9/classUMediaPlayer.html" title="Implements a media player asset that can play movies and other media sources." alt="UMediaPlayer" shape="rect" coords="291,6888,572,6912"/>
+<area href="../../dd/d33/classUMediaPlaylist.html" title="Implements a media play list." alt="UMediaPlaylist" shape="rect" coords="291,6944,572,6968"/>
+<area href="../../de/df2/classUMediaSource.html" title="Abstract base class for media sources." alt="UMediaSource" shape="rect" coords="291,7000,572,7024"/>
+<area href="../../da/d96/classUMetaData.html" title="An object that holds a map of key/value pairs." alt="UMetaData" shape="rect" coords="291,7056,572,7080"/>
+<area href="../../d1/d4c/classUMoviePlayerSettings.html" title="Implements the settings for the Windows target platform." alt="UMoviePlayerSettings" shape="rect" coords="291,7112,572,7136"/>
+<area href="../../dd/daf/classUMovieSceneBindingOverrides.html" title="A one-to-many definition of movie scene object binding IDs to overridden objects that should be bound..." alt="UMovieSceneBindingOverrides" shape="rect" coords="291,7168,572,7192"/>
+<area href="../../d4/d4f/classUMovieSceneCapture.html" title="Class responsible for capturing scene data" alt="UMovieSceneCapture" shape="rect" coords="291,7224,572,7248"/>
+<area href="../../d1/d43/classUMovieSceneCaptureProtocolBase.html" title="A capture protocol responsible for dealing with captured frames using some custom method (writing out..." alt="UMovieSceneCaptureProtocolBase" shape="rect" coords="291,7280,572,7304"/>
+<area href="../../da/d1e/classUMovieSceneCompiledData.html" title="Used for serialization only" alt="UMovieSceneCompiledData" shape="rect" coords="291,7336,572,7360"/>
+<area href="../../df/d30/classUMovieSceneFolder.html" title="Represents a folder used for organizing objects in tracks in a movie scene." alt="UMovieSceneFolder" shape="rect" coords="291,7392,572,7416"/>
+<area href="../../d6/de8/classUMovieSceneNodeGroup.html" title="Structure that represents a group of nodes" alt="UMovieSceneNodeGroup" shape="rect" coords="291,7448,572,7472"/>
+<area href="../../d1/d65/classUMovieSceneNodeGroupCollection.html" title="Structure that represents a collection of NodeGroups" alt="UMovieSceneNodeGroupCollection" shape="rect" coords="291,7504,572,7528"/>
+<area href="../../df/dbe/classUMovieSceneSequencePlayer.html" title="Abstract class that provides consistent player behaviour for various animation players" alt="UMovieSceneSequencePlayer" shape="rect" coords="291,7560,572,7584"/>
+<area href="../../d1/da7/classUMovieSceneSequenceTickManager.html" title="An automatically created global object that will manage all level sequence actors&#39; updates." alt="UMovieSceneSequenceTickManager" shape="rect" coords="291,7616,572,7640"/>
+<area href="../../d6/d0b/classUMovieSceneTrackInstance.html" title="Base class for all track instances." alt="UMovieSceneTrackInstance" shape="rect" coords="291,7672,572,7696"/>
+<area href="../../dc/dd4/classUNavLinkDefinition.html" title="Class containing definition of a navigation area" alt="UNavLinkDefinition" shape="rect" coords="291,7728,572,7752"/>
+<area href="../../d3/d42/classUNavLocalGridManager.html" title="Manager for local navigation grids" alt="UNavLocalGridManager" shape="rect" coords="291,7784,572,7808"/>
+<area href="../../d9/d67/classUNavigationPath.html" title="UObject wrapper for FNavigationPath" alt="UNavigationPath" shape="rect" coords="291,7840,572,7864"/>
+<area href="../../d7/de2/classUNavigationQueryFilter.html" title="Class containing definition of a navigation query filter" alt="UNavigationQueryFilter" shape="rect" coords="291,7896,572,7920"/>
+<area href="../../db/d9e/classUNetAnalyticsAggregatorConfig.html" title="Configuration for FNetAnalyticsAggregator - loaded PerObjectConfig, for each NetDriverName" alt="UNetAnalyticsAggregatorConfig" shape="rect" coords="291,7952,572,7976"/>
+<area href="../../dc/d98/classUObjectLibrary.html" title="Class that holds a library of Objects" alt="UObjectLibrary" shape="rect" coords="291,8008,572,8032"/>
+<area href="../../d6/d5d/classUObjectRedirector.html" title="This class will redirect an object load to another object, so if an object is renamed to a different ..." alt="UObjectRedirector" shape="rect" coords="291,8064,572,8088"/>
+<area href="../../d0/d57/classUObjectReferencer.html" title="Helper class to force object references for various reasons." alt="UObjectReferencer" shape="rect" coords="291,8120,572,8144"/>
+<area href="../../d2/d66/classUOcclusionPluginSourceSettingsBase.html" title="This is a class which should be overridden to provide users with settings to use for individual sound..." alt="UOcclusionPluginSourceSettingsBase" shape="rect" coords="291,8176,572,8200"/>
+<area href="../../de/d3c/classUOnlineEngineInterface.html" title="Interface class between engine and OnlineSubsystem to remove dependencies between the two The real wo..." alt="UOnlineEngineInterface" shape="rect" coords="291,8232,572,8256"/>
+<area href="../../d9/d8b/classUOverlays.html" title="An interface class for creating overlay data assets" alt="UOverlays" shape="rect" coords="291,8288,572,8312"/>
+<area href="../../da/d4a/classUPackage.html" title="A package." alt="UPackage" shape="rect" coords="291,8344,572,8368"/>
+<area href="../../d3/d1e/classUPacketHandlerProfileConfig.html" title="PacketHandler Configuration Profiles based on each NetDriver" alt="UPacketHandlerProfileConfig" shape="rect" coords="291,8400,572,8424"/>
+<area href="../../d5/dc6/classUPawnAction.html" title="Things to remember:" alt="UPawnAction" shape="rect" coords="291,8456,572,8480"/>
+<area href="../../d4/dec/classUPhysicalMaterial.html" title="Physical materials are used to define the response of a physical object when interacting dynamically ..." alt="UPhysicalMaterial" shape="rect" coords="291,8512,572,8536"/>
+<area href="../../df/deb/classUPhysicalMaterialMask.html" title="Physical material masks are used to map multiple physical materials to a single rendering material" alt="UPhysicalMaterialMask" shape="rect" coords="291,8568,572,8592"/>
+<area href="../../d0/d8e/classUPhysicsAsset.html" title="PhysicsAsset contains a set of rigid bodies and constraints that make up a single ragdoll." alt="UPhysicsAsset" shape="rect" coords="291,8624,572,8648"/>
+<area href="../../d9/da8/classUPlatformInterfaceWebResponse.html" title="This is the a generic web response object that holds the entirety of the web response made from Platf..." alt="UPlatformInterfaceWebResponse" shape="rect" coords="291,8680,572,8704"/>
+<area href="../../d6/d7b/classUPlayerInput.html" title="Object within PlayerController that processes player input." alt="UPlayerInput" shape="rect" coords="291,8736,572,8760"/>
+<area href="../../dd/d2c/classUProceduralFoliageTile.html" title="Procedurally determines where to spawn foliage meshes within a discrete area." alt="UProceduralFoliageTile" shape="rect" coords="291,8792,572,8816"/>
+<area href="../../d9/dbd/classUPropertyWrapper.html" title="FProperty wrapper object." alt="UPropertyWrapper" shape="rect" coords="291,8848,572,8872"/>
+<area href="../../d8/da8/classUReplicationConnectionDriver.html" title="Class/interface for replication extension that is per connection." alt="UReplicationConnectionDriver" shape="rect" coords="291,8904,572,8928"/>
+<area href="../../d3/d83/classURestrictedGameplayTagsList.html" title="Base class for storing a list of restricted gameplay tags as an ini list." alt="URestrictedGameplayTagsList" shape="rect" coords="291,8960,572,8984"/>
+<area href="../../d4/d6c/classUReverbPluginSourceSettingsBase.html" title="This is a class which should be overridden to provide users with settings to use for individual sound..." alt="UReverbPluginSourceSettingsBase" shape="rect" coords="291,9016,572,9040"/>
+<area href="../../da/d05/classURig.html" title="URig : that has rigging data for skeleton" alt="URig" shape="rect" coords="291,9072,572,9096"/>
+<area href="../../db/d54/classURigVM.html" title="The RigVM is the main object for evaluating FRigVMByteCode instructions." alt="URigVM" shape="rect" coords="291,9128,572,9152"/>
+<area href="../../d9/d8b/classURuntimeOptionsBase.html" title="URuntimeOptionsBase: Base class designed to be subclassed in your game." alt="URuntimeOptionsBase" shape="rect" coords="291,9184,572,9208"/>
+<area href="../../d7/db7/classURuntimeVirtualTexture.html" title="Runtime virtual texture UObject" alt="URuntimeVirtualTexture" shape="rect" coords="291,9240,572,9264"/>
+<area href="../../de/d6b/classUSaveGame.html" title="This class acts as a base class for a save game object that can be used to save state about the game." alt="USaveGame" shape="rect" coords="291,9296,572,9320"/>
+<area href="../../da/d84/classUScriptViewportClient.html" title="Base class for FViewportClients that are also UObjects" alt="UScriptViewportClient" shape="rect" coords="291,9352,572,9376"/>
+<area href="../../dc/d72/classUSelection.html" title="Manages selections of objects." alt="USelection" shape="rect" coords="291,9408,572,9432"/>
+<area href="../../d3/d2a/classUSelectionSet.html" title="USelectionSet is a base class for Selection objects." alt="USelectionSet" shape="rect" coords="291,9464,572,9488"/>
+<area href="../../d3/daf/classUSkeletalMeshEditorData.html" title="Contains the shared data that is used by all SkeletalMeshComponents (instances)." alt="USkeletalMeshEditorData" shape="rect" coords="291,9520,572,9544"/>
+<area href="../../d2/df8/classUSkeleton.html" title="USkeleton : that links between mesh and animation" alt="USkeleton" shape="rect" coords="291,9576,572,9600"/>
+<area href="../../d3/dd1/classUSlateAccessibleWidgetData.html" title="A container for all accessible properties for a UWidget that will be passed to the underlying SWidget..." alt="USlateAccessibleWidgetData" shape="rect" coords="291,9632,572,9656"/>
+<area href="../../dc/dbd/classUSlateBrushAsset.html" title="An asset describing how a texture can exist in slate&#39;s DPI-aware environment and how this texture res..." alt="USlateBrushAsset" shape="rect" coords="291,9688,572,9712"/>
+<area href="../../dc/d6c/classUSlateSettings.html" title="Settings that control Slate functionality" alt="USlateSettings" shape="rect" coords="291,9744,572,9768"/>
+<area href="../../da/d66/classUSlateTypes.html" title="HACK: We need a UClass here or UHT will complain." alt="USlateTypes" shape="rect" coords="291,9800,572,9824"/>
+<area href="../../d3/d84/classUSlateVectorArtData.html" title="Turn static mesh data into Slate&#39;s simple vector art format." alt="USlateVectorArtData" shape="rect" coords="291,9856,572,9880"/>
+<area href="../../da/d9f/classUSlateWidgetStyleAsset.html" title="Just a wrapper for the struct with real data in it." alt="USlateWidgetStyleAsset" shape="rect" coords="291,9912,572,9936"/>
+<area href="../../d4/d56/classUSlateWidgetStyleContainerBase.html" title="Just a wrapper for the struct with real data in it." alt="USlateWidgetStyleContainerBase" shape="rect" coords="291,9968,572,9992"/>
+<area href="../../d0/d5d/classUSoundAttenuation.html" title="Defines how a sound changes volume with distance to the listener" alt="USoundAttenuation" shape="rect" coords="291,10024,572,10048"/>
+<area href="../../db/d88/classUSoundEffectSourcePresetChain.html" title="Chain of source effect presets that can be shared between referencing sounds." alt="USoundEffectSourcePresetChain" shape="rect" coords="291,10080,572,10104"/>
+<area href="../../db/d66/classUSoundModulatorBase.html" title="Base class for all modulators" alt="USoundModulatorBase" shape="rect" coords="291,10136,572,10160"/>
+<area href="../../de/d9b/classUSoundfieldEffectBase.html" title="This opaque class should be used for specifying settings for how audio should be encoded to your soun..." alt="USoundfieldEffectBase" shape="rect" coords="291,10192,572,10216"/>
+<area href="../../d3/d9f/classUSoundfieldEncodingSettingsBase.html" title="This opaque class should be used for specifying settings for how audio should be encoded to your soun..." alt="USoundfieldEncodingSettingsBase" shape="rect" coords="291,10248,572,10272"/>
+<area href="../../d2/d00/classUSoundfieldEndpointSettingsBase.html" title="This opaque class should be used for specifying settings for how audio should be send to an external ..." alt="USoundfieldEndpointSettingsBase" shape="rect" coords="291,10304,572,10328"/>
+<area href="../../d8/d72/classUSpatializationPluginSourceSettingsBase.html" title="This is a class which should be overridden to provide users with settings to use for individual sound..." alt="USpatializationPluginSourceSettingsBase" shape="rect" coords="291,10360,572,10384"/>
+<area href="../../df/d1c/classUStringTable.html" title="String table wrapper asset" alt="UStringTable" shape="rect" coords="291,10416,572,10440"/>
+<area href="../../dd/d43/classUSubUVAnimation.html" title="SubUV animation asset, which caches bounding geometry for regions in the SubUVTexture with non-zero o..." alt="USubUVAnimation" shape="rect" coords="291,10472,572,10496"/>
+<area href="../../db/d49/classUSubsurfaceProfile.html" title="Subsurface Scattering profile asset, can be specified at the material." alt="USubsurfaceProfile" shape="rect" coords="291,10528,572,10552"/>
+<area href="../../d6/df8/classUSubsystem.html" title="Subsystems are auto instanced classes that share the lifetime of certain engine constructs" alt="USubsystem" shape="rect" coords="291,10584,572,10608"/>
+<area href="../../db/d08/classUTextBuffer.html" title="Implements an object that buffers text." alt="UTextBuffer" shape="rect" coords="291,10640,572,10664"/>
+<area href="../../d5/de1/classUTextureLODSettings.html" title="Structure containing all information related to an LOD group and providing helper functions to calcul..." alt="UTextureLODSettings" shape="rect" coords="291,10696,572,10720"/>
+<area href="../../de/da0/classUThumbnailInfo.html" title="A base class for the helper object that holds thumbnail information an asset." alt="UThumbnailInfo" shape="rect" coords="291,10752,572,10776"/>
+<area href="../../da/d52/classUTimeSynchronizationSource.html" title="Base class for sources to be used for time synchronization." alt="UTimeSynchronizationSource" shape="rect" coords="291,10808,572,10832"/>
+<area href="../../d3/d8a/classUTimecodeProvider.html" title="A class responsible of fetching a timecode from a source." alt="UTimecodeProvider" shape="rect" coords="291,10864,572,10888"/>
+<area href="../../d5/de5/classUTouchInterface.html" title="Defines an interface by which touch input can be controlled using any number of buttons and virtual j..." alt="UTouchInterface" shape="rect" coords="291,10920,572,10944"/>
+<area href="../../d1/dfe/classUTransformProxy.html" title="UTransformProxy is used to transform a set of sub-ojects." alt="UTransformProxy" shape="rect" coords="291,10976,572,11000"/>
+<area href="../../db/d6e/classUUMGSequenceTickManager.html" title="An automatically created global object that will manage all widget animations." alt="UUMGSequenceTickManager" shape="rect" coords="291,11032,572,11056"/>
+<area href="../../d7/d44/classUViewModeUtils.html" title="Class containing a static util function to help with EViewModeIndex" alt="UViewModeUtils" shape="rect" coords="291,11088,572,11112"/>
+<area href="../../d9/d9b/classUVirtualTexture.html" title="Deprecated class" alt="UVirtualTexture" shape="rect" coords="291,11144,572,11168"/>
+<area href="../../d8/da6/classUVirtualTextureBuilder.html" title="Container for a UVirtualTexture2D that can be built from a FVirtualTextureBuildDesc description." alt="UVirtualTextureBuilder" shape="rect" coords="291,11200,572,11224"/>
+<area href="../../d8/d50/classUVisual.html" title="The base class for elements in UMG: slots and widgets." alt="UVisual" shape="rect" coords="291,11256,572,11280"/>
+<area href="../../d9/deb/classUWidgetTree.html" title="The widget tree manages the collection of widgets in a blueprint widget." alt="UWidgetTree" shape="rect" coords="291,11312,572,11336"/>
+<area href="../../dc/db2/classUWorld.html" title="The World is the top level object representing a map or a sandbox in which Actors and Components will..." alt="UWorld" shape="rect" coords="291,11368,572,11392"/>
+<area href="../../d2/d1f/classUWorldComposition.html" title="WorldComposition represents world structure:" alt="UWorldComposition" shape="rect" coords="291,11424,572,11448"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ae574151bfecc2847afccceece420036e"><td class="memItemLeft" align="right" valign="top">FORCENOINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#ae574151bfecc2847afccceece420036e">AtomicallyClearFlags</a> (EObjectFlags FlagsToClear)</td></tr>
+<tr class="memdesc:ae574151bfecc2847afccceece420036e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atomically clears the specified flags.  <a href="../../d9/dc4/classUObjectBase.html#ae574151bfecc2847afccceece420036e">更多...</a><br /></td></tr>
+<tr class="separator:ae574151bfecc2847afccceece420036e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad28330dcfa75cd9a8db30d068960f5dc"><td class="memItemLeft" align="right" valign="top">FORCENOINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#ad28330dcfa75cd9a8db30d068960f5dc">AtomicallySetFlags</a> (EObjectFlags FlagsToAdd)</td></tr>
+<tr class="memdesc:ad28330dcfa75cd9a8db30d068960f5dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atomically adds the specified flags.  <a href="../../d9/dc4/classUObjectBase.html#ad28330dcfa75cd9a8db30d068960f5dc">更多...</a><br /></td></tr>
+<tr class="separator:ad28330dcfa75cd9a8db30d068960f5dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec8a35623318f252d20c7ea59a771687"><td class="memItemLeft" align="right" valign="top"><a id="aec8a35623318f252d20c7ea59a771687" name="aec8a35623318f252d20c7ea59a771687"></a>
+FORCEINLINE <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetClass</b> () const</td></tr>
+<tr class="memdesc:aec8a35623318f252d20c7ea59a771687"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the <a class="el" href="../../d4/d77/classUClass.html" title="An object class.">UClass</a> that defines the fields of this object <br /></td></tr>
+<tr class="separator:aec8a35623318f252d20c7ea59a771687"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0f9bddfb64b2dc4699672e971c882f86"><td class="memItemLeft" align="right" valign="top"><a id="a0f9bddfb64b2dc4699672e971c882f86" name="a0f9bddfb64b2dc4699672e971c882f86"></a>
+<a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetExternalPackage</b> () const</td></tr>
+<tr class="memdesc:a0f9bddfb64b2dc4699672e971c882f86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the external <a class="el" href="../../da/d4a/classUPackage.html" title="A package.">UPackage</a> associated with this object, if any <br /></td></tr>
+<tr class="separator:a0f9bddfb64b2dc4699672e971c882f86"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c832068bce012c2dc5944c45986d6f9"><td class="memItemLeft" align="right" valign="top"><a id="a5c832068bce012c2dc5944c45986d6f9" name="a5c832068bce012c2dc5944c45986d6f9"></a>
+<a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetExternalPackageInternal</b> () const</td></tr>
+<tr class="memdesc:a5c832068bce012c2dc5944c45986d6f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the external <a class="el" href="../../da/d4a/classUPackage.html" title="A package.">UPackage</a> for this object, if any, NOT THREAD SAFE, used by internal gc reference collecting. <br /></td></tr>
+<tr class="separator:a5c832068bce012c2dc5944c45986d6f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f170e3cd6631fa4a6d48cdf5c38cc26"><td class="memItemLeft" align="right" valign="top">FORCEINLINE EObjectFlags&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#a9f170e3cd6631fa4a6d48cdf5c38cc26">GetFlags</a> () const</td></tr>
+<tr class="memdesc:a9f170e3cd6631fa4a6d48cdf5c38cc26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve the object flags directly  <a href="../../d9/dc4/classUObjectBase.html#a9f170e3cd6631fa4a6d48cdf5c38cc26">更多...</a><br /></td></tr>
+<tr class="separator:a9f170e3cd6631fa4a6d48cdf5c38cc26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52d48dbf4c1cb6f4959b4c9ef374de2d"><td class="memItemLeft" align="right" valign="top"><a id="a52d48dbf4c1cb6f4959b4c9ef374de2d" name="a52d48dbf4c1cb6f4959b4c9ef374de2d"></a>
+FORCEINLINE <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetFName</b> () const</td></tr>
+<tr class="memdesc:a52d48dbf4c1cb6f4959b4c9ef374de2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the logical name of this object <br /></td></tr>
+<tr class="separator:a52d48dbf4c1cb6f4959b4c9ef374de2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a43cfabc65d9005aafa51ce34d4cf71c5"><td class="memItemLeft" align="right" valign="top"><a id="a43cfabc65d9005aafa51ce34d4cf71c5" name="a43cfabc65d9005aafa51ce34d4cf71c5"></a>
+FORCEINLINE <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetOuter</b> () const</td></tr>
+<tr class="memdesc:a43cfabc65d9005aafa51ce34d4cf71c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> this object resides in <br /></td></tr>
+<tr class="separator:a43cfabc65d9005aafa51ce34d4cf71c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64854369bb876a57ebb52d59a9774424"><td class="memItemLeft" align="right" valign="top">FORCEINLINE uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#a64854369bb876a57ebb52d59a9774424">GetUniqueID</a> () const</td></tr>
+<tr class="memdesc:a64854369bb876a57ebb52d59a9774424"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the unique ID of the object...these are reused so it is only unique while the object is alive.  <a href="../../d9/dc4/classUObjectBase.html#a64854369bb876a57ebb52d59a9774424">更多...</a><br /></td></tr>
+<tr class="separator:a64854369bb876a57ebb52d59a9774424"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee4929cbb9580001d93c0c107e00c89e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#aee4929cbb9580001d93c0c107e00c89e">IsValidLowLevel</a> () const</td></tr>
+<tr class="memdesc:aee4929cbb9580001d93c0c107e00c89e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks to see if the object appears to be valid  <a href="../../d9/dc4/classUObjectBase.html#aee4929cbb9580001d93c0c107e00c89e">更多...</a><br /></td></tr>
+<tr class="separator:aee4929cbb9580001d93c0c107e00c89e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab3f46c2c94d1fb9c28b0852542f72439"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#ab3f46c2c94d1fb9c28b0852542f72439">IsValidLowLevelFast</a> (bool bRecursive=true) const</td></tr>
+<tr class="memdesc:ab3f46c2c94d1fb9c28b0852542f72439"><td class="mdescLeft">&#160;</td><td class="mdescRight">Faster version of IsValidLowLevel.  <a href="../../d9/dc4/classUObjectBase.html#ab3f46c2c94d1fb9c28b0852542f72439">更多...</a><br /></td></tr>
+<tr class="separator:ab3f46c2c94d1fb9c28b0852542f72439"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a371412b9739e5ddc8f883782f2e940cf"><td class="memItemLeft" align="right" valign="top"><a id="a371412b9739e5ddc8f883782f2e940cf" name="a371412b9739e5ddc8f883782f2e940cf"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetExternalPackage</b> (<a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> *InPackage)</td></tr>
+<tr class="memdesc:a371412b9739e5ddc8f883782f2e940cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Associate an external package directly to this object. <br /></td></tr>
+<tr class="separator:a371412b9739e5ddc8f883782f2e940cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af2d2299b6f168266dba30708ad19f7c3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#af2d2299b6f168266dba30708ad19f7c3">UObjectBase</a> (<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *InClass, EObjectFlags InFlags, EInternalObjectFlags InInternalFlags, <a class="el" href="../../df/def/classUObject.html">UObject</a> *InOuter, <a class="el" href="../../d0/d53/classFName.html">FName</a> InName)</td></tr>
+<tr class="memdesc:af2d2299b6f168266dba30708ad19f7c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor used by StaticAllocateObject  <a href="../../d9/dc4/classUObjectBase.html#af2d2299b6f168266dba30708ad19f7c3">更多...</a><br /></td></tr>
+<tr class="separator:af2d2299b6f168266dba30708ad19f7c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0cfe1fc6d9ffb8b1d7b8d55418ea272"><td class="memItemLeft" align="right" valign="top"><a id="af0cfe1fc6d9ffb8b1d7b8d55418ea272" name="af0cfe1fc6d9ffb8b1d7b8d55418ea272"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~UObjectBase</b> ()</td></tr>
+<tr class="memdesc:af0cfe1fc6d9ffb8b1d7b8d55418ea272"><td class="mdescLeft">&#160;</td><td class="mdescRight">Final destructor, removes the object from the object array, and indirectly, from any annotations <br /></td></tr>
+<tr class="separator:af0cfe1fc6d9ffb8b1d7b8d55418ea272"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:ab4448251a1bdfe02342858476e9677da"><td class="memItemLeft" align="right" valign="top"><a id="ab4448251a1bdfe02342858476e9677da" name="ab4448251a1bdfe02342858476e9677da"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>EmitBaseReferences</b> (<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *RootClass)</td></tr>
+<tr class="memdesc:ab4448251a1bdfe02342858476e9677da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emit GC tokens for <a class="el" href="../../d9/dc4/classUObjectBase.html" title="Low level implementation of UObject, should not be used directly in game code">UObjectBase</a>, this might be UObject::StaticClass or Default__Class <br /></td></tr>
+<tr class="separator:ab4448251a1bdfe02342858476e9677da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abab487afa5756c518e500012f0a3602d"><td class="memItemLeft" align="right" valign="top"><a id="abab487afa5756c518e500012f0a3602d" name="abab487afa5756c518e500012f0a3602d"></a>
+static <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveClassPrefix</b> (const TCHAR *ClassName)</td></tr>
+<tr class="memdesc:abab487afa5756c518e500012f0a3602d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the class prefix from the given string <br /></td></tr>
+<tr class="separator:abab487afa5756c518e500012f0a3602d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a02803f617ceb641d0dbcf48ddb83157f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#a02803f617ceb641d0dbcf48ddb83157f">DeferredRegister</a> (<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *UClassStaticClass, const TCHAR *PackageName, const TCHAR *Name)</td></tr>
+<tr class="memdesc:a02803f617ceb641d0dbcf48ddb83157f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a boot-strap registered class into a real one, add to uobject array, etc  <a href="../../d9/dc4/classUObjectBase.html#a02803f617ceb641d0dbcf48ddb83157f">更多...</a><br /></td></tr>
+<tr class="separator:a02803f617ceb641d0dbcf48ddb83157f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf65796ca3095d36f404022ddbf31e85"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#acf65796ca3095d36f404022ddbf31e85">LowLevelRename</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> NewName, <a class="el" href="../../df/def/classUObject.html">UObject</a> *NewOuter=NULL)</td></tr>
+<tr class="memdesc:acf65796ca3095d36f404022ddbf31e85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Just change the <a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> and Outer and rehash into name hash tables.  <a href="../../d9/dc4/classUObjectBase.html#acf65796ca3095d36f404022ddbf31e85">更多...</a><br /></td></tr>
+<tr class="separator:acf65796ca3095d36f404022ddbf31e85"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa22d05d2ead2ad910ce97a06257877d5"><td class="memItemLeft" align="right" valign="top"><a id="aa22d05d2ead2ad910ce97a06257877d5" name="aa22d05d2ead2ad910ce97a06257877d5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Register</b> (const TCHAR *PackageName, const TCHAR *Name)</td></tr>
+<tr class="memdesc:aa22d05d2ead2ad910ce97a06257877d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enqueue the registration for this object. <br /></td></tr>
+<tr class="separator:aa22d05d2ead2ad910ce97a06257877d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa52c5988be57369fd9d0a0568bbb9ea9"><td class="memItemLeft" align="right" valign="top"><a id="aa52c5988be57369fd9d0a0568bbb9ea9" name="aa52c5988be57369fd9d0a0568bbb9ea9"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RegisterDependencies</b> ()</td></tr>
+<tr class="memdesc:aa52c5988be57369fd9d0a0568bbb9ea9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force any base classes to be registered first <br /></td></tr>
+<tr class="separator:aa52c5988be57369fd9d0a0568bbb9ea9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1bd9e7b20cb909ec45a210f0f74cd28f"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#a1bd9e7b20cb909ec45a210f0f74cd28f">SetFlagsTo</a> (EObjectFlags NewFlags)</td></tr>
+<tr class="memdesc:a1bd9e7b20cb909ec45a210f0f74cd28f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the object flags directly  <a href="../../d9/dc4/classUObjectBase.html#a1bd9e7b20cb909ec45a210f0f74cd28f">更多...</a><br /></td></tr>
+<tr class="separator:a1bd9e7b20cb909ec45a210f0f74cd28f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab659fc37b8702ec1ca550d350a34e323"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc4/classUObjectBase.html#ab659fc37b8702ec1ca550d350a34e323">UObjectBase</a> (EObjectFlags InFlags)</td></tr>
+<tr class="memdesc:ab659fc37b8702ec1ca550d350a34e323"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor used for bootstrapping  <a href="../../d9/dc4/classUObjectBase.html#ab659fc37b8702ec1ca550d350a34e323">更多...</a><br /></td></tr>
+<tr class="separator:ab659fc37b8702ec1ca550d350a34e323"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:acf29a1ee1c88296ae233f3108115b864"><td class="memItemLeft" align="right" valign="top"><a id="acf29a1ee1c88296ae233f3108115b864" name="acf29a1ee1c88296ae233f3108115b864"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>UObjectBaseUtility</b></td></tr>
+<tr class="separator:acf29a1ee1c88296ae233f3108115b864"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a50c87323a0c2d5900a3b091259ed3dc0"><td class="memItemLeft" align="right" valign="top"><a id="a50c87323a0c2d5900a3b091259ed3dc0" name="a50c87323a0c2d5900a3b091259ed3dc0"></a>
+COREUOBJECT_API void&#160;</td><td class="memItemRight" valign="bottom"><b>UObjectForceRegistration</b> (<a class="el" href="../../d9/dc4/classUObjectBase.html">UObjectBase</a> *Object, bool bCheckForModuleRelease)</td></tr>
+<tr class="memdesc:a50c87323a0c2d5900a3b091259ed3dc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force a pending registrant to register now instead of in the natural order <br /></td></tr>
+<tr class="separator:a50c87323a0c2d5900a3b091259ed3dc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Low level implementation of <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a>, should not be used directly in game code </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="ab659fc37b8702ec1ca550d350a34e323" name="ab659fc37b8702ec1ca550d350a34e323"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab659fc37b8702ec1ca550d350a34e323">&#9670;&#160;</a></span>UObjectBase() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">UObjectBase::UObjectBase </td>
+          <td>(</td>
+          <td class="paramtype">EObjectFlags&#160;</td>
+          <td class="paramname"><em>InFlags</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructor used for bootstrapping </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFlags</td><td>RF_Flags to assign </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af2d2299b6f168266dba30708ad19f7c3" name="af2d2299b6f168266dba30708ad19f7c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2d2299b6f168266dba30708ad19f7c3">&#9670;&#160;</a></span>UObjectBase() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">UObjectBase::UObjectBase </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>InClass</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EObjectFlags&#160;</td>
+          <td class="paramname"><em>InFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EInternalObjectFlags&#160;</td>
+          <td class="paramname"><em>InInternalFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>InOuter</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Constructor used by StaticAllocateObject </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InClass</td><td>non NULL, this gives the class of the new object, if known at this time </td></tr>
+    <tr><td class="paramname">InFlags</td><td>RF_Flags to assign </td></tr>
+    <tr><td class="paramname">InInternalFlags</td><td>EInternalObjectFlags to assign </td></tr>
+    <tr><td class="paramname">InOuter</td><td>outer for this object </td></tr>
+    <tr><td class="paramname">InName</td><td>name of the new object </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="ae574151bfecc2847afccceece420036e" name="ae574151bfecc2847afccceece420036e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae574151bfecc2847afccceece420036e">&#9670;&#160;</a></span>AtomicallyClearFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCENOINLINE void UObjectBase::AtomicallyClearFlags </td>
+          <td>(</td>
+          <td class="paramtype">EObjectFlags&#160;</td>
+          <td class="paramname"><em>FlagsToClear</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Atomically clears the specified flags. </p>
+<p >Do not use unless you know what you are doing. Designed to be used only by parallel GC and <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> loading thread. </p>
+
+</div>
+</div>
+<a id="ad28330dcfa75cd9a8db30d068960f5dc" name="ad28330dcfa75cd9a8db30d068960f5dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad28330dcfa75cd9a8db30d068960f5dc">&#9670;&#160;</a></span>AtomicallySetFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCENOINLINE void UObjectBase::AtomicallySetFlags </td>
+          <td>(</td>
+          <td class="paramtype">EObjectFlags&#160;</td>
+          <td class="paramname"><em>FlagsToAdd</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Atomically adds the specified flags. </p>
+<p >Do not use unless you know what you are doing. Designed to be used only by parallel GC and <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> loading thread. </p>
+
+</div>
+</div>
+<a id="a02803f617ceb641d0dbcf48ddb83157f" name="a02803f617ceb641d0dbcf48ddb83157f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02803f617ceb641d0dbcf48ddb83157f">&#9670;&#160;</a></span>DeferredRegister()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UObjectBase::DeferredRegister </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>UClassStaticClass</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>PackageName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert a boot-strap registered class into a real one, add to uobject array, etc </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">UClassStaticClass</td><td>Now that it is known, fill in UClass::StaticClass() as the class </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d4/d77/classUClass.html#a792d1672fa7497f16d7b1c2d16b4c706">UClass</a> 重载.</p>
+
+</div>
+</div>
+<a id="a9f170e3cd6631fa4a6d48cdf5c38cc26" name="a9f170e3cd6631fa4a6d48cdf5c38cc26"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f170e3cd6631fa4a6d48cdf5c38cc26">&#9670;&#160;</a></span>GetFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE EObjectFlags UObjectBase::GetFlags </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Retrieve the object flags directly </p>
+<dl class="section return"><dt>返回</dt><dd>Flags for this object </dd></dl>
+
+</div>
+</div>
+<a id="a64854369bb876a57ebb52d59a9774424" name="a64854369bb876a57ebb52d59a9774424"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64854369bb876a57ebb52d59a9774424">&#9670;&#160;</a></span>GetUniqueID()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE uint32 UObjectBase::GetUniqueID </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the unique ID of the object...these are reused so it is only unique while the object is alive. </p>
+<p >Useful as a tag. </p>
+
+</div>
+</div>
+<a id="aee4929cbb9580001d93c0c107e00c89e" name="aee4929cbb9580001d93c0c107e00c89e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee4929cbb9580001d93c0c107e00c89e">&#9670;&#160;</a></span>IsValidLowLevel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UObjectBase::IsValidLowLevel </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks to see if the object appears to be valid </p>
+<dl class="section return"><dt>返回</dt><dd>true if this appears to be a valid object </dd></dl>
+
+</div>
+</div>
+<a id="ab3f46c2c94d1fb9c28b0852542f72439" name="ab3f46c2c94d1fb9c28b0852542f72439"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3f46c2c94d1fb9c28b0852542f72439">&#9670;&#160;</a></span>IsValidLowLevelFast()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UObjectBase::IsValidLowLevelFast </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bRecursive</em> = <code>true</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Faster version of IsValidLowLevel. </p>
+<p >Checks to see if the object appears to be valid by checking pointers and their alignment. Name and InternalIndex checks are less accurate than IsValidLowLevel. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bRecursive</td><td>true if the Class pointer should be checked with IsValidLowLevelFast </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if this appears to be a valid object </dd></dl>
+
+</div>
+</div>
+<a id="acf65796ca3095d36f404022ddbf31e85" name="acf65796ca3095d36f404022ddbf31e85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf65796ca3095d36f404022ddbf31e85">&#9670;&#160;</a></span>LowLevelRename()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UObjectBase::LowLevelRename </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>NewName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>NewOuter</em> = <code>NULL</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Just change the <a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> and Outer and rehash into name hash tables. </p>
+<p >For use by higher level rename functions.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NewName</td><td>new name for this object </td></tr>
+    <tr><td class="paramname">NewOuter</td><td>new outer for this object, if NULL, outer will be unchanged </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1bd9e7b20cb909ec45a210f0f74cd28f" name="a1bd9e7b20cb909ec45a210f0f74cd28f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1bd9e7b20cb909ec45a210f0f74cd28f">&#9670;&#160;</a></span>SetFlagsTo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void UObjectBase::SetFlagsTo </td>
+          <td>(</td>
+          <td class="paramtype">EObjectFlags&#160;</td>
+          <td class="paramname"><em>NewFlags</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the object flags directly </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>UObjectBase.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

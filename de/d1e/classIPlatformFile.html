@@ -1,0 +1,1793 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IPlatformFile类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">类</a> &#124;
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d3/d28/classIPlatformFile-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IPlatformFile类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>File I/O Interface  
+ <a href="../../de/d1e/classIPlatformFile.html#details">更多...</a></p>
+
+<p><code>#include &lt;GenericPlatformFile.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 IPlatformFile 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../de/d1e/classIPlatformFile.png" usemap="#IPlatformFile_map" alt=""/>
+  <map id="IPlatformFile_map" name="IPlatformFile_map">
+<area href="../../d8/d5e/classFNetworkPlatformFile.html" title="Wrapper to redirect the low level file system to a server" alt="FNetworkPlatformFile" shape="rect" coords="99,56,288,80"/>
+<area href="../../d8/d72/classFPakPlatformFile.html" title="Platform file wrapper to be able to use pak files." alt="FPakPlatformFile" shape="rect" coords="298,56,487,80"/>
+<area href="../../d4/d7a/classIPhysicalPlatformFile.html" title="Common base for physical platform File I/O Interface" alt="IPhysicalPlatformFile" shape="rect" coords="696,56,885,80"/>
+<area href="../../d9/dda/classFCookedIterativeNetworkFile.html" title="Wrapper to redirect the low level file system to a server" alt="FCookedIterativeNetworkFile" shape="rect" coords="0,112,189,136"/>
+<area href="../../dc/dde/classFStreamingNetworkPlatformFile.html" title="Wrapper to redirect the low level file system to a server" alt="FStreamingNetworkPlatformFile" shape="rect" coords="199,112,388,136"/>
+<area href="../../d0/db3/classFApplePlatformFile.html" title="Mac File I/O implementation" alt="FApplePlatformFile" shape="rect" coords="398,112,587,136"/>
+<area href="../../da/d39/classFLuminPlatformFile.html" title="File I/O implementation" alt="FLuminPlatformFile" shape="rect" coords="597,112,786,136"/>
+<area href="../../d6/d7b/classFUnixPlatformFile.html" title="Unix File I/O implementation" alt="FUnixPlatformFile" shape="rect" coords="796,112,985,136"/>
+<area href="../../de/d24/classIAndroidPlatformFile.html" title="Android File I/O implementation with additional utilities to deal with Java side access." alt="IAndroidPlatformFile" shape="rect" coords="995,112,1184,136"/>
+<area href="../../d5/de3/classFIOSPlatformFile.html" title="iOS File I/O implementation" alt="FIOSPlatformFile" shape="rect" coords="398,168,587,192"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dc7/classIPlatformFile_1_1FDirectoryStatVisitor.html">FDirectoryStatVisitor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base class for file and directory visitors that take all the stat data.  <a href="../../d8/dc7/classIPlatformFile_1_1FDirectoryStatVisitor.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dad/classIPlatformFile_1_1FDirectoryVisitor.html">FDirectoryVisitor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base class for file and directory visitors that take only the name.  <a href="../../d5/dad/classIPlatformFile_1_1FDirectoryVisitor.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dbe/classIPlatformFile_1_1IFileServerMessageHandler.html">IFileServerMessageHandler</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper class to send/receive data to the file server function  <a href="../../d3/dbe/classIPlatformFile_1_1IFileServerMessageHandler.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:a0b021a6aec8c8632dbc400d88ddfdc11"><td class="memItemLeft" align="right" valign="top"><a id="a0b021a6aec8c8632dbc400d88ddfdc11" name="a0b021a6aec8c8632dbc400d88ddfdc11"></a>
+typedef <a class="el" href="../../de/d23/classTFunctionRef.html">TFunctionRef</a>&lt; bool(const TCHAR *, const <a class="el" href="../../d7/d02/structFFileStatData.html">FFileStatData</a> &amp;)&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>FDirectoryStatVisitorFunc</b></td></tr>
+<tr class="memdesc:a0b021a6aec8c8632dbc400d88ddfdc11"><td class="mdescLeft">&#160;</td><td class="mdescRight">File and directory visitor function that takes all the stat data <br /></td></tr>
+<tr class="separator:a0b021a6aec8c8632dbc400d88ddfdc11"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad15d6bb1a713e8356d586dd73759a640"><td class="memItemLeft" align="right" valign="top"><a id="ad15d6bb1a713e8356d586dd73759a640" name="ad15d6bb1a713e8356d586dd73759a640"></a>
+typedef <a class="el" href="../../de/d23/classTFunctionRef.html">TFunctionRef</a>&lt; bool(const TCHAR *, bool)&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>FDirectoryVisitorFunc</b></td></tr>
+<tr class="memdesc:ad15d6bb1a713e8356d586dd73759a640"><td class="mdescLeft">&#160;</td><td class="mdescRight">File and directory visitor function that takes only the name <br /></td></tr>
+<tr class="separator:ad15d6bb1a713e8356d586dd73759a640"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a349c70aebf1a50c76f4381f9adc0aa5f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a349c70aebf1a50c76f4381f9adc0aa5f">AddLocalDirectories</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;LocalDirectories)</td></tr>
+<tr class="memdesc:a349c70aebf1a50c76f4381f9adc0aa5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Identifies any platform specific paths that are guaranteed to be local (i.e.  <a href="../../de/d1e/classIPlatformFile.html#a349c70aebf1a50c76f4381f9adc0aa5f">更多...</a><br /></td></tr>
+<tr class="separator:a349c70aebf1a50c76f4381f9adc0aa5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c345f5ef153890e1e8fd407578d2ba8"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a5c345f5ef153890e1e8fd407578d2ba8">ConvertToAbsolutePathForExternalAppForRead</a> (const TCHAR *Filename)</td></tr>
+<tr class="memdesc:a5c345f5ef153890e1e8fd407578d2ba8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts passed in filename to use an absolute path (for reading).  <a href="../../de/d1e/classIPlatformFile.html#a5c345f5ef153890e1e8fd407578d2ba8">更多...</a><br /></td></tr>
+<tr class="separator:a5c345f5ef153890e1e8fd407578d2ba8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a539e9a29020f22b6df99640776a27819"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a539e9a29020f22b6df99640776a27819">ConvertToAbsolutePathForExternalAppForWrite</a> (const TCHAR *Filename)</td></tr>
+<tr class="memdesc:a539e9a29020f22b6df99640776a27819"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts passed in filename to use an absolute path (for writing)  <a href="../../de/d1e/classIPlatformFile.html#a539e9a29020f22b6df99640776a27819">更多...</a><br /></td></tr>
+<tr class="separator:a539e9a29020f22b6df99640776a27819"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a699d5a7bb713e724446ce1592a1ff8ec"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a699d5a7bb713e724446ce1592a1ff8ec">CopyDirectoryTree</a> (const TCHAR *DestinationDirectory, const TCHAR *Source, bool bOverwriteAllExisting)</td></tr>
+<tr class="memdesc:a699d5a7bb713e724446ce1592a1ff8ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy a file or a hierarchy of files (directory).  <a href="../../de/d1e/classIPlatformFile.html#a699d5a7bb713e724446ce1592a1ff8ec">更多...</a><br /></td></tr>
+<tr class="separator:a699d5a7bb713e724446ce1592a1ff8ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93cda9c4d9f49a30ffece2465b062f43"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a93cda9c4d9f49a30ffece2465b062f43">CopyFile</a> (const TCHAR *To, const TCHAR *From, EPlatformFileRead ReadFlags=EPlatformFileRead::None, EPlatformFileWrite WriteFlags=EPlatformFileWrite::None)</td></tr>
+<tr class="memdesc:a93cda9c4d9f49a30ffece2465b062f43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy a file.  <a href="../../de/d1e/classIPlatformFile.html#a93cda9c4d9f49a30ffece2465b062f43">更多...</a><br /></td></tr>
+<tr class="separator:a93cda9c4d9f49a30ffece2465b062f43"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aed02a7879993f47d1d408cb2e362eeca"><td class="memItemLeft" align="right" valign="top"><a id="aed02a7879993f47d1d408cb2e362eeca" name="aed02a7879993f47d1d408cb2e362eeca"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>CreateDirectory</b> (const TCHAR *Directory)=0</td></tr>
+<tr class="memdesc:aed02a7879993f47d1d408cb2e362eeca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a directory and return true if the directory was created or already existed. <br /></td></tr>
+<tr class="separator:aed02a7879993f47d1d408cb2e362eeca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa82d29ccfa4737c8c3708dab4f0d66e1"><td class="memItemLeft" align="right" valign="top"><a id="aa82d29ccfa4737c8c3708dab4f0d66e1" name="aa82d29ccfa4737c8c3708dab4f0d66e1"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>CreateDirectoryTree</b> (const TCHAR *Directory)</td></tr>
+<tr class="memdesc:aa82d29ccfa4737c8c3708dab4f0d66e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a directory, including any parent directories and return true if the directory was created or already existed. <br /></td></tr>
+<tr class="separator:aa82d29ccfa4737c8c3708dab4f0d66e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b69267fd64769767fba52b61e46cb0f"><td class="memItemLeft" align="right" valign="top"><a id="a8b69267fd64769767fba52b61e46cb0f" name="a8b69267fd64769767fba52b61e46cb0f"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>DeleteDirectory</b> (const TCHAR *Directory)=0</td></tr>
+<tr class="memdesc:a8b69267fd64769767fba52b61e46cb0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Delete a directory and return true if the directory was deleted or otherwise does not exist. <br /></td></tr>
+<tr class="separator:a8b69267fd64769767fba52b61e46cb0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5032c3ca81dd90e48204759973ff9a12"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a5032c3ca81dd90e48204759973ff9a12">DeleteDirectoryRecursively</a> (const TCHAR *Directory)</td></tr>
+<tr class="memdesc:a5032c3ca81dd90e48204759973ff9a12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Delete all files and subdirectories in a directory, then delete the directory itself  <a href="../../de/d1e/classIPlatformFile.html#a5032c3ca81dd90e48204759973ff9a12">更多...</a><br /></td></tr>
+<tr class="separator:a5032c3ca81dd90e48204759973ff9a12"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf7ef1294222bd75f33f21f70628e42a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#abf7ef1294222bd75f33f21f70628e42a">DeleteFile</a> (const TCHAR *Filename)=0</td></tr>
+<tr class="memdesc:abf7ef1294222bd75f33f21f70628e42a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Delete a file and return true if the file exists.  <a href="../../de/d1e/classIPlatformFile.html#abf7ef1294222bd75f33f21f70628e42a">更多...</a><br /></td></tr>
+<tr class="separator:abf7ef1294222bd75f33f21f70628e42a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a99067f94d3d10bd1affc43ef438d92a5"><td class="memItemLeft" align="right" valign="top"><a id="a99067f94d3d10bd1affc43ef438d92a5" name="a99067f94d3d10bd1affc43ef438d92a5"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>DirectoryExists</b> (const TCHAR *Directory)=0</td></tr>
+<tr class="memdesc:a99067f94d3d10bd1affc43ef438d92a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return true if the directory exists. <br /></td></tr>
+<tr class="separator:a99067f94d3d10bd1affc43ef438d92a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3991163f10ecd08af47b89d77dc84f28"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a3991163f10ecd08af47b89d77dc84f28">DoesCreatePublicFiles</a> ()</td></tr>
+<tr class="memdesc:a3991163f10ecd08af47b89d77dc84f28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks to see if this file system creates publicly accessible files  <a href="../../de/d1e/classIPlatformFile.html#a3991163f10ecd08af47b89d77dc84f28">更多...</a><br /></td></tr>
+<tr class="separator:a3991163f10ecd08af47b89d77dc84f28"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8f394264fafbec49b59a7681d38f6e2"><td class="memItemLeft" align="right" valign="top"><a id="ad8f394264fafbec49b59a7681d38f6e2" name="ad8f394264fafbec49b59a7681d38f6e2"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>FileExists</b> (const TCHAR *Filename)=0</td></tr>
+<tr class="memdesc:ad8f394264fafbec49b59a7681d38f6e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return true if the file exists. <br /></td></tr>
+<tr class="separator:ad8f394264fafbec49b59a7681d38f6e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:add275d487561b3bedda688db9dade3ec"><td class="memItemLeft" align="right" valign="top"><a id="add275d487561b3bedda688db9dade3ec" name="add275d487561b3bedda688db9dade3ec"></a>
+virtual int64&#160;</td><td class="memItemRight" valign="bottom"><b>FileSize</b> (const TCHAR *Filename)=0</td></tr>
+<tr class="memdesc:add275d487561b3bedda688db9dade3ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the size of the file, or -1 if it doesn't exist. <br /></td></tr>
+<tr class="separator:add275d487561b3bedda688db9dade3ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2508fc6b92aab0da3ca45c470e9d3441"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a2508fc6b92aab0da3ca45c470e9d3441">FindFiles</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;FoundFiles, const TCHAR *Directory, const TCHAR *FileExtension)</td></tr>
+<tr class="memdesc:a2508fc6b92aab0da3ca45c470e9d3441"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds all the files within the given directory, with optional file extension filter  <a href="../../de/d1e/classIPlatformFile.html#a2508fc6b92aab0da3ca45c470e9d3441">更多...</a><br /></td></tr>
+<tr class="separator:a2508fc6b92aab0da3ca45c470e9d3441"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a906932d6af0d3065dbcb1aa1e47d2907"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a906932d6af0d3065dbcb1aa1e47d2907">FindFilesRecursively</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;FoundFiles, const TCHAR *Directory, const TCHAR *FileExtension)</td></tr>
+<tr class="memdesc:a906932d6af0d3065dbcb1aa1e47d2907"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds all the files within the directory tree, with optional file extension filter  <a href="../../de/d1e/classIPlatformFile.html#a906932d6af0d3065dbcb1aa1e47d2907">更多...</a><br /></td></tr>
+<tr class="separator:a906932d6af0d3065dbcb1aa1e47d2907"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7c02d1936bf54f94e1486db36b28517"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#af7c02d1936bf54f94e1486db36b28517">GetAccessTimeStamp</a> (const TCHAR *Filename)=0</td></tr>
+<tr class="memdesc:af7c02d1936bf54f94e1486db36b28517"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the last access time of a file.  <a href="../../de/d1e/classIPlatformFile.html#af7c02d1936bf54f94e1486db36b28517">更多...</a><br /></td></tr>
+<tr class="separator:af7c02d1936bf54f94e1486db36b28517"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af2c259fdf11ddb3186059ab4e98de511"><td class="memItemLeft" align="right" valign="top"><a id="af2c259fdf11ddb3186059ab4e98de511" name="af2c259fdf11ddb3186059ab4e98de511"></a>
+virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetFilenameOnDisk</b> (const TCHAR *Filename)=0</td></tr>
+<tr class="memdesc:af2c259fdf11ddb3186059ab4e98de511"><td class="mdescLeft">&#160;</td><td class="mdescRight">For case insensitive filesystems, returns the full path of the file with the same case as in the filesystem <br /></td></tr>
+<tr class="separator:af2c259fdf11ddb3186059ab4e98de511"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a398b3fbc176e60b3035f3a5ce861bb8b"><td class="memItemLeft" align="right" valign="top"><a id="a398b3fbc176e60b3035f3a5ce861bb8b" name="a398b3fbc176e60b3035f3a5ce861bb8b"></a>
+virtual <a class="el" href="../../de/d1e/classIPlatformFile.html">IPlatformFile</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetLowerLevel</b> ()=0</td></tr>
+<tr class="memdesc:a398b3fbc176e60b3035f3a5ce861bb8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the platform file wrapped by this file. <br /></td></tr>
+<tr class="separator:a398b3fbc176e60b3035f3a5ce861bb8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab562a4cd31e9063b616bd80d4ed66171"><td class="memItemLeft" align="right" valign="top"><a id="ab562a4cd31e9063b616bd80d4ed66171" name="ab562a4cd31e9063b616bd80d4ed66171"></a>
+virtual const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><b>GetName</b> () const =0</td></tr>
+<tr class="memdesc:ab562a4cd31e9063b616bd80d4ed66171"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets this platform file type name. <br /></td></tr>
+<tr class="separator:ab562a4cd31e9063b616bd80d4ed66171"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a44ff32d036faab6dd748857d71449147"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d7/d02/structFFileStatData.html">FFileStatData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a44ff32d036faab6dd748857d71449147">GetStatData</a> (const TCHAR *FilenameOrDirectory)=0</td></tr>
+<tr class="memdesc:a44ff32d036faab6dd748857d71449147"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the stat data for the given file or directory.  <a href="../../de/d1e/classIPlatformFile.html#a44ff32d036faab6dd748857d71449147">更多...</a><br /></td></tr>
+<tr class="separator:a44ff32d036faab6dd748857d71449147"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af67deea406b8c5eafb3def9730985b8e"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#af67deea406b8c5eafb3def9730985b8e">GetTimeStamp</a> (const TCHAR *Filename)=0</td></tr>
+<tr class="memdesc:af67deea406b8c5eafb3def9730985b8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the modification time of a file.  <a href="../../de/d1e/classIPlatformFile.html#af67deea406b8c5eafb3def9730985b8e">更多...</a><br /></td></tr>
+<tr class="separator:af67deea406b8c5eafb3def9730985b8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af2a67ccbeb6f78d56d3b8e519c8e177c"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#af2a67ccbeb6f78d56d3b8e519c8e177c">GetTimeStampLocal</a> (const TCHAR *Filename)</td></tr>
+<tr class="memdesc:af2a67ccbeb6f78d56d3b8e519c8e177c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the modification time of a file in the local time of the calling code (GetTimeStamp returns UTC).  <a href="../../de/d1e/classIPlatformFile.html#af2a67ccbeb6f78d56d3b8e519c8e177c">更多...</a><br /></td></tr>
+<tr class="separator:af2a67ccbeb6f78d56d3b8e519c8e177c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8beb9aaf0ece2028f64d898e2cf810fc"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a8beb9aaf0ece2028f64d898e2cf810fc">Initialize</a> (<a class="el" href="../../de/d1e/classIPlatformFile.html">IPlatformFile</a> *Inner, const TCHAR *CmdLine)=0</td></tr>
+<tr class="memdesc:a8beb9aaf0ece2028f64d898e2cf810fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes platform file.  <a href="../../de/d1e/classIPlatformFile.html#a8beb9aaf0ece2028f64d898e2cf810fc">更多...</a><br /></td></tr>
+<tr class="separator:a8beb9aaf0ece2028f64d898e2cf810fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a354ea2dd09f01b72ac515446636b1d77"><td class="memItemLeft" align="right" valign="top"><a id="a354ea2dd09f01b72ac515446636b1d77" name="a354ea2dd09f01b72ac515446636b1d77"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>InitializeAfterSetActive</b> ()</td></tr>
+<tr class="memdesc:a354ea2dd09f01b72ac515446636b1d77"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs initialization of the platform file after it has become the active (<a class="el" href="../../d8/dfd/classFPlatformFileManager.html#ab6e22acd4b8a2483a37cd8a2799f406d" title="Gets the currently used platform file.">FPlatformFileManager.GetPlatformFile()</a> will return this <br /></td></tr>
+<tr class="separator:a354ea2dd09f01b72ac515446636b1d77"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c32b81df60adbc74ba68d855cdebaf4"><td class="memItemLeft" align="right" valign="top"><a id="a9c32b81df60adbc74ba68d855cdebaf4" name="a9c32b81df60adbc74ba68d855cdebaf4"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>InitializeNewAsyncIO</b> ()</td></tr>
+<tr class="memdesc:a9c32b81df60adbc74ba68d855cdebaf4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs initialization of the platform file after the new async IO has been enabled <br /></td></tr>
+<tr class="separator:a9c32b81df60adbc74ba68d855cdebaf4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a0dbdb580eadd7fc3c1fc462be4c8b2"><td class="memItemLeft" align="right" valign="top"><a id="a8a0dbdb580eadd7fc3c1fc462be4c8b2" name="a8a0dbdb580eadd7fc3c1fc462be4c8b2"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsReadOnly</b> (const TCHAR *Filename)=0</td></tr>
+<tr class="memdesc:a8a0dbdb580eadd7fc3c1fc462be4c8b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return true if the file is read only. <br /></td></tr>
+<tr class="separator:a8a0dbdb580eadd7fc3c1fc462be4c8b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a604ebe501060260558d95ed1538bc3fb"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a604ebe501060260558d95ed1538bc3fb">IsSandboxEnabled</a> () const</td></tr>
+<tr class="memdesc:a604ebe501060260558d95ed1538bc3fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether the sandbox is enabled or not  <a href="../../de/d1e/classIPlatformFile.html#a604ebe501060260558d95ed1538bc3fb">更多...</a><br /></td></tr>
+<tr class="separator:a604ebe501060260558d95ed1538bc3fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c51b99de0b5c96aa74dab0416291a6c"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a7c51b99de0b5c96aa74dab0416291a6c">IterateDirectory</a> (const TCHAR *Directory, <a class="el" href="../../d5/dad/classIPlatformFile_1_1FDirectoryVisitor.html">FDirectoryVisitor</a> &amp;Visitor)=0</td></tr>
+<tr class="memdesc:a7c51b99de0b5c96aa74dab0416291a6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call the Visit function of the visitor once for each file or directory in a single directory.  <a href="../../de/d1e/classIPlatformFile.html#a7c51b99de0b5c96aa74dab0416291a6c">更多...</a><br /></td></tr>
+<tr class="separator:a7c51b99de0b5c96aa74dab0416291a6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade2f6c2751e9db46ed1303e88c4f551a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#ade2f6c2751e9db46ed1303e88c4f551a">IterateDirectory</a> (const TCHAR *Directory, <a class="el" href="../../de/d1e/classIPlatformFile.html#ad15d6bb1a713e8356d586dd73759a640">FDirectoryVisitorFunc</a> Visitor)</td></tr>
+<tr class="memdesc:ade2f6c2751e9db46ed1303e88c4f551a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call the visitor once for each file or directory in a single directory.  <a href="../../de/d1e/classIPlatformFile.html#ade2f6c2751e9db46ed1303e88c4f551a">更多...</a><br /></td></tr>
+<tr class="separator:ade2f6c2751e9db46ed1303e88c4f551a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac719d37ac78d1fbefbd0959a13dbcc5a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#ac719d37ac78d1fbefbd0959a13dbcc5a">IterateDirectoryRecursively</a> (const TCHAR *Directory, <a class="el" href="../../d5/dad/classIPlatformFile_1_1FDirectoryVisitor.html">FDirectoryVisitor</a> &amp;Visitor)</td></tr>
+<tr class="memdesc:ac719d37ac78d1fbefbd0959a13dbcc5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call the Visit function of the visitor once for each file or directory in a directory tree.  <a href="../../de/d1e/classIPlatformFile.html#ac719d37ac78d1fbefbd0959a13dbcc5a">更多...</a><br /></td></tr>
+<tr class="separator:ac719d37ac78d1fbefbd0959a13dbcc5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab71cdf8ea8b11abd3c9eb2b5d3284d3e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#ab71cdf8ea8b11abd3c9eb2b5d3284d3e">IterateDirectoryRecursively</a> (const TCHAR *Directory, <a class="el" href="../../de/d1e/classIPlatformFile.html#ad15d6bb1a713e8356d586dd73759a640">FDirectoryVisitorFunc</a> Visitor)</td></tr>
+<tr class="memdesc:ab71cdf8ea8b11abd3c9eb2b5d3284d3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call the Visit function of the visitor once for each file or directory in a directory tree.  <a href="../../de/d1e/classIPlatformFile.html#ab71cdf8ea8b11abd3c9eb2b5d3284d3e">更多...</a><br /></td></tr>
+<tr class="separator:ab71cdf8ea8b11abd3c9eb2b5d3284d3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5499efe00118e8855759229df08c1aa1"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a5499efe00118e8855759229df08c1aa1">IterateDirectoryStat</a> (const TCHAR *Directory, <a class="el" href="../../d8/dc7/classIPlatformFile_1_1FDirectoryStatVisitor.html">FDirectoryStatVisitor</a> &amp;Visitor)=0</td></tr>
+<tr class="memdesc:a5499efe00118e8855759229df08c1aa1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call the Visit function of the visitor once for each file or directory in a single directory.  <a href="../../de/d1e/classIPlatformFile.html#a5499efe00118e8855759229df08c1aa1">更多...</a><br /></td></tr>
+<tr class="separator:a5499efe00118e8855759229df08c1aa1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58151efc29b87464b5a1215e12e9002a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a58151efc29b87464b5a1215e12e9002a">IterateDirectoryStat</a> (const TCHAR *Directory, <a class="el" href="../../de/d1e/classIPlatformFile.html#a0b021a6aec8c8632dbc400d88ddfdc11">FDirectoryStatVisitorFunc</a> Visitor)</td></tr>
+<tr class="memdesc:a58151efc29b87464b5a1215e12e9002a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call the visitor once for each file or directory in a single directory.  <a href="../../de/d1e/classIPlatformFile.html#a58151efc29b87464b5a1215e12e9002a">更多...</a><br /></td></tr>
+<tr class="separator:a58151efc29b87464b5a1215e12e9002a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c609188d04e45b8f4d9dda4b6ad394b"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a7c609188d04e45b8f4d9dda4b6ad394b">IterateDirectoryStatRecursively</a> (const TCHAR *Directory, <a class="el" href="../../d8/dc7/classIPlatformFile_1_1FDirectoryStatVisitor.html">FDirectoryStatVisitor</a> &amp;Visitor)</td></tr>
+<tr class="memdesc:a7c609188d04e45b8f4d9dda4b6ad394b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call the Visit function of the visitor once for each file or directory in a directory tree.  <a href="../../de/d1e/classIPlatformFile.html#a7c609188d04e45b8f4d9dda4b6ad394b">更多...</a><br /></td></tr>
+<tr class="separator:a7c609188d04e45b8f4d9dda4b6ad394b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a331a93758d36fc14a4ff137d2219637b"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a331a93758d36fc14a4ff137d2219637b">IterateDirectoryStatRecursively</a> (const TCHAR *Directory, <a class="el" href="../../de/d1e/classIPlatformFile.html#a0b021a6aec8c8632dbc400d88ddfdc11">FDirectoryStatVisitorFunc</a> Visitor)</td></tr>
+<tr class="memdesc:a331a93758d36fc14a4ff137d2219637b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call the Visit function of the visitor once for each file or directory in a directory tree.  <a href="../../de/d1e/classIPlatformFile.html#a331a93758d36fc14a4ff137d2219637b">更多...</a><br /></td></tr>
+<tr class="separator:a331a93758d36fc14a4ff137d2219637b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa91082ad8ed2b4f2780b172ed0bfac6b"><td class="memItemLeft" align="right" valign="top"><a id="aa91082ad8ed2b4f2780b172ed0bfac6b" name="aa91082ad8ed2b4f2780b172ed0bfac6b"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>MakeUniquePakFilesForTheseFiles</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &gt; &amp;InFiles)</td></tr>
+<tr class="memdesc:aa91082ad8ed2b4f2780b172ed0bfac6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build an in memory unique pak file from a subset of files in this pak file <br /></td></tr>
+<tr class="separator:aa91082ad8ed2b4f2780b172ed0bfac6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54bc73a27c99e659440d7a55f54ca080"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a54bc73a27c99e659440d7a55f54ca080">MoveFile</a> (const TCHAR *To, const TCHAR *From)=0</td></tr>
+<tr class="memdesc:a54bc73a27c99e659440d7a55f54ca080"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempt to move a file.  <a href="../../de/d1e/classIPlatformFile.html#a54bc73a27c99e659440d7a55f54ca080">更多...</a><br /></td></tr>
+<tr class="separator:a54bc73a27c99e659440d7a55f54ca080"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad48b81d465d37df8da7c82631be559b6"><td class="memItemLeft" align="right" valign="top">virtual IAsyncReadFileHandle *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#ad48b81d465d37df8da7c82631be559b6">OpenAsyncRead</a> (const TCHAR *Filename)</td></tr>
+<tr class="memdesc:ad48b81d465d37df8da7c82631be559b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open a file for async reading.  <a href="../../de/d1e/classIPlatformFile.html#ad48b81d465d37df8da7c82631be559b6">更多...</a><br /></td></tr>
+<tr class="separator:ad48b81d465d37df8da7c82631be559b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5093cdd2e082f6a548bd76dc8b8ebe3c"><td class="memItemLeft" align="right" valign="top">virtual IMappedFileHandle *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a5093cdd2e082f6a548bd76dc8b8ebe3c">OpenMapped</a> (const TCHAR *Filename)</td></tr>
+<tr class="memdesc:a5093cdd2e082f6a548bd76dc8b8ebe3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open a file for async reading.  <a href="../../de/d1e/classIPlatformFile.html#a5093cdd2e082f6a548bd76dc8b8ebe3c">更多...</a><br /></td></tr>
+<tr class="separator:a5093cdd2e082f6a548bd76dc8b8ebe3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f53a3deae0355c9b47600685a98b7e4"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d12/classIFileHandle.html">IFileHandle</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a5f53a3deae0355c9b47600685a98b7e4">OpenRead</a> (const TCHAR *Filename, bool bAllowWrite=false)=0</td></tr>
+<tr class="memdesc:a5f53a3deae0355c9b47600685a98b7e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempt to open a file for reading.  <a href="../../de/d1e/classIPlatformFile.html#a5f53a3deae0355c9b47600685a98b7e4">更多...</a><br /></td></tr>
+<tr class="separator:a5f53a3deae0355c9b47600685a98b7e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a42e11f30c666f26a56895d13f0fdf6c9"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d9/d12/classIFileHandle.html">IFileHandle</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a42e11f30c666f26a56895d13f0fdf6c9">OpenWrite</a> (const TCHAR *Filename, bool bAppend=false, bool bAllowRead=false)=0</td></tr>
+<tr class="memdesc:a42e11f30c666f26a56895d13f0fdf6c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempt to open a file for writing.  <a href="../../de/d1e/classIPlatformFile.html#a42e11f30c666f26a56895d13f0fdf6c9">更多...</a><br /></td></tr>
+<tr class="separator:a42e11f30c666f26a56895d13f0fdf6c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb615927e319d06e62e6f0c5fb955b0e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#aeb615927e319d06e62e6f0c5fb955b0e">SendMessageToServer</a> (const TCHAR *Message, <a class="el" href="../../d3/dbe/classIPlatformFile_1_1IFileServerMessageHandler.html">IFileServerMessageHandler</a> *Handler)</td></tr>
+<tr class="memdesc:aeb615927e319d06e62e6f0c5fb955b0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sends a message to the file server, and will block until it's complete.  <a href="../../de/d1e/classIPlatformFile.html#aeb615927e319d06e62e6f0c5fb955b0e">更多...</a><br /></td></tr>
+<tr class="separator:aeb615927e319d06e62e6f0c5fb955b0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b9c463a7244f7fdbb71a5695f7699d5"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a7b9c463a7244f7fdbb71a5695f7699d5">SetAsyncMinimumPriority</a> (EAsyncIOPriorityAndFlags MinPriority)</td></tr>
+<tr class="memdesc:a7b9c463a7244f7fdbb71a5695f7699d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Controls if the pak precacher should process precache requests.  <a href="../../de/d1e/classIPlatformFile.html#a7b9c463a7244f7fdbb71a5695f7699d5">更多...</a><br /></td></tr>
+<tr class="separator:a7b9c463a7244f7fdbb71a5695f7699d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b3cf6db9732cec3e30da5cf20efef1c"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a2b3cf6db9732cec3e30da5cf20efef1c">SetCreatePublicFiles</a> (bool bCreatePublicFiles)</td></tr>
+<tr class="memdesc:a2b3cf6db9732cec3e30da5cf20efef1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets file system to create publicly accessible files or not  <a href="../../de/d1e/classIPlatformFile.html#a2b3cf6db9732cec3e30da5cf20efef1c">更多...</a><br /></td></tr>
+<tr class="separator:a2b3cf6db9732cec3e30da5cf20efef1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeab6d197444d55d5f34a65622b0a100a"><td class="memItemLeft" align="right" valign="top"><a id="aeab6d197444d55d5f34a65622b0a100a" name="aeab6d197444d55d5f34a65622b0a100a"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetLowerLevel</b> (<a class="el" href="../../de/d1e/classIPlatformFile.html">IPlatformFile</a> *NewLowerLevel)=0</td></tr>
+<tr class="memdesc:aeab6d197444d55d5f34a65622b0a100a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the platform file wrapped by this file. <br /></td></tr>
+<tr class="separator:aeab6d197444d55d5f34a65622b0a100a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acafa203ee4cc48c53675b5e7ac8ec5d8"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#acafa203ee4cc48c53675b5e7ac8ec5d8">SetReadOnly</a> (const TCHAR *Filename, bool bNewReadOnlyValue)=0</td></tr>
+<tr class="memdesc:acafa203ee4cc48c53675b5e7ac8ec5d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempt to change the read only status of a file.  <a href="../../de/d1e/classIPlatformFile.html#acafa203ee4cc48c53675b5e7ac8ec5d8">更多...</a><br /></td></tr>
+<tr class="separator:acafa203ee4cc48c53675b5e7ac8ec5d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc74c445a066f690c483788f9de3f842"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#acc74c445a066f690c483788f9de3f842">SetSandboxEnabled</a> (bool bInEnabled)</td></tr>
+<tr class="memdesc:acc74c445a066f690c483788f9de3f842"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set whether the sandbox is enabled or not  <a href="../../de/d1e/classIPlatformFile.html#acc74c445a066f690c483788f9de3f842">更多...</a><br /></td></tr>
+<tr class="separator:acc74c445a066f690c483788f9de3f842"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9045669b80bd3583c10f78854371bc83"><td class="memItemLeft" align="right" valign="top"><a id="a9045669b80bd3583c10f78854371bc83" name="a9045669b80bd3583c10f78854371bc83"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetTimeStamp</b> (const TCHAR *Filename, <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a> DateTime)=0</td></tr>
+<tr class="memdesc:a9045669b80bd3583c10f78854371bc83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the modification time of a file <br /></td></tr>
+<tr class="separator:a9045669b80bd3583c10f78854371bc83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c9eb86d79fb5f44f80e979d06733ee5"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d1e/classIPlatformFile.html#a1c9eb86d79fb5f44f80e979d06733ee5">ShouldBeUsed</a> (<a class="el" href="../../de/d1e/classIPlatformFile.html">IPlatformFile</a> *Inner, const TCHAR *CmdLine) const</td></tr>
+<tr class="memdesc:a1c9eb86d79fb5f44f80e979d06733ee5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if this platform file should be used even though it was not asked to be.  <a href="../../de/d1e/classIPlatformFile.html#a1c9eb86d79fb5f44f80e979d06733ee5">更多...</a><br /></td></tr>
+<tr class="separator:a1c9eb86d79fb5f44f80e979d06733ee5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a918964a92f3f97ff31e9ad8f7a895b80"><td class="memItemLeft" align="right" valign="top"><a id="a918964a92f3f97ff31e9ad8f7a895b80" name="a918964a92f3f97ff31e9ad8f7a895b80"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Tick</b> ()</td></tr>
+<tr class="memdesc:a918964a92f3f97ff31e9ad8f7a895b80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Platform file can override this to get a regular tick from the engine <br /></td></tr>
+<tr class="separator:a918964a92f3f97ff31e9ad8f7a895b80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0977e2169091d3fc9038f5321b5c62ea"><td class="memItemLeft" align="right" valign="top"><a id="a0977e2169091d3fc9038f5321b5c62ea" name="a0977e2169091d3fc9038f5321b5c62ea"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IPlatformFile</b> ()</td></tr>
+<tr class="memdesc:a0977e2169091d3fc9038f5321b5c62ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor. <br /></td></tr>
+<tr class="separator:a0977e2169091d3fc9038f5321b5c62ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:ae12733af5d0c0046fd5fd21a4583ea0b"><td class="memItemLeft" align="right" valign="top"><a id="ae12733af5d0c0046fd5fd21a4583ea0b" name="ae12733af5d0c0046fd5fd21a4583ea0b"></a>
+static const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><b>GetPhysicalTypeName</b> ()</td></tr>
+<tr class="memdesc:ae12733af5d0c0046fd5fd21a4583ea0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the name of the physical platform file type. <br /></td></tr>
+<tr class="separator:ae12733af5d0c0046fd5fd21a4583ea0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8cfd48afb0c808241836c2b5deda64c6"><td class="memItemLeft" align="right" valign="top"><a id="a8cfd48afb0c808241836c2b5deda64c6" name="a8cfd48afb0c808241836c2b5deda64c6"></a>
+static <a class="el" href="../../de/d1e/classIPlatformFile.html">IPlatformFile</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetPlatformPhysical</b> ()</td></tr>
+<tr class="memdesc:a8cfd48afb0c808241836c2b5deda64c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Physical file system of the <em>platform</em>, never wrapped. <br /></td></tr>
+<tr class="separator:a8cfd48afb0c808241836c2b5deda64c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >File I/O Interface </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a349c70aebf1a50c76f4381f9adc0aa5f" name="a349c70aebf1a50c76f4381f9adc0aa5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a349c70aebf1a50c76f4381f9adc0aa5f">&#9670;&#160;</a></span>AddLocalDirectories()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IPlatformFile::AddLocalDirectories </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>LocalDirectories</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Identifies any platform specific paths that are guaranteed to be local (i.e. </p>
+<p >cache, scratch space) </p>
+
+</div>
+</div>
+<a id="a5c345f5ef153890e1e8fd407578d2ba8" name="a5c345f5ef153890e1e8fd407578d2ba8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c345f5ef153890e1e8fd407578d2ba8">&#9670;&#160;</a></span>ConvertToAbsolutePathForExternalAppForRead()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> IPlatformFile::ConvertToAbsolutePathForExternalAppForRead </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Filename</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts passed in filename to use an absolute path (for reading). </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Filename</td><td>filename to convert to use an absolute path, safe to pass in already using absolute path</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>filename using absolute path </dd></dl>
+
+<p>被 <a class="el" href="../../da/d39/classFLuminPlatformFile.html#a41f7bee7feceac26cf300654685374aa">FLuminPlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#a10810d6e06df66994c036373f22ccee9">FIOSPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a1324213a6e7c610ecb22185abddead06">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a00444f54edd0ff8e1270ef3421791f0c">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#af299f8a9a4a7a75c0e6e00c37f3fb90d">FStreamingNetworkPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a539e9a29020f22b6df99640776a27819" name="a539e9a29020f22b6df99640776a27819"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a539e9a29020f22b6df99640776a27819">&#9670;&#160;</a></span>ConvertToAbsolutePathForExternalAppForWrite()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> IPlatformFile::ConvertToAbsolutePathForExternalAppForWrite </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Filename</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts passed in filename to use an absolute path (for writing) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Filename</td><td>filename to convert to use an absolute path, safe to pass in already using absolute path</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>filename using absolute path </dd></dl>
+
+<p>被 <a class="el" href="../../da/d39/classFLuminPlatformFile.html#aff488bd56774cd357721261f6501f605">FLuminPlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#abd0fef5640df927b89d131fcd4c4eb5e">FIOSPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a04635934a4f12e969be8e1382a288399">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a849c09edfe8fdc8dc78ac93dbb618185">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#a6fd5c1e9ab7479608b556652dad958c1">FStreamingNetworkPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a699d5a7bb713e724446ce1592a1ff8ec" name="a699d5a7bb713e724446ce1592a1ff8ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a699d5a7bb713e724446ce1592a1ff8ec">&#9670;&#160;</a></span>CopyDirectoryTree()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::CopyDirectoryTree </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>DestinationDirectory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Source</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bOverwriteAllExisting</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Copy a file or a hierarchy of files (directory). </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">DestinationDirectory</td><td>Target path (either absolute or relative) to copy to - always a directory! (e.g. "/home/dest/"). </td></tr>
+    <tr><td class="paramname">Source</td><td>Source file (or directory) to copy (e.g. "/home/source/stuff"). </td></tr>
+    <tr><td class="paramname">bOverwriteAllExisting</td><td>Whether to overwrite everything that exists at target </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if operation completed successfully. </dd></dl>
+
+</div>
+</div>
+<a id="a93cda9c4d9f49a30ffece2465b062f43" name="a93cda9c4d9f49a30ffece2465b062f43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93cda9c4d9f49a30ffece2465b062f43">&#9670;&#160;</a></span>CopyFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::CopyFile </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>To</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>From</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EPlatformFileRead&#160;</td>
+          <td class="paramname"><em>ReadFlags</em> = <code>EPlatformFileRead::None</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EPlatformFileWrite&#160;</td>
+          <td class="paramname"><em>WriteFlags</em> = <code>EPlatformFileWrite::None</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Copy a file. </p>
+<p >This will fail if the destination file already exists. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">To</td><td>File to copy to. </td></tr>
+    <tr><td class="paramname">From</td><td>File to copy from. </td></tr>
+    <tr><td class="paramname">ReadFlags</td><td>Source file read options. </td></tr>
+    <tr><td class="paramname">WriteFlags</td><td>Destination file write options. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the file was copied sucessfully. </dd></dl>
+
+<p>被 <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#a4c2cf89bbe563687dc98a9c90f2f59a8">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d0/db3/classFApplePlatformFile.html#ac431b78dc79e876f3be119f767b0ec8a">FApplePlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a1fd4747d673985c7f2f9e41a5e211222">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#acb2f8aa8585ed8eb166350cc0ba507da">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#a8889bf148b7b3c9001570ce671876471">FStreamingNetworkPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a5032c3ca81dd90e48204759973ff9a12" name="a5032c3ca81dd90e48204759973ff9a12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5032c3ca81dd90e48204759973ff9a12">&#9670;&#160;</a></span>DeleteDirectoryRecursively()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::DeleteDirectoryRecursively </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Directory</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Delete all files and subdirectories in a directory, then delete the directory itself </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Directory</td><td>The directory to delete. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the directory was deleted or did not exist. </dd></dl>
+
+<p>被 <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#a74b89213bb330295a2c142c91cce0f52">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a5204bda152e67c510abac6c899588d7e">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#af7c83aa2e397189961c4b2df2ee7710e">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#a35edd95014d56348021e2c1e95ac99f2">FStreamingNetworkPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="abf7ef1294222bd75f33f21f70628e42a" name="abf7ef1294222bd75f33f21f70628e42a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf7ef1294222bd75f33f21f70628e42a">&#9670;&#160;</a></span>DeleteFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::DeleteFile </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Filename</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Delete a file and return true if the file exists. </p>
+<p >Will not delete read only files. </p>
+
+<p>在 <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#ad21f49d1324eea3824964f683ec2d84f">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d0/db3/classFApplePlatformFile.html#aac3c1a9ab4895cfffe5200b09ea8afe8">FApplePlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#aedf4626cb5b26be0abda861a0793db76">FIOSPlatformFile</a>, <a class="el" href="../../da/d39/classFLuminPlatformFile.html#a3e6ede8610d9c8ca1c68b782173807e6">FLuminPlatformFile</a>, <a class="el" href="../../d6/d7b/classFUnixPlatformFile.html#a885a8673c8f6d15987aaf44846b9c48f">FUnixPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#af0f983c6cb7eca2410511c6e02d32aa0">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a7ef76799cc39147cce678f2d67a99945">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#ac97b9c3aca27d377bbbf28e3486425fe">FStreamingNetworkPlatformFile</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a3991163f10ecd08af47b89d77dc84f28" name="a3991163f10ecd08af47b89d77dc84f28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3991163f10ecd08af47b89d77dc84f28">&#9670;&#160;</a></span>DoesCreatePublicFiles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::DoesCreatePublicFiles </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks to see if this file system creates publicly accessible files </p>
+<dl class="section return"><dt>返回</dt><dd>true if this file system creates publicly accessible files </dd></dl>
+
+<p>被 <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#ae4a7cf0bd6310b4833ea79acd094aa6c">FIOSPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a2508fc6b92aab0da3ca45c470e9d3441" name="a2508fc6b92aab0da3ca45c470e9d3441"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2508fc6b92aab0da3ca45c470e9d3441">&#9670;&#160;</a></span>FindFiles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IPlatformFile::FindFiles </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>FoundFiles</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Directory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>FileExtension</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds all the files within the given directory, with optional file extension filter </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Directory</td><td>The directory to iterate the contents of </td></tr>
+    <tr><td class="paramname">FileExtension</td><td>If FileExtension is NULL, or an empty string "" then all files are found. Otherwise FileExtension can be of the form .EXT or just EXT and only files with that extension will be returned. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>FoundFiles All the files that matched the optional FileExtension filter, or all files if none was specified. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a5fdce8574a249eb9e7ae2eb8e6f68b6b">FPakPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a906932d6af0d3065dbcb1aa1e47d2907" name="a906932d6af0d3065dbcb1aa1e47d2907"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a906932d6af0d3065dbcb1aa1e47d2907">&#9670;&#160;</a></span>FindFilesRecursively()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IPlatformFile::FindFilesRecursively </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>FoundFiles</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Directory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>FileExtension</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds all the files within the directory tree, with optional file extension filter </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Directory</td><td>The starting directory to iterate the contents. This function explores subdirectories </td></tr>
+    <tr><td class="paramname">FileExtension</td><td>If FileExtension is NULL, or an empty string "" then all files are found. Otherwise FileExtension can be of the form .EXT or just EXT and only files with that extension will be returned. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>FoundFiles All the files that matched the optional FileExtension filter, or all files if none was specified. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a6f18ffea4ba1d1452e12303bdb1a1a6a">FPakPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="af7c02d1936bf54f94e1486db36b28517" name="af7c02d1936bf54f94e1486db36b28517"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7c02d1936bf54f94e1486db36b28517">&#9670;&#160;</a></span>GetAccessTimeStamp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a> IPlatformFile::GetAccessTimeStamp </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Filename</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the last access time of a file. </p>
+<p >Returns <a class="el" href="../../d3/da3/structFDateTime.html#aa9e9617b844564c9e153ac89aba1a075" title="Returns the minimum date value.">FDateTime::MinValue()</a> on failure </p>
+
+<p>在 <a class="el" href="../../d0/db3/classFApplePlatformFile.html#ad6953f299cb403357576528eefe2c4c0">FApplePlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#af076df86e224d5454a52952615af315c">FIOSPlatformFile</a>, <a class="el" href="../../da/d39/classFLuminPlatformFile.html#a7113aa2dae9cda8d6b1b72d524d87176">FLuminPlatformFile</a>, <a class="el" href="../../d6/d7b/classFUnixPlatformFile.html#a0768f49d6987fa01fc226b803637f039">FUnixPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a53ebda26707a41708da62a88791789f4">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a62e534da759e5578f1a2ce3ee7c2147b">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#a6a84e6a15bc38ec14dcd7ea380cb0c7e">FStreamingNetworkPlatformFile</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a44ff32d036faab6dd748857d71449147" name="a44ff32d036faab6dd748857d71449147"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44ff32d036faab6dd748857d71449147">&#9670;&#160;</a></span>GetStatData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d7/d02/structFFileStatData.html">FFileStatData</a> IPlatformFile::GetStatData </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>FilenameOrDirectory</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the stat data for the given file or directory. </p>
+<p >Check the <a class="el" href="../../d7/d02/structFFileStatData.html#ac5ab6249de11351c2080408f3076ebef" title="True if file or directory was found, false otherwise.">FFileStatData::bIsValid</a> member before using the returned data </p>
+
+<p>在 <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#a215aca6e9075cfac15ea04ec1d98f6af">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d0/db3/classFApplePlatformFile.html#abb7929cbf0d6d53c7df863b5992a24c9">FApplePlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#ac9fe6ebac9ed77fef4ef2a278c4c7e5e">FIOSPlatformFile</a>, <a class="el" href="../../da/d39/classFLuminPlatformFile.html#a95636fa5fef44be4f079166eeda6e44f">FLuminPlatformFile</a>, <a class="el" href="../../d6/d7b/classFUnixPlatformFile.html#a9c9bdef0175d483283e0d574b7173825">FUnixPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#ad263fc15b75a86fb7c47112c7a73e8e7">FNetworkPlatformFile</a> , 以及 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#aaacee9ab25ed670472a328813056fb27">FPakPlatformFile</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="af67deea406b8c5eafb3def9730985b8e" name="af67deea406b8c5eafb3def9730985b8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af67deea406b8c5eafb3def9730985b8e">&#9670;&#160;</a></span>GetTimeStamp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a> IPlatformFile::GetTimeStamp </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Filename</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the modification time of a file. </p>
+<p >Returns <a class="el" href="../../d3/da3/structFDateTime.html#aa9e9617b844564c9e153ac89aba1a075" title="Returns the minimum date value.">FDateTime::MinValue()</a> on failure </p>
+
+<p>在 <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#a994b69f1a75560c7510b98151a2b38ac">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d0/db3/classFApplePlatformFile.html#a66723acd89881c87a3438931869cb3c4">FApplePlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#a108d16447500caa3f3d4796a47cdcef4">FIOSPlatformFile</a>, <a class="el" href="../../da/d39/classFLuminPlatformFile.html#abfbf1ca2f6b5506576e5d511437aaf88">FLuminPlatformFile</a>, <a class="el" href="../../d6/d7b/classFUnixPlatformFile.html#ad93b1067250ed0f795f18489c183e2c8">FUnixPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a85e9e133733a6cc77de2d3f1eee72042">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#ae401454ca97cbc069f6784a898ebffc3">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#aa5597d8da59c21664792a130b9c233e9">FStreamingNetworkPlatformFile</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="af2a67ccbeb6f78d56d3b8e519c8e177c" name="af2a67ccbeb6f78d56d3b8e519c8e177c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2a67ccbeb6f78d56d3b8e519c8e177c">&#9670;&#160;</a></span>GetTimeStampLocal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a> IPlatformFile::GetTimeStampLocal </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Filename</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the modification time of a file in the local time of the calling code (GetTimeStamp returns UTC). </p>
+<p >Returns <a class="el" href="../../d3/da3/structFDateTime.html#aa9e9617b844564c9e153ac89aba1a075" title="Returns the minimum date value.">FDateTime::MinValue()</a> on failure </p>
+
+</div>
+</div>
+<a id="a8beb9aaf0ece2028f64d898e2cf810fc" name="a8beb9aaf0ece2028f64d898e2cf810fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8beb9aaf0ece2028f64d898e2cf810fc">&#9670;&#160;</a></span>Initialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::Initialize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/d1e/classIPlatformFile.html">IPlatformFile</a> *&#160;</td>
+          <td class="paramname"><em>Inner</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>CmdLine</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Initializes platform file. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Inner</td><td>Platform file to wrap by this file. </td></tr>
+    <tr><td class="paramname">CmdLine</td><td>Command line to parse. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the initialization was successful, false otherise. </dd></dl>
+
+<p>在 <a class="el" href="../../d4/d7a/classIPhysicalPlatformFile.html#af333417b5c092888fe3e704314632b78">IPhysicalPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a25688256a1214d2695caadd70ef884ee">FNetworkPlatformFile</a> , 以及 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a016aa7361bbda8b049f8daaf1e2cec14">FPakPlatformFile</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a604ebe501060260558d95ed1538bc3fb" name="a604ebe501060260558d95ed1538bc3fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a604ebe501060260558d95ed1538bc3fb">&#9670;&#160;</a></span>IsSandboxEnabled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::IsSandboxEnabled </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns whether the sandbox is enabled or not </p>
+<dl class="section return"><dt>返回</dt><dd>bool true if enabled, false if not </dd></dl>
+
+<p>被 <a class="el" href="../../da/d39/classFLuminPlatformFile.html#a961621fac0c99297da000af3247f3b93">FLuminPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a7c51b99de0b5c96aa74dab0416291a6c" name="a7c51b99de0b5c96aa74dab0416291a6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c51b99de0b5c96aa74dab0416291a6c">&#9670;&#160;</a></span>IterateDirectory() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::IterateDirectory </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Directory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/dad/classIPlatformFile_1_1FDirectoryVisitor.html">FDirectoryVisitor</a> &amp;&#160;</td>
+          <td class="paramname"><em>Visitor</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call the Visit function of the visitor once for each file or directory in a single directory. </p>
+<p >This function does not explore subdirectories. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Directory</td><td>The directory to iterate the contents of. </td></tr>
+    <tr><td class="paramname">Visitor</td><td>Visitor to call for each element of the directory </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>false if the directory did not exist or if the visitor returned false. </dd></dl>
+
+<p>在 <a class="el" href="../../d0/db3/classFApplePlatformFile.html#aa406e5ad7dc132e4f85094783c675586">FApplePlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#a7c9a0899b5d106c47b90847c17671afc">FIOSPlatformFile</a>, <a class="el" href="../../da/d39/classFLuminPlatformFile.html#a28a1a592e2e78c98969d5eafa15d98d9">FLuminPlatformFile</a>, <a class="el" href="../../d6/d7b/classFUnixPlatformFile.html#a64c3eeab5ba6de74dd6954ac23b3f537">FUnixPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a7c51b99de0b5c96aa74dab0416291a6c">FPakPlatformFile</a>, <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#a5d2aebfb979da37b252e9390787a2690">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a36e43cb242f9380e41ef3c00c7558563">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#adda32ccdfa75c67754addfbda3f958e4">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#a6b0be7aa15eb32b76b7d16f24a597a70">FStreamingNetworkPlatformFile</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="ade2f6c2751e9db46ed1303e88c4f551a" name="ade2f6c2751e9db46ed1303e88c4f551a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade2f6c2751e9db46ed1303e88c4f551a">&#9670;&#160;</a></span>IterateDirectory() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::IterateDirectory </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Directory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/d1e/classIPlatformFile.html#ad15d6bb1a713e8356d586dd73759a640">FDirectoryVisitorFunc</a>&#160;</td>
+          <td class="paramname"><em>Visitor</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call the visitor once for each file or directory in a single directory. </p>
+<p >This function does not explore subdirectories. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Directory</td><td>The directory to iterate the contents of. </td></tr>
+    <tr><td class="paramname">Visitor</td><td>Visitor to call for each element of the directory (see <a class="el" href="../../d5/dad/classIPlatformFile_1_1FDirectoryVisitor.html#a691be286bfa7d3db117a3cbcfe51a03d" title="Callback for a single file or a directory in a directory iteration.">FDirectoryVisitor::Visit</a> for the signature) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>false if the directory did not exist or if the visitor returned false. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#ade2f6c2751e9db46ed1303e88c4f551a">FPakPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="ac719d37ac78d1fbefbd0959a13dbcc5a" name="ac719d37ac78d1fbefbd0959a13dbcc5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac719d37ac78d1fbefbd0959a13dbcc5a">&#9670;&#160;</a></span>IterateDirectoryRecursively() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::IterateDirectoryRecursively </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Directory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/dad/classIPlatformFile_1_1FDirectoryVisitor.html">FDirectoryVisitor</a> &amp;&#160;</td>
+          <td class="paramname"><em>Visitor</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call the Visit function of the visitor once for each file or directory in a directory tree. </p>
+<p >This function explores subdirectories. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Directory</td><td>The directory to iterate the contents of, recursively. </td></tr>
+    <tr><td class="paramname">Visitor</td><td>Visitor to call for each element of the directory and each element of all subdirectories. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>false if the directory did not exist or if the visitor returned false. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#ac719d37ac78d1fbefbd0959a13dbcc5a">FPakPlatformFile</a>, <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#aa7c17d26a361874b8fcabef0bd245fcf">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#ae9cfd4131921a7b75953da731f13d8e8">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a917d03040c8d0e22e4641c8dfdbc09aa">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#ae01a6b24625288b8ac2ef74a62c04a75">FStreamingNetworkPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="ab71cdf8ea8b11abd3c9eb2b5d3284d3e" name="ab71cdf8ea8b11abd3c9eb2b5d3284d3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab71cdf8ea8b11abd3c9eb2b5d3284d3e">&#9670;&#160;</a></span>IterateDirectoryRecursively() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::IterateDirectoryRecursively </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Directory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/d1e/classIPlatformFile.html#ad15d6bb1a713e8356d586dd73759a640">FDirectoryVisitorFunc</a>&#160;</td>
+          <td class="paramname"><em>Visitor</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call the Visit function of the visitor once for each file or directory in a directory tree. </p>
+<p >This function explores subdirectories. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Directory</td><td>The directory to iterate the contents of, recursively. </td></tr>
+    <tr><td class="paramname">Visitor</td><td>Visitor to call for each element of the directory and each element of all subdirectories (see <a class="el" href="../../d5/dad/classIPlatformFile_1_1FDirectoryVisitor.html#a691be286bfa7d3db117a3cbcfe51a03d" title="Callback for a single file or a directory in a directory iteration.">FDirectoryVisitor::Visit</a> for the signature). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>false if the directory did not exist or if the visitor returned false. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#ab71cdf8ea8b11abd3c9eb2b5d3284d3e">FPakPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a5499efe00118e8855759229df08c1aa1" name="a5499efe00118e8855759229df08c1aa1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5499efe00118e8855759229df08c1aa1">&#9670;&#160;</a></span>IterateDirectoryStat() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::IterateDirectoryStat </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Directory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/dc7/classIPlatformFile_1_1FDirectoryStatVisitor.html">FDirectoryStatVisitor</a> &amp;&#160;</td>
+          <td class="paramname"><em>Visitor</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call the Visit function of the visitor once for each file or directory in a single directory. </p>
+<p >This function does not explore subdirectories. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Directory</td><td>The directory to iterate the contents of. </td></tr>
+    <tr><td class="paramname">Visitor</td><td>Visitor to call for each element of the directory </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>false if the directory did not exist or if the visitor returned false. </dd></dl>
+
+<p>在 <a class="el" href="../../d0/db3/classFApplePlatformFile.html#a5e8d24e5812a7e37ce2bb21b7b6d2c24">FApplePlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#a6fae8c3f506705f4ce54bb19887d5fc7">FIOSPlatformFile</a>, <a class="el" href="../../da/d39/classFLuminPlatformFile.html#a2a29931d5c63e2854ee3434c2130e439">FLuminPlatformFile</a>, <a class="el" href="../../d6/d7b/classFUnixPlatformFile.html#ac3da64c2578a66129016b7dfdfe068d7">FUnixPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a5499efe00118e8855759229df08c1aa1">FPakPlatformFile</a>, <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#afe53c8746d79574043ddf236d9dcdca8">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a1ee5ff6f9f0929d74b0f788bec490d3a">FNetworkPlatformFile</a> , 以及 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#ae7f5a4671a92d7fbb79b411e423e275c">FPakPlatformFile</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a58151efc29b87464b5a1215e12e9002a" name="a58151efc29b87464b5a1215e12e9002a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58151efc29b87464b5a1215e12e9002a">&#9670;&#160;</a></span>IterateDirectoryStat() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::IterateDirectoryStat </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Directory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/d1e/classIPlatformFile.html#a0b021a6aec8c8632dbc400d88ddfdc11">FDirectoryStatVisitorFunc</a>&#160;</td>
+          <td class="paramname"><em>Visitor</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call the visitor once for each file or directory in a single directory. </p>
+<p >This function does not explore subdirectories. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Directory</td><td>The directory to iterate the contents of. </td></tr>
+    <tr><td class="paramname">Visitor</td><td>Visitor to call for each element of the directory (see <a class="el" href="../../d8/dc7/classIPlatformFile_1_1FDirectoryStatVisitor.html#abfdbbd120cc71e0676ba5cebd065a002" title="Callback for a single file or a directory in a directory iteration.">FDirectoryStatVisitor::Visit</a> for the signature) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>false if the directory did not exist or if the visitor returned false. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a58151efc29b87464b5a1215e12e9002a">FPakPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a7c609188d04e45b8f4d9dda4b6ad394b" name="a7c609188d04e45b8f4d9dda4b6ad394b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c609188d04e45b8f4d9dda4b6ad394b">&#9670;&#160;</a></span>IterateDirectoryStatRecursively() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::IterateDirectoryStatRecursively </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Directory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/dc7/classIPlatformFile_1_1FDirectoryStatVisitor.html">FDirectoryStatVisitor</a> &amp;&#160;</td>
+          <td class="paramname"><em>Visitor</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call the Visit function of the visitor once for each file or directory in a directory tree. </p>
+<p >This function explores subdirectories. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Directory</td><td>The directory to iterate the contents of, recursively. </td></tr>
+    <tr><td class="paramname">Visitor</td><td>Visitor to call for each element of the directory and each element of all subdirectories. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>false if the directory did not exist or if the visitor returned false. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a7c609188d04e45b8f4d9dda4b6ad394b">FPakPlatformFile</a>, <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#a21abb576ed6680351635ca9e0d5e4ff0">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#afb7aa24040b055825f63e0acff088151">FNetworkPlatformFile</a> , 以及 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#ae81a7f13cac5d5dc3f8d09ca71b2dd93">FPakPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a331a93758d36fc14a4ff137d2219637b" name="a331a93758d36fc14a4ff137d2219637b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a331a93758d36fc14a4ff137d2219637b">&#9670;&#160;</a></span>IterateDirectoryStatRecursively() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::IterateDirectoryStatRecursively </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Directory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/d1e/classIPlatformFile.html#a0b021a6aec8c8632dbc400d88ddfdc11">FDirectoryStatVisitorFunc</a>&#160;</td>
+          <td class="paramname"><em>Visitor</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call the Visit function of the visitor once for each file or directory in a directory tree. </p>
+<p >This function explores subdirectories. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Directory</td><td>The directory to iterate the contents of, recursively. </td></tr>
+    <tr><td class="paramname">Visitor</td><td>Visitor to call for each element of the directory and each element of all subdirectories (see <a class="el" href="../../d8/dc7/classIPlatformFile_1_1FDirectoryStatVisitor.html#abfdbbd120cc71e0676ba5cebd065a002" title="Callback for a single file or a directory in a directory iteration.">FDirectoryStatVisitor::Visit</a> for the signature). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>false if the directory did not exist or if the visitor returned false. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a331a93758d36fc14a4ff137d2219637b">FPakPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a54bc73a27c99e659440d7a55f54ca080" name="a54bc73a27c99e659440d7a55f54ca080"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54bc73a27c99e659440d7a55f54ca080">&#9670;&#160;</a></span>MoveFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::MoveFile </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>To</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>From</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Attempt to move a file. </p>
+<p >Return true if successful. Will not overwrite existing files. </p>
+
+<p>在 <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#adce2e799a02984959919885c29ec565f">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d0/db3/classFApplePlatformFile.html#af18dce9d050673a82b77f8c8034d2a94">FApplePlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#aa04596ea50440488864a847d234c3c35">FIOSPlatformFile</a>, <a class="el" href="../../da/d39/classFLuminPlatformFile.html#a08cbe03163e39d4d46ea5eced16e5c74">FLuminPlatformFile</a>, <a class="el" href="../../d6/d7b/classFUnixPlatformFile.html#a7ddbf934209a4f3fc64ddaec40451631">FUnixPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a0eb646896bf1e57a8027f6debba4a4d8">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#aac744eacc6fb1e71946f51928e4eae20">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#a49bf3bb9800243d0350d91abbd0ce29c">FStreamingNetworkPlatformFile</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="ad48b81d465d37df8da7c82631be559b6" name="ad48b81d465d37df8da7c82631be559b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad48b81d465d37df8da7c82631be559b6">&#9670;&#160;</a></span>OpenAsyncRead()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual IAsyncReadFileHandle * IPlatformFile::OpenAsyncRead </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Filename</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Open a file for async reading. </p>
+<p >This call does not hit the disk or block.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Filename</td><td>file to be opened </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Close the file by delete'ing the handle. A non-null return value does not mean the file exists, since that may not be determined yet. </dd></dl>
+
+<p>被 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#ab07b4383f24c9faa5b6d80be9bd8033c">FPakPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a5093cdd2e082f6a548bd76dc8b8ebe3c" name="a5093cdd2e082f6a548bd76dc8b8ebe3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5093cdd2e082f6a548bd76dc8b8ebe3c">&#9670;&#160;</a></span>OpenMapped()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual IMappedFileHandle * IPlatformFile::OpenMapped </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Filename</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Open a file for async reading. </p>
+<p >This call does hit the disk; it is synchronous open.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Filename</td><td>file to be mapped. This doesn't actually map anything, just opens the file. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Close the file by delete'ing the handle. A non-null return value does mean the file exists. Null can be returned for many reasons even if the file exists. Perhaps this platform does not support mapped files, or this file is compressed in a pak file. Generally you attempt to open mapped, and if that fails, then use other file operations instead. </dd></dl>
+
+<p>被 <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#af892fefb254122346164c16994d73687">FIOSPlatformFile</a> , 以及 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a1cf095dc5992360734b95ff4f483ab12">FPakPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a5f53a3deae0355c9b47600685a98b7e4" name="a5f53a3deae0355c9b47600685a98b7e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f53a3deae0355c9b47600685a98b7e4">&#9670;&#160;</a></span>OpenRead()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d12/classIFileHandle.html">IFileHandle</a> * IPlatformFile::OpenRead </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Filename</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bAllowWrite</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Attempt to open a file for reading. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Filename</td><td>file to be opened </td></tr>
+    <tr><td class="paramname">bAllowWrite</td><td>(applies to certain platforms only) whether this file is allowed to be written to by other processes. This flag is needed to open files that are currently being written to as well.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>If successful will return a non-nullptr pointer. Close the file by delete'ing the handle. </dd></dl>
+
+<p>在 <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#a54565a1e85afb84d0580c61bcf2f35e2">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d0/db3/classFApplePlatformFile.html#a2e108d28ea2d6e6ed920514edc778509">FApplePlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#a18a810bd1b879fb57faba83cbfdcf696">FIOSPlatformFile</a>, <a class="el" href="../../da/d39/classFLuminPlatformFile.html#ac042e065014c5115ac11362aef1b4958">FLuminPlatformFile</a>, <a class="el" href="../../d6/d7b/classFUnixPlatformFile.html#af6f2fd98812a9e40b881c340e2f1243f">FUnixPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a80d0e41604d2e34c6966b79a63e551fc">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a54cf5cfcf5aa5bfa41e53c1b38fb61f5">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#aea73f55951384e9db1f44e4448335c4a">FStreamingNetworkPlatformFile</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a42e11f30c666f26a56895d13f0fdf6c9" name="a42e11f30c666f26a56895d13f0fdf6c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42e11f30c666f26a56895d13f0fdf6c9">&#9670;&#160;</a></span>OpenWrite()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d9/d12/classIFileHandle.html">IFileHandle</a> * IPlatformFile::OpenWrite </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Filename</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bAppend</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bAllowRead</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Attempt to open a file for writing. </p>
+<p >If successful will return a non-nullptr pointer. Close the file by delete'ing the handle. </p>
+
+<p>在 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#a7b6dfb2d5991d5fe8a6508cd01f83239">FStreamingNetworkPlatformFile</a>, <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#a09927c4794a08c501eb7849bec3ddd55">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d0/db3/classFApplePlatformFile.html#ab11ae63fe38661cc8c6af8cab7db53e8">FApplePlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#aac0d85e8e18ca9889b6f602b5fbf6ba7">FIOSPlatformFile</a>, <a class="el" href="../../da/d39/classFLuminPlatformFile.html#a533a2a232a653993b9a16811e16b66a0">FLuminPlatformFile</a>, <a class="el" href="../../d6/d7b/classFUnixPlatformFile.html#aa66ffc14a3c0b86bd89fb430a7f16cf1">FUnixPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a08bcbcc67e4527f3b2722db305ff2c77">FNetworkPlatformFile</a> , 以及 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a2856100fb3d7502b9814483b93dc3afc">FPakPlatformFile</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="aeb615927e319d06e62e6f0c5fb955b0e" name="aeb615927e319d06e62e6f0c5fb955b0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb615927e319d06e62e6f0c5fb955b0e">&#9670;&#160;</a></span>SendMessageToServer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::SendMessageToServer </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Message</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d3/dbe/classIPlatformFile_1_1IFileServerMessageHandler.html">IFileServerMessageHandler</a> *&#160;</td>
+          <td class="paramname"><em>Handler</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sends a message to the file server, and will block until it's complete. </p>
+<p >Will return immediately if the file manager doesn't support talking to a server.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Message</td><td>The string message to send to the server</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the message was sent to server and it returned success, or false if there is no server, or the command failed </dd></dl>
+
+<p>被 <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a5efd650325cdcc234695b8e228aec109">FNetworkPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a7b9c463a7244f7fdbb71a5695f7699d5" name="a7b9c463a7244f7fdbb71a5695f7699d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b9c463a7244f7fdbb71a5695f7699d5">&#9670;&#160;</a></span>SetAsyncMinimumPriority()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IPlatformFile::SetAsyncMinimumPriority </td>
+          <td>(</td>
+          <td class="paramtype">EAsyncIOPriorityAndFlags&#160;</td>
+          <td class="paramname"><em>MinPriority</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Controls if the pak precacher should process precache requests. </p>
+<p >Requests below this threshold will not get precached. Without this throttle, quite a lot of memory can be consumed if the disk races ahead of the CPU. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MinPriority</td><td>the minimum priority at which requests will get precached </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d8/d72/classFPakPlatformFile.html#addce8005c2b5d684a687ea55e6c38377">FPakPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a2b3cf6db9732cec3e30da5cf20efef1c" name="a2b3cf6db9732cec3e30da5cf20efef1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b3cf6db9732cec3e30da5cf20efef1c">&#9670;&#160;</a></span>SetCreatePublicFiles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IPlatformFile::SetCreatePublicFiles </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bCreatePublicFiles</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets file system to create publicly accessible files or not </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bCreatePublicFiles</td><td>true to set the file system to create publicly accessible files </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#a3bb9cfbf669e2dfbdd11a506ffa3e193">FIOSPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="acafa203ee4cc48c53675b5e7ac8ec5d8" name="acafa203ee4cc48c53675b5e7ac8ec5d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acafa203ee4cc48c53675b5e7ac8ec5d8">&#9670;&#160;</a></span>SetReadOnly()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::SetReadOnly </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Filename</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bNewReadOnlyValue</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Attempt to change the read only status of a file. </p>
+<p >Return true if successful. </p>
+
+<p>在 <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#a2b35efe2b87f2fbd1893e684e3d18362">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d0/db3/classFApplePlatformFile.html#afbd79a4a39f0a8d38a003cb153f77215">FApplePlatformFile</a>, <a class="el" href="../../d5/de3/classFIOSPlatformFile.html#a1d374a5ed824578df703b1be11fb18ba">FIOSPlatformFile</a>, <a class="el" href="../../da/d39/classFLuminPlatformFile.html#ac1c71f394f98303799edb60a6c502a75">FLuminPlatformFile</a>, <a class="el" href="../../d6/d7b/classFUnixPlatformFile.html#aceff3176e0b0abcef8dbbfd8a43bbd98">FUnixPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#af4408c1a7d8517fd0e402d4dcc98fb61">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#a8608187b67b789223e2e18c167d3e4b6">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#a240525a56c6ed60f81157aa0229d8cf2">FStreamingNetworkPlatformFile</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="acc74c445a066f690c483788f9de3f842" name="acc74c445a066f690c483788f9de3f842"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc74c445a066f690c483788f9de3f842">&#9670;&#160;</a></span>SetSandboxEnabled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IPlatformFile::SetSandboxEnabled </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bInEnabled</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set whether the sandbox is enabled or not </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bInEnabled</td><td>true to enable the sandbox, false to disable it </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../da/d39/classFLuminPlatformFile.html#a031c4bb34b544d01506aa9b524158be4">FLuminPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<a id="a1c9eb86d79fb5f44f80e979d06733ee5" name="a1c9eb86d79fb5f44f80e979d06733ee5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c9eb86d79fb5f44f80e979d06733ee5">&#9670;&#160;</a></span>ShouldBeUsed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPlatformFile::ShouldBeUsed </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/d1e/classIPlatformFile.html">IPlatformFile</a> *&#160;</td>
+          <td class="paramname"><em>Inner</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>CmdLine</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if this platform file should be used even though it was not asked to be. </p>
+<p >i.e. pak files exist on disk so we should use a pak file </p>
+
+<p>被 <a class="el" href="../../d9/dda/classFCookedIterativeNetworkFile.html#a32c69d7f80b78aedcc65cb54a95fb1e6">FCookedIterativeNetworkFile</a>, <a class="el" href="../../d4/d7a/classIPhysicalPlatformFile.html#ad78a746d4a2bfa83823e6219323f2a6f">IPhysicalPlatformFile</a>, <a class="el" href="../../d8/d5e/classFNetworkPlatformFile.html#a6dd0e9defd1bcc205c5530a568ae9d12">FNetworkPlatformFile</a>, <a class="el" href="../../d8/d72/classFPakPlatformFile.html#ad2452db90eba224663f46a5a64a28b33">FPakPlatformFile</a> , 以及 <a class="el" href="../../dc/dde/classFStreamingNetworkPlatformFile.html#aed912bb8f4739a8391c8110333695370">FStreamingNetworkPlatformFile</a> 重载.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>GenericPlatformFile.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

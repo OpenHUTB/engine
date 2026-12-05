@@ -1,0 +1,337 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: Chaos::FPBDConstraintGraph类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="../../d2/d06/namespaceChaos.html">Chaos</a></li><li class="navelem"><a class="el" href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html">FPBDConstraintGraph</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">类</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d6/d39/classChaos_1_1FPBDConstraintGraph-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">Chaos::FPBDConstraintGraph类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Build a graph of connected particles, and then a set of independent islands.  
+ <a href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#details">更多...</a></p>
+
+<p><code>#include &lt;PBDConstraintGraph.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d0d/structChaos_1_1FPBDConstraintGraph_1_1FConstraintData.html">FConstraintData</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Information required to map a graph edge back to its constraint  <a href="../../d0/d0d/structChaos_1_1FPBDConstraintGraph_1_1FConstraintData.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a57b9729faea86136dcd6151def8e42a9"><td class="memItemLeft" align="right" valign="top"><a id="a57b9729faea86136dcd6151def8e42a9" name="a57b9729faea86136dcd6151def8e42a9"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddConstraint</b> (const uint32 InContainerId, <a class="el" href="../../d3/dde/classChaos_1_1FConstraintHandle.html">FConstraintHandle</a> *InConstraintHandle, const TVector&lt; TGeometryParticleHandle&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; *, 2 &gt; &amp;InConstrainedParticles)</td></tr>
+<tr class="memdesc:a57b9729faea86136dcd6151def8e42a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a constraint to the graph for each constraint in the container. <br /></td></tr>
+<tr class="separator:a57b9729faea86136dcd6151def8e42a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7b36207eecfc59a13acfea5d90c222c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#af7b36207eecfc59a13acfea5d90c222c">DisableParticle</a> (TGeometryParticleHandle&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; *Particle)</td></tr>
+<tr class="memdesc:af7b36207eecfc59a13acfea5d90c222c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disable a particle and remove it from its island.  <a href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#af7b36207eecfc59a13acfea5d90c222c">更多...</a><br /></td></tr>
+<tr class="separator:af7b36207eecfc59a13acfea5d90c222c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6dca3a0a409e86b742783d939184e872"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#a6dca3a0a409e86b742783d939184e872">DisableParticles</a> (const <a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; TGeometryParticleHandle&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; * &gt; &amp;Particles)</td></tr>
+<tr class="memdesc:a6dca3a0a409e86b742783d939184e872"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disable a set of particles and remove them from their island.  <a href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#a6dca3a0a409e86b742783d939184e872">更多...</a><br /></td></tr>
+<tr class="separator:a6dca3a0a409e86b742783d939184e872"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3f55925cb1c33208d79f9abb025eb9c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#ae3f55925cb1c33208d79f9abb025eb9c">EnableParticle</a> (TGeometryParticleHandle&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; *ChildParticle, const TGeometryParticleHandle&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; *ParentParticle)</td></tr>
+<tr class="memdesc:ae3f55925cb1c33208d79f9abb025eb9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds <code>ChildParticle</code> to the constraint graph.  <a href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#ae3f55925cb1c33208d79f9abb025eb9c">更多...</a><br /></td></tr>
+<tr class="separator:ae3f55925cb1c33208d79f9abb025eb9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0f8da92dcdc280fbd49c12b6d06ad381"><td class="memItemLeft" align="right" valign="top"><a id="a0f8da92dcdc280fbd49c12b6d06ad381" name="a0f8da92dcdc280fbd49c12b6d06ad381"></a>
+const <a class="el" href="../../d0/d0d/structChaos_1_1FPBDConstraintGraph_1_1FConstraintData.html">FConstraintData</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetConstraintData</b> (int32 ConstraintDataIndex) const</td></tr>
+<tr class="memdesc:a0f8da92dcdc280fbd49c12b6d06ad381"><td class="mdescLeft">&#160;</td><td class="mdescRight">Information mapping the edge back to a rule's constraint <br /></td></tr>
+<tr class="separator:a0f8da92dcdc280fbd49c12b6d06ad381"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6b4131b65c5b0615e6c4eb978fece5e1"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#a6b4131b65c5b0615e6c4eb978fece5e1">GetIslandConstraintData</a> (int32 Island) const</td></tr>
+<tr class="memdesc:a6b4131b65c5b0615e6c4eb978fece5e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ensure that the particles in each island have consistent sleep states - if any are awake, wake all.  <a href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#a6b4131b65c5b0615e6c4eb978fece5e1">更多...</a><br /></td></tr>
+<tr class="separator:a6b4131b65c5b0615e6c4eb978fece5e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab8a8ab3285dd72d6167ea7a15c5fd2f0"><td class="memItemLeft" align="right" valign="top"><a id="ab8a8ab3285dd72d6167ea7a15c5fd2f0" name="ab8a8ab3285dd72d6167ea7a15c5fd2f0"></a>
+const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; TGeometryParticleHandle&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetIslandParticles</b> (int32 Island) const</td></tr>
+<tr class="memdesc:ab8a8ab3285dd72d6167ea7a15c5fd2f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the list of Particle indices associated with the specified island. <br /></td></tr>
+<tr class="separator:ab8a8ab3285dd72d6167ea7a15c5fd2f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a05e0308c5b40615e526c73418e8b3caa"><td class="memItemLeft" align="right" valign="top"><a id="a05e0308c5b40615e526c73418e8b3caa" name="a05e0308c5b40615e526c73418e8b3caa"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetIslandSleepCount</b> (int32 Island) const</td></tr>
+<tr class="memdesc:a05e0308c5b40615e526c73418e8b3caa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the list of Particle indices associated with the specified island. <br /></td></tr>
+<tr class="separator:a05e0308c5b40615e526c73418e8b3caa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b0056a93f76b6e5343f2181265e74c2"><td class="memItemLeft" align="right" valign="top"><a id="a8b0056a93f76b6e5343f2181265e74c2" name="a8b0056a93f76b6e5343f2181265e74c2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>InitializeGraph</b> (const TParticleView&lt; TGeometryParticles&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; &gt; &amp;Particles)</td></tr>
+<tr class="memdesc:a8b0056a93f76b6e5343f2181265e74c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the graph and set up the particle-to-graph-node mapping for the specified particles Should be called before AddConstraint. <br /></td></tr>
+<tr class="separator:a8b0056a93f76b6e5343f2181265e74c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ada78e7ce51d9008f54042ab26e6d61ff"><td class="memItemLeft" align="right" valign="top"><a id="ada78e7ce51d9008f54042ab26e6d61ff" name="ada78e7ce51d9008f54042ab26e6d61ff"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IslandNeedsResim</b> (const int32 Island) const</td></tr>
+<tr class="memdesc:ada78e7ce51d9008f54042ab26e6d61ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">When resim is used, tells us whether we need to resolve island <br /></td></tr>
+<tr class="separator:ada78e7ce51d9008f54042ab26e6d61ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a738471d197cd1493d3352ee859126cbb"><td class="memItemLeft" align="right" valign="top"><a id="a738471d197cd1493d3352ee859126cbb" name="a738471d197cd1493d3352ee859126cbb"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>NumIslands</b> () const</td></tr>
+<tr class="memdesc:a738471d197cd1493d3352ee859126cbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">The number of islands in the graph. <br /></td></tr>
+<tr class="separator:a738471d197cd1493d3352ee859126cbb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac7fb0ecf187b91821e7a7453f4304aaa"><td class="memItemLeft" align="right" valign="top"><a id="ac7fb0ecf187b91821e7a7453f4304aaa" name="ac7fb0ecf187b91821e7a7453f4304aaa"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveConstraint</b> (const uint32 InContainerId, <a class="el" href="../../d3/dde/classChaos_1_1FConstraintHandle.html">FConstraintHandle</a> *InConstraintHandle, const TVector&lt; TGeometryParticleHandle&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; *, 2 &gt; &amp;InConstrainedParticles)</td></tr>
+<tr class="memdesc:ac7fb0ecf187b91821e7a7453f4304aaa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove a constraint from the graph <br /></td></tr>
+<tr class="separator:ac7fb0ecf187b91821e7a7453f4304aaa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8bf06baad5edda0e4f597fd28e93e893"><td class="memItemLeft" align="right" valign="top"><a id="a8bf06baad5edda0e4f597fd28e93e893" name="a8bf06baad5edda0e4f597fd28e93e893"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReserveConstraints</b> (const int32 NumConstraints)</td></tr>
+<tr class="memdesc:a8bf06baad5edda0e4f597fd28e93e893"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reserve space in the graph for NumConstraints additional constraints. <br /></td></tr>
+<tr class="separator:a8bf06baad5edda0e4f597fd28e93e893"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0cb081c82561df06cae0ee9e0686bb68"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#a0cb081c82561df06cae0ee9e0686bb68">ReserveParticles</a> (const int32 Num)</td></tr>
+<tr class="memdesc:a0cb081c82561df06cae0ee9e0686bb68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Preallocate buffers for <code>Num</code> particles.  <a href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#a0cb081c82561df06cae0ee9e0686bb68">更多...</a><br /></td></tr>
+<tr class="separator:a0cb081c82561df06cae0ee9e0686bb68"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac28902d42cf86f2ba4a8d7708b81dc32"><td class="memItemLeft" align="right" valign="top"><a id="ac28902d42cf86f2ba4a8d7708b81dc32" name="ac28902d42cf86f2ba4a8d7708b81dc32"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ResetIslands</b> (const TParticleView&lt; TPBDRigidParticles&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; &gt; &amp;PBDRigids)</td></tr>
+<tr class="memdesc:ac28902d42cf86f2ba4a8d7708b81dc32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add particles/constraints to their particle's already-assigned islands (if applicable). <br /></td></tr>
+<tr class="separator:ac28902d42cf86f2ba4a8d7708b81dc32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea486e8e5793de952d1e4addd0ff640d"><td class="memItemLeft" align="right" valign="top"><a id="aea486e8e5793de952d1e4addd0ff640d" name="aea486e8e5793de952d1e4addd0ff640d"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>SleepInactive</b> (const int32 Island, const TArrayCollectionArray&lt; TSerializablePtr&lt; FChaosPhysicsMaterial &gt; &gt; &amp;PerParticleMaterialAttributes, const THandleArray&lt; FChaosPhysicsMaterial &gt; &amp;SolverPhysicsMaterials)</td></tr>
+<tr class="memdesc:aea486e8e5793de952d1e4addd0ff640d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Put particles in inactive islands to sleep. <br /></td></tr>
+<tr class="separator:aea486e8e5793de952d1e4addd0ff640d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0cb5ee28a693da271542b66cf9cc48ef"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#a0cb5ee28a693da271542b66cf9cc48ef">UpdateIslands</a> (const TParticleView&lt; TPBDRigidParticles&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; &gt; &amp;confusing, TPBDRigidsSOAs&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; &amp;Particles)</td></tr>
+<tr class="memdesc:a0cb5ee28a693da271542b66cf9cc48ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate the simulation islands of connected particles (AddConstraints must have already been called).  <a href="../../d7/da2/classChaos_1_1FPBDConstraintGraph.html#a0cb5ee28a693da271542b66cf9cc48ef">更多...</a><br /></td></tr>
+<tr class="separator:a0cb5ee28a693da271542b66cf9cc48ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9b0fbc8c564204b0af782525c43162f"><td class="memItemLeft" align="right" valign="top"><a id="ad9b0fbc8c564204b0af782525c43162f" name="ad9b0fbc8c564204b0af782525c43162f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>WakeIsland</b> (TPBDRigidsSOAs&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; &amp;Particles, const int32 Island)</td></tr>
+<tr class="memdesc:ad9b0fbc8c564204b0af782525c43162f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wake all particles in an Island. <br /></td></tr>
+<tr class="separator:ad9b0fbc8c564204b0af782525c43162f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Build a graph of connected particles, and then a set of independent islands. </p>
+<p >Particles/constraints in different islands do not interact, so islands can be updated in parallel. This is also where particle sleeping is controlled. Note that at the moment this graph is rebuilt every frame. When this changes some of the underlying data will need to be changed. I.e. move from indices to pointers to handles </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="af7b36207eecfc59a13acfea5d90c222c" name="af7b36207eecfc59a13acfea5d90c222c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7b36207eecfc59a13acfea5d90c222c">&#9670;&#160;</a></span>DisableParticle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Chaos::FPBDConstraintGraph::DisableParticle </td>
+          <td>(</td>
+          <td class="paramtype">TGeometryParticleHandle&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; *&#160;</td>
+          <td class="paramname"><em>Particle</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Disable a particle and remove it from its island. </p>
+<dl class="section note"><dt>注解</dt><dd>: this does not remove any attached constraints - constraints need to be re-added and islands will need to be rebuilt. </dd></dl>
+
+</div>
+</div>
+<a id="a6dca3a0a409e86b742783d939184e872" name="a6dca3a0a409e86b742783d939184e872"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dca3a0a409e86b742783d939184e872">&#9670;&#160;</a></span>DisableParticles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Chaos::FPBDConstraintGraph::DisableParticles </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; TGeometryParticleHandle&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Particles</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Disable a set of particles and remove them from their island. </p>
+<dl class="section note"><dt>注解</dt><dd>: this does not remove any attached constraints - constraints need to be re-added and islands will need to be rebuilt. </dd></dl>
+
+</div>
+</div>
+<a id="ae3f55925cb1c33208d79f9abb025eb9c" name="ae3f55925cb1c33208d79f9abb025eb9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3f55925cb1c33208d79f9abb025eb9c">&#9670;&#160;</a></span>EnableParticle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Chaos::FPBDConstraintGraph::EnableParticle </td>
+          <td>(</td>
+          <td class="paramtype">TGeometryParticleHandle&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; *&#160;</td>
+          <td class="paramname"><em>ChildParticle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TGeometryParticleHandle&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; *&#160;</td>
+          <td class="paramname"><em>ParentParticle</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds <code>ChildParticle</code> to the constraint graph. </p>
+<p >Copies the sleeping state and island of <code>ParentParticle</code> to <code>ChildParticle</code>. Does nothing if <code>ParentParticle</code> is not supplied. </p>
+
+</div>
+</div>
+<a id="a6b4131b65c5b0615e6c4eb978fece5e1" name="a6b4131b65c5b0615e6c4eb978fece5e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b4131b65c5b0615e6c4eb978fece5e1">&#9670;&#160;</a></span>GetIslandConstraintData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; int32 &gt; &amp; Chaos::FPBDConstraintGraph::GetIslandConstraintData </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Island</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ensure that the particles in each island have consistent sleep states - if any are awake, wake all. </p>
+<p >Get the list of ConstraintsData indices associated with the specified island. NOTE: ConstraintDataIndex is an internal index and not related to a constraint's index in its owning container. Indices are into the ConstraintData array in the ConstraintGraph to get to the Constraint Index and Container Id. </p><dl class="section see"><dt>参见</dt><dd>GetConstraintsData(). </dd></dl>
+
+</div>
+</div>
+<a id="a0cb081c82561df06cae0ee9e0686bb68" name="a0cb081c82561df06cae0ee9e0686bb68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0cb081c82561df06cae0ee9e0686bb68">&#9670;&#160;</a></span>ReserveParticles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 Chaos::FPBDConstraintGraph::ReserveParticles </td>
+          <td>(</td>
+          <td class="paramtype">const int32&#160;</td>
+          <td class="paramname"><em>Num</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Preallocate buffers for <code>Num</code> particles. </p>
+<p >Returns the number of new slots created. </p>
+
+</div>
+</div>
+<a id="a0cb5ee28a693da271542b66cf9cc48ef" name="a0cb5ee28a693da271542b66cf9cc48ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0cb5ee28a693da271542b66cf9cc48ef">&#9670;&#160;</a></span>UpdateIslands()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Chaos::FPBDConstraintGraph::UpdateIslands </td>
+          <td>(</td>
+          <td class="paramtype">const TParticleView&lt; TPBDRigidParticles&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>confusing</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TPBDRigidsSOAs&lt; <a class="el" href="../../d2/d06/namespaceChaos.html#ae2b000873e8113674d3e1018da3c8feb">FReal</a>, 3 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Particles</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Generate the simulation islands of connected particles (AddConstraints must have already been called). </p>
+<p >There are no constraints connecting particles in different islands. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>PBDConstraintGraph.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

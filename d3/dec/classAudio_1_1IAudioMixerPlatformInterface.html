@@ -1,0 +1,694 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: Audio::IAudioMixerPlatformInterface类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="../../de/d24/namespaceAudio.html">Audio</a></li><li class="navelem"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html">IAudioMixerPlatformInterface</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="../../d7/dad/classAudio_1_1IAudioMixerPlatformInterface-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">Audio::IAudioMixerPlatformInterface类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Abstract interface for mixer platform.  
+ <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#details">更多...</a></p>
+
+<p><code>#include &lt;AudioMixer.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 Audio::IAudioMixerPlatformInterface 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.png" usemap="#Audio::IAudioMixerPlatformInterface_map" alt=""/>
+  <map id="Audio::IAudioMixerPlatformInterface_map" name="Audio::IAudioMixerPlatformInterface_map">
+<area href="../../dc/d9f/classFRunnable.html" title="Interface for &quot;runnable&quot; objects." alt="FRunnable" shape="rect" coords="0,0,241,24"/>
+<area href="../../d5/dfc/classFSingleThreadRunnable.html" title="Interface for ticking runnables when there&#39;s only one thread available and multithreading is disabled..." alt="FSingleThreadRunnable" shape="rect" coords="251,0,492,24"/>
+<area href="../../d8/d7c/classAudio_1_1IAudioMixerDeviceChangedLister.html" title="Abstract interface for receiving audio device changed notifications" alt="Audio::IAudioMixerDeviceChangedLister" shape="rect" coords="502,0,743,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:abf35cb2cab6af0e0be2b42a1298bb5dc"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#abf35cb2cab6af0e0be2b42a1298bb5dc">CheckAudioDeviceChange</a> ()</td></tr>
+<tr class="memdesc:abf35cb2cab6af0e0be2b42a1298bb5dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if audio device changed if applicable.  <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#abf35cb2cab6af0e0be2b42a1298bb5dc">更多...</a><br /></td></tr>
+<tr class="separator:abf35cb2cab6af0e0be2b42a1298bb5dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acddba7a4bf141ee914484171d18ad178"><td class="memItemLeft" align="right" valign="top"><a id="acddba7a4bf141ee914484171d18ad178" name="acddba7a4bf141ee914484171d18ad178"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>CloseAudioStream</b> ()=0</td></tr>
+<tr class="memdesc:acddba7a4bf141ee914484171d18ad178"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes the audio stream (if it's open). <br /></td></tr>
+<tr class="separator:acddba7a4bf141ee914484171d18ad178"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a28937efdd2ffc82ee08de32d2aa3acf2"><td class="memItemLeft" align="right" valign="top"><a id="a28937efdd2ffc82ee08de32d2aa3acf2" name="a28937efdd2ffc82ee08de32d2aa3acf2"></a>
+virtual <a class="el" href="../../d8/da6/classICompressedAudioInfo.html">ICompressedAudioInfo</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>CreateCompressedAudioInfo</b> (USoundWave *SoundWave)=0</td></tr>
+<tr class="memdesc:a28937efdd2ffc82ee08de32d2aa3acf2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a Compressed audio info class suitable for decompressing this SoundWave. <br /></td></tr>
+<tr class="separator:a28937efdd2ffc82ee08de32d2aa3acf2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37edcd41be2759eaf75a1dc478042b06"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a37edcd41be2759eaf75a1dc478042b06">DisablePCMAudioCaching</a> () const</td></tr>
+<tr class="memdesc:a37edcd41be2759eaf75a1dc478042b06"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not the platform disables caching of decompressed PCM data (i.e.  <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a37edcd41be2759eaf75a1dc478042b06">更多...</a><br /></td></tr>
+<tr class="separator:a37edcd41be2759eaf75a1dc478042b06"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a210ece5a41627cd43983fc4ba28bffc7"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a210ece5a41627cd43983fc4ba28bffc7">FadeIn</a> ()</td></tr>
+<tr class="memdesc:a210ece5a41627cd43983fc4ba28bffc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset the fade state (use if reusing audio platform interface, e.g.  <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a210ece5a41627cd43983fc4ba28bffc7">更多...</a><br /></td></tr>
+<tr class="separator:a210ece5a41627cd43983fc4ba28bffc7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b231062af11b81f7539f41250fdf073"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a1b231062af11b81f7539f41250fdf073">FadeOut</a> ()</td></tr>
+<tr class="memdesc:a1b231062af11b81f7539f41250fdf073"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start a fadeout.  <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a1b231062af11b81f7539f41250fdf073">更多...</a><br /></td></tr>
+<tr class="separator:a1b231062af11b81f7539f41250fdf073"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca65e8c60983b42a00825773cf981588"><td class="memItemLeft" align="right" valign="top"><a id="aca65e8c60983b42a00825773cf981588" name="aca65e8c60983b42a00825773cf981588"></a>
+virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetCurrentDeviceName</b> ()</td></tr>
+<tr class="memdesc:aca65e8c60983b42a00825773cf981588"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the name of the currently used audio device. <br /></td></tr>
+<tr class="separator:aca65e8c60983b42a00825773cf981588"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a59d167645d05282efddf4b9ece8b7877"><td class="memItemLeft" align="right" valign="top"><a id="a59d167645d05282efddf4b9ece8b7877" name="a59d167645d05282efddf4b9ece8b7877"></a>
+virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetDefaultDeviceName</b> ()=0</td></tr>
+<tr class="memdesc:a59d167645d05282efddf4b9ece8b7877"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return any optional device name defined in platform configuratio. <br /></td></tr>
+<tr class="separator:a59d167645d05282efddf4b9ece8b7877"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8af8e7ec0a93021db0b967beff07436"><td class="memItemLeft" align="right" valign="top"><a id="ac8af8e7ec0a93021db0b967beff07436" name="ac8af8e7ec0a93021db0b967beff07436"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetDefaultOutputDeviceIndex</b> (uint32 &amp;OutDefaultDeviceIndex) const</td></tr>
+<tr class="memdesc:ac8af8e7ec0a93021db0b967beff07436"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the default device index. <br /></td></tr>
+<tr class="separator:ac8af8e7ec0a93021db0b967beff07436"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9936b59346299e4d06cc10c4a6189c2"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#ac9936b59346299e4d06cc10c4a6189c2">GetIndexForDevice</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InDeviceName)</td></tr>
+<tr class="memdesc:ac9936b59346299e4d06cc10c4a6189c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Can be used to look up the current index for a given device name.  <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#ac9936b59346299e4d06cc10c4a6189c2">更多...</a><br /></td></tr>
+<tr class="separator:ac9936b59346299e4d06cc10c4a6189c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a02c7f4dc6e91ef589c2e83913ff81da7"><td class="memItemLeft" align="right" valign="top"><a id="a02c7f4dc6e91ef589c2e83913ff81da7" name="a02c7f4dc6e91ef589c2e83913ff81da7"></a>
+<a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetLastError</b> () const</td></tr>
+<tr class="memdesc:a02c7f4dc6e91ef589c2e83913ff81da7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the last error generated. <br /></td></tr>
+<tr class="separator:a02c7f4dc6e91ef589c2e83913ff81da7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac05341d97961f1ccbd09495f4e71ea10"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#ac05341d97961f1ccbd09495f4e71ea10">GetNumFrames</a> (const int32 InNumReqestedFrames)</td></tr>
+<tr class="memdesc:ac05341d97961f1ccbd09495f4e71ea10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allows platforms to filter the requested number of frames to render.  <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#ac05341d97961f1ccbd09495f4e71ea10">更多...</a><br /></td></tr>
+<tr class="separator:ac05341d97961f1ccbd09495f4e71ea10"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af86917367d454ff4cdd2a9558dcdd10d"><td class="memItemLeft" align="right" valign="top"><a id="af86917367d454ff4cdd2a9558dcdd10d" name="af86917367d454ff4cdd2a9558dcdd10d"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetNumOutputDevices</b> (uint32 &amp;OutNumOutputDevices)</td></tr>
+<tr class="memdesc:af86917367d454ff4cdd2a9558dcdd10d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of output devices. <br /></td></tr>
+<tr class="separator:af86917367d454ff4cdd2a9558dcdd10d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae93c0be33d3fb3a574119a7be298a4d7"><td class="memItemLeft" align="right" valign="top"><a id="ae93c0be33d3fb3a574119a7be298a4d7" name="ae93c0be33d3fb3a574119a7be298a4d7"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetOutputDeviceInfo</b> (const uint32 InDeviceIndex, <a class="el" href="../../db/ddd/structAudio_1_1FAudioPlatformDeviceInfo.html">FAudioPlatformDeviceInfo</a> &amp;OutInfo)=0</td></tr>
+<tr class="memdesc:ae93c0be33d3fb3a574119a7be298a4d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the device information of the given device index. <br /></td></tr>
+<tr class="separator:ae93c0be33d3fb3a574119a7be298a4d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac41d59b1115c21241142ff77449cc8f1"><td class="memItemLeft" align="right" valign="top"><a id="ac41d59b1115c21241142ff77449cc8f1" name="ac41d59b1115c21241142ff77449cc8f1"></a>
+virtual EAudioMixerPlatformApi::Type&#160;</td><td class="memItemRight" valign="bottom"><b>GetPlatformApi</b> () const =0</td></tr>
+<tr class="memdesc:ac41d59b1115c21241142ff77449cc8f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the platform API enumeration. <br /></td></tr>
+<tr class="separator:ac41d59b1115c21241142ff77449cc8f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac67a4328055ac8e58eb2e248dfaedad2"><td class="memItemLeft" align="right" valign="top"><a id="ac67a4328055ac8e58eb2e248dfaedad2" name="ac67a4328055ac8e58eb2e248dfaedad2"></a>
+virtual <a class="el" href="../../db/ddd/structAudio_1_1FAudioPlatformDeviceInfo.html">FAudioPlatformDeviceInfo</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetPlatformDeviceInfo</b> () const =0</td></tr>
+<tr class="memdesc:ac67a4328055ac8e58eb2e248dfaedad2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the platform device info of the currently open audio stream. <br /></td></tr>
+<tr class="separator:ac67a4328055ac8e58eb2e248dfaedad2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a91b82d3a332af9fda217460a067a24b8"><td class="memItemLeft" align="right" valign="top"><a id="a91b82d3a332af9fda217460a067a24b8" name="a91b82d3a332af9fda217460a067a24b8"></a>
+virtual FAudioPlatformSettings&#160;</td><td class="memItemRight" valign="bottom"><b>GetPlatformSettings</b> () const =0</td></tr>
+<tr class="memdesc:a91b82d3a332af9fda217460a067a24b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the platform specific audio settings. <br /></td></tr>
+<tr class="separator:a91b82d3a332af9fda217460a067a24b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a1251a15955f2f0eb93f3ad096cf99d"><td class="memItemLeft" align="right" valign="top"><a id="a7a1251a15955f2f0eb93f3ad096cf99d" name="a7a1251a15955f2f0eb93f3ad096cf99d"></a>
+virtual <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetRuntimeFormat</b> (USoundWave *InSoundWave)=0</td></tr>
+<tr class="memdesc:a7a1251a15955f2f0eb93f3ad096cf99d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the name of the format of the input sound wave. <br /></td></tr>
+<tr class="separator:a7a1251a15955f2f0eb93f3ad096cf99d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae9f760ce358198cc303173efb671260e"><td class="memItemLeft" align="right" valign="top">virtual class <a class="el" href="../../d5/dfc/classFSingleThreadRunnable.html">FSingleThreadRunnable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#ae9f760ce358198cc303173efb671260e">GetSingleThreadInterface</a> () override</td></tr>
+<tr class="memdesc:ae9f760ce358198cc303173efb671260e"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d5/dfc/classFSingleThreadRunnable.html" title="Interface for ticking runnables when there&#39;s only one thread available and multithreading is disabled...">FSingleThreadRunnable</a> accessor for ticking this <a class="el" href="../../dc/d9f/classFRunnable.html" title="Interface for &quot;runnable&quot; objects.">FRunnable</a> when multi-threading is disabled.  <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#ae9f760ce358198cc303173efb671260e">更多...</a><br /></td></tr>
+<tr class="separator:ae9f760ce358198cc303173efb671260e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad962a7dd0c61cefa05be68fe7b22890b"><td class="memItemLeft" align="right" valign="top"><a id="ad962a7dd0c61cefa05be68fe7b22890b" name="ad962a7dd0c61cefa05be68fe7b22890b"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasCompressedAudioInfoClass</b> (USoundWave *InSoundWave)=0</td></tr>
+<tr class="memdesc:ad962a7dd0c61cefa05be68fe7b22890b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the platform has a compressed audio format for sound waves. <br /></td></tr>
+<tr class="separator:ad962a7dd0c61cefa05be68fe7b22890b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a996886b6fdd6aecdff3161a116adab4a"><td class="memItemLeft" align="right" valign="top"><a id="a996886b6fdd6aecdff3161a116adab4a" name="a996886b6fdd6aecdff3161a116adab4a"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>IAudioMixerPlatformInterface</b> ()</td></tr>
+<tr class="memdesc:a996886b6fdd6aecdff3161a116adab4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor. <br /></td></tr>
+<tr class="separator:a996886b6fdd6aecdff3161a116adab4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaee8f03ce5c00d4f96c8102047ec9a44"><td class="memItemLeft" align="right" valign="top"><a id="aaee8f03ce5c00d4f96c8102047ec9a44" name="aaee8f03ce5c00d4f96c8102047ec9a44"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>InitializeHardware</b> ()=0</td></tr>
+<tr class="memdesc:aaee8f03ce5c00d4f96c8102047ec9a44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the hardware. <br /></td></tr>
+<tr class="separator:aaee8f03ce5c00d4f96c8102047ec9a44"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a981e0b2343ce490a38900f1e4108e511"><td class="memItemLeft" align="right" valign="top"><a id="a981e0b2343ce490a38900f1e4108e511" name="a981e0b2343ce490a38900f1e4108e511"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsInitialized</b> () const =0</td></tr>
+<tr class="memdesc:a981e0b2343ce490a38900f1e4108e511"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is the hardware initialized. <br /></td></tr>
+<tr class="separator:a981e0b2343ce490a38900f1e4108e511"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ca4abf03a746de9fe3b814c843bd499"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a6ca4abf03a746de9fe3b814c843bd499">IsNonRealtime</a> () const</td></tr>
+<tr class="memdesc:a6ca4abf03a746de9fe3b814c843bd499"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this is an interface for a non-realtime renderer.  <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a6ca4abf03a746de9fe3b814c843bd499">更多...</a><br /></td></tr>
+<tr class="separator:a6ca4abf03a746de9fe3b814c843bd499"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a830db2d8f1fcc1a168058ce894d23ac5"><td class="memItemLeft" align="right" valign="top"><a id="a830db2d8f1fcc1a168058ce894d23ac5" name="a830db2d8f1fcc1a168058ce894d23ac5"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>MoveAudioStreamToNewAudioDevice</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InNewDeviceId)</td></tr>
+<tr class="memdesc:a830db2d8f1fcc1a168058ce894d23ac5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resets the audio stream to use a new audio device with the given device ID (empty string means default). <br /></td></tr>
+<tr class="separator:a830db2d8f1fcc1a168058ce894d23ac5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45dca47677b62e0d5dd590e4751d3a9f"><td class="memItemLeft" align="right" valign="top"><a id="a45dca47677b62e0d5dd590e4751d3a9f" name="a45dca47677b62e0d5dd590e4751d3a9f"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>OpenAudioStream</b> (const <a class="el" href="../../d9/d21/structAudio_1_1FAudioMixerOpenStreamParams.html">FAudioMixerOpenStreamParams</a> &amp;Params)=0</td></tr>
+<tr class="memdesc:a45dca47677b62e0d5dd590e4751d3a9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens up a new audio stream with the given parameters. <br /></td></tr>
+<tr class="separator:a45dca47677b62e0d5dd590e4751d3a9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30b814e0559fd57b4623788daee665f3"><td class="memItemLeft" align="right" valign="top"><a id="a30b814e0559fd57b4623788daee665f3" name="a30b814e0559fd57b4623788daee665f3"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>PostInitializeHardware</b> ()</td></tr>
+<tr class="memdesc:a30b814e0559fd57b4623788daee665f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">This is called after <a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#aaee8f03ce5c00d4f96c8102047ec9a44" title="Initialize the hardware.">InitializeHardware()</a> is called. <br /></td></tr>
+<tr class="separator:a30b814e0559fd57b4623788daee665f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0fcdc5a4ab304fa31a8e3131d902483d"><td class="memItemLeft" align="right" valign="top"><a id="a0fcdc5a4ab304fa31a8e3131d902483d" name="a0fcdc5a4ab304fa31a8e3131d902483d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReadNextBuffer</b> ()</td></tr>
+<tr class="memdesc:a0fcdc5a4ab304fa31a8e3131d902483d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves the next generated buffer and feeds it to the platform mixer output stream. <br /></td></tr>
+<tr class="separator:a0fcdc5a4ab304fa31a8e3131d902483d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab6043258280c29298e05819d2267f1c2"><td class="memItemLeft" align="right" valign="top"><a id="ab6043258280c29298e05819d2267f1c2" name="ab6043258280c29298e05819d2267f1c2"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ResumePlaybackOnNewDevice</b> ()</td></tr>
+<tr class="memdesc:ab6043258280c29298e05819d2267f1c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resumes playback on new audio device after device change. <br /></td></tr>
+<tr class="separator:ab6043258280c29298e05819d2267f1c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad315f7f3d3fcac49cd11c5efbbe948d3"><td class="memItemLeft" align="right" valign="top">uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#ad315f7f3d3fcac49cd11c5efbbe948d3">Run</a> () override</td></tr>
+<tr class="memdesc:ad315f7f3d3fcac49cd11c5efbbe948d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the runnable object.  <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#ad315f7f3d3fcac49cd11c5efbbe948d3">更多...</a><br /></td></tr>
+<tr class="separator:ad315f7f3d3fcac49cd11c5efbbe948d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a048f55e47a689e047fd1a4970a8ec918"><td class="memItemLeft" align="right" valign="top"><a id="a048f55e47a689e047fd1a4970a8ec918" name="a048f55e47a689e047fd1a4970a8ec918"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>StartAudioStream</b> ()=0</td></tr>
+<tr class="memdesc:a048f55e47a689e047fd1a4970a8ec918"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the audio stream processing and generating audio. <br /></td></tr>
+<tr class="separator:a048f55e47a689e047fd1a4970a8ec918"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c3ee002cea9916bc376bfcb52c486ca"><td class="memItemLeft" align="right" valign="top"><a id="a1c3ee002cea9916bc376bfcb52c486ca" name="a1c3ee002cea9916bc376bfcb52c486ca"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>StopAudioStream</b> ()=0</td></tr>
+<tr class="memdesc:a1c3ee002cea9916bc376bfcb52c486ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stops the audio stream (but keeps the audio stream open). <br /></td></tr>
+<tr class="separator:a1c3ee002cea9916bc376bfcb52c486ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b13e9fd2acda4aa5ab913a33fd802dc"><td class="memItemLeft" align="right" valign="top"><a id="a8b13e9fd2acda4aa5ab913a33fd802dc" name="a8b13e9fd2acda4aa5ab913a33fd802dc"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SubmitBuffer</b> (const uint8 *Buffer)</td></tr>
+<tr class="memdesc:a8b13e9fd2acda4aa5ab913a33fd802dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Submit the given buffer to the platform's output audio device. <br /></td></tr>
+<tr class="separator:a8b13e9fd2acda4aa5ab913a33fd802dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb60cb7036a5b52993e7e8463962b102"><td class="memItemLeft" align="right" valign="top"><a id="aeb60cb7036a5b52993e7e8463962b102" name="aeb60cb7036a5b52993e7e8463962b102"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>SupportsHardwareDecompression</b> () const</td></tr>
+<tr class="memdesc:aeb60cb7036a5b52993e7e8463962b102"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not this platform has hardware decompression. <br /></td></tr>
+<tr class="separator:aeb60cb7036a5b52993e7e8463962b102"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a121114978443fe35a65772a925fa2ae4"><td class="memItemLeft" align="right" valign="top"><a id="a121114978443fe35a65772a925fa2ae4" name="a121114978443fe35a65772a925fa2ae4"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>SupportsRealtimeDecompression</b> () const</td></tr>
+<tr class="memdesc:a121114978443fe35a65772a925fa2ae4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not the platform supports realtime decompression. <br /></td></tr>
+<tr class="separator:a121114978443fe35a65772a925fa2ae4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a028fc9df003a131c56d9bbfd4dd6fc2a"><td class="memItemLeft" align="right" valign="top"><a id="a028fc9df003a131c56d9bbfd4dd6fc2a" name="a028fc9df003a131c56d9bbfd4dd6fc2a"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>TeardownHardware</b> ()=0</td></tr>
+<tr class="memdesc:a028fc9df003a131c56d9bbfd4dd6fc2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teardown the hardware. <br /></td></tr>
+<tr class="separator:a028fc9df003a131c56d9bbfd4dd6fc2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa2f845aa279055a621677c838a778b31"><td class="memItemLeft" align="right" valign="top"><a id="aa2f845aa279055a621677c838a778b31" name="aa2f845aa279055a621677c838a778b31"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IAudioMixerPlatformInterface</b> ()</td></tr>
+<tr class="memdesc:aa2f845aa279055a621677c838a778b31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:aa2f845aa279055a621677c838a778b31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classFRunnable"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classFRunnable')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../dc/d9f/classFRunnable.html">FRunnable</a></td></tr>
+<tr class="memitem:a682cae6e88ea118418a61d7d67885505 inherit pub_methods_classFRunnable"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d9f/classFRunnable.html#a682cae6e88ea118418a61d7d67885505">Exit</a> ()</td></tr>
+<tr class="memdesc:a682cae6e88ea118418a61d7d67885505 inherit pub_methods_classFRunnable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exits the runnable object.  <a href="../../dc/d9f/classFRunnable.html#a682cae6e88ea118418a61d7d67885505">更多...</a><br /></td></tr>
+<tr class="separator:a682cae6e88ea118418a61d7d67885505 inherit pub_methods_classFRunnable"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa33547e59bd874ffa5017807a25b2af inherit pub_methods_classFRunnable"><td class="memItemLeft" align="right" valign="top">virtual class <a class="el" href="../../d5/dfc/classFSingleThreadRunnable.html">FSingleThreadRunnable</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d9f/classFRunnable.html#afa33547e59bd874ffa5017807a25b2af">GetSingleThreadInterface</a> ()</td></tr>
+<tr class="memdesc:afa33547e59bd874ffa5017807a25b2af inherit pub_methods_classFRunnable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets single thread interface pointer used for ticking this runnable when multi-threading is disabled.  <a href="../../dc/d9f/classFRunnable.html#afa33547e59bd874ffa5017807a25b2af">更多...</a><br /></td></tr>
+<tr class="separator:afa33547e59bd874ffa5017807a25b2af inherit pub_methods_classFRunnable"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9dc530e8f461cf5a55d55cf07d03c4d inherit pub_methods_classFRunnable"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d9f/classFRunnable.html#ad9dc530e8f461cf5a55d55cf07d03c4d">Init</a> ()</td></tr>
+<tr class="memdesc:ad9dc530e8f461cf5a55d55cf07d03c4d inherit pub_methods_classFRunnable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the runnable object.  <a href="../../dc/d9f/classFRunnable.html#ad9dc530e8f461cf5a55d55cf07d03c4d">更多...</a><br /></td></tr>
+<tr class="separator:ad9dc530e8f461cf5a55d55cf07d03c4d inherit pub_methods_classFRunnable"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a50134264762ecd5e8d7bd596b3ae773a inherit pub_methods_classFRunnable"><td class="memItemLeft" align="right" valign="top">virtual uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d9f/classFRunnable.html#a50134264762ecd5e8d7bd596b3ae773a">Run</a> ()=0</td></tr>
+<tr class="memdesc:a50134264762ecd5e8d7bd596b3ae773a inherit pub_methods_classFRunnable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the runnable object.  <a href="../../dc/d9f/classFRunnable.html#a50134264762ecd5e8d7bd596b3ae773a">更多...</a><br /></td></tr>
+<tr class="separator:a50134264762ecd5e8d7bd596b3ae773a inherit pub_methods_classFRunnable"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab6e9f86325e483130948151dd06c575f inherit pub_methods_classFRunnable"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d9f/classFRunnable.html#ab6e9f86325e483130948151dd06c575f">Stop</a> ()</td></tr>
+<tr class="memdesc:ab6e9f86325e483130948151dd06c575f inherit pub_methods_classFRunnable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stops the runnable object.  <a href="../../dc/d9f/classFRunnable.html#ab6e9f86325e483130948151dd06c575f">更多...</a><br /></td></tr>
+<tr class="separator:ab6e9f86325e483130948151dd06c575f inherit pub_methods_classFRunnable"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a781457607f44f31243df56e9c4576cb3 inherit pub_methods_classFRunnable"><td class="memItemLeft" align="right" valign="top"><a id="a781457607f44f31243df56e9c4576cb3" name="a781457607f44f31243df56e9c4576cb3"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FRunnable</b> ()</td></tr>
+<tr class="memdesc:a781457607f44f31243df56e9c4576cb3 inherit pub_methods_classFRunnable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor <br /></td></tr>
+<tr class="separator:a781457607f44f31243df56e9c4576cb3 inherit pub_methods_classFRunnable"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a526ab6e2f13faeea6e858ecf1667d80c"><td class="memItemLeft" align="right" valign="top"><a id="a526ab6e2f13faeea6e858ecf1667d80c" name="a526ab6e2f13faeea6e858ecf1667d80c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ApplyMasterAttenuation</b> (<a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const uint8 &gt; &amp;InOutPoppedAudio)</td></tr>
+<tr class="memdesc:a526ab6e2f13faeea6e858ecf1667d80c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs buffer fades for shutdown/startup of audio mixer. <br /></td></tr>
+<tr class="separator:a526ab6e2f13faeea6e858ecf1667d80c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a00eb94cb5ff4653209dc0c0026fc63f7"><td class="memItemLeft" align="right" valign="top"><a id="a00eb94cb5ff4653209dc0c0026fc63f7" name="a00eb94cb5ff4653209dc0c0026fc63f7"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>BeginGeneratingAudio</b> ()</td></tr>
+<tr class="memdesc:a00eb94cb5ff4653209dc0c0026fc63f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start generating audio from our mixer. <br /></td></tr>
+<tr class="separator:a00eb94cb5ff4653209dc0c0026fc63f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4a020d7203a42e70b83ae02aa839f42a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a4a020d7203a42e70b83ae02aa839f42a">OnAudioMixerPlatformError</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ErrorDetails, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;FileName, int32 LineNumber)</td></tr>
+<tr class="memdesc:a4a020d7203a42e70b83ae02aa839f42a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is called when an error is generated.  <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a4a020d7203a42e70b83ae02aa839f42a">更多...</a><br /></td></tr>
+<tr class="separator:a4a020d7203a42e70b83ae02aa839f42a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acb7a4b5948a6a82d78ea02e6ba1e1df4"><td class="memItemLeft" align="right" valign="top"><a id="acb7a4b5948a6a82d78ea02e6ba1e1df4" name="acb7a4b5948a6a82d78ea02e6ba1e1df4"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StartRunningNullDevice</b> ()</td></tr>
+<tr class="memdesc:acb7a4b5948a6a82d78ea02e6ba1e1df4"><td class="mdescLeft">&#160;</td><td class="mdescRight">When called, spins up a thread to start consuming output when no audio device is available. <br /></td></tr>
+<tr class="separator:acb7a4b5948a6a82d78ea02e6ba1e1df4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8e7e72ace7027317a7ec29ad3fa3ab2"><td class="memItemLeft" align="right" valign="top"><a id="ad8e7e72ace7027317a7ec29ad3fa3ab2" name="ad8e7e72ace7027317a7ec29ad3fa3ab2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StopGeneratingAudio</b> ()</td></tr>
+<tr class="memdesc:ad8e7e72ace7027317a7ec29ad3fa3ab2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stops the render thread from generating audio. <br /></td></tr>
+<tr class="separator:ad8e7e72ace7027317a7ec29ad3fa3ab2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a433c7a2fd02eed28f3364a63ac6e9779"><td class="memItemLeft" align="right" valign="top"><a id="a433c7a2fd02eed28f3364a63ac6e9779" name="a433c7a2fd02eed28f3364a63ac6e9779"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StopRunningNullDevice</b> ()</td></tr>
+<tr class="memdesc:a433c7a2fd02eed28f3364a63ac6e9779"><td class="mdescLeft">&#160;</td><td class="mdescRight">When called, terminates the null device. <br /></td></tr>
+<tr class="separator:a433c7a2fd02eed28f3364a63ac6e9779"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:a76d49b7e8cda9c817e3ba28ad1f3f024"><td class="memItemLeft" align="right" valign="top"><a id="a76d49b7e8cda9c817e3ba28ad1f3f024" name="a76d49b7e8cda9c817e3ba28ad1f3f024"></a>
+<a class="el" href="../../d8/d86/classFEvent.html">FEvent</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>AudioFadeEvent</b></td></tr>
+<tr class="memdesc:a76d49b7e8cda9c817e3ba28ad1f3f024"><td class="mdescLeft">&#160;</td><td class="mdescRight">Event allows you to block until fadeout is complete. <br /></td></tr>
+<tr class="separator:a76d49b7e8cda9c817e3ba28ad1f3f024"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a340923adaad38f0ae7483aaa804d406b"><td class="memItemLeft" align="right" valign="top"><a id="a340923adaad38f0ae7483aaa804d406b" name="a340923adaad38f0ae7483aaa804d406b"></a>
+<a class="el" href="../../d8/d86/classFEvent.html">FEvent</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>AudioRenderEvent</b></td></tr>
+<tr class="memdesc:a340923adaad38f0ae7483aaa804d406b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The render thread sync event. <br /></td></tr>
+<tr class="separator:a340923adaad38f0ae7483aaa804d406b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1e1e8bfaf54e9c255a8c4d80234563b"><td class="memItemLeft" align="right" valign="top"><a id="aa1e1e8bfaf54e9c255a8c4d80234563b" name="aa1e1e8bfaf54e9c255a8c4d80234563b"></a>
+<a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>AudioRenderThread</b></td></tr>
+<tr class="memdesc:aa1e1e8bfaf54e9c255a8c4d80234563b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The audio render thread. <br /></td></tr>
+<tr class="separator:aa1e1e8bfaf54e9c255a8c4d80234563b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae96ecef5d95d24e581e3fbb1eb69c1b1"><td class="memItemLeft" align="right" valign="top"><a id="ae96ecef5d95d24e581e3fbb1eb69c1b1" name="ae96ecef5d95d24e581e3fbb1eb69c1b1"></a>
+FAudioOutputStreamInfo&#160;</td><td class="memItemRight" valign="bottom"><b>AudioStreamInfo</b></td></tr>
+<tr class="memdesc:ae96ecef5d95d24e581e3fbb1eb69c1b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The audio device stream info. <br /></td></tr>
+<tr class="separator:ae96ecef5d95d24e581e3fbb1eb69c1b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae626f80e0049ac93e792d718ec2427dd"><td class="memItemLeft" align="right" valign="top"><a id="ae626f80e0049ac93e792d718ec2427dd" name="ae626f80e0049ac93e792d718ec2427dd"></a>
+<a class="el" href="../../d4/da4/classFThreadSafeBool.html">FThreadSafeBool</a>&#160;</td><td class="memItemRight" valign="bottom"><b>bIsInDeviceSwap</b></td></tr>
+<tr class="memdesc:ae626f80e0049ac93e792d718ec2427dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">This is used if we are attempting to TryLock on DeviceSwapCriticalSection, but a buffer callback is being called in the current thread. <br /></td></tr>
+<tr class="separator:ae626f80e0049ac93e792d718ec2427dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab10d11b299e0bd237ea5aad9f3e51e91"><td class="memItemLeft" align="right" valign="top"><a id="ab10d11b299e0bd237ea5aad9f3e51e91" name="ab10d11b299e0bd237ea5aad9f3e51e91"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>bWarnedBufferUnderrun</b></td></tr>
+<tr class="memdesc:ab10d11b299e0bd237ea5aad9f3e51e91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not we warned of buffer underrun. <br /></td></tr>
+<tr class="separator:ab10d11b299e0bd237ea5aad9f3e51e91"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a245ccfc55f7ebff588a42826499b9418"><td class="memItemLeft" align="right" valign="top"><a id="a245ccfc55f7ebff588a42826499b9418" name="a245ccfc55f7ebff588a42826499b9418"></a>
+<a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CurrentDeviceName</b></td></tr>
+<tr class="memdesc:a245ccfc55f7ebff588a42826499b9418"><td class="mdescLeft">&#160;</td><td class="mdescRight">This device name can be used to override the default device being used on platforms that use strings to identify audio devices. <br /></td></tr>
+<tr class="separator:a245ccfc55f7ebff588a42826499b9418"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad11dcb309712ca2a173f9c7575071411"><td class="memItemLeft" align="right" valign="top"><a id="ad11dcb309712ca2a173f9c7575071411" name="ad11dcb309712ca2a173f9c7575071411"></a>
+<a class="el" href="../../dd/de2/classFPThreadsCriticalSection.html">FCriticalSection</a>&#160;</td><td class="memItemRight" valign="bottom"><b>DeviceSwapCriticalSection</b></td></tr>
+<tr class="memdesc:ad11dcb309712ca2a173f9c7575071411"><td class="mdescLeft">&#160;</td><td class="mdescRight">Critical Section used for times when we need the render loop to halt for the device swap. <br /></td></tr>
+<tr class="separator:ad11dcb309712ca2a173f9c7575071411"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a02175c7ab37a57dca549ad41225a9be1"><td class="memItemLeft" align="right" valign="top"><a id="a02175c7ab37a57dca549ad41225a9be1" name="a02175c7ab37a57dca549ad41225a9be1"></a>
+FParam&#160;</td><td class="memItemRight" valign="bottom"><b>FadeParam</b></td></tr>
+<tr class="memdesc:a02175c7ab37a57dca549ad41225a9be1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Source param used to fade in and out audio device. <br /></td></tr>
+<tr class="separator:a02175c7ab37a57dca549ad41225a9be1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a27ad22b0549cb4adf4aa449dc0ec6621"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a27ad22b0549cb4adf4aa449dc0ec6621">FadeVolume</a></td></tr>
+<tr class="memdesc:a27ad22b0549cb4adf4aa449dc0ec6621"><td class="mdescLeft">&#160;</td><td class="mdescRight">The fade value.  <a href="../../d3/dec/classAudio_1_1IAudioMixerPlatformInterface.html#a27ad22b0549cb4adf4aa449dc0ec6621">更多...</a><br /></td></tr>
+<tr class="separator:a27ad22b0549cb4adf4aa449dc0ec6621"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad59433ca1692f0f046463625f08fb213"><td class="memItemLeft" align="right" valign="top"><a id="ad59433ca1692f0f046463625f08fb213" name="ad59433ca1692f0f046463625f08fb213"></a>
+<a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>LastError</b></td></tr>
+<tr class="memdesc:ad59433ca1692f0f046463625f08fb213"><td class="mdescLeft">&#160;</td><td class="mdescRight">String containing the last generated error. <br /></td></tr>
+<tr class="separator:ad59433ca1692f0f046463625f08fb213"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c59cc4f75a8d8ec733170fd9df50dec"><td class="memItemLeft" align="right" valign="top"><a id="a7c59cc4f75a8d8ec733170fd9df50dec" name="a7c59cc4f75a8d8ec733170fd9df50dec"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>NumOutputBuffers</b></td></tr>
+<tr class="memdesc:a7c59cc4f75a8d8ec733170fd9df50dec"><td class="mdescLeft">&#160;</td><td class="mdescRight">The number of mixer buffers to queue on the output source voice. <br /></td></tr>
+<tr class="separator:a7c59cc4f75a8d8ec733170fd9df50dec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac95345e3635db0ff85eec891be351ba3"><td class="memItemLeft" align="right" valign="top"><a id="ac95345e3635db0ff85eec891be351ba3" name="ac95345e3635db0ff85eec891be351ba3"></a>
+<a class="el" href="../../d6/dcc/classAudio_1_1FOutputBuffer.html">Audio::FOutputBuffer</a>&#160;</td><td class="memItemRight" valign="bottom"><b>OutputBuffer</b></td></tr>
+<tr class="memdesc:ac95345e3635db0ff85eec891be351ba3"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of generated output buffers. <br /></td></tr>
+<tr class="separator:ac95345e3635db0ff85eec891be351ba3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Abstract interface for mixer platform. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="abf35cb2cab6af0e0be2b42a1298bb5dc" name="abf35cb2cab6af0e0be2b42a1298bb5dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf35cb2cab6af0e0be2b42a1298bb5dc">&#9670;&#160;</a></span>CheckAudioDeviceChange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Audio::IAudioMixerPlatformInterface::CheckAudioDeviceChange </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check if audio device changed if applicable. </p>
+<p >Return true if audio device changed. </p>
+
+</div>
+</div>
+<a id="a37edcd41be2759eaf75a1dc478042b06" name="a37edcd41be2759eaf75a1dc478042b06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37edcd41be2759eaf75a1dc478042b06">&#9670;&#160;</a></span>DisablePCMAudioCaching()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Audio::IAudioMixerPlatformInterface::DisablePCMAudioCaching </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether or not the platform disables caching of decompressed PCM data (i.e. </p>
+<p >to save memory on fixed memory platforms) </p>
+
+</div>
+</div>
+<a id="a210ece5a41627cd43983fc4ba28bffc7" name="a210ece5a41627cd43983fc4ba28bffc7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a210ece5a41627cd43983fc4ba28bffc7">&#9670;&#160;</a></span>FadeIn()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Audio::IAudioMixerPlatformInterface::FadeIn </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reset the fade state (use if reusing audio platform interface, e.g. </p>
+<p >in main audio device. </p>
+
+</div>
+</div>
+<a id="a1b231062af11b81f7539f41250fdf073" name="a1b231062af11b81f7539f41250fdf073"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b231062af11b81f7539f41250fdf073">&#9670;&#160;</a></span>FadeOut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Audio::IAudioMixerPlatformInterface::FadeOut </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Start a fadeout. </p>
+<p >Prevents pops during shutdown. </p>
+
+</div>
+</div>
+<a id="ac9936b59346299e4d06cc10c4a6189c2" name="ac9936b59346299e4d06cc10c4a6189c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9936b59346299e4d06cc10c4a6189c2">&#9670;&#160;</a></span>GetIndexForDevice()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 Audio::IAudioMixerPlatformInterface::GetIndexForDevice </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InDeviceName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Can be used to look up the current index for a given device name. </p>
+<p >On most platforms, this index may be invalidated if any devices are added or removed. Returns INDEX_NONE if no mapping is found </p>
+
+</div>
+</div>
+<a id="ac05341d97961f1ccbd09495f4e71ea10" name="ac05341d97961f1ccbd09495f4e71ea10"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac05341d97961f1ccbd09495f4e71ea10">&#9670;&#160;</a></span>GetNumFrames()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 Audio::IAudioMixerPlatformInterface::GetNumFrames </td>
+          <td>(</td>
+          <td class="paramtype">const int32&#160;</td>
+          <td class="paramname"><em>InNumReqestedFrames</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Allows platforms to filter the requested number of frames to render. </p>
+<p >Some platforms only support specific frame counts. </p>
+
+</div>
+</div>
+<a id="ae9f760ce358198cc303173efb671260e" name="ae9f760ce358198cc303173efb671260e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9f760ce358198cc303173efb671260e">&#9670;&#160;</a></span>GetSingleThreadInterface()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual class <a class="el" href="../../d5/dfc/classFSingleThreadRunnable.html">FSingleThreadRunnable</a> * Audio::IAudioMixerPlatformInterface::GetSingleThreadInterface </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="../../d5/dfc/classFSingleThreadRunnable.html" title="Interface for ticking runnables when there&#39;s only one thread available and multithreading is disabled...">FSingleThreadRunnable</a> accessor for ticking this <a class="el" href="../../dc/d9f/classFRunnable.html" title="Interface for &quot;runnable&quot; objects.">FRunnable</a> when multi-threading is disabled. </p>
+<dl class="section return"><dt>返回</dt><dd><a class="el" href="../../d5/dfc/classFSingleThreadRunnable.html" title="Interface for ticking runnables when there&#39;s only one thread available and multithreading is disabled...">FSingleThreadRunnable</a> Interface for this <a class="el" href="../../dc/d9f/classFRunnable.html" title="Interface for &quot;runnable&quot; objects.">FRunnable</a> object. </dd></dl>
+
+<p>重载 <a class="el" href="../../dc/d9f/classFRunnable.html#afa33547e59bd874ffa5017807a25b2af">FRunnable</a> .</p>
+
+</div>
+</div>
+<a id="a6ca4abf03a746de9fe3b814c843bd499" name="a6ca4abf03a746de9fe3b814c843bd499"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ca4abf03a746de9fe3b814c843bd499">&#9670;&#160;</a></span>IsNonRealtime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Audio::IAudioMixerPlatformInterface::IsNonRealtime </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether this is an interface for a non-realtime renderer. </p>
+<p >If true, synch events will behave differently to avoid deadlocks. </p>
+
+</div>
+</div>
+<a id="a4a020d7203a42e70b83ae02aa839f42a" name="a4a020d7203a42e70b83ae02aa839f42a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a020d7203a42e70b83ae02aa839f42a">&#9670;&#160;</a></span>OnAudioMixerPlatformError()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Audio::IAudioMixerPlatformInterface::OnAudioMixerPlatformError </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>ErrorDetails</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>FileName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>LineNumber</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Is called when an error is generated. </p>
+<p >NO_LOGGING</p>
+
+</div>
+</div>
+<a id="ad315f7f3d3fcac49cd11c5efbbe948d3" name="ad315f7f3d3fcac49cd11c5efbbe948d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad315f7f3d3fcac49cd11c5efbbe948d3">&#9670;&#160;</a></span>Run()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32 Audio::IAudioMixerPlatformInterface::Run </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Runs the runnable object. </p>
+<p >This is where all per object thread work is done. This is only called if the initialization was successful.</p>
+<dl class="section return"><dt>返回</dt><dd>The exit code of the runnable object </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../dc/d9f/classFRunnable.html#ad9dc530e8f461cf5a55d55cf07d03c4d" title="Initializes the runnable object.">Init</a>, <a class="el" href="../../dc/d9f/classFRunnable.html#ab6e9f86325e483130948151dd06c575f" title="Stops the runnable object.">Stop</a>, <a class="el" href="../../dc/d9f/classFRunnable.html#a682cae6e88ea118418a61d7d67885505" title="Exits the runnable object.">Exit</a> </dd></dl>
+
+<p>实现了 <a class="el" href="../../dc/d9f/classFRunnable.html#a50134264762ecd5e8d7bd596b3ae773a">FRunnable</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a27ad22b0549cb4adf4aa449dc0ec6621" name="a27ad22b0549cb4adf4aa449dc0ec6621"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27ad22b0549cb4adf4aa449dc0ec6621">&#9670;&#160;</a></span>FadeVolume</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Audio::IAudioMixerPlatformInterface::FadeVolume</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The fade value. </p>
+<p >Used for fading in/out master audio. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>AudioMixer.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

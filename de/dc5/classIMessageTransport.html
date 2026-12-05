@@ -1,0 +1,264 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IMessageTransport类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="../../df/dc5/classIMessageTransport-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IMessageTransport类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for message transport technologies.  
+ <a href="../../de/dc5/classIMessageTransport.html#details">更多...</a></p>
+
+<p><code>#include &lt;IMessageTransport.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ab144aa4d53d0822d1386d5a51894d368"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/dc5/classIMessageTransport.html#ab144aa4d53d0822d1386d5a51894d368">GetDebugName</a> () const =0</td></tr>
+<tr class="memdesc:ab144aa4d53d0822d1386d5a51894d368"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the name of this transport (for debugging purposes).  <a href="../../de/dc5/classIMessageTransport.html#ab144aa4d53d0822d1386d5a51894d368">更多...</a><br /></td></tr>
+<tr class="separator:ab144aa4d53d0822d1386d5a51894d368"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa64364fddbe0115e865369e15df06eda"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/dc5/classIMessageTransport.html#aa64364fddbe0115e865369e15df06eda">StartTransport</a> (<a class="el" href="../../dd/d36/classIMessageTransportHandler.html">IMessageTransportHandler</a> &amp;Handler)=0</td></tr>
+<tr class="memdesc:aa64364fddbe0115e865369e15df06eda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts up the message transport.  <a href="../../de/dc5/classIMessageTransport.html#aa64364fddbe0115e865369e15df06eda">更多...</a><br /></td></tr>
+<tr class="separator:aa64364fddbe0115e865369e15df06eda"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a236b8aa26cbfda31f3107ba8d04f2f2a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/dc5/classIMessageTransport.html#a236b8aa26cbfda31f3107ba8d04f2f2a">StopTransport</a> ()=0</td></tr>
+<tr class="memdesc:a236b8aa26cbfda31f3107ba8d04f2f2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shuts down the message transport.  <a href="../../de/dc5/classIMessageTransport.html#a236b8aa26cbfda31f3107ba8d04f2f2a">更多...</a><br /></td></tr>
+<tr class="separator:a236b8aa26cbfda31f3107ba8d04f2f2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66af934c351b1da53ec2b322eb09d17e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/dc5/classIMessageTransport.html#a66af934c351b1da53ec2b322eb09d17e">TransportMessage</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d85/classIMessageContext.html">IMessageContext</a>, ESPMode::ThreadSafe &gt; &amp;Context, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &gt; &amp;Recipients)=0</td></tr>
+<tr class="memdesc:a66af934c351b1da53ec2b322eb09d17e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transports the given message data to the specified network nodes.  <a href="../../de/dc5/classIMessageTransport.html#a66af934c351b1da53ec2b322eb09d17e">更多...</a><br /></td></tr>
+<tr class="separator:a66af934c351b1da53ec2b322eb09d17e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a964323ff029ca9ce80c03657cf9ea648"><td class="memItemLeft" align="right" valign="top"><a id="a964323ff029ca9ce80c03657cf9ea648" name="a964323ff029ca9ce80c03657cf9ea648"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IMessageTransport</b> ()</td></tr>
+<tr class="memdesc:a964323ff029ca9ce80c03657cf9ea648"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:a964323ff029ca9ce80c03657cf9ea648"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for message transport technologies. </p>
+<p >Licensees can implement this interface to add support for custom message transport technologies that are not supported out of the box, i.e. custom network protocols or APIs. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ab144aa4d53d0822d1386d5a51894d368" name="ab144aa4d53d0822d1386d5a51894d368"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab144aa4d53d0822d1386d5a51894d368">&#9670;&#160;</a></span>GetDebugName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/d53/classFName.html">FName</a> IMessageTransport::GetDebugName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the name of this transport (for debugging purposes). </p>
+<dl class="section return"><dt>返回</dt><dd>The debug name. </dd></dl>
+
+</div>
+</div>
+<a id="aa64364fddbe0115e865369e15df06eda" name="aa64364fddbe0115e865369e15df06eda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa64364fddbe0115e865369e15df06eda">&#9670;&#160;</a></span>StartTransport()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMessageTransport::StartTransport </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../dd/d36/classIMessageTransportHandler.html">IMessageTransportHandler</a> &amp;&#160;</td>
+          <td class="paramname"><em>Handler</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Starts up the message transport. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname"><a class="el" href="../../d7/de4/namespaceHandler.html" title="Enums related to the PacketHandler">Handler</a></td><td>The handler of inbound transport messages and events. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the transport was started successfully. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/dc5/classIMessageTransport.html#a236b8aa26cbfda31f3107ba8d04f2f2a" title="Shuts down the message transport.">StopTransport</a> </dd></dl>
+
+</div>
+</div>
+<a id="a236b8aa26cbfda31f3107ba8d04f2f2a" name="a236b8aa26cbfda31f3107ba8d04f2f2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a236b8aa26cbfda31f3107ba8d04f2f2a">&#9670;&#160;</a></span>StopTransport()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMessageTransport::StopTransport </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Shuts down the message transport. </p>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../de/dc5/classIMessageTransport.html#aa64364fddbe0115e865369e15df06eda" title="Starts up the message transport.">StartTransport</a> </dd></dl>
+
+</div>
+</div>
+<a id="a66af934c351b1da53ec2b322eb09d17e" name="a66af934c351b1da53ec2b322eb09d17e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66af934c351b1da53ec2b322eb09d17e">&#9670;&#160;</a></span>TransportMessage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMessageTransport::TransportMessage </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d9/d85/classIMessageContext.html">IMessageContext</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Context</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Recipients</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Transports the given message data to the specified network nodes. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Context</td><td>The context of the message to transport. </td></tr>
+    <tr><td class="paramname">Recipients</td><td>The transport nodes to send the message to. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the message is being transported, false otherwise. </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IMessageTransport.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

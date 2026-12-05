@@ -1,0 +1,338 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IFastXmlCallback类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d8/d71/classIFastXmlCallback-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IFastXmlCallback类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Create your own class that implements the <a class="el" href="../../d4/d5f/classIFastXmlCallback.html" title="Create your own class that implements the IFastXmlCallback interface to process the XML elements as t...">IFastXmlCallback</a> interface to process the XML elements as they are loaded by <a class="el" href="../../d7/d3a/classFFastXml.html#a9ca43425712ee14fbbe035ad28b21ec1" title="Quickly parse an XML file.">FFastXml::ParseXmlFile()</a>.  
+ <a href="../../d4/d5f/classIFastXmlCallback.html#details">更多...</a></p>
+
+<p><code>#include &lt;FastXml.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aed2679f852fb4836e4ba9e53ecd2476c"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d5f/classIFastXmlCallback.html#aed2679f852fb4836e4ba9e53ecd2476c">ProcessAttribute</a> (const TCHAR *AttributeName, const TCHAR *AttributeValue)=0</td></tr>
+<tr class="memdesc:aed2679f852fb4836e4ba9e53ecd2476c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an XML attribute is encountered for the current scope's element.  <a href="../../d4/d5f/classIFastXmlCallback.html#aed2679f852fb4836e4ba9e53ecd2476c">更多...</a><br /></td></tr>
+<tr class="separator:aed2679f852fb4836e4ba9e53ecd2476c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17c07b1198656e0b436996087f6a06d6"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d5f/classIFastXmlCallback.html#a17c07b1198656e0b436996087f6a06d6">ProcessClose</a> (const TCHAR *Element)=0</td></tr>
+<tr class="memdesc:a17c07b1198656e0b436996087f6a06d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an element's scope ends in the XML file  <a href="../../d4/d5f/classIFastXmlCallback.html#a17c07b1198656e0b436996087f6a06d6">更多...</a><br /></td></tr>
+<tr class="separator:a17c07b1198656e0b436996087f6a06d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45b575e9da4df9381caefce4d590b734"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d5f/classIFastXmlCallback.html#a45b575e9da4df9381caefce4d590b734">ProcessComment</a> (const TCHAR *Comment)=0</td></tr>
+<tr class="memdesc:a45b575e9da4df9381caefce4d590b734"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a comment is encountered.  <a href="../../d4/d5f/classIFastXmlCallback.html#a45b575e9da4df9381caefce4d590b734">更多...</a><br /></td></tr>
+<tr class="separator:a45b575e9da4df9381caefce4d590b734"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d8f73326de1d82a28404e9e56fc4df3"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d5f/classIFastXmlCallback.html#a4d8f73326de1d82a28404e9e56fc4df3">ProcessElement</a> (const TCHAR *ElementName, const TCHAR *ElementData, int32 XmlFileLineNumber)=0</td></tr>
+<tr class="memdesc:a4d8f73326de1d82a28404e9e56fc4df3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a new XML element is encountered, starting a new scope.  <a href="../../d4/d5f/classIFastXmlCallback.html#a4d8f73326de1d82a28404e9e56fc4df3">更多...</a><br /></td></tr>
+<tr class="separator:a4d8f73326de1d82a28404e9e56fc4df3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af43d04d6c478c2a1878a3495c7a268a7"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d5f/classIFastXmlCallback.html#af43d04d6c478c2a1878a3495c7a268a7">ProcessXmlDeclaration</a> (const TCHAR *ElementData, int32 XmlFileLineNumber)=0</td></tr>
+<tr class="memdesc:af43d04d6c478c2a1878a3495c7a268a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called after the XML's header is parsed.  <a href="../../d4/d5f/classIFastXmlCallback.html#af43d04d6c478c2a1878a3495c7a268a7">更多...</a><br /></td></tr>
+<tr class="separator:af43d04d6c478c2a1878a3495c7a268a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Create your own class that implements the <a class="el" href="../../d4/d5f/classIFastXmlCallback.html" title="Create your own class that implements the IFastXmlCallback interface to process the XML elements as t...">IFastXmlCallback</a> interface to process the XML elements as they are loaded by <a class="el" href="../../d7/d3a/classFFastXml.html#a9ca43425712ee14fbbe035ad28b21ec1" title="Quickly parse an XML file.">FFastXml::ParseXmlFile()</a>. </p>
+<p >You'll receive a <a class="el" href="../../d4/d5f/classIFastXmlCallback.html#a4d8f73326de1d82a28404e9e56fc4df3" title="Called when a new XML element is encountered, starting a new scope.">ProcessElement()</a> call for every XML element that is encountered, along with a corresponding <a class="el" href="../../d4/d5f/classIFastXmlCallback.html#a17c07b1198656e0b436996087f6a06d6" title="Called when an element&#39;s scope ends in the XML file">ProcessClose()</a> when that element's scope has ended. <a class="el" href="../../d4/d5f/classIFastXmlCallback.html#aed2679f852fb4836e4ba9e53ecd2476c" title="Called when an XML attribute is encountered for the current scope&#39;s element.">ProcessAttribute()</a> will be called for any attributes found within the scope of the current element. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="aed2679f852fb4836e4ba9e53ecd2476c" name="aed2679f852fb4836e4ba9e53ecd2476c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed2679f852fb4836e4ba9e53ecd2476c">&#9670;&#160;</a></span>ProcessAttribute()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IFastXmlCallback::ProcessAttribute </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>AttributeName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>AttributeValue</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when an XML attribute is encountered for the current scope's element. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">AttributeName</td><td>The name of the attribute </td></tr>
+    <tr><td class="paramname">AttributeValue</td><td>The value of the attribute</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>You should return true to continue processing the file, or false to stop processing immediately. </dd></dl>
+
+</div>
+</div>
+<a id="a17c07b1198656e0b436996087f6a06d6" name="a17c07b1198656e0b436996087f6a06d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17c07b1198656e0b436996087f6a06d6">&#9670;&#160;</a></span>ProcessClose()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IFastXmlCallback::ProcessClose </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Element</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when an element's scope ends in the XML file </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ElementName</td><td>Name of the element whose scope closed</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>You should return true to continue processing the file, or false to stop processing immediately. </dd></dl>
+
+</div>
+</div>
+<a id="a45b575e9da4df9381caefce4d590b734" name="a45b575e9da4df9381caefce4d590b734"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45b575e9da4df9381caefce4d590b734">&#9670;&#160;</a></span>ProcessComment()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IFastXmlCallback::ProcessComment </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Comment</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a comment is encountered. </p>
+<p >This can happen pretty much anywhere in the file.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Comment</td><td>The comment text </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4d8f73326de1d82a28404e9e56fc4df3" name="a4d8f73326de1d82a28404e9e56fc4df3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d8f73326de1d82a28404e9e56fc4df3">&#9670;&#160;</a></span>ProcessElement()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IFastXmlCallback::ProcessElement </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>ElementName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>ElementData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>XmlFileLineNumber</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a new XML element is encountered, starting a new scope. </p>
+<p >You'll receive a call to <a class="el" href="../../d4/d5f/classIFastXmlCallback.html#a17c07b1198656e0b436996087f6a06d6" title="Called when an element&#39;s scope ends in the XML file">ProcessClose()</a> when this element's scope has ended.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ElementName</td><td>The name of the element </td></tr>
+    <tr><td class="paramname">ElementData</td><td>Optional data for this element, nullptr if none </td></tr>
+    <tr><td class="paramname">XmlFileLineNumber</td><td>The line number in the XML file we're on</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>You should return true to continue processing the file, or false to stop processing immediately. </dd></dl>
+
+</div>
+</div>
+<a id="af43d04d6c478c2a1878a3495c7a268a7" name="af43d04d6c478c2a1878a3495c7a268a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af43d04d6c478c2a1878a3495c7a268a7">&#9670;&#160;</a></span>ProcessXmlDeclaration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IFastXmlCallback::ProcessXmlDeclaration </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>ElementData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>XmlFileLineNumber</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called after the XML's header is parsed. </p>
+<p >This is usually the first call that you'll get back.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ElementData</td><td>Optional data for this element, nullptr if none </td></tr>
+    <tr><td class="paramname">XmlFileLineNumber</td><td>Line number in the XML file we're on</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>You should return true to continue processing the file, or false to stop processing immediately. </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>FastXml.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

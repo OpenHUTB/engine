@@ -1,0 +1,232 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FTickableObjectBase类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d5/d1e/classFTickableObjectBase-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FTickableObjectBase类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Base class for tickable objects  
+ <a href="../../d1/d0d/classFTickableObjectBase.html#details">更多...</a></p>
+
+<p><code>#include &lt;Tickable.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FTickableObjectBase 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d1/d0d/classFTickableObjectBase.png" usemap="#FTickableObjectBase_map" alt=""/>
+  <map id="FTickableObjectBase_map" name="FTickableObjectBase_map">
+<area href="../../dd/d5e/classFTickableGameObject.html" title="This class provides common registration for gamethread tickable objects." alt="FTickableGameObject" shape="rect" coords="444,56,656,80"/>
+<area href="../../de/df9/classFInMemoryNetworkReplayStreamer.html" title="Streamer that keeps all data in memory only" alt="FInMemoryNetworkReplayStreamer" shape="rect" coords="0,112,212,136"/>
+<area href="../../d9/db7/classFMotionVectorSimulation.html" title="Singleton class used for optionally overriding previous transforms for motion vector computation." alt="FMotionVectorSimulation" shape="rect" coords="222,112,434,136"/>
+<area href="../../d1/d15/classFNullNetworkReplayStreamer.html" title="Default streamer that goes straight to the HD" alt="FNullNetworkReplayStreamer" shape="rect" coords="444,112,656,136"/>
+<area href="../../da/d71/classUAISubsystem.html" title="A class representing a common interface and behavior for AI subsystems" alt="UAISubsystem" shape="rect" coords="666,112,878,136"/>
+<area href="../../dd/da4/classUAutoDestroySubsystem.html" title="The Auto destroy subsystem manages actors who have bAutoDestroyWhenFinished set as true." alt="UAutoDestroySubsystem" shape="rect" coords="888,112,1100,136"/>
+<area href="../../d3/db4/classUAIPerceptionSystem.html" title="By design checks perception between hostile teams" alt="UAIPerceptionSystem" shape="rect" coords="666,168,878,192"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a4a0a4c21c5cad5ba5566f248333c4131"><td class="memItemLeft" align="right" valign="top"><a id="a4a0a4c21c5cad5ba5566f248333c4131" name="a4a0a4c21c5cad5ba5566f248333c4131"></a>
+virtual TStatId&#160;</td><td class="memItemRight" valign="bottom"><b>GetStatId</b> () const =0</td></tr>
+<tr class="memdesc:a4a0a4c21c5cad5ba5566f248333c4131"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the stat id to use for this tickable <br /></td></tr>
+<tr class="separator:a4a0a4c21c5cad5ba5566f248333c4131"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad73c5988ede2ab1f02bf786b015c0d97"><td class="memItemLeft" align="right" valign="top">virtual ETickableTickType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d0d/classFTickableObjectBase.html#ad73c5988ede2ab1f02bf786b015c0d97">GetTickableTickType</a> () const</td></tr>
+<tr class="memdesc:ad73c5988ede2ab1f02bf786b015c0d97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual that can be overloaded by the inheriting class.  <a href="../../d1/d0d/classFTickableObjectBase.html#ad73c5988ede2ab1f02bf786b015c0d97">更多...</a><br /></td></tr>
+<tr class="separator:ad73c5988ede2ab1f02bf786b015c0d97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb1788d55f494aa59fe8c4d022895c4a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d0d/classFTickableObjectBase.html#afb1788d55f494aa59fe8c4d022895c4a">IsTickable</a> () const</td></tr>
+<tr class="memdesc:afb1788d55f494aa59fe8c4d022895c4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual that can be overloaded by the inheriting class.  <a href="../../d1/d0d/classFTickableObjectBase.html#afb1788d55f494aa59fe8c4d022895c4a">更多...</a><br /></td></tr>
+<tr class="separator:afb1788d55f494aa59fe8c4d022895c4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af1fb7dd0d6ea83542e2351400f1f9736"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d0d/classFTickableObjectBase.html#af1fb7dd0d6ea83542e2351400f1f9736">Tick</a> (float DeltaTime)=0</td></tr>
+<tr class="memdesc:af1fb7dd0d6ea83542e2351400f1f9736"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pure virtual that must be overloaded by the inheriting class.  <a href="../../d1/d0d/classFTickableObjectBase.html#af1fb7dd0d6ea83542e2351400f1f9736">更多...</a><br /></td></tr>
+<tr class="separator:af1fb7dd0d6ea83542e2351400f1f9736"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Base class for tickable objects </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ad73c5988ede2ab1f02bf786b015c0d97" name="ad73c5988ede2ab1f02bf786b015c0d97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad73c5988ede2ab1f02bf786b015c0d97">&#9670;&#160;</a></span>GetTickableTickType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ETickableTickType FTickableObjectBase::GetTickableTickType </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Virtual that can be overloaded by the inheriting class. </p>
+<p >It is used to determine whether an object will ever be able to tick, and if not, it will not get added to the tickable objects array. If the tickable tick type is Conditional then the virtual IsTickable will be called to determine whether to tick the object on each given frame</p>
+<dl class="section return"><dt>返回</dt><dd>true if object will ever want to be ticked, false otherwise. </dd></dl>
+
+<p>被 <a class="el" href="../../da/d71/classUAISubsystem.html#a3d955d64c436083752ccf1f34a3e44fe">UAISubsystem</a>, <a class="el" href="../../dd/da4/classUAutoDestroySubsystem.html#a7c78b7cc218f8ee9343790cf8ecef302">UAutoDestroySubsystem</a>, <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#a6f3ec936985fe6bb484c03d5bd06c7a2">FInMemoryNetworkReplayStreamer</a> , 以及 <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#a83435a3dbad73e4aded93f52cdd51940">FNullNetworkReplayStreamer</a> 重载.</p>
+
+</div>
+</div>
+<a id="afb1788d55f494aa59fe8c4d022895c4a" name="afb1788d55f494aa59fe8c4d022895c4a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb1788d55f494aa59fe8c4d022895c4a">&#9670;&#160;</a></span>IsTickable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FTickableObjectBase::IsTickable </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Virtual that can be overloaded by the inheriting class. </p>
+<p >It is used to determine whether an object is ready to be ticked. This is required for example for all <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> derived classes as they might be loaded async and therefore won't be ready immediately.</p>
+<dl class="section return"><dt>返回</dt><dd>true if object is ready to be ticked, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="af1fb7dd0d6ea83542e2351400f1f9736" name="af1fb7dd0d6ea83542e2351400f1f9736"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1fb7dd0d6ea83542e2351400f1f9736">&#9670;&#160;</a></span>Tick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FTickableObjectBase::Tick </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DeltaTime</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Pure virtual that must be overloaded by the inheriting class. </p>
+<p >It will be called from within LevelTick.cpp after ticking all actors or from the rendering thread (depending on bIsRenderingThreadObject)</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">DeltaTime</td><td>Game time passed since the last call. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>在 <a class="el" href="../../de/df9/classFInMemoryNetworkReplayStreamer.html#a78844899df13c5fc53ef43f699c4fe4e">FInMemoryNetworkReplayStreamer</a>, <a class="el" href="../../d1/d15/classFNullNetworkReplayStreamer.html#a9ae3e99ff81149a62409db1c89bbd7ff">FNullNetworkReplayStreamer</a>, <a class="el" href="../../da/d71/classUAISubsystem.html#a646ff7308b4c8a5bca601af75e5aa31b">UAISubsystem</a>, <a class="el" href="../../d3/db4/classUAIPerceptionSystem.html#a2e506929373c9b82964925eb42db828f">UAIPerceptionSystem</a> , 以及 <a class="el" href="../../dd/da4/classUAutoDestroySubsystem.html#ab045da89049e94ac4c744a24277fbb59">UAutoDestroySubsystem</a> 内被实现.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>Tickable.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

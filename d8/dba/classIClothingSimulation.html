@@ -1,0 +1,748 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IClothingSimulation类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../d5/d1e/classIClothingSimulation-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IClothingSimulation类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Base class for clothing simulators.  
+ <a href="../../d8/dba/classIClothingSimulation.html#details">更多...</a></p>
+
+<p><code>#include &lt;ClothingSimulationInterface.h&gt;</code></p>
+
+<p>被 FClothingSimulationCommon 继承.</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aa74cf0bd404d5d84c4a9acb75b25ea0b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#aa74cf0bd404d5d84c4a9acb75b25ea0b">GatherStats</a> () const</td></tr>
+<tr class="memdesc:aa74cf0bd404d5d84c4a9acb75b25ea0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the engine once per physics tick to gather non-cycle stats (num sim verts etc.) Will not be called if STATS is not defined, not required to be implemented if no need for stats.  <a href="../../d8/dba/classIClothingSimulation.html#aa74cf0bd404d5d84c4a9acb75b25ea0b">更多...</a><br /></td></tr>
+<tr class="separator:aa74cf0bd404d5d84c4a9acb75b25ea0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5cd4579ea83758cfaa68ad7bef36bfc4"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#a5cd4579ea83758cfaa68ad7bef36bfc4">GetNumCloths</a> () const</td></tr>
+<tr class="memdesc:a5cd4579ea83758cfaa68ad7bef36bfc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the number of simulated cloths.  <a href="../../d8/dba/classIClothingSimulation.html#a5cd4579ea83758cfaa68ad7bef36bfc4">更多...</a><br /></td></tr>
+<tr class="separator:a5cd4579ea83758cfaa68ad7bef36bfc4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a32ce460618b6e698f8d21526c49abd51"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#a32ce460618b6e698f8d21526c49abd51">GetNumDynamicParticles</a> () const</td></tr>
+<tr class="memdesc:a32ce460618b6e698f8d21526c49abd51"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the number of dynamic (simulated) particles.  <a href="../../d8/dba/classIClothingSimulation.html#a32ce460618b6e698f8d21526c49abd51">更多...</a><br /></td></tr>
+<tr class="separator:a32ce460618b6e698f8d21526c49abd51"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae032a4e4b2d28fe13326a50d05e892c4"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#ae032a4e4b2d28fe13326a50d05e892c4">GetNumIterations</a> () const</td></tr>
+<tr class="memdesc:ae032a4e4b2d28fe13326a50d05e892c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the number of iterations used by the solver.  <a href="../../d8/dba/classIClothingSimulation.html#ae032a4e4b2d28fe13326a50d05e892c4">更多...</a><br /></td></tr>
+<tr class="separator:ae032a4e4b2d28fe13326a50d05e892c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adedd5aa5faaab6cdb7a2da2b99393617"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#adedd5aa5faaab6cdb7a2da2b99393617">GetNumKinematicParticles</a> () const</td></tr>
+<tr class="memdesc:adedd5aa5faaab6cdb7a2da2b99393617"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the number of kinematic (fixed) particles.  <a href="../../d8/dba/classIClothingSimulation.html#adedd5aa5faaab6cdb7a2da2b99393617">更多...</a><br /></td></tr>
+<tr class="separator:adedd5aa5faaab6cdb7a2da2b99393617"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35749ff4bc888f2291c2b62e0dead04e"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#a35749ff4bc888f2291c2b62e0dead04e">GetNumSubsteps</a> () const</td></tr>
+<tr class="memdesc:a35749ff4bc888f2291c2b62e0dead04e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the number of substeps used by the solver.  <a href="../../d8/dba/classIClothingSimulation.html#a35749ff4bc888f2291c2b62e0dead04e">更多...</a><br /></td></tr>
+<tr class="separator:a35749ff4bc888f2291c2b62e0dead04e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd665c3d8a07635debf9b99f6249ecf3"><td class="memItemLeft" align="right" valign="top">virtual float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#afd665c3d8a07635debf9b99f6249ecf3">GetSimulationTime</a> () const</td></tr>
+<tr class="memdesc:afd665c3d8a07635debf9b99f6249ecf3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the simulation time in ms.  <a href="../../d8/dba/classIClothingSimulation.html#afd665c3d8a07635debf9b99f6249ecf3">更多...</a><br /></td></tr>
+<tr class="separator:afd665c3d8a07635debf9b99f6249ecf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6518fb71573bd94334db8a5aa085ffae"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#a6518fb71573bd94334db8a5aa085ffae">IsTeleported</a> () const</td></tr>
+<tr class="memdesc:a6518fb71573bd94334db8a5aa085ffae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return whether the simulation is teleported.  <a href="../../d8/dba/classIClothingSimulation.html#a6518fb71573bd94334db8a5aa085ffae">更多...</a><br /></td></tr>
+<tr class="separator:a6518fb71573bd94334db8a5aa085ffae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:afb775ca400f45c97f1f7053b45bd282a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#afb775ca400f45c97f1f7053b45bd282a">AddExternalCollisions</a> (const FClothCollisionData &amp;InData)=0</td></tr>
+<tr class="memdesc:afb775ca400f45c97f1f7053b45bd282a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the engine when an external object wants to inject collision data into this simulation above and beyond what is specified in the asset for the internal actors Examples: Scene collision, collision for parents we are attached to  <a href="../../d8/dba/classIClothingSimulation.html#afb775ca400f45c97f1f7053b45bd282a">更多...</a><br /></td></tr>
+<tr class="separator:afb775ca400f45c97f1f7053b45bd282a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad243975a9ef8309cb8f5c15e35a5e02c"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#ad243975a9ef8309cb8f5c15e35a5e02c">ClearExternalCollisions</a> ()=0</td></tr>
+<tr class="memdesc:ad243975a9ef8309cb8f5c15e35a5e02c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the engine when external collisions are no longer necessary or when they need to be updated with some of the previous collisions removed.  <a href="../../d8/dba/classIClothingSimulation.html#ad243975a9ef8309cb8f5c15e35a5e02c">更多...</a><br /></td></tr>
+<tr class="separator:ad243975a9ef8309cb8f5c15e35a5e02c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8df510c114e3498bba0375856953442"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#ad8df510c114e3498bba0375856953442">CreateActor</a> (<a class="el" href="../../d2/d04/classUSkeletalMeshComponent.html">USkeletalMeshComponent</a> *InOwnerComponent, UClothingAssetBase *InAsset, int32 SimDataIndex)=0</td></tr>
+<tr class="memdesc:ad8df510c114e3498bba0375856953442"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create an actor for this simulation from the data in InAsset Simulation data for this actor should be written back to SimDataIndex in GetSimulationData  <a href="../../d8/dba/classIClothingSimulation.html#ad8df510c114e3498bba0375856953442">更多...</a><br /></td></tr>
+<tr class="separator:ad8df510c114e3498bba0375856953442"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af623954a6e0a45e42807f995933d1441"><td class="memItemLeft" align="right" valign="top"><a id="af623954a6e0a45e42807f995933d1441" name="af623954a6e0a45e42807f995933d1441"></a>
+virtual <a class="el" href="../../d7/d78/classIClothingSimulationContext.html">IClothingSimulationContext</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>CreateContext</b> ()=0</td></tr>
+<tr class="memdesc:af623954a6e0a45e42807f995933d1441"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a new context, will not be filled, call FillContext before simulating with this context <br /></td></tr>
+<tr class="separator:af623954a6e0a45e42807f995933d1441"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51a67f8a9a715c9adea3695ca1ed2ee1"><td class="memItemLeft" align="right" valign="top"><a id="a51a67f8a9a715c9adea3695ca1ed2ee1" name="a51a67f8a9a715c9adea3695ca1ed2ee1"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>DestroyActors</b> ()=0</td></tr>
+<tr class="memdesc:a51a67f8a9a715c9adea3695ca1ed2ee1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Simulation should remove all of it's actors when next possible and free them <br /></td></tr>
+<tr class="separator:a51a67f8a9a715c9adea3695ca1ed2ee1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad7638d18a62990f584e777ae2d66c0ef"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#ad7638d18a62990f584e777ae2d66c0ef">DestroyContext</a> (<a class="el" href="../../d7/d78/classIClothingSimulationContext.html">IClothingSimulationContext</a> *InContext)=0</td></tr>
+<tr class="memdesc:ad7638d18a62990f584e777ae2d66c0ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroy a context object, engine will always pass a context created using CreateContext  <a href="../../d8/dba/classIClothingSimulation.html#ad7638d18a62990f584e777ae2d66c0ef">更多...</a><br /></td></tr>
+<tr class="separator:ad7638d18a62990f584e777ae2d66c0ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab84bb5beed03c630c8b44bc7dfd6780e"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#ab84bb5beed03c630c8b44bc7dfd6780e">FillContext</a> (<a class="el" href="../../d2/d04/classUSkeletalMeshComponent.html">USkeletalMeshComponent</a> *InComponent, float InDeltaTime, <a class="el" href="../../d7/d78/classIClothingSimulationContext.html">IClothingSimulationContext</a> *InOutContext)=0</td></tr>
+<tr class="memdesc:ab84bb5beed03c630c8b44bc7dfd6780e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills an existing context for a single simulation step, called by the engine on the game thread prior to simulation  <a href="../../d8/dba/classIClothingSimulation.html#ab84bb5beed03c630c8b44bc7dfd6780e">更多...</a><br /></td></tr>
+<tr class="separator:ab84bb5beed03c630c8b44bc7dfd6780e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3eb750c3990aa2f90e3b95c5e50f0605"><td class="memItemLeft" align="right" valign="top"><a id="a3eb750c3990aa2f90e3b95c5e50f0605" name="a3eb750c3990aa2f90e3b95c5e50f0605"></a>
+virtual <a class="el" href="../../d6/d1d/structFBoxSphereBounds.html">FBoxSphereBounds</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetBounds</b> (const <a class="el" href="../../d2/d04/classUSkeletalMeshComponent.html">USkeletalMeshComponent</a> *InOwnerComponent) const =0</td></tr>
+<tr class="memdesc:a3eb750c3990aa2f90e3b95c5e50f0605"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the bounds of the simulation mesh in local simulation space <br /></td></tr>
+<tr class="separator:a3eb750c3990aa2f90e3b95c5e50f0605"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afdf2a3454e5b6961b704dfd9f8e20eab"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#afdf2a3454e5b6961b704dfd9f8e20eab">GetCollisions</a> (FClothCollisionData &amp;OutCollisions, bool bIncludeExternal=true) const =0</td></tr>
+<tr class="memdesc:afdf2a3454e5b6961b704dfd9f8e20eab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the engine to request data on all active collisions in a simulation.  <a href="../../d8/dba/classIClothingSimulation.html#afdf2a3454e5b6961b704dfd9f8e20eab">更多...</a><br /></td></tr>
+<tr class="separator:afdf2a3454e5b6961b704dfd9f8e20eab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a781371c42b64104a507f94fb96d44248"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#a781371c42b64104a507f94fb96d44248">GetSimulationData</a> (<a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; int32, FClothSimulData &gt; &amp;OutData, <a class="el" href="../../d2/d04/classUSkeletalMeshComponent.html">USkeletalMeshComponent</a> *InOwnerComponent, <a class="el" href="../../d8/d77/classUSkinnedMeshComponent.html">USkinnedMeshComponent</a> *InOverrideComponent) const =0</td></tr>
+<tr class="memdesc:a781371c42b64104a507f94fb96d44248"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fill FClothSimulData map for the clothing simulation.  <a href="../../d8/dba/classIClothingSimulation.html#a781371c42b64104a507f94fb96d44248">更多...</a><br /></td></tr>
+<tr class="separator:a781371c42b64104a507f94fb96d44248"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6aaed595d7fa66d7f3ed8d3dcbc85d03"><td class="memItemLeft" align="right" valign="top"><a id="a6aaed595d7fa66d7f3ed8d3dcbc85d03" name="a6aaed595d7fa66d7f3ed8d3dcbc85d03"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Initialize</b> ()=0</td></tr>
+<tr class="memdesc:a6aaed595d7fa66d7f3ed8d3dcbc85d03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the simulation, will be called before any Simulate calls <br /></td></tr>
+<tr class="separator:a6aaed595d7fa66d7f3ed8d3dcbc85d03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a1915c0b1770fac5272bc9ce552f822"><td class="memItemLeft" align="right" valign="top"><a id="a7a1915c0b1770fac5272bc9ce552f822" name="a7a1915c0b1770fac5272bc9ce552f822"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>PostActorCreationInitialize</b> ()</td></tr>
+<tr class="memdesc:a7a1915c0b1770fac5272bc9ce552f822"><td class="mdescLeft">&#160;</td><td class="mdescRight">Do any required initialization after all the actors have been loaded <br /></td></tr>
+<tr class="separator:a7a1915c0b1770fac5272bc9ce552f822"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a008fedbe70036b14ce2ce76756cb4264"><td class="memItemLeft" align="right" valign="top"><a id="a008fedbe70036b14ce2ce76756cb4264" name="a008fedbe70036b14ce2ce76756cb4264"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>ShouldSimulate</b> () const =0</td></tr>
+<tr class="memdesc:a008fedbe70036b14ce2ce76756cb4264"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the engine to detect whether or not the simulation should run, essentially are there any actors that need to simulate in this simulation <br /></td></tr>
+<tr class="separator:a008fedbe70036b14ce2ce76756cb4264"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b3bd9b0fa564fb3f9a8194ff9e98cf9"><td class="memItemLeft" align="right" valign="top"><a id="a9b3bd9b0fa564fb3f9a8194ff9e98cf9" name="a9b3bd9b0fa564fb3f9a8194ff9e98cf9"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Shutdown</b> ()=0</td></tr>
+<tr class="memdesc:a9b3bd9b0fa564fb3f9a8194ff9e98cf9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shutdown the simulation, this should clear ALL resources as we no longer expect to call any other function on this simulation without first calling Initialize again. <br /></td></tr>
+<tr class="separator:a9b3bd9b0fa564fb3f9a8194ff9e98cf9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10e0c851299e8c708e7cd2c625381153"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dba/classIClothingSimulation.html#a10e0c851299e8c708e7cd2c625381153">Simulate</a> (<a class="el" href="../../d7/d78/classIClothingSimulationContext.html">IClothingSimulationContext</a> *InContext)=0</td></tr>
+<tr class="memdesc:a10e0c851299e8c708e7cd2c625381153"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run a single tick of the simulation.  <a href="../../d8/dba/classIClothingSimulation.html#a10e0c851299e8c708e7cd2c625381153">更多...</a><br /></td></tr>
+<tr class="separator:a10e0c851299e8c708e7cd2c625381153"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:a185ccdabcca5df8359646a1526cd4a22"><td class="memItemLeft" align="right" valign="top"><a id="a185ccdabcca5df8359646a1526cd4a22" name="a185ccdabcca5df8359646a1526cd4a22"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>USkeletalMeshComponent</b></td></tr>
+<tr class="separator:a185ccdabcca5df8359646a1526cd4a22"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Base class for clothing simulators. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="afb775ca400f45c97f1f7053b45bd282a" name="afb775ca400f45c97f1f7053b45bd282a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb775ca400f45c97f1f7053b45bd282a">&#9670;&#160;</a></span>AddExternalCollisions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IClothingSimulation::AddExternalCollisions </td>
+          <td>(</td>
+          <td class="paramtype">const FClothCollisionData &amp;&#160;</td>
+          <td class="paramname"><em>InData</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by the engine when an external object wants to inject collision data into this simulation above and beyond what is specified in the asset for the internal actors Examples: Scene collision, collision for parents we are attached to </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InData</td><td>- Collisions to add to this simulation </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad243975a9ef8309cb8f5c15e35a5e02c" name="ad243975a9ef8309cb8f5c15e35a5e02c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad243975a9ef8309cb8f5c15e35a5e02c">&#9670;&#160;</a></span>ClearExternalCollisions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IClothingSimulation::ClearExternalCollisions </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by the engine when external collisions are no longer necessary or when they need to be updated with some of the previous collisions removed. </p>
+<p >It is recommended in derived simulations to avoid freeing any allocations regarding external collisions as it is likely more will be added soon after this call </p>
+
+</div>
+</div>
+<a id="ad8df510c114e3498bba0375856953442" name="ad8df510c114e3498bba0375856953442"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8df510c114e3498bba0375856953442">&#9670;&#160;</a></span>CreateActor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IClothingSimulation::CreateActor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d2/d04/classUSkeletalMeshComponent.html">USkeletalMeshComponent</a> *&#160;</td>
+          <td class="paramname"><em>InOwnerComponent</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UClothingAssetBase *&#160;</td>
+          <td class="paramname"><em>InAsset</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>SimDataIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create an actor for this simulation from the data in InAsset Simulation data for this actor should be written back to SimDataIndex in GetSimulationData </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InOwnerComponent</td><td>- The component requesting this actor </td></tr>
+    <tr><td class="paramname">InAsset</td><td>- The asset to create an actor from </td></tr>
+    <tr><td class="paramname">SimDataIndex</td><td>- the sim data index to use when doing the writeback in GetSimulationData </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad7638d18a62990f584e777ae2d66c0ef" name="ad7638d18a62990f584e777ae2d66c0ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7638d18a62990f584e777ae2d66c0ef">&#9670;&#160;</a></span>DestroyContext()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IClothingSimulation::DestroyContext </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d78/classIClothingSimulationContext.html">IClothingSimulationContext</a> *&#160;</td>
+          <td class="paramname"><em>InContext</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Destroy a context object, engine will always pass a context created using CreateContext </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InContext</td><td>- The context to destroy </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab84bb5beed03c630c8b44bc7dfd6780e" name="ab84bb5beed03c630c8b44bc7dfd6780e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab84bb5beed03c630c8b44bc7dfd6780e">&#9670;&#160;</a></span>FillContext()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IClothingSimulation::FillContext </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d2/d04/classUSkeletalMeshComponent.html">USkeletalMeshComponent</a> *&#160;</td>
+          <td class="paramname"><em>InComponent</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>InDeltaTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d7/d78/classIClothingSimulationContext.html">IClothingSimulationContext</a> *&#160;</td>
+          <td class="paramname"><em>InOutContext</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Fills an existing context for a single simulation step, called by the engine on the game thread prior to simulation </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InComponent</td><td>- The component to fill the context for </td></tr>
+    <tr><td class="paramname">InOutContext</td><td>- The context to fill </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa74cf0bd404d5d84c4a9acb75b25ea0b" name="aa74cf0bd404d5d84c4a9acb75b25ea0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa74cf0bd404d5d84c4a9acb75b25ea0b">&#9670;&#160;</a></span>GatherStats()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IClothingSimulation::GatherStats </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by the engine once per physics tick to gather non-cycle stats (num sim verts etc.) Will not be called if STATS is not defined, not required to be implemented if no need for stats. </p>
+<p >STAT_NumCloths and STAT_NumClothVerts are already defined and can be incremented, more can be added per simulation. This can be called on any thread, so derived implementations should make sure the gather is safe </p>
+
+</div>
+</div>
+<a id="afdf2a3454e5b6961b704dfd9f8e20eab" name="afdf2a3454e5b6961b704dfd9f8e20eab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdf2a3454e5b6961b704dfd9f8e20eab">&#9670;&#160;</a></span>GetCollisions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IClothingSimulation::GetCollisions </td>
+          <td>(</td>
+          <td class="paramtype">FClothCollisionData &amp;&#160;</td>
+          <td class="paramname"><em>OutCollisions</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bIncludeExternal</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by the engine to request data on all active collisions in a simulation. </p>
+<p >if bIncludeExternal is true, derived implementations should add the asset collisions and any collisions added at runtime, if false only the collisions from the asset should be considered </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutCollisions</td><td>- Array to write collisions to </td></tr>
+    <tr><td class="paramname">bIncludeExternal</td><td>- Whether or not external collisions should be retrieved, or just asset collisions </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5cd4579ea83758cfaa68ad7bef36bfc4" name="a5cd4579ea83758cfaa68ad7bef36bfc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cd4579ea83758cfaa68ad7bef36bfc4">&#9670;&#160;</a></span>GetNumCloths()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 IClothingSimulation::GetNumCloths </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the number of simulated cloths. </p>
+<p >Implementation must be thread safe. </p>
+
+</div>
+</div>
+<a id="a32ce460618b6e698f8d21526c49abd51" name="a32ce460618b6e698f8d21526c49abd51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32ce460618b6e698f8d21526c49abd51">&#9670;&#160;</a></span>GetNumDynamicParticles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 IClothingSimulation::GetNumDynamicParticles </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the number of dynamic (simulated) particles. </p>
+<p >Implementation must be thread safe. </p>
+
+</div>
+</div>
+<a id="ae032a4e4b2d28fe13326a50d05e892c4" name="ae032a4e4b2d28fe13326a50d05e892c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae032a4e4b2d28fe13326a50d05e892c4">&#9670;&#160;</a></span>GetNumIterations()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 IClothingSimulation::GetNumIterations </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the number of iterations used by the solver. </p>
+<p >This is the maximum used as an indicative value only, as this could vary between cloths. Implementation must be thread safe. </p>
+
+</div>
+</div>
+<a id="adedd5aa5faaab6cdb7a2da2b99393617" name="adedd5aa5faaab6cdb7a2da2b99393617"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adedd5aa5faaab6cdb7a2da2b99393617">&#9670;&#160;</a></span>GetNumKinematicParticles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 IClothingSimulation::GetNumKinematicParticles </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the number of kinematic (fixed) particles. </p>
+<p >Implementation must be thread safe. </p>
+
+</div>
+</div>
+<a id="a35749ff4bc888f2291c2b62e0dead04e" name="a35749ff4bc888f2291c2b62e0dead04e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35749ff4bc888f2291c2b62e0dead04e">&#9670;&#160;</a></span>GetNumSubsteps()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 IClothingSimulation::GetNumSubsteps </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the number of substeps used by the solver. </p>
+<p >This is the maximum used as an indicative value only, as this could vary between cloths. Implementation must be thread safe. </p>
+
+</div>
+</div>
+<a id="a781371c42b64104a507f94fb96d44248" name="a781371c42b64104a507f94fb96d44248"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a781371c42b64104a507f94fb96d44248">&#9670;&#160;</a></span>GetSimulationData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IClothingSimulation::GetSimulationData </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; int32, FClothSimulData &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d04/classUSkeletalMeshComponent.html">USkeletalMeshComponent</a> *&#160;</td>
+          <td class="paramname"><em>InOwnerComponent</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d77/classUSkinnedMeshComponent.html">USkinnedMeshComponent</a> *&#160;</td>
+          <td class="paramname"><em>InOverrideComponent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Fill FClothSimulData map for the clothing simulation. </p>
+<p >Should fill a map pair per-actor </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutData</td><td>- The simulation data to write to </td></tr>
+    <tr><td class="paramname">InOwnerComponent</td><td>- the component that owns the simulation </td></tr>
+    <tr><td class="paramname">InOverrideComponent</td><td>- An override component if bound to a master pose component </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afd665c3d8a07635debf9b99f6249ecf3" name="afd665c3d8a07635debf9b99f6249ecf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd665c3d8a07635debf9b99f6249ecf3">&#9670;&#160;</a></span>GetSimulationTime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual float IClothingSimulation::GetSimulationTime </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return the simulation time in ms. </p>
+<p >Implementation must be thread safe. </p>
+
+</div>
+</div>
+<a id="a6518fb71573bd94334db8a5aa085ffae" name="a6518fb71573bd94334db8a5aa085ffae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6518fb71573bd94334db8a5aa085ffae">&#9670;&#160;</a></span>IsTeleported()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IClothingSimulation::IsTeleported </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return whether the simulation is teleported. </p>
+<p >Implementation must be thread safe. </p>
+
+</div>
+</div>
+<a id="a10e0c851299e8c708e7cd2c625381153" name="a10e0c851299e8c708e7cd2c625381153"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10e0c851299e8c708e7cd2c625381153">&#9670;&#160;</a></span>Simulate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IClothingSimulation::Simulate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d78/classIClothingSimulationContext.html">IClothingSimulationContext</a> *&#160;</td>
+          <td class="paramname"><em>InContext</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Run a single tick of the simulation. </p>
+<p >The pointer InContext is guaranteed (when called by the engine) to be the context allocated in CreateContext and can be assumed to be safely castable to any derived type allocated there. New callers should make care to make sure only the correct context is ever passed through </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InContext</td><td>- The context to use during simulation, will have been filled in FillContext </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ClothingSimulationInterface.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

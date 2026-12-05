@@ -1,0 +1,205 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FFrameGrabber类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="../../db/d1f/classFFrameGrabber-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FFrameGrabber类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Class responsible for resolving render target data for a specific viewport in an efficient manner Internally, the class uses a fixed array of resolution surfaces, and dispatches rendering commands to resolve the viewport render target into a specific index into this array.  
+ <a href="../../d9/d74/classFFrameGrabber.html#details">更多...</a></p>
+
+<p><code>#include &lt;FrameGrabber.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:afa1cb4afb6ddc713942d6bfe731ca013"><td class="memItemLeft" align="right" valign="top"><a id="afa1cb4afb6ddc713942d6bfe731ca013" name="afa1cb4afb6ddc713942d6bfe731ca013"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CaptureThisFrame</b> (<a class="el" href="../../d8/d2f/classTSharedPtr.html">FFramePayloadPtr</a> Payload)</td></tr>
+<tr class="memdesc:afa1cb4afb6ddc713942d6bfe731ca013"><td class="mdescLeft">&#160;</td><td class="mdescRight">Instruct the frame grabber capture this frame, when it receives an event from slate <br /></td></tr>
+<tr class="separator:afa1cb4afb6ddc713942d6bfe731ca013"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf25f74a942d62c89b3e21e2e9c0dafe"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d74/classFFrameGrabber.html#abf25f74a942d62c89b3e21e2e9c0dafe">FFrameGrabber</a> (<a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../dc/d87/classFSceneViewport.html">FSceneViewport</a> &gt; Viewport, <a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a> DesiredBufferSize, EPixelFormat InPixelFormat=PF_B8G8R8A8, uint32 NumSurfaces=3)</td></tr>
+<tr class="memdesc:abf25f74a942d62c89b3e21e2e9c0dafe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct this frame grabber  <a href="../../d9/d74/classFFrameGrabber.html#abf25f74a942d62c89b3e21e2e9c0dafe">更多...</a><br /></td></tr>
+<tr class="separator:abf25f74a942d62c89b3e21e2e9c0dafe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:affb93ee069cfc45f011053be3a668c46"><td class="memItemLeft" align="right" valign="top"><a id="affb93ee069cfc45f011053be3a668c46" name="affb93ee069cfc45f011053be3a668c46"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d3/dce/structFCapturedFrameData.html">FCapturedFrameData</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetCapturedFrames</b> ()</td></tr>
+<tr class="memdesc:affb93ee069cfc45f011053be3a668c46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve any frames we may have captured <br /></td></tr>
+<tr class="separator:affb93ee069cfc45f011053be3a668c46"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af92e9333e75caf02ac64f87cc916c02e"><td class="memItemLeft" align="right" valign="top"><a id="af92e9333e75caf02ac64f87cc916c02e" name="af92e9333e75caf02ac64f87cc916c02e"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasOutstandingFrames</b> () const</td></tr>
+<tr class="memdesc:af92e9333e75caf02ac64f87cc916c02e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether we have any outstanding frames or not <br /></td></tr>
+<tr class="separator:af92e9333e75caf02ac64f87cc916c02e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47d0e61669b53b0f5e9246d3845bad67"><td class="memItemLeft" align="right" valign="top"><a id="a47d0e61669b53b0f5e9246d3845bad67" name="a47d0e61669b53b0f5e9246d3845bad67"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsCapturingFrames</b> () const</td></tr>
+<tr class="memdesc:a47d0e61669b53b0f5e9246d3845bad67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether we're capturing frames or not <br /></td></tr>
+<tr class="separator:a47d0e61669b53b0f5e9246d3845bad67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa300fb68581880a6dd4575785dca6760"><td class="memItemLeft" align="right" valign="top"><a id="aa300fb68581880a6dd4575785dca6760" name="aa300fb68581880a6dd4575785dca6760"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Shutdown</b> ()</td></tr>
+<tr class="memdesc:aa300fb68581880a6dd4575785dca6760"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shut down this grabber, ensuring that any threaded operations are finished <br /></td></tr>
+<tr class="separator:aa300fb68581880a6dd4575785dca6760"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2acb64c1f8159e2724bdba3891d9b667"><td class="memItemLeft" align="right" valign="top"><a id="a2acb64c1f8159e2724bdba3891d9b667" name="a2acb64c1f8159e2724bdba3891d9b667"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StartCapturingFrames</b> ()</td></tr>
+<tr class="memdesc:a2acb64c1f8159e2724bdba3891d9b667"><td class="mdescLeft">&#160;</td><td class="mdescRight">Instruct the frame grabber to start capturing frames <br /></td></tr>
+<tr class="separator:a2acb64c1f8159e2724bdba3891d9b667"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af36a55ebf7cf6bfbc0019ff290cc2ff0"><td class="memItemLeft" align="right" valign="top"><a id="af36a55ebf7cf6bfbc0019ff290cc2ff0" name="af36a55ebf7cf6bfbc0019ff290cc2ff0"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StopCapturingFrames</b> ()</td></tr>
+<tr class="memdesc:af36a55ebf7cf6bfbc0019ff290cc2ff0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stop capturing frames <br /></td></tr>
+<tr class="separator:af36a55ebf7cf6bfbc0019ff290cc2ff0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c3971e4c9dd07688458f6a9551c5ad5"><td class="memItemLeft" align="right" valign="top"><a id="a3c3971e4c9dd07688458f6a9551c5ad5" name="a3c3971e4c9dd07688458f6a9551c5ad5"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>~FFrameGrabber</b> ()</td></tr>
+<tr class="memdesc:a3c3971e4c9dd07688458f6a9551c5ad5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor <br /></td></tr>
+<tr class="separator:a3c3971e4c9dd07688458f6a9551c5ad5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a1764dcc6e995daae61e6be1188dd07cd"><td class="memItemLeft" align="right" valign="top"><a id="a1764dcc6e995daae61e6be1188dd07cd" name="a1764dcc6e995daae61e6be1188dd07cd"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>OnBackBufferReadyToPresentCallback</b> (<a class="el" href="../../d8/d74/classSWindow.html">SWindow</a> &amp;SlateWindow, const <a class="el" href="../../da/da2/classTRefCountPtr.html">FTexture2DRHIRef</a> &amp;BackBuffer)</td></tr>
+<tr class="memdesc:a1764dcc6e995daae61e6be1188dd07cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback for when a backbuffer is ready for reading (called on render thread) <br /></td></tr>
+<tr class="separator:a1764dcc6e995daae61e6be1188dd07cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8ebed13bba017dc316e06b4c8f256257"><td class="memItemLeft" align="right" valign="top"><a id="a8ebed13bba017dc316e06b4c8f256257" name="a8ebed13bba017dc316e06b4c8f256257"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>OnFrameReady</b> (int32 SurfaceIndex, FColor *ColorBuffer, int32 Width, int32 Height)</td></tr>
+<tr class="memdesc:a8ebed13bba017dc316e06b4c8f256257"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the specified surface index has been locked for reading with the render target data (called on render thread) <br  />
+ <br /></td></tr>
+<tr class="separator:a8ebed13bba017dc316e06b4c8f256257"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Class responsible for resolving render target data for a specific viewport in an efficient manner Internally, the class uses a fixed array of resolution surfaces, and dispatches rendering commands to resolve the viewport render target into a specific index into this array. </p>
+<p >This means we can resolve the render target data without having to wait, or flush rendering commands. </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="abf25f74a942d62c89b3e21e2e9c0dafe" name="abf25f74a942d62c89b3e21e2e9c0dafe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf25f74a942d62c89b3e21e2e9c0dafe">&#9670;&#160;</a></span>FFrameGrabber()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FFrameGrabber::FFrameGrabber </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../dc/d87/classFSceneViewport.html">FSceneViewport</a> &gt;&#160;</td>
+          <td class="paramname"><em>Viewport</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/dc4/structFIntPoint.html">FIntPoint</a>&#160;</td>
+          <td class="paramname"><em>DesiredBufferSize</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EPixelFormat&#160;</td>
+          <td class="paramname"><em>InPixelFormat</em> = <code>PF_B8G8R8A8</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>NumSurfaces</em> = <code>3</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Construct this frame grabber </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InViewport</td><td>The viewport we are to grab frames for </td></tr>
+    <tr><td class="paramname">DesiredBufferSize</td><td>The desired size of captured frames </td></tr>
+    <tr><td class="paramname">InPixelFormat</td><td>The desired pixel format to store captured frames as </td></tr>
+    <tr><td class="paramname">InNumSurfaces</td><td>The number of destination surfaces contained in our buffer </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>FrameGrabber.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

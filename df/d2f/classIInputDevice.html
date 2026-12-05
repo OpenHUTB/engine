@@ -1,0 +1,211 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IInputDevice类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d1/d5d/classIInputDevice-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IInputDevice类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Input device interface.  
+ <a href="../../df/d2f/classIInputDevice.html#details">更多...</a></p>
+
+<p><code>#include &lt;IInputDevice.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a8e264f0f5d56420695e39ab415a6702a"><td class="memItemLeft" align="right" valign="top"><a id="a8e264f0f5d56420695e39ab415a6702a" name="a8e264f0f5d56420695e39ab415a6702a"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>Exec</b> (<a class="el" href="../../dc/db2/classUWorld.html">UWorld</a> *InWorld, const TCHAR *Cmd, FOutputDevice &amp;Ar)=0</td></tr>
+<tr class="memdesc:a8e264f0f5d56420695e39ab415a6702a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exec handler to allow console commands to be passed through for debugging <br /></td></tr>
+<tr class="separator:a8e264f0f5d56420695e39ab415a6702a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d2b460aff759520ed34b79a89a0e53c"><td class="memItemLeft" align="right" valign="top"><a id="a4d2b460aff759520ed34b79a89a0e53c" name="a4d2b460aff759520ed34b79a89a0e53c"></a>
+virtual class IHapticDevice *&#160;</td><td class="memItemRight" valign="bottom"><b>GetHapticDevice</b> ()</td></tr>
+<tr class="memdesc:a4d2b460aff759520ed34b79a89a0e53c"><td class="mdescLeft">&#160;</td><td class="mdescRight">If this device supports a haptic interface, implement this, and inherit the IHapticDevice interface <br /></td></tr>
+<tr class="separator:a4d2b460aff759520ed34b79a89a0e53c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a252d76c241a80447e3f7e0a6f91a7d71"><td class="memItemLeft" align="right" valign="top"><a id="a252d76c241a80447e3f7e0a6f91a7d71" name="a252d76c241a80447e3f7e0a6f91a7d71"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SendControllerEvents</b> ()=0</td></tr>
+<tr class="memdesc:a252d76c241a80447e3f7e0a6f91a7d71"><td class="mdescLeft">&#160;</td><td class="mdescRight">Poll for controller state and send events if needed <br /></td></tr>
+<tr class="separator:a252d76c241a80447e3f7e0a6f91a7d71"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5b9b7beae7c7dc331935ac23a6a9b14"><td class="memItemLeft" align="right" valign="top"><a id="ae5b9b7beae7c7dc331935ac23a6a9b14" name="ae5b9b7beae7c7dc331935ac23a6a9b14"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetChannelValue</b> (int32 ControllerId, FForceFeedbackChannelType ChannelType, float Value)=0</td></tr>
+<tr class="memdesc:ae5b9b7beae7c7dc331935ac23a6a9b14"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d2/dfb/classIForceFeedbackSystem.html" title="Interface for the force feedback system.">IForceFeedbackSystem</a> pass through functions <br /></td></tr>
+<tr class="separator:ae5b9b7beae7c7dc331935ac23a6a9b14"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2067a1dfa1e5a197a3764b69011c9e67"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2f/classIInputDevice.html#a2067a1dfa1e5a197a3764b69011c9e67">SetDeviceProperty</a> (int32 ControllerId, const FInputDeviceProperty *Property)</td></tr>
+<tr class="memdesc:a2067a1dfa1e5a197a3764b69011c9e67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a property for a given controller id.  <a href="../../df/d2f/classIInputDevice.html#a2067a1dfa1e5a197a3764b69011c9e67">更多...</a><br /></td></tr>
+<tr class="separator:a2067a1dfa1e5a197a3764b69011c9e67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d4d90f0a14926e41ba30bfd14cc6324"><td class="memItemLeft" align="right" valign="top"><a id="a1d4d90f0a14926e41ba30bfd14cc6324" name="a1d4d90f0a14926e41ba30bfd14cc6324"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetLightColor</b> (int32 ControllerId, FColor Color)</td></tr>
+<tr class="memdesc:a1d4d90f0a14926e41ba30bfd14cc6324"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pass though functions for light color <br /></td></tr>
+<tr class="separator:a1d4d90f0a14926e41ba30bfd14cc6324"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74df8828853380b9290f0e532c75e4e5"><td class="memItemLeft" align="right" valign="top"><a id="a74df8828853380b9290f0e532c75e4e5" name="a74df8828853380b9290f0e532c75e4e5"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetMessageHandler</b> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d3/d8b/classFGenericApplicationMessageHandler.html">FGenericApplicationMessageHandler</a> &gt; &amp;InMessageHandler)=0</td></tr>
+<tr class="memdesc:a74df8828853380b9290f0e532c75e4e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set which MessageHandler will get the events from SendControllerEvents. <br /></td></tr>
+<tr class="separator:a74df8828853380b9290f0e532c75e4e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a87ddc2b3b1b79d2c4a7842bcb16c4d"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d2f/classIInputDevice.html#a0a87ddc2b3b1b79d2c4a7842bcb16c4d">Tick</a> (float DeltaTime)=0</td></tr>
+<tr class="memdesc:a0a87ddc2b3b1b79d2c4a7842bcb16c4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tick the interface (e.g.  <a href="../../df/d2f/classIInputDevice.html#a0a87ddc2b3b1b79d2c4a7842bcb16c4d">更多...</a><br /></td></tr>
+<tr class="separator:a0a87ddc2b3b1b79d2c4a7842bcb16c4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Input device interface. </p>
+<p >Useful for plugins/modules to support custom external input devices. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a2067a1dfa1e5a197a3764b69011c9e67" name="a2067a1dfa1e5a197a3764b69011c9e67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2067a1dfa1e5a197a3764b69011c9e67">&#9670;&#160;</a></span>SetDeviceProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IInputDevice::SetDeviceProperty </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>ControllerId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FInputDeviceProperty *&#160;</td>
+          <td class="paramname"><em>Property</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets a property for a given controller id. </p>
+<p >Will be ignored for devices which don't support the property.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ControllerId</td><td>the id of the controller whose property is to be applied </td></tr>
+    <tr><td class="paramname">Property</td><td>Base class pointer to property that will be applied </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0a87ddc2b3b1b79d2c4a7842bcb16c4d" name="a0a87ddc2b3b1b79d2c4a7842bcb16c4d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a87ddc2b3b1b79d2c4a7842bcb16c4d">&#9670;&#160;</a></span>Tick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IInputDevice::Tick </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DeltaTime</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tick the interface (e.g. </p>
+<p >check for new controllers) </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IInputDevice.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

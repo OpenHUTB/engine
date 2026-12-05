@@ -1,0 +1,260 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FThreadManager类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../db/df8/classFThreadManager-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FThreadManager类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Manages runnables and runnable threads.  
+ <a href="../../da/d52/classFThreadManager.html#details">更多...</a></p>
+
+<p><code>#include &lt;ThreadManager.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a4e71d7dc10080512c5ca7b773d9a9b0e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d52/classFThreadManager.html#a4e71d7dc10080512c5ca7b773d9a9b0e">AddThread</a> (uint32 ThreadId, class <a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> *Thread)</td></tr>
+<tr class="memdesc:a4e71d7dc10080512c5ca7b773d9a9b0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used internally to add a new thread object.  <a href="../../da/d52/classFThreadManager.html#a4e71d7dc10080512c5ca7b773d9a9b0e">更多...</a><br /></td></tr>
+<tr class="separator:a4e71d7dc10080512c5ca7b773d9a9b0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c27f6dd86955eca5833f4d1b7903484"><td class="memItemLeft" align="right" valign="top"><a id="a7c27f6dd86955eca5833f4d1b7903484" name="a7c27f6dd86955eca5833f4d1b7903484"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ForEachThread</b> (<a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void(uint32, class <a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> *)&gt; Func)</td></tr>
+<tr class="memdesc:a7c27f6dd86955eca5833f4d1b7903484"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerate each thread. <br /></td></tr>
+<tr class="separator:a7c27f6dd86955eca5833f4d1b7903484"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac3c320bba4e886e084bf07f235b29454"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d52/classFThreadManager.html#ac3c320bba4e886e084bf07f235b29454">RemoveThread</a> (class <a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> *Thread)</td></tr>
+<tr class="memdesc:ac3c320bba4e886e084bf07f235b29454"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used internally to remove thread object.  <a href="../../da/d52/classFThreadManager.html#ac3c320bba4e886e084bf07f235b29454">更多...</a><br /></td></tr>
+<tr class="separator:ac3c320bba4e886e084bf07f235b29454"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:accdc59cbd271d00ce5e767b6985a397d"><td class="memItemLeft" align="right" valign="top"><a id="accdc59cbd271d00ce5e767b6985a397d" name="accdc59cbd271d00ce5e767b6985a397d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Tick</b> ()</td></tr>
+<tr class="memdesc:accdc59cbd271d00ce5e767b6985a397d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ticks all fake threads and their runnable objects. <br /></td></tr>
+<tr class="separator:accdc59cbd271d00ce5e767b6985a397d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a4abb1eda1ce7b20c2efb45931a1f8861"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/d52/classFThreadManager.html">FThreadManager</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d52/classFThreadManager.html#a4abb1eda1ce7b20c2efb45931a1f8861">Get</a> ()</td></tr>
+<tr class="memdesc:a4abb1eda1ce7b20c2efb45931a1f8861"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access to the singleton object.  <a href="../../da/d52/classFThreadManager.html#a4abb1eda1ce7b20c2efb45931a1f8861">更多...</a><br /></td></tr>
+<tr class="separator:a4abb1eda1ce7b20c2efb45931a1f8861"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a42168e2a7a48559f5ed34b343027ba87"><td class="memItemLeft" align="right" valign="top"><a id="a42168e2a7a48559f5ed34b343027ba87" name="a42168e2a7a48559f5ed34b343027ba87"></a>
+static const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetThreadName</b> (uint32 ThreadId)</td></tr>
+<tr class="memdesc:a42168e2a7a48559f5ed34b343027ba87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the name of a thread given its TLS id <br /></td></tr>
+<tr class="separator:a42168e2a7a48559f5ed34b343027ba87"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac09150cfc74e44d4f5166a3b062a00d5"><td class="memItemLeft" align="right" valign="top">static FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d52/classFThreadManager.html#ac09150cfc74e44d4f5166a3b062a00d5">IsInitialized</a> ()</td></tr>
+<tr class="memdesc:ac09150cfc74e44d4f5166a3b062a00d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if thread manager has been initialized.  <a href="../../da/d52/classFThreadManager.html#ac09150cfc74e44d4f5166a3b062a00d5">更多...</a><br /></td></tr>
+<tr class="separator:ac09150cfc74e44d4f5166a3b062a00d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:acf86e71012511e3e5efa4831d589e12b"><td class="memItemLeft" align="right" valign="top"><a id="acf86e71012511e3e5efa4831d589e12b" name="acf86e71012511e3e5efa4831d589e12b"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>FForkProcessHelper</b></td></tr>
+<tr class="separator:acf86e71012511e3e5efa4831d589e12b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Manages runnables and runnable threads. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a4e71d7dc10080512c5ca7b773d9a9b0e" name="a4e71d7dc10080512c5ca7b773d9a9b0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e71d7dc10080512c5ca7b773d9a9b0e">&#9670;&#160;</a></span>AddThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FThreadManager::AddThread </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>ThreadId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">class <a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> *&#160;</td>
+          <td class="paramname"><em>Thread</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Used internally to add a new thread object. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Thread</td><td>thread object. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../da/d52/classFThreadManager.html#ac3c320bba4e886e084bf07f235b29454" title="Used internally to remove thread object.">RemoveThread</a> </dd></dl>
+
+</div>
+</div>
+<a id="a4abb1eda1ce7b20c2efb45931a1f8861" name="a4abb1eda1ce7b20c2efb45931a1f8861"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4abb1eda1ce7b20c2efb45931a1f8861">&#9670;&#160;</a></span>Get()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../da/d52/classFThreadManager.html">FThreadManager</a> &amp; FThreadManager::Get </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Access to the singleton object. </p>
+<dl class="section return"><dt>返回</dt><dd>Thread manager object. </dd></dl>
+
+</div>
+</div>
+<a id="ac09150cfc74e44d4f5166a3b062a00d5" name="ac09150cfc74e44d4f5166a3b062a00d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac09150cfc74e44d4f5166a3b062a00d5">&#9670;&#160;</a></span>IsInitialized()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static FORCEINLINE bool FThreadManager::IsInitialized </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if thread manager has been initialized. </p>
+<p >Avoids creating the manager trough lazy initialization </p>
+
+</div>
+</div>
+<a id="ac3c320bba4e886e084bf07f235b29454" name="ac3c320bba4e886e084bf07f235b29454"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3c320bba4e886e084bf07f235b29454">&#9670;&#160;</a></span>RemoveThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FThreadManager::RemoveThread </td>
+          <td>(</td>
+          <td class="paramtype">class <a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> *&#160;</td>
+          <td class="paramname"><em>Thread</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Used internally to remove thread object. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Thread</td><td>thread object to be removed. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../da/d52/classFThreadManager.html#a4e71d7dc10080512c5ca7b773d9a9b0e" title="Used internally to add a new thread object.">AddThread</a> </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ThreadManager.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

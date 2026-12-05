@@ -1,0 +1,1290 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FGameplayTagContainer结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-static-attribs">静态 Public 属性</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../d9/dcb/structFGameplayTagContainer-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FGameplayTagContainer结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A Tag Container holds a collection of FGameplayTags, tags are included explicitly by adding them, and implicitly from adding child tags  
+ <a href="../../db/d48/structFGameplayTagContainer.html#details">更多...</a></p>
+
+<p><code>#include &lt;GameplayTagContainer.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a74c2e2193b57ed2c70861dac350330c5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a74c2e2193b57ed2c70861dac350330c5">AddLeafTag</a> (const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;TagToAdd)</td></tr>
+<tr class="memdesc:a74c2e2193b57ed2c70861dac350330c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a tag to the container and removes any direct parents, wont add if child already exists  <a href="../../db/d48/structFGameplayTagContainer.html#a74c2e2193b57ed2c70861dac350330c5">更多...</a><br /></td></tr>
+<tr class="separator:a74c2e2193b57ed2c70861dac350330c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8c13d7a60d5b1f1d571305a1420e09b9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a8c13d7a60d5b1f1d571305a1420e09b9">AddTag</a> (const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;TagToAdd)</td></tr>
+<tr class="memdesc:a8c13d7a60d5b1f1d571305a1420e09b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add the specified tag to the container  <a href="../../db/d48/structFGameplayTagContainer.html#a8c13d7a60d5b1f1d571305a1420e09b9">更多...</a><br /></td></tr>
+<tr class="separator:a8c13d7a60d5b1f1d571305a1420e09b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a75388c79813c328e9b3c700bf1477b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a9a75388c79813c328e9b3c700bf1477b">AddTagFast</a> (const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;TagToAdd)</td></tr>
+<tr class="memdesc:a9a75388c79813c328e9b3c700bf1477b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add the specified tag to the container without checking for uniqueness  <a href="../../db/d48/structFGameplayTagContainer.html#a9a75388c79813c328e9b3c700bf1477b">更多...</a><br /></td></tr>
+<tr class="separator:a9a75388c79813c328e9b3c700bf1477b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1b584f695bcb8305c4b14b9a1f20959"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#ad1b584f695bcb8305c4b14b9a1f20959">AppendMatchingTags</a> (<a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> const &amp;OtherA, <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> const &amp;OtherB)</td></tr>
+<tr class="memdesc:ad1b584f695bcb8305c4b14b9a1f20959"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds all the tags that match between the two specified containers to this container.  <a href="../../db/d48/structFGameplayTagContainer.html#ad1b584f695bcb8305c4b14b9a1f20959">更多...</a><br /></td></tr>
+<tr class="separator:ad1b584f695bcb8305c4b14b9a1f20959"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b3ec22d65fa0bbd08e6b3b811f0d0a9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a1b3ec22d65fa0bbd08e6b3b811f0d0a9">AppendTags</a> (<a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> const &amp;Other)</td></tr>
+<tr class="memdesc:a1b3ec22d65fa0bbd08e6b3b811f0d0a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds all the tags from one container to this container NOTE: From set theory, this effectively is the union of the container this is called on with Other.  <a href="../../db/d48/structFGameplayTagContainer.html#a1b3ec22d65fa0bbd08e6b3b811f0d0a9">更多...</a><br /></td></tr>
+<tr class="separator:a1b3ec22d65fa0bbd08e6b3b811f0d0a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0adc71cee3597851f5d5fca5020b653a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a0adc71cee3597851f5d5fca5020b653a">ComplexHasTag</a> (<a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> const &amp;TagToCheck, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; TagMatchType, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; TagToCheckMatchType) const</td></tr>
+<tr class="memdesc:a0adc71cee3597851f5d5fca5020b653a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determine if the container has the specified tag  <a href="../../db/d48/structFGameplayTagContainer.html#a0adc71cee3597851f5d5fca5020b653a">更多...</a><br /></td></tr>
+<tr class="separator:a0adc71cee3597851f5d5fca5020b653a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a648b9bf234741401a3cd7fb645e8cfcb"><td class="memItemLeft" align="right" valign="top"><a id="a648b9bf234741401a3cd7fb645e8cfcb" name="a648b9bf234741401a3cd7fb645e8cfcb"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &gt;<a class="el" href="../../d4/d2c/classTIndexedContainerIterator.html">::TConstIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CreateConstIterator</b> () const</td></tr>
+<tr class="memdesc:a648b9bf234741401a3cd7fb645e8cfcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a const iterator for the contents of this array <br /></td></tr>
+<tr class="separator:a648b9bf234741401a3cd7fb645e8cfcb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a587b42f22ebc486e299f1a1ecfb64d1e"><td class="memItemLeft" align="right" valign="top">FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a587b42f22ebc486e299f1a1ecfb64d1e">DoesTagContainerMatch</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;OtherContainer, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; TagMatchType, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; OtherTagMatchType, EGameplayContainerMatchType ContainerMatchType) const</td></tr>
+<tr class="memdesc:a587b42f22ebc486e299f1a1ecfb64d1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the tags in this container match the tags in OtherContainer for the specified matching types.  <a href="../../db/d48/structFGameplayTagContainer.html#a587b42f22ebc486e299f1a1ecfb64d1e">更多...</a><br /></td></tr>
+<tr class="separator:a587b42f22ebc486e299f1a1ecfb64d1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a68fb54c5b245d2cd401c7dd255f24a3f"><td class="memItemLeft" align="right" valign="top"><a id="a68fb54c5b245d2cd401c7dd255f24a3f" name="a68fb54c5b245d2cd401c7dd255f24a3f"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FGameplayTagContainer</b> ()</td></tr>
+<tr class="memdesc:a68fb54c5b245d2cd401c7dd255f24a3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructors <br /></td></tr>
+<tr class="separator:a68fb54c5b245d2cd401c7dd255f24a3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace491111b1c0451dcf353d25b3333145"><td class="memItemLeft" align="right" valign="top"><a id="ace491111b1c0451dcf353d25b3333145" name="ace491111b1c0451dcf353d25b3333145"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FGameplayTagContainer</b> (const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;Tag)</td></tr>
+<tr class="memdesc:ace491111b1c0451dcf353d25b3333145"><td class="mdescLeft">&#160;</td><td class="mdescRight">Explicit to prevent people from accidentally using the wrong type of operation <br /></td></tr>
+<tr class="separator:ace491111b1c0451dcf353d25b3333145"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a68c86c33d5549472b2d3b6f1f6d44aee"><td class="memItemLeft" align="right" valign="top"><a id="a68c86c33d5549472b2d3b6f1f6d44aee" name="a68c86c33d5549472b2d3b6f1f6d44aee"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>FillParentTags</b> ()</td></tr>
+<tr class="memdesc:a68c86c33d5549472b2d3b6f1f6d44aee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills in ParentTags from GameplayTags <br /></td></tr>
+<tr class="separator:a68c86c33d5549472b2d3b6f1f6d44aee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a510548b07cda01e26575e69d802dd03c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a510548b07cda01e26575e69d802dd03c">Filter</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;OtherContainer) const</td></tr>
+<tr class="memdesc:a510548b07cda01e26575e69d802dd03c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a filtered version of this container, returns all tags that match against any of the tags in OtherContainer, expanding parents  <a href="../../db/d48/structFGameplayTagContainer.html#a510548b07cda01e26575e69d802dd03c">更多...</a><br /></td></tr>
+<tr class="separator:a510548b07cda01e26575e69d802dd03c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af6944a09befcebc10a11352f0fdf6a8e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#af6944a09befcebc10a11352f0fdf6a8e">Filter</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;OtherContainer, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; TagMatchType, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; OtherTagMatchType) const</td></tr>
+<tr class="memdesc:af6944a09befcebc10a11352f0fdf6a8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a filtered version of this container, as if the container were filtered by matches from the parameter container  <a href="../../db/d48/structFGameplayTagContainer.html#af6944a09befcebc10a11352f0fdf6a8e">更多...</a><br /></td></tr>
+<tr class="separator:af6944a09befcebc10a11352f0fdf6a8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab55751f4c38985608e1ce47f1b147335"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#ab55751f4c38985608e1ce47f1b147335">FilterExact</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;OtherContainer) const</td></tr>
+<tr class="memdesc:ab55751f4c38985608e1ce47f1b147335"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a filtered version of this container, returns all tags that match exactly one in OtherContainer  <a href="../../db/d48/structFGameplayTagContainer.html#ab55751f4c38985608e1ce47f1b147335">更多...</a><br /></td></tr>
+<tr class="separator:ab55751f4c38985608e1ce47f1b147335"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aedb9d28f8134f9bb634bf46b919bea8d"><td class="memItemLeft" align="right" valign="top"><a id="aedb9d28f8134f9bb634bf46b919bea8d" name="aedb9d28f8134f9bb634bf46b919bea8d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>FromExportString</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ExportString)</td></tr>
+<tr class="memdesc:aedb9d28f8134f9bb634bf46b919bea8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets from a ImportText string, used in asset registry <br /></td></tr>
+<tr class="separator:aedb9d28f8134f9bb634bf46b919bea8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5642f624be647f3ccc1a25eba904c9e3"><td class="memItemLeft" align="right" valign="top"><a id="a5642f624be647f3ccc1a25eba904c9e3" name="a5642f624be647f3ccc1a25eba904c9e3"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>GetGameplayTagArray</b> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &gt; &amp;InOutGameplayTags) const</td></tr>
+<tr class="memdesc:a5642f624be647f3ccc1a25eba904c9e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the explicit list of gameplay tags <br /></td></tr>
+<tr class="separator:a5642f624be647f3ccc1a25eba904c9e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61eb51d7d1220343566d425accd90f20"><td class="memItemLeft" align="right" valign="top"><a id="a61eb51d7d1220343566d425accd90f20" name="a61eb51d7d1220343566d425accd90f20"></a>
+<a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetGameplayTagParents</b> () const</td></tr>
+<tr class="memdesc:a61eb51d7d1220343566d425accd90f20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a new container explicitly containing the tags of this container and all of their parent tags <br /></td></tr>
+<tr class="separator:a61eb51d7d1220343566d425accd90f20"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade92b573cd7c8d522eb155b0e8933c70"><td class="memItemLeft" align="right" valign="top">FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#ade92b573cd7c8d522eb155b0e8933c70">HasAll</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;ContainerToCheck) const</td></tr>
+<tr class="memdesc:ade92b573cd7c8d522eb155b0e8933c70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if this container contains ALL of the tags in the specified container, also checks against parent tags {"A.1","B.1"}.HasAll({"A","B"}) will return True, {"A","B"}.HasAll({"A.1","B.1"}) will return False If ContainerToCheck is empty/invalid it will always return True, because there were no failed checks  <a href="../../db/d48/structFGameplayTagContainer.html#ade92b573cd7c8d522eb155b0e8933c70">更多...</a><br /></td></tr>
+<tr class="separator:ade92b573cd7c8d522eb155b0e8933c70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9b2315c9f450af442b7e141b6d61cd9"><td class="memItemLeft" align="right" valign="top">FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#ad9b2315c9f450af442b7e141b6d61cd9">HasAllExact</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;ContainerToCheck) const</td></tr>
+<tr class="memdesc:ad9b2315c9f450af442b7e141b6d61cd9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if this container contains ALL of the tags in the specified container, only allowing exact matches {"A.1","B.1"}.HasAll({"A","B"}) will return False If ContainerToCheck is empty/invalid it will always return True, because there were no failed checks  <a href="../../db/d48/structFGameplayTagContainer.html#ad9b2315c9f450af442b7e141b6d61cd9">更多...</a><br /></td></tr>
+<tr class="separator:ad9b2315c9f450af442b7e141b6d61cd9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ae2e6d3cb7399196eca700d27bffc8d"><td class="memItemLeft" align="right" valign="top">FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a4ae2e6d3cb7399196eca700d27bffc8d">HasAny</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;ContainerToCheck) const</td></tr>
+<tr class="memdesc:a4ae2e6d3cb7399196eca700d27bffc8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if this container contains ANY of the tags in the specified container, also checks against parent tags {"A.1"}.HasAny({"A","B"}) will return True, {"A"}.HasAny({"A.1","B"}) will return False If ContainerToCheck is empty/invalid it will always return False  <a href="../../db/d48/structFGameplayTagContainer.html#a4ae2e6d3cb7399196eca700d27bffc8d">更多...</a><br /></td></tr>
+<tr class="separator:a4ae2e6d3cb7399196eca700d27bffc8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a216bf3faab2fff06b8ead207cacc3aa6"><td class="memItemLeft" align="right" valign="top">FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a216bf3faab2fff06b8ead207cacc3aa6">HasAnyExact</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;ContainerToCheck) const</td></tr>
+<tr class="memdesc:a216bf3faab2fff06b8ead207cacc3aa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if this container contains ANY of the tags in the specified container, only allowing exact matches {"A.1"}.HasAny({"A","B"}) will return False If ContainerToCheck is empty/invalid it will always return False  <a href="../../db/d48/structFGameplayTagContainer.html#a216bf3faab2fff06b8ead207cacc3aa6">更多...</a><br /></td></tr>
+<tr class="separator:a216bf3faab2fff06b8ead207cacc3aa6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae96a50c23e06db5d362cb7912a12fa54"><td class="memItemLeft" align="right" valign="top">FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#ae96a50c23e06db5d362cb7912a12fa54">HasTag</a> (const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;TagToCheck) const</td></tr>
+<tr class="memdesc:ae96a50c23e06db5d362cb7912a12fa54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determine if TagToCheck is present in this container, also checking against parent tags {"A.1"}.HasTag("A") will return True, {"A"}.HasTag("A.1") will return False If TagToCheck is not Valid it will always return False  <a href="../../db/d48/structFGameplayTagContainer.html#ae96a50c23e06db5d362cb7912a12fa54">更多...</a><br /></td></tr>
+<tr class="separator:ae96a50c23e06db5d362cb7912a12fa54"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6e1bb52908c24ccc379fd548159ab678"><td class="memItemLeft" align="right" valign="top">FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a6e1bb52908c24ccc379fd548159ab678">HasTag</a> (<a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> const &amp;TagToCheck, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; TagMatchType, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; TagToCheckMatchType) const</td></tr>
+<tr class="memdesc:a6e1bb52908c24ccc379fd548159ab678"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determine if the container has the specified tag  <a href="../../db/d48/structFGameplayTagContainer.html#a6e1bb52908c24ccc379fd548159ab678">更多...</a><br /></td></tr>
+<tr class="separator:a6e1bb52908c24ccc379fd548159ab678"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5619a714560ed9eb2d5c543bd0352c49"><td class="memItemLeft" align="right" valign="top">FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a5619a714560ed9eb2d5c543bd0352c49">HasTagExact</a> (const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;TagToCheck) const</td></tr>
+<tr class="memdesc:a5619a714560ed9eb2d5c543bd0352c49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determine if TagToCheck is explicitly present in this container, only allowing exact matches {"A.1"}.HasTagExact("A") will return False If TagToCheck is not Valid it will always return False  <a href="../../db/d48/structFGameplayTagContainer.html#a5619a714560ed9eb2d5c543bd0352c49">更多...</a><br /></td></tr>
+<tr class="separator:a5619a714560ed9eb2d5c543bd0352c49"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f0c7f6ba3059b28efabbc4536fb91be"><td class="memItemLeft" align="right" valign="top">FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a5f0c7f6ba3059b28efabbc4536fb91be">HasTagExplicit</a> (<a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> const &amp;TagToCheck) const</td></tr>
+<tr class="memdesc:a5f0c7f6ba3059b28efabbc4536fb91be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determine if the container has the specified tag.  <a href="../../db/d48/structFGameplayTagContainer.html#a5f0c7f6ba3059b28efabbc4536fb91be">更多...</a><br /></td></tr>
+<tr class="separator:a5f0c7f6ba3059b28efabbc4536fb91be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca3c1bab968a442c89f9f23a52799b2e"><td class="memItemLeft" align="right" valign="top"><a id="aca3c1bab968a442c89f9f23a52799b2e" name="aca3c1bab968a442c89f9f23a52799b2e"></a>
+FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasTagFast</b> (<a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> const &amp;TagToCheck, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; TagMatchType, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; TagToCheckMatchType) const</td></tr>
+<tr class="memdesc:aca3c1bab968a442c89f9f23a52799b2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version of above that is called from conditions where you know tag is valid <br /></td></tr>
+<tr class="separator:aca3c1bab968a442c89f9f23a52799b2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afbfa7ae6a20e4142fb26650a2da03cb0"><td class="memItemLeft" align="right" valign="top"><a id="afbfa7ae6a20e4142fb26650a2da03cb0" name="afbfa7ae6a20e4142fb26650a2da03cb0"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ImportTextItem</b> (const TCHAR *&amp;Buffer, int32 PortFlags, <a class="el" href="../../df/def/classUObject.html">UObject</a> *Parent, FOutputDevice *ErrorText)</td></tr>
+<tr class="memdesc:afbfa7ae6a20e4142fb26650a2da03cb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handles fixup after importing from text <br /></td></tr>
+<tr class="separator:afbfa7ae6a20e4142fb26650a2da03cb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac33fe6b9ef47f6e6c3437aa70e8b571a"><td class="memItemLeft" align="right" valign="top"><a id="ac33fe6b9ef47f6e6c3437aa70e8b571a" name="ac33fe6b9ef47f6e6c3437aa70e8b571a"></a>
+FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsEmpty</b> () const</td></tr>
+<tr class="memdesc:ac33fe6b9ef47f6e6c3437aa70e8b571a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if container is empty <br /></td></tr>
+<tr class="separator:ac33fe6b9ef47f6e6c3437aa70e8b571a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a583fda9688f6aa60489fb699fdcf68b8"><td class="memItemLeft" align="right" valign="top"><a id="a583fda9688f6aa60489fb699fdcf68b8" name="a583fda9688f6aa60489fb699fdcf68b8"></a>
+FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsValid</b> () const</td></tr>
+<tr class="memdesc:a583fda9688f6aa60489fb699fdcf68b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether the container has any valid tags <br /></td></tr>
+<tr class="separator:a583fda9688f6aa60489fb699fdcf68b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b3dd59cc2fef3ffa884426ad52fd50c"><td class="memItemLeft" align="right" valign="top">FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a1b3dd59cc2fef3ffa884426ad52fd50c">MatchesAll</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;Other, bool bCountEmptyAsMatch) const</td></tr>
+<tr class="memdesc:a1b3dd59cc2fef3ffa884426ad52fd50c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if this container matches ALL of the tags in the specified container.  <a href="../../db/d48/structFGameplayTagContainer.html#a1b3dd59cc2fef3ffa884426ad52fd50c">更多...</a><br /></td></tr>
+<tr class="separator:a1b3dd59cc2fef3ffa884426ad52fd50c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa6b827fa035d8f89dbdd21a45818e50"><td class="memItemLeft" align="right" valign="top">FORCEINLINE_DEBUGGABLE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#aaa6b827fa035d8f89dbdd21a45818e50">MatchesAny</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;Other, bool bCountEmptyAsMatch) const</td></tr>
+<tr class="memdesc:aaa6b827fa035d8f89dbdd21a45818e50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if this container matches ANY of the tags in the specified container.  <a href="../../db/d48/structFGameplayTagContainer.html#aaa6b827fa035d8f89dbdd21a45818e50">更多...</a><br /></td></tr>
+<tr class="separator:aaa6b827fa035d8f89dbdd21a45818e50"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87459ca58a6c8f2d2a138c43a27197f6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a87459ca58a6c8f2d2a138c43a27197f6">MatchesQuery</a> (const struct <a class="el" href="../../dc/d06/structFGameplayTagQuery.html">FGameplayTagQuery</a> &amp;Query) const</td></tr>
+<tr class="memdesc:a87459ca58a6c8f2d2a138c43a27197f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if this container matches the given query.  <a href="../../db/d48/structFGameplayTagContainer.html#a87459ca58a6c8f2d2a138c43a27197f6">更多...</a><br /></td></tr>
+<tr class="separator:a87459ca58a6c8f2d2a138c43a27197f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71eb22511c1f49969b8190b91bc5b9a4"><td class="memItemLeft" align="right" valign="top"><a id="a71eb22511c1f49969b8190b91bc5b9a4" name="a71eb22511c1f49969b8190b91bc5b9a4"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>NetSerialize</b> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar, class UPackageMap *Map, bool &amp;bOutSuccess)</td></tr>
+<tr class="memdesc:a71eb22511c1f49969b8190b91bc5b9a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Efficient network serialize, takes advantage of the dictionary <br /></td></tr>
+<tr class="separator:a71eb22511c1f49969b8190b91bc5b9a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a77e24e0850a6b6582cd45915296846df"><td class="memItemLeft" align="right" valign="top"><a id="a77e24e0850a6b6582cd45915296846df" name="a77e24e0850a6b6582cd45915296846df"></a>
+FORCEINLINE int32&#160;</td><td class="memItemRight" valign="bottom"><b>Num</b> () const</td></tr>
+<tr class="memdesc:a77e24e0850a6b6582cd45915296846df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of explicitly added tags <br /></td></tr>
+<tr class="separator:a77e24e0850a6b6582cd45915296846df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a12b3ec71f56a357b8899a76332a05be0"><td class="memItemLeft" align="right" valign="top"><a id="a12b3ec71f56a357b8899a76332a05be0" name="a12b3ec71f56a357b8899a76332a05be0"></a>
+<a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (<a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> const &amp;Other)</td></tr>
+<tr class="memdesc:a12b3ec71f56a357b8899a76332a05be0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assignment/Equality operators <br /></td></tr>
+<tr class="separator:a12b3ec71f56a357b8899a76332a05be0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a78ecfa120ee070823a6dc2488d992174"><td class="memItemLeft" align="right" valign="top"><a id="a78ecfa120ee070823a6dc2488d992174" name="a78ecfa120ee070823a6dc2488d992174"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>PostScriptConstruct</b> ()</td></tr>
+<tr class="memdesc:a78ecfa120ee070823a6dc2488d992174"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fill in the ParentTags array and any other transient parameters <br /></td></tr>
+<tr class="separator:a78ecfa120ee070823a6dc2488d992174"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af5f2419f49aa35b852670e25a19f953f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#af5f2419f49aa35b852670e25a19f953f">RemoveTag</a> (const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;TagToRemove, bool bDeferParentTags=false)</td></tr>
+<tr class="memdesc:af5f2419f49aa35b852670e25a19f953f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tag to remove from the container  <a href="../../db/d48/structFGameplayTagContainer.html#af5f2419f49aa35b852670e25a19f953f">更多...</a><br /></td></tr>
+<tr class="separator:af5f2419f49aa35b852670e25a19f953f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab7074ffe349e44102860221a17b5929e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#ab7074ffe349e44102860221a17b5929e">RemoveTags</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;TagsToRemove)</td></tr>
+<tr class="memdesc:ab7074ffe349e44102860221a17b5929e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all tags in TagsToRemove from this container  <a href="../../db/d48/structFGameplayTagContainer.html#ab7074ffe349e44102860221a17b5929e">更多...</a><br /></td></tr>
+<tr class="separator:ab7074ffe349e44102860221a17b5929e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3eb739a3bbc1989216d2bc4ec99da96b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a3eb739a3bbc1989216d2bc4ec99da96b">Reset</a> (int32 Slack=0)</td></tr>
+<tr class="memdesc:a3eb739a3bbc1989216d2bc4ec99da96b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all tags from the container.  <a href="../../db/d48/structFGameplayTagContainer.html#a3eb739a3bbc1989216d2bc4ec99da96b">更多...</a><br /></td></tr>
+<tr class="separator:a3eb739a3bbc1989216d2bc4ec99da96b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a969ce71af9abe117f6a87bdfd895ffab"><td class="memItemLeft" align="right" valign="top"><a id="a969ce71af9abe117f6a87bdfd895ffab" name="a969ce71af9abe117f6a87bdfd895ffab"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>Serialize</b> (<a class="el" href="../../d0/dfd/classFStructuredArchiveSlot.html">FStructuredArchive::FSlot</a> Slot)</td></tr>
+<tr class="memdesc:a969ce71af9abe117f6a87bdfd895ffab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serialize the tag container <br /></td></tr>
+<tr class="separator:a969ce71af9abe117f6a87bdfd895ffab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e647ce2d98fc47b2865d7a3354234b9"><td class="memItemLeft" align="right" valign="top"><a id="a8e647ce2d98fc47b2865d7a3354234b9" name="a8e647ce2d98fc47b2865d7a3354234b9"></a>
+FText&#160;</td><td class="memItemRight" valign="bottom"><b>ToMatchingText</b> (EGameplayContainerMatchType MatchType, bool bInvertCondition) const</td></tr>
+<tr class="memdesc:a8e647ce2d98fc47b2865d7a3354234b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns human readable description of what match is being looked for on the readable tag list. <br /></td></tr>
+<tr class="separator:a8e647ce2d98fc47b2865d7a3354234b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a520424395de7a4bde5ca1436faf5db62"><td class="memItemLeft" align="right" valign="top"><a id="a520424395de7a4bde5ca1436faf5db62" name="a520424395de7a4bde5ca1436faf5db62"></a>
+<a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ToString</b> () const</td></tr>
+<tr class="memdesc:a520424395de7a4bde5ca1436faf5db62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns string version of container in ImportText format <br /></td></tr>
+<tr class="separator:a520424395de7a4bde5ca1436faf5db62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8cbc7025b5675e9c28942c8b4d2aac7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#aa8cbc7025b5675e9c28942c8b4d2aac7">ToStringSimple</a> (bool bQuoted=false) const</td></tr>
+<tr class="memdesc:aa8cbc7025b5675e9c28942c8b4d2aac7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns abbreviated human readable Tag list without parens or property names.  <a href="../../db/d48/structFGameplayTagContainer.html#aa8cbc7025b5675e9c28942c8b4d2aac7">更多...</a><br /></td></tr>
+<tr class="separator:aa8cbc7025b5675e9c28942c8b4d2aac7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec02e2219403dde719e575efc93bfcd3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#aec02e2219403dde719e575efc93bfcd3">ToStringsMaxLen</a> (int32 MaxLen) const</td></tr>
+<tr class="memdesc:aec02e2219403dde719e575efc93bfcd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns abbreviated human readable Tag list without parens or property names, but will limit each string to specified len.  <a href="../../db/d48/structFGameplayTagContainer.html#aec02e2219403dde719e575efc93bfcd3">更多...</a><br /></td></tr>
+<tr class="separator:aec02e2219403dde719e575efc93bfcd3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:ace147789927b4adb9828bd8c3f20e119"><td class="memTemplParams" colspan="2"><a id="ace147789927b4adb9828bd8c3f20e119" name="ace147789927b4adb9828bd8c3f20e119"></a>
+template&lt;class AllocatorType &gt; </td></tr>
+<tr class="memitem:ace147789927b4adb9828bd8c3f20e119"><td class="memTemplItemLeft" align="right" valign="top">static <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><b>CreateFromArray</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a>, AllocatorType &gt; &amp;SourceTags)</td></tr>
+<tr class="memdesc:ace147789927b4adb9828bd8c3f20e119"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a container from an array of tags, this is more efficient than adding them all individually <br /></td></tr>
+<tr class="separator:ace147789927b4adb9828bd8c3f20e119"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静态 Public 属性</h2></td></tr>
+<tr class="memitem:a18cf246d0d249b95a174ab631a5f9eed"><td class="memItemLeft" align="right" valign="top"><a id="a18cf246d0d249b95a174ab631a5f9eed" name="a18cf246d0d249b95a174ab631a5f9eed"></a>
+static const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a>&#160;</td><td class="memItemRight" valign="bottom"><b>EmptyContainer</b></td></tr>
+<tr class="memdesc:a18cf246d0d249b95a174ab631a5f9eed"><td class="mdescLeft">&#160;</td><td class="mdescRight">An empty Gameplay Tag Container <br /></td></tr>
+<tr class="separator:a18cf246d0d249b95a174ab631a5f9eed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a705071da5ddd38b5900b418e44bfbf26"><td class="memItemLeft" align="right" valign="top"><a id="a705071da5ddd38b5900b418e44bfbf26" name="a705071da5ddd38b5900b418e44bfbf26"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddParentsForTag</b> (const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;Tag)</td></tr>
+<tr class="memdesc:a705071da5ddd38b5900b418e44bfbf26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds parent tags for a single tag <br /></td></tr>
+<tr class="separator:a705071da5ddd38b5900b418e44bfbf26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9690e3a1be8b1248f5e6700e4281e25b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a9690e3a1be8b1248f5e6700e4281e25b">DoesTagContainerMatchComplex</a> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;OtherContainer, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; TagMatchType, <a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt; OtherTagMatchType, EGameplayContainerMatchType ContainerMatchType) const</td></tr>
+<tr class="memdesc:a9690e3a1be8b1248f5e6700e4281e25b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the tags in this container match the tags in OtherContainer for the specified matching types.  <a href="../../db/d48/structFGameplayTagContainer.html#a9690e3a1be8b1248f5e6700e4281e25b">更多...</a><br /></td></tr>
+<tr class="separator:a9690e3a1be8b1248f5e6700e4281e25b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee442eaac7645baad26018787f8c3b9c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#aee442eaac7645baad26018787f8c3b9c">RemoveTagByExplicitName</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;TagName)</td></tr>
+<tr class="memdesc:aee442eaac7645baad26018787f8c3b9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">If a Tag with the specified tag name explicitly exists, it will remove that tag and return true.  <a href="../../db/d48/structFGameplayTagContainer.html#aee442eaac7645baad26018787f8c3b9c">更多...</a><br /></td></tr>
+<tr class="separator:aee442eaac7645baad26018787f8c3b9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:af081d0563cbfd94052fec8ca096943c4"><td class="memItemLeft" align="right" valign="top"><a id="af081d0563cbfd94052fec8ca096943c4" name="af081d0563cbfd94052fec8ca096943c4"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GameplayTags</b></td></tr>
+<tr class="memdesc:af081d0563cbfd94052fec8ca096943c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Array of gameplay tags <br /></td></tr>
+<tr class="separator:af081d0563cbfd94052fec8ca096943c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2d481f93a86eb5d6fb3b08d97584a706"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d48/structFGameplayTagContainer.html#a2d481f93a86eb5d6fb3b08d97584a706">ParentTags</a></td></tr>
+<tr class="memdesc:a2d481f93a86eb5d6fb3b08d97584a706"><td class="mdescLeft">&#160;</td><td class="mdescRight">Array of expanded parent tags, in addition to GameplayTags.  <a href="../../db/d48/structFGameplayTagContainer.html#a2d481f93a86eb5d6fb3b08d97584a706">更多...</a><br /></td></tr>
+<tr class="separator:a2d481f93a86eb5d6fb3b08d97584a706"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:a75e1b7295b60ebb29debdbae5cf2ff57"><td class="memItemLeft" align="right" valign="top"><a id="a75e1b7295b60ebb29debdbae5cf2ff57" name="a75e1b7295b60ebb29debdbae5cf2ff57"></a>
+FORCEINLINE friend <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &gt;<a class="el" href="../../d4/d2c/classTIndexedContainerIterator.html">::TConstIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>begin</b> (const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;Array)</td></tr>
+<tr class="memdesc:a75e1b7295b60ebb29debdbae5cf2ff57"><td class="mdescLeft">&#160;</td><td class="mdescRight">DO NOT USE DIRECTLY STL-like iterators to enable range-based for loop support. <br /></td></tr>
+<tr class="separator:a75e1b7295b60ebb29debdbae5cf2ff57"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25d899696bbce04eeda421baf034f53e"><td class="memItemLeft" align="right" valign="top"><a id="a25d899696bbce04eeda421baf034f53e" name="a25d899696bbce04eeda421baf034f53e"></a>
+struct&#160;</td><td class="memItemRight" valign="bottom"><b>FGameplayTag</b></td></tr>
+<tr class="separator:a25d899696bbce04eeda421baf034f53e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ed27b5de7376609d3c01ca3c5acd3b9"><td class="memItemLeft" align="right" valign="top"><a id="a5ed27b5de7376609d3c01ca3c5acd3b9" name="a5ed27b5de7376609d3c01ca3c5acd3b9"></a>
+struct&#160;</td><td class="memItemRight" valign="bottom"><b>FGameplayTagNode</b></td></tr>
+<tr class="separator:a5ed27b5de7376609d3c01ca3c5acd3b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a59af42f26a59521fb4016b73e0ac3fc9"><td class="memItemLeft" align="right" valign="top"><a id="a59af42f26a59521fb4016b73e0ac3fc9" name="a59af42f26a59521fb4016b73e0ac3fc9"></a>
+struct&#160;</td><td class="memItemRight" valign="bottom"><b>FGameplayTagQuery</b></td></tr>
+<tr class="separator:a59af42f26a59521fb4016b73e0ac3fc9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adabaab4f07661b2a51001ddf6bde31f3"><td class="memItemLeft" align="right" valign="top"><a id="adabaab4f07661b2a51001ddf6bde31f3" name="adabaab4f07661b2a51001ddf6bde31f3"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>UGameplayTagsManager</b></td></tr>
+<tr class="separator:adabaab4f07661b2a51001ddf6bde31f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A Tag Container holds a collection of FGameplayTags, tags are included explicitly by adding them, and implicitly from adding child tags </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a74c2e2193b57ed2c70861dac350330c5" name="a74c2e2193b57ed2c70861dac350330c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74c2e2193b57ed2c70861dac350330c5">&#9670;&#160;</a></span>AddLeafTag()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FGameplayTagContainer::AddLeafTag </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;&#160;</td>
+          <td class="paramname"><em>TagToAdd</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds a tag to the container and removes any direct parents, wont add if child already exists </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Tag</td><td>The tag to try and add to this container</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if tag was added </dd></dl>
+
+</div>
+</div>
+<a id="a8c13d7a60d5b1f1d571305a1420e09b9" name="a8c13d7a60d5b1f1d571305a1420e09b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c13d7a60d5b1f1d571305a1420e09b9">&#9670;&#160;</a></span>AddTag()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FGameplayTagContainer::AddTag </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;&#160;</td>
+          <td class="paramname"><em>TagToAdd</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Add the specified tag to the container </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TagToAdd</td><td>Tag to add to the container </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9a75388c79813c328e9b3c700bf1477b" name="a9a75388c79813c328e9b3c700bf1477b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a75388c79813c328e9b3c700bf1477b">&#9670;&#160;</a></span>AddTagFast()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FGameplayTagContainer::AddTagFast </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;&#160;</td>
+          <td class="paramname"><em>TagToAdd</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Add the specified tag to the container without checking for uniqueness </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TagToAdd</td><td>Tag to add to the container</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Useful when building container from another data struct (<a class="el" href="../../d8/da9/classTMap.html" title="A TMapBase specialization that only allows a single value associated with each key.">TMap</a> for example) </p>
+
+</div>
+</div>
+<a id="ad1b584f695bcb8305c4b14b9a1f20959" name="ad1b584f695bcb8305c4b14b9a1f20959"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1b584f695bcb8305c4b14b9a1f20959">&#9670;&#160;</a></span>AppendMatchingTags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FGameplayTagContainer::AppendMatchingTags </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> const &amp;&#160;</td>
+          <td class="paramname"><em>OtherA</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> const &amp;&#160;</td>
+          <td class="paramname"><em>OtherB</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds all the tags that match between the two specified containers to this container. </p>
+<p >WARNING: This matches any parent tag in A, not just exact matches! So while this should be the union of the container this is called on with the intersection of OtherA and OtherB, it's not exactly that. Since OtherB matches against its parents, any tag in OtherA which has a parent match with a parent of OtherB will count. For example, if OtherA has Color.Green and OtherB has Color.Red, that will count as a match due to the Color parent match! If you want an exact match, you need to call A.FilterExact(B) (above) to get the intersection of A with B. If you need the disjunctive union (the union of two sets minus their intersection), use AppendTags to create Union, FilterExact to create Intersection, and then call Union.RemoveTags(Intersection).</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OtherA</td><td>TagContainer that has the matching tags you want to add to this container, these tags have their parents expanded </td></tr>
+    <tr><td class="paramname">OtherB</td><td>TagContainer used to check for matching tags. If the tag matches on any parent, it counts as a match. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1b3ec22d65fa0bbd08e6b3b811f0d0a9" name="a1b3ec22d65fa0bbd08e6b3b811f0d0a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b3ec22d65fa0bbd08e6b3b811f0d0a9">&#9670;&#160;</a></span>AppendTags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FGameplayTagContainer::AppendTags </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> const &amp;&#160;</td>
+          <td class="paramname"><em>Other</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds all the tags from one container to this container NOTE: From set theory, this effectively is the union of the container this is called on with Other. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Other</td><td>TagContainer that has the tags you want to add to this container </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0adc71cee3597851f5d5fca5020b653a" name="a0adc71cee3597851f5d5fca5020b653a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0adc71cee3597851f5d5fca5020b653a">&#9670;&#160;</a></span>ComplexHasTag()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FGameplayTagContainer::ComplexHasTag </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> const &amp;&#160;</td>
+          <td class="paramname"><em>TagToCheck</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt;&#160;</td>
+          <td class="paramname"><em>TagMatchType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt;&#160;</td>
+          <td class="paramname"><em>TagToCheckMatchType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Determine if the container has the specified tag </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TagToCheck</td><td>Tag to check if it is present in the container </td></tr>
+    <tr><td class="paramname">TagMatchType</td><td>Type of match to use for the tags in this container </td></tr>
+    <tr><td class="paramname">TagToCheckMatchType</td><td>Type of match to use for the TagToCheck Param</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the tag is in the container, false if it is not </dd></dl>
+
+</div>
+</div>
+<a id="a587b42f22ebc486e299f1a1ecfb64d1e" name="a587b42f22ebc486e299f1a1ecfb64d1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a587b42f22ebc486e299f1a1ecfb64d1e">&#9670;&#160;</a></span>DoesTagContainerMatch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE_DEBUGGABLE bool FGameplayTagContainer::DoesTagContainerMatch </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>OtherContainer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt;&#160;</td>
+          <td class="paramname"><em>TagMatchType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt;&#160;</td>
+          <td class="paramname"><em>OtherTagMatchType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EGameplayContainerMatchType&#160;</td>
+          <td class="paramname"><em>ContainerMatchType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns true if the tags in this container match the tags in OtherContainer for the specified matching types. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OtherContainer</td><td>The Container to filter against </td></tr>
+    <tr><td class="paramname">TagMatchType</td><td>Type of match to use for the tags in this container </td></tr>
+    <tr><td class="paramname">OtherTagMatchType</td><td>Type of match to use for the tags in the OtherContainer param </td></tr>
+    <tr><td class="paramname">ContainerMatchType</td><td>Type of match to use for filtering</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns true if ContainerMatchType is Any and any of the tags in OtherContainer match the tags in this or ContainerMatchType is All and all of the tags in OtherContainer match at least one tag in this. Returns false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a9690e3a1be8b1248f5e6700e4281e25b" name="a9690e3a1be8b1248f5e6700e4281e25b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9690e3a1be8b1248f5e6700e4281e25b">&#9670;&#160;</a></span>DoesTagContainerMatchComplex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FGameplayTagContainer::DoesTagContainerMatchComplex </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>OtherContainer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt;&#160;</td>
+          <td class="paramname"><em>TagMatchType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt;&#160;</td>
+          <td class="paramname"><em>OtherTagMatchType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EGameplayContainerMatchType&#160;</td>
+          <td class="paramname"><em>ContainerMatchType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns true if the tags in this container match the tags in OtherContainer for the specified matching types. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OtherContainer</td><td>The Container to filter against </td></tr>
+    <tr><td class="paramname">TagMatchType</td><td>Type of match to use for the tags in this container </td></tr>
+    <tr><td class="paramname">OtherTagMatchType</td><td>Type of match to use for the tags in the OtherContainer param </td></tr>
+    <tr><td class="paramname">ContainerMatchType</td><td>Type of match to use for filtering</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns true if ContainerMatchType is Any and any of the tags in OtherContainer match the tags in this or ContainerMatchType is All and all of the tags in OtherContainer match at least one tag in this. Returns false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a510548b07cda01e26575e69d802dd03c" name="a510548b07cda01e26575e69d802dd03c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a510548b07cda01e26575e69d802dd03c">&#9670;&#160;</a></span>Filter() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> FGameplayTagContainer::Filter </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>OtherContainer</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a filtered version of this container, returns all tags that match against any of the tags in OtherContainer, expanding parents </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OtherContainer</td><td>The Container to filter against</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A <a class="el" href="../../db/d48/structFGameplayTagContainer.html" title="A Tag Container holds a collection of FGameplayTags, tags are included explicitly by adding them,...">FGameplayTagContainer</a> containing the filtered tags </dd></dl>
+
+</div>
+</div>
+<a id="af6944a09befcebc10a11352f0fdf6a8e" name="af6944a09befcebc10a11352f0fdf6a8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6944a09befcebc10a11352f0fdf6a8e">&#9670;&#160;</a></span>Filter() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> FGameplayTagContainer::Filter </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>OtherContainer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt;&#160;</td>
+          <td class="paramname"><em>TagMatchType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt;&#160;</td>
+          <td class="paramname"><em>OtherTagMatchType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a filtered version of this container, as if the container were filtered by matches from the parameter container </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OtherContainer</td><td>The Container to filter against </td></tr>
+    <tr><td class="paramname">TagMatchType</td><td>Type of match to use for the tags in this container </td></tr>
+    <tr><td class="paramname">OtherTagMatchType</td><td>Type of match to use for the tags in the OtherContainer param</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A <a class="el" href="../../db/d48/structFGameplayTagContainer.html" title="A Tag Container holds a collection of FGameplayTags, tags are included explicitly by adding them,...">FGameplayTagContainer</a> containing the filtered tags </dd></dl>
+
+</div>
+</div>
+<a id="ab55751f4c38985608e1ce47f1b147335" name="ab55751f4c38985608e1ce47f1b147335"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab55751f4c38985608e1ce47f1b147335">&#9670;&#160;</a></span>FilterExact()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> FGameplayTagContainer::FilterExact </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>OtherContainer</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a filtered version of this container, returns all tags that match exactly one in OtherContainer </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OtherContainer</td><td>The Container to filter against</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A <a class="el" href="../../db/d48/structFGameplayTagContainer.html" title="A Tag Container holds a collection of FGameplayTags, tags are included explicitly by adding them,...">FGameplayTagContainer</a> containing the filtered tags </dd></dl>
+
+</div>
+</div>
+<a id="ade92b573cd7c8d522eb155b0e8933c70" name="ade92b573cd7c8d522eb155b0e8933c70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade92b573cd7c8d522eb155b0e8933c70">&#9670;&#160;</a></span>HasAll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE_DEBUGGABLE bool FGameplayTagContainer::HasAll </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>ContainerToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if this container contains ALL of the tags in the specified container, also checks against parent tags {"A.1","B.1"}.HasAll({"A","B"}) will return True, {"A","B"}.HasAll({"A.1","B.1"}) will return False If ContainerToCheck is empty/invalid it will always return True, because there were no failed checks </p>
+<dl class="section return"><dt>返回</dt><dd>True if this container has ALL of the tags of in ContainerToCheck, including if ContainerToCheck is empty </dd></dl>
+
+</div>
+</div>
+<a id="ad9b2315c9f450af442b7e141b6d61cd9" name="ad9b2315c9f450af442b7e141b6d61cd9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9b2315c9f450af442b7e141b6d61cd9">&#9670;&#160;</a></span>HasAllExact()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE_DEBUGGABLE bool FGameplayTagContainer::HasAllExact </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>ContainerToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if this container contains ALL of the tags in the specified container, only allowing exact matches {"A.1","B.1"}.HasAll({"A","B"}) will return False If ContainerToCheck is empty/invalid it will always return True, because there were no failed checks </p>
+<dl class="section return"><dt>返回</dt><dd>True if this container has ALL of the tags of in ContainerToCheck, including if ContainerToCheck is empty </dd></dl>
+
+</div>
+</div>
+<a id="a4ae2e6d3cb7399196eca700d27bffc8d" name="a4ae2e6d3cb7399196eca700d27bffc8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ae2e6d3cb7399196eca700d27bffc8d">&#9670;&#160;</a></span>HasAny()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE_DEBUGGABLE bool FGameplayTagContainer::HasAny </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>ContainerToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if this container contains ANY of the tags in the specified container, also checks against parent tags {"A.1"}.HasAny({"A","B"}) will return True, {"A"}.HasAny({"A.1","B"}) will return False If ContainerToCheck is empty/invalid it will always return False </p>
+<dl class="section return"><dt>返回</dt><dd>True if this container has ANY of the tags of in ContainerToCheck </dd></dl>
+
+</div>
+</div>
+<a id="a216bf3faab2fff06b8ead207cacc3aa6" name="a216bf3faab2fff06b8ead207cacc3aa6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a216bf3faab2fff06b8ead207cacc3aa6">&#9670;&#160;</a></span>HasAnyExact()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE_DEBUGGABLE bool FGameplayTagContainer::HasAnyExact </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>ContainerToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if this container contains ANY of the tags in the specified container, only allowing exact matches {"A.1"}.HasAny({"A","B"}) will return False If ContainerToCheck is empty/invalid it will always return False </p>
+<dl class="section return"><dt>返回</dt><dd>True if this container has ANY of the tags of in ContainerToCheck </dd></dl>
+
+</div>
+</div>
+<a id="ae96a50c23e06db5d362cb7912a12fa54" name="ae96a50c23e06db5d362cb7912a12fa54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae96a50c23e06db5d362cb7912a12fa54">&#9670;&#160;</a></span>HasTag() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE_DEBUGGABLE bool FGameplayTagContainer::HasTag </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;&#160;</td>
+          <td class="paramname"><em>TagToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Determine if TagToCheck is present in this container, also checking against parent tags {"A.1"}.HasTag("A") will return True, {"A"}.HasTag("A.1") will return False If TagToCheck is not Valid it will always return False </p>
+<dl class="section return"><dt>返回</dt><dd>True if TagToCheck is in this container, false if it is not </dd></dl>
+
+</div>
+</div>
+<a id="a6e1bb52908c24ccc379fd548159ab678" name="a6e1bb52908c24ccc379fd548159ab678"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e1bb52908c24ccc379fd548159ab678">&#9670;&#160;</a></span>HasTag() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE_DEBUGGABLE bool FGameplayTagContainer::HasTag </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> const &amp;&#160;</td>
+          <td class="paramname"><em>TagToCheck</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt;&#160;</td>
+          <td class="paramname"><em>TagMatchType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EGameplayTagMatchType::Type &gt;&#160;</td>
+          <td class="paramname"><em>TagToCheckMatchType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Determine if the container has the specified tag </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TagToCheck</td><td>Tag to check if it is present in the container </td></tr>
+    <tr><td class="paramname">TagMatchType</td><td>Type of match to use for the tags in this container </td></tr>
+    <tr><td class="paramname">TagToCheckMatchType</td><td>Type of match to use for the TagToCheck Param</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the tag is in the container, false if it is not </dd></dl>
+
+</div>
+</div>
+<a id="a5619a714560ed9eb2d5c543bd0352c49" name="a5619a714560ed9eb2d5c543bd0352c49"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5619a714560ed9eb2d5c543bd0352c49">&#9670;&#160;</a></span>HasTagExact()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE_DEBUGGABLE bool FGameplayTagContainer::HasTagExact </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;&#160;</td>
+          <td class="paramname"><em>TagToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Determine if TagToCheck is explicitly present in this container, only allowing exact matches {"A.1"}.HasTagExact("A") will return False If TagToCheck is not Valid it will always return False </p>
+<dl class="section return"><dt>返回</dt><dd>True if TagToCheck is in this container, false if it is not </dd></dl>
+
+</div>
+</div>
+<a id="a5f0c7f6ba3059b28efabbc4536fb91be" name="a5f0c7f6ba3059b28efabbc4536fb91be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f0c7f6ba3059b28efabbc4536fb91be">&#9670;&#160;</a></span>HasTagExplicit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE_DEBUGGABLE bool FGameplayTagContainer::HasTagExplicit </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> const &amp;&#160;</td>
+          <td class="paramname"><em>TagToCheck</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Determine if the container has the specified tag. </p>
+<p >This forces an explicit match. This function exists for convenience and brevity. We do not wish to use default values for <a class="el" href="../../db/d48/structFGameplayTagContainer.html#ae96a50c23e06db5d362cb7912a12fa54" title="Determine if TagToCheck is present in this container, also checking against parent tags {&quot;A....">HasTag</a> match type parameters, to avoid confusion on what the default behavior is. (E.g., we want people to think and use the right match type).</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TagToCheck</td><td>Tag to check if it is present in the container</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the tag is in the container, false if it is not </dd></dl>
+
+</div>
+</div>
+<a id="a1b3dd59cc2fef3ffa884426ad52fd50c" name="a1b3dd59cc2fef3ffa884426ad52fd50c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b3dd59cc2fef3ffa884426ad52fd50c">&#9670;&#160;</a></span>MatchesAll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE_DEBUGGABLE bool FGameplayTagContainer::MatchesAll </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>Other</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bCountEmptyAsMatch</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if this container matches ALL of the tags in the specified container. </p>
+<p >Performs matching by expanding this container out to include its parent tags.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Other</td><td>Container we are checking against </td></tr>
+    <tr><td class="paramname">bCountEmptyAsMatch</td><td>If true, the parameter tag container will count as matching even if it's empty</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if this container has ALL the tags of the passed in container </dd></dl>
+
+</div>
+</div>
+<a id="aaa6b827fa035d8f89dbdd21a45818e50" name="aaa6b827fa035d8f89dbdd21a45818e50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa6b827fa035d8f89dbdd21a45818e50">&#9670;&#160;</a></span>MatchesAny()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE_DEBUGGABLE bool FGameplayTagContainer::MatchesAny </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>Other</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bCountEmptyAsMatch</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if this container matches ANY of the tags in the specified container. </p>
+<p >Performs matching by expanding this container out to include its parent tags.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Other</td><td>Container we are checking against </td></tr>
+    <tr><td class="paramname">bCountEmptyAsMatch</td><td>If true, the parameter tag container will count as matching even if it's empty</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if this container has ANY the tags of the passed in container </dd></dl>
+
+</div>
+</div>
+<a id="a87459ca58a6c8f2d2a138c43a27197f6" name="a87459ca58a6c8f2d2a138c43a27197f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87459ca58a6c8f2d2a138c43a27197f6">&#9670;&#160;</a></span>MatchesQuery()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FGameplayTagContainer::MatchesQuery </td>
+          <td>(</td>
+          <td class="paramtype">const struct <a class="el" href="../../dc/d06/structFGameplayTagQuery.html">FGameplayTagQuery</a> &amp;&#160;</td>
+          <td class="paramname"><em>Query</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks if this container matches the given query. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Query</td><td>Query we are checking against</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if this container matches the query, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="af5f2419f49aa35b852670e25a19f953f" name="af5f2419f49aa35b852670e25a19f953f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5f2419f49aa35b852670e25a19f953f">&#9670;&#160;</a></span>RemoveTag()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FGameplayTagContainer::RemoveTag </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a> &amp;&#160;</td>
+          <td class="paramname"><em>TagToRemove</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bDeferParentTags</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tag to remove from the container </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TagToRemove</td><td>Tag to remove from the container </td></tr>
+    <tr><td class="paramname">bDeferParentTags</td><td>Skip calling FillParentTags for performance (must be handled by calling code) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aee442eaac7645baad26018787f8c3b9c" name="aee442eaac7645baad26018787f8c3b9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee442eaac7645baad26018787f8c3b9c">&#9670;&#160;</a></span>RemoveTagByExplicitName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FGameplayTagContainer::RemoveTagByExplicitName </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>TagName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>If a Tag with the specified tag name explicitly exists, it will remove that tag and return true. </p>
+<p >Otherwise, it returns false. It does NOT check the TagName for validity (i.e. the tag could be obsolete and so not exist in the table). It also does NOT check parents (because it cannot do so for a tag that isn't in the table). NOTE: This function should ONLY ever be used by GameplayTagsManager when redirecting tags. Do NOT make this function public! </p>
+
+</div>
+</div>
+<a id="ab7074ffe349e44102860221a17b5929e" name="ab7074ffe349e44102860221a17b5929e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7074ffe349e44102860221a17b5929e">&#9670;&#160;</a></span>RemoveTags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FGameplayTagContainer::RemoveTags </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d48/structFGameplayTagContainer.html">FGameplayTagContainer</a> &amp;&#160;</td>
+          <td class="paramname"><em>TagsToRemove</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes all tags in TagsToRemove from this container </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TagsToRemove</td><td>Tags to remove from the container </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a3eb739a3bbc1989216d2bc4ec99da96b" name="a3eb739a3bbc1989216d2bc4ec99da96b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3eb739a3bbc1989216d2bc4ec99da96b">&#9670;&#160;</a></span>Reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FGameplayTagContainer::Reset </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Slack</em> = <code>0</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove all tags from the container. </p>
+<p >Will maintain slack by default </p>
+
+</div>
+</div>
+<a id="aa8cbc7025b5675e9c28942c8b4d2aac7" name="aa8cbc7025b5675e9c28942c8b4d2aac7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8cbc7025b5675e9c28942c8b4d2aac7">&#9670;&#160;</a></span>ToStringSimple()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../df/dc0/classFString.html">FString</a> FGameplayTagContainer::ToStringSimple </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bQuoted</em> = <code>false</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns abbreviated human readable Tag list without parens or property names. </p>
+<p >If bQuoted is true it will quote each tag </p>
+
+</div>
+</div>
+<a id="aec02e2219403dde719e575efc93bfcd3" name="aec02e2219403dde719e575efc93bfcd3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec02e2219403dde719e575efc93bfcd3">&#9670;&#160;</a></span>ToStringsMaxLen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; FGameplayTagContainer::ToStringsMaxLen </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>MaxLen</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns abbreviated human readable Tag list without parens or property names, but will limit each string to specified len. </p>
+<p >This is to get around output restrictions </p>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a2d481f93a86eb5d6fb3b08d97584a706" name="a2d481f93a86eb5d6fb3b08d97584a706"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d481f93a86eb5d6fb3b08d97584a706">&#9670;&#160;</a></span>ParentTags</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt;<a class="el" href="../../d0/dc3/structFGameplayTag.html">FGameplayTag</a>&gt; FGameplayTagContainer::ParentTags</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Array of expanded parent tags, in addition to GameplayTags. </p>
+<p >Used to accelerate parent searches. May contain duplicates in some cases </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>GameplayTagContainer.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FStreamingWaveData结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../d9/d7e/structFStreamingWaveData-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FStreamingWaveData结构体 参考<span class="mlabels"><span class="mlabel">final</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Contains everything that will be needed by a SoundWave that's streaming in data  
+ <a href="../../df/df3/structFStreamingWaveData.html#details">更多...</a></p>
+
+<p><code>#include &lt;AudioStreaming.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ad03d290b333777b51f210fc1d69006a7"><td class="memItemLeft" align="right" valign="top"><a id="ad03d290b333777b51f210fc1d69006a7" name="ad03d290b333777b51f210fc1d69006a7"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>BeginPendingRequests</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint32 &gt; &amp;IndicesToLoad, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint32 &gt; &amp;IndicesToFree)</td></tr>
+<tr class="memdesc:ad03d290b333777b51f210fc1d69006a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Kicks off any pending requests <br /></td></tr>
+<tr class="separator:ad03d290b333777b51f210fc1d69006a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e8ba0076af720166a803ecd97bf0cd7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df3/structFStreamingWaveData.html#a8e8ba0076af720166a803ecd97bf0cd7">BlockTillAllRequestsFinished</a> (float TimeLimit=0.0f)</td></tr>
+<tr class="memdesc:a8e8ba0076af720166a803ecd97bf0cd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blocks till all pending requests are fulfilled.  <a href="../../df/df3/structFStreamingWaveData.html#a8e8ba0076af720166a803ecd97bf0cd7">更多...</a><br /></td></tr>
+<tr class="separator:a8e8ba0076af720166a803ecd97bf0cd7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af49a988cdcab642c20b9f60be8e70b64"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df3/structFStreamingWaveData.html#af49a988cdcab642c20b9f60be8e70b64">HasPendingRequests</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint32 &gt; &amp;IndicesToLoad, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint32 &gt; &amp;IndicesToFree) const</td></tr>
+<tr class="memdesc:af49a988cdcab642c20b9f60be8e70b64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the requested chunk indices differ from those loaded  <a href="../../df/df3/structFStreamingWaveData.html#af49a988cdcab642c20b9f60be8e70b64">更多...</a><br /></td></tr>
+<tr class="separator:af49a988cdcab642c20b9f60be8e70b64"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a105da72ce2bd620d05bb3e57ed2d07dc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df3/structFStreamingWaveData.html#a105da72ce2bd620d05bb3e57ed2d07dc">Initialize</a> (USoundWave *<a class="el" href="../../df/df3/structFStreamingWaveData.html#af5d8be6bfccf0698665d1c6ed982ae7c">SoundWave</a>, <a class="el" href="../../d1/df6/structFLegacyAudioStreamingManager.html">FLegacyAudioStreamingManager</a> *InStreamingManager)</td></tr>
+<tr class="memdesc:a105da72ce2bd620d05bb3e57ed2d07dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets up the streaming wave data and loads the first chunk of audio for instant play  <a href="../../df/df3/structFStreamingWaveData.html#a105da72ce2bd620d05bb3e57ed2d07dc">更多...</a><br /></td></tr>
+<tr class="separator:a105da72ce2bd620d05bb3e57ed2d07dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abba2a60b5580c4339cc4d0f57838642c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df3/structFStreamingWaveData.html#abba2a60b5580c4339cc4d0f57838642c">UpdateChunkRequests</a> (<a class="el" href="../../d0/d1b/structFWaveRequest.html">FWaveRequest</a> &amp;InWaveRequest)</td></tr>
+<tr class="memdesc:abba2a60b5580c4339cc4d0f57838642c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells the SoundWave which chunks are currently required so that it can start loading any needed  <a href="../../df/df3/structFStreamingWaveData.html#abba2a60b5580c4339cc4d0f57838642c">更多...</a><br /></td></tr>
+<tr class="separator:abba2a60b5580c4339cc4d0f57838642c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88cae9cf096130cf6a180f8fea936d35"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/df3/structFStreamingWaveData.html#a88cae9cf096130cf6a180f8fea936d35">UpdateStreamingStatus</a> ()</td></tr>
+<tr class="memdesc:a88cae9cf096130cf6a180f8fea936d35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the streaming status of the sound wave and performs finalization when appropriate.  <a href="../../df/df3/structFStreamingWaveData.html#a88cae9cf096130cf6a180f8fea936d35">更多...</a><br /></td></tr>
+<tr class="separator:a88cae9cf096130cf6a180f8fea936d35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:a3f356254c1681c12856a141b7791efd8"><td class="memItemLeft" align="right" valign="top"><a id="a3f356254c1681c12856a141b7791efd8" name="a3f356254c1681c12856a141b7791efd8"></a>
+<a class="el" href="../../d1/df6/structFLegacyAudioStreamingManager.html">FLegacyAudioStreamingManager</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>AudioStreamingManager</b></td></tr>
+<tr class="memdesc:a3f356254c1681c12856a141b7791efd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ptr to owning audio streaming manager. <br /></td></tr>
+<tr class="separator:a3f356254c1681c12856a141b7791efd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a08a1a168058e1d070c3d7459bb719a31"><td class="memItemLeft" align="right" valign="top"><a id="a08a1a168058e1d070c3d7459bb719a31" name="a08a1a168058e1d070c3d7459bb719a31"></a>
+<a class="el" href="../../d0/d1b/structFWaveRequest.html">FWaveRequest</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CurrentRequest</b></td></tr>
+<tr class="memdesc:a08a1a168058e1d070c3d7459bb719a31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indices of chunks we want to have loaded <br /></td></tr>
+<tr class="separator:a08a1a168058e1d070c3d7459bb719a31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4172629ae8abe222093645cda77576a1"><td class="memItemLeft" align="right" valign="top"><a id="a4172629ae8abe222093645cda77576a1" name="a4172629ae8abe222093645cda77576a1"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint32 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>LoadedChunkIndices</b></td></tr>
+<tr class="memdesc:a4172629ae8abe222093645cda77576a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indices of chunks that are currently loaded <br /></td></tr>
+<tr class="separator:a4172629ae8abe222093645cda77576a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0003508a3fc2e7f1914622d3c51dbf36"><td class="memItemLeft" align="right" valign="top"><a id="a0003508a3fc2e7f1914622d3c51dbf36" name="a0003508a3fc2e7f1914622d3c51dbf36"></a>
+<a class="el" href="../../df/dae/classFThreadSafeCounter.html">FThreadSafeCounter</a>&#160;</td><td class="memItemRight" valign="bottom"><b>PendingChunkChangeRequestStatus</b></td></tr>
+<tr class="memdesc:a0003508a3fc2e7f1914622d3c51dbf36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Thread-safe counter indicating the audio streaming state. <br /></td></tr>
+<tr class="separator:a0003508a3fc2e7f1914622d3c51dbf36"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af5d8be6bfccf0698665d1c6ed982ae7c"><td class="memItemLeft" align="right" valign="top"><a id="af5d8be6bfccf0698665d1c6ed982ae7c" name="af5d8be6bfccf0698665d1c6ed982ae7c"></a>
+USoundWave *&#160;</td><td class="memItemRight" valign="bottom"><b>SoundWave</b></td></tr>
+<tr class="memdesc:af5d8be6bfccf0698665d1c6ed982ae7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">SoundWave this streaming data is for <br /></td></tr>
+<tr class="separator:af5d8be6bfccf0698665d1c6ed982ae7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Contains everything that will be needed by a SoundWave that's streaming in data </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a8e8ba0076af720166a803ecd97bf0cd7" name="a8e8ba0076af720166a803ecd97bf0cd7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e8ba0076af720166a803ecd97bf0cd7">&#9670;&#160;</a></span>BlockTillAllRequestsFinished()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FStreamingWaveData::BlockTillAllRequestsFinished </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>TimeLimit</em> = <code>0.0f</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Blocks till all pending requests are fulfilled. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TimeLimit</td><td>Optional time limit for processing, in seconds. Specifying 0 means infinite time limit. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Return true if there are no requests left in flight, false if the time limit was reached before they were finished. </dd></dl>
+
+</div>
+</div>
+<a id="af49a988cdcab642c20b9f60be8e70b64" name="af49a988cdcab642c20b9f60be8e70b64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af49a988cdcab642c20b9f60be8e70b64">&#9670;&#160;</a></span>HasPendingRequests()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FStreamingWaveData::HasPendingRequests </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint32 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>IndicesToLoad</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint32 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>IndicesToFree</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks whether the requested chunk indices differ from those loaded </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">IndicesToLoad</td><td>List of chunk indices that should be loaded </td></tr>
+    <tr><td class="paramname">IndicesToFree</td><td>List of chunk indices that should be freed </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether any changes to loaded chunks are required </dd></dl>
+
+</div>
+</div>
+<a id="a105da72ce2bd620d05bb3e57ed2d07dc" name="a105da72ce2bd620d05bb3e57ed2d07dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a105da72ce2bd620d05bb3e57ed2d07dc">&#9670;&#160;</a></span>Initialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FStreamingWaveData::Initialize </td>
+          <td>(</td>
+          <td class="paramtype">USoundWave *&#160;</td>
+          <td class="paramname"><em>SoundWave</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/df6/structFLegacyAudioStreamingManager.html">FLegacyAudioStreamingManager</a> *&#160;</td>
+          <td class="paramname"><em>InStreamingManager</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets up the streaming wave data and loads the first chunk of audio for instant play </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SoundWave</td><td>The SoundWave we are managing </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="abba2a60b5580c4339cc4d0f57838642c" name="abba2a60b5580c4339cc4d0f57838642c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abba2a60b5580c4339cc4d0f57838642c">&#9670;&#160;</a></span>UpdateChunkRequests()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FStreamingWaveData::UpdateChunkRequests </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d1b/structFWaveRequest.html">FWaveRequest</a> &amp;&#160;</td>
+          <td class="paramname"><em>InWaveRequest</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tells the SoundWave which chunks are currently required so that it can start loading any needed </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InChunkIndices</td><td>The Chunk Indices that are currently needed by all sources using this sound </td></tr>
+    <tr><td class="paramname">bShouldPrioritizeAsyncIORequest</td><td>Whether request should have higher priority than usual </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a88cae9cf096130cf6a180f8fea936d35" name="a88cae9cf096130cf6a180f8fea936d35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88cae9cf096130cf6a180f8fea936d35">&#9670;&#160;</a></span>UpdateStreamingStatus()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FStreamingWaveData::UpdateStreamingStatus </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Updates the streaming status of the sound wave and performs finalization when appropriate. </p>
+<p >The function returns true while there are pending requests in flight and updating needs to continue.</p>
+<dl class="section return"><dt>返回</dt><dd>true if there are requests in flight, false otherwise </dd></dl>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>AudioStreaming.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

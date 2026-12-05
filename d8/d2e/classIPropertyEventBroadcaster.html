@@ -1,0 +1,117 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IPropertyEventBroadcaster类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../df/d03/classIPropertyEventBroadcaster-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IPropertyEventBroadcaster类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface used to broadcast property changed events.  
+ <a href="../../d8/d2e/classIPropertyEventBroadcaster.html#details">更多...</a></p>
+
+<p><code>#include &lt;PropertyEventInterfaces.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a31a0bceaa9578e783092c771f8b4b1de"><td class="memItemLeft" align="right" valign="top"><a id="a31a0bceaa9578e783092c771f8b4b1de" name="a31a0bceaa9578e783092c771f8b4b1de"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>BroadcastPropertyChanged</b> (int32 InBroadcastId) const =0</td></tr>
+<tr class="memdesc:a31a0bceaa9578e783092c771f8b4b1de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Broadcast a property changing <br /></td></tr>
+<tr class="separator:a31a0bceaa9578e783092c771f8b4b1de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3e707327266f43440627916322704015"><td class="memItemLeft" align="right" valign="top"><a id="a3e707327266f43440627916322704015" name="a3e707327266f43440627916322704015"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RegisterSubscriber</b> (IPropertyEventSubscriber *InSubscriber, int32 InMappingId)=0</td></tr>
+<tr class="memdesc:a3e707327266f43440627916322704015"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a subscriber to listen for property changed events <br /></td></tr>
+<tr class="separator:a3e707327266f43440627916322704015"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3aff726766fd7cc41bf2a20abe6dd8ef"><td class="memItemLeft" align="right" valign="top"><a id="a3aff726766fd7cc41bf2a20abe6dd8ef" name="a3aff726766fd7cc41bf2a20abe6dd8ef"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>UnregisterSubscriber</b> (IPropertyEventSubscriber *InSubscriber)=0</td></tr>
+<tr class="memdesc:a3aff726766fd7cc41bf2a20abe6dd8ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bind a delegate to the property changed event <br /></td></tr>
+<tr class="separator:a3aff726766fd7cc41bf2a20abe6dd8ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface used to broadcast property changed events. </p>
+<p >Inherit from this and call BROADCAST_PROPERTY_CHANGED </p>
+</div><hr/>该类的文档由以下文件生成:<ul>
+<li>PropertyEventInterfaces.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

@@ -1,0 +1,742 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: TSparseArray&lt; InElementType, Allocator &gt; 模板类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">类</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../d1/daf/classTSparseArray-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">TSparseArray&lt; InElementType, Allocator &gt; 模板类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A dynamically sized array where element indices aren't necessarily contiguous.  
+ <a href="../../d0/db8/classTSparseArray.html#details">更多...</a></p>
+
+<p><code>#include &lt;SparseArray.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dde/classTSparseArray_1_1TConstIterator.html">TConstIterator</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Iterates over all allocated elements in a const sparse array.  <a href="../../dc/dde/classTSparseArray_1_1TConstIterator.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/db7/classTSparseArray_1_1TConstSubsetIterator.html">TConstSubsetIterator</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An iterator which only iterates over the elements of the array which correspond to set bits in a separate bit array.  <a href="../../d4/db7/classTSparseArray_1_1TConstSubsetIterator.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d84/classTSparseArray_1_1TIterator.html">TIterator</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Iterates over all allocated elements in a sparse array.  <a href="../../d6/d84/classTSparseArray_1_1TIterator.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a219a1be57ec2e7fdc242388f1fb9ae72"><td class="memItemLeft" align="right" valign="top"><a id="a219a1be57ec2e7fdc242388f1fb9ae72" name="a219a1be57ec2e7fdc242388f1fb9ae72"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>Add</b> (const ElementType &amp;Element)</td></tr>
+<tr class="memdesc:a219a1be57ec2e7fdc242388f1fb9ae72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds an element to the array. <br /></td></tr>
+<tr class="separator:a219a1be57ec2e7fdc242388f1fb9ae72"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1952a9134897fc608d64349dec7f7de"><td class="memItemLeft" align="right" valign="top"><a id="aa1952a9134897fc608d64349dec7f7de" name="aa1952a9134897fc608d64349dec7f7de"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>Add</b> (ElementType &amp;&amp;Element)</td></tr>
+<tr class="memdesc:aa1952a9134897fc608d64349dec7f7de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds an element to the array. <br /></td></tr>
+<tr class="separator:aa1952a9134897fc608d64349dec7f7de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55d5bc0af46f2c31d062d7a375f1a315"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#a55d5bc0af46f2c31d062d7a375f1a315">AddAtLowestFreeIndex</a> (const ElementType &amp;Element, int32 &amp;LowestFreeIndexSearchStart)</td></tr>
+<tr class="memdesc:a55d5bc0af46f2c31d062d7a375f1a315"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add an element at the lowest free index, instead of the last freed index.  <a href="../../d0/db8/classTSparseArray.html#a55d5bc0af46f2c31d062d7a375f1a315">更多...</a><br /></td></tr>
+<tr class="separator:a55d5bc0af46f2c31d062d7a375f1a315"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb4ea400157f7a7f764568b45fc3bbad"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/da4/structFSparseArrayAllocationInfo.html">FSparseArrayAllocationInfo</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#afb4ea400157f7a7f764568b45fc3bbad">AddUninitialized</a> ()</td></tr>
+<tr class="memdesc:afb4ea400157f7a7f764568b45fc3bbad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocates space for an element in the array.  <a href="../../d0/db8/classTSparseArray.html#afb4ea400157f7a7f764568b45fc3bbad">更多...</a><br /></td></tr>
+<tr class="separator:afb4ea400157f7a7f764568b45fc3bbad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16480c3b3588586457147b69fa88f90f"><td class="memItemLeft" align="right" valign="top"><a id="a16480c3b3588586457147b69fa88f90f" name="a16480c3b3588586457147b69fa88f90f"></a>
+<a class="el" href="../../d3/da4/structFSparseArrayAllocationInfo.html">FSparseArrayAllocationInfo</a>&#160;</td><td class="memItemRight" valign="bottom"><b>AllocateIndex</b> (int32 Index)</td></tr>
+<tr class="memdesc:a16480c3b3588586457147b69fa88f90f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks an index as allocated, and returns information about the allocation. <br /></td></tr>
+<tr class="separator:a16480c3b3588586457147b69fa88f90f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc6398fc4cf636cab336e507ada5a7ee"><td class="memItemLeft" align="right" valign="top"><a id="abc6398fc4cf636cab336e507ada5a7ee" name="abc6398fc4cf636cab336e507ada5a7ee"></a>
+FORCEINLINE <a class="el" href="../../d6/d84/classTSparseArray_1_1TIterator.html">TRangedForIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>begin</b> ()</td></tr>
+<tr class="memdesc:abc6398fc4cf636cab336e507ada5a7ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">DO NOT USE DIRECTLY STL-like iterators to enable range-based for loop support. <br /></td></tr>
+<tr class="separator:abc6398fc4cf636cab336e507ada5a7ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8991ccd77013fd31f0d1e7db90883176"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#a8991ccd77013fd31f0d1e7db90883176">CheckAddress</a> (const ElementType *Addr) const</td></tr>
+<tr class="memdesc:a8991ccd77013fd31f0d1e7db90883176"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks that the specified address is not part of an element within the container.  <a href="../../d0/db8/classTSparseArray.html#a8991ccd77013fd31f0d1e7db90883176">更多...</a><br /></td></tr>
+<tr class="separator:a8991ccd77013fd31f0d1e7db90883176"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb21ce81104607939ecaea5e19bc9950"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#aeb21ce81104607939ecaea5e19bc9950">Compact</a> ()</td></tr>
+<tr class="memdesc:aeb21ce81104607939ecaea5e19bc9950"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compacts the allocated elements into a contiguous index range.  <a href="../../d0/db8/classTSparseArray.html#aeb21ce81104607939ecaea5e19bc9950">更多...</a><br /></td></tr>
+<tr class="separator:aeb21ce81104607939ecaea5e19bc9950"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adf0d4dec7c3f816cfc427cabfa4f5f59"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#adf0d4dec7c3f816cfc427cabfa4f5f59">CompactStable</a> ()</td></tr>
+<tr class="memdesc:adf0d4dec7c3f816cfc427cabfa4f5f59"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compacts the allocated elements into a contiguous index range.  <a href="../../d0/db8/classTSparseArray.html#adf0d4dec7c3f816cfc427cabfa4f5f59">更多...</a><br /></td></tr>
+<tr class="separator:adf0d4dec7c3f816cfc427cabfa4f5f59"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4006ec5322e84125441df19c570c3b44"><td class="memItemLeft" align="right" valign="top"><a id="a4006ec5322e84125441df19c570c3b44" name="a4006ec5322e84125441df19c570c3b44"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CountBytes</b> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar) const</td></tr>
+<tr class="memdesc:a4006ec5322e84125441df19c570c3b44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tracks the container's memory use through an archive. <br /></td></tr>
+<tr class="separator:a4006ec5322e84125441df19c570c3b44"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab361642454a620e4a9f8ea256c2c3827"><td class="memItemLeft" align="right" valign="top"><a id="ab361642454a620e4a9f8ea256c2c3827" name="ab361642454a620e4a9f8ea256c2c3827"></a>
+<a class="el" href="../../dc/dde/classTSparseArray_1_1TConstIterator.html">TConstIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CreateConstIterator</b> () const</td></tr>
+<tr class="memdesc:ab361642454a620e4a9f8ea256c2c3827"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a const iterator for the contents of this array <br /></td></tr>
+<tr class="separator:ab361642454a620e4a9f8ea256c2c3827"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a452b1b8aeab7f3bb16fc665992aa8bb5"><td class="memItemLeft" align="right" valign="top"><a id="a452b1b8aeab7f3bb16fc665992aa8bb5" name="a452b1b8aeab7f3bb16fc665992aa8bb5"></a>
+<a class="el" href="../../d6/d84/classTSparseArray_1_1TIterator.html">TIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CreateIterator</b> ()</td></tr>
+<tr class="memdesc:a452b1b8aeab7f3bb16fc665992aa8bb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an iterator for the contents of this array <br /></td></tr>
+<tr class="separator:a452b1b8aeab7f3bb16fc665992aa8bb5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac0b75baed8d321dd66f6edff2885bac7"><td class="memTemplParams" colspan="2">template&lt;typename... ArgsType&gt; </td></tr>
+<tr class="memitem:ac0b75baed8d321dd66f6edff2885bac7"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#ac0b75baed8d321dd66f6edff2885bac7">Emplace</a> (ArgsType &amp;&amp;... Args)</td></tr>
+<tr class="memdesc:ac0b75baed8d321dd66f6edff2885bac7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a new item at the last freed index of the array.  <a href="../../d0/db8/classTSparseArray.html#ac0b75baed8d321dd66f6edff2885bac7">更多...</a><br /></td></tr>
+<tr class="separator:ac0b75baed8d321dd66f6edff2885bac7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9ed104e7bd55535b76e7a068b79df37e"><td class="memTemplParams" colspan="2">template&lt;typename... ArgsType&gt; </td></tr>
+<tr class="memitem:a9ed104e7bd55535b76e7a068b79df37e"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE int32&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#a9ed104e7bd55535b76e7a068b79df37e">EmplaceAtLowestFreeIndex</a> (int32 &amp;LowestFreeIndexSearchStart, ArgsType &amp;&amp;... Args)</td></tr>
+<tr class="memdesc:a9ed104e7bd55535b76e7a068b79df37e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a new item at the lowest free index of the array.  <a href="../../d0/db8/classTSparseArray.html#a9ed104e7bd55535b76e7a068b79df37e">更多...</a><br /></td></tr>
+<tr class="separator:a9ed104e7bd55535b76e7a068b79df37e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae25f869d1bd2679c4573cbd7cefdc810"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#ae25f869d1bd2679c4573cbd7cefdc810">Empty</a> (int32 ExpectedNumElements=0)</td></tr>
+<tr class="memdesc:ae25f869d1bd2679c4573cbd7cefdc810"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all elements from the array, potentially leaving space allocated for an expected number of elements about to be added.  <a href="../../d0/db8/classTSparseArray.html#ae25f869d1bd2679c4573cbd7cefdc810">更多...</a><br /></td></tr>
+<tr class="separator:ae25f869d1bd2679c4573cbd7cefdc810"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d5d9ac5b93ed380f74f99318e86edf0"><td class="memItemLeft" align="right" valign="top">uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#a5d5d9ac5b93ed380f74f99318e86edf0">GetAllocatedSize</a> (void) const</td></tr>
+<tr class="memdesc:a5d5d9ac5b93ed380f74f99318e86edf0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper function to return the amount of memory allocated by this container Only returns the size of allocations made directly by the container, not the elements themselves.  <a href="../../d0/db8/classTSparseArray.html#a5d5d9ac5b93ed380f74f99318e86edf0">更多...</a><br /></td></tr>
+<tr class="separator:a5d5d9ac5b93ed380f74f99318e86edf0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec21c51dd6d717c72b06d76501088d29"><td class="memItemLeft" align="right" valign="top"><a id="aec21c51dd6d717c72b06d76501088d29" name="aec21c51dd6d717c72b06d76501088d29"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Insert</b> (int32 Index, typename <a class="el" href="../../d5/ddd/structTTypeTraits.html">TTypeTraits</a>&lt; ElementType &gt;::ConstInitType Element)</td></tr>
+<tr class="memdesc:aec21c51dd6d717c72b06d76501088d29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts an element to the array. <br /></td></tr>
+<tr class="separator:aec21c51dd6d717c72b06d76501088d29"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6c8057e7cc7ee50a763e1e2603b93f1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/da4/structFSparseArrayAllocationInfo.html">FSparseArrayAllocationInfo</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#ac6c8057e7cc7ee50a763e1e2603b93f1">InsertUninitialized</a> (int32 Index)</td></tr>
+<tr class="memdesc:ac6c8057e7cc7ee50a763e1e2603b93f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocates space for an element in the array at a given index.  <a href="../../d0/db8/classTSparseArray.html#ac6c8057e7cc7ee50a763e1e2603b93f1">更多...</a><br /></td></tr>
+<tr class="separator:ac6c8057e7cc7ee50a763e1e2603b93f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa746fde632fe44f7614353ef9e6a4d66"><td class="memItemLeft" align="right" valign="top"><a id="aa746fde632fe44f7614353ef9e6a4d66" name="aa746fde632fe44f7614353ef9e6a4d66"></a>
+<a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator+=</b> (const <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;OtherArray)</td></tr>
+<tr class="memdesc:aa746fde632fe44f7614353ef9e6a4d66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Concatenation operators <br /></td></tr>
+<tr class="separator:aa746fde632fe44f7614353ef9e6a4d66"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a688af56d8bd1a2e273e2b9c4aa031b57"><td class="memItemLeft" align="right" valign="top"><a id="a688af56d8bd1a2e273e2b9c4aa031b57" name="a688af56d8bd1a2e273e2b9c4aa031b57"></a>
+<a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (const <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;InCopy)</td></tr>
+<tr class="memdesc:a688af56d8bd1a2e273e2b9c4aa031b57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy assignment operator. <br /></td></tr>
+<tr class="separator:a688af56d8bd1a2e273e2b9c4aa031b57"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab425b11b5f27844b466f6ffbc5262e5d"><td class="memItemLeft" align="right" valign="top"><a id="ab425b11b5f27844b466f6ffbc5262e5d" name="ab425b11b5f27844b466f6ffbc5262e5d"></a>
+<a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (<a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;&amp;InCopy)</td></tr>
+<tr class="memdesc:ab425b11b5f27844b466f6ffbc5262e5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move assignment operator. <br /></td></tr>
+<tr class="separator:ab425b11b5f27844b466f6ffbc5262e5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ca02754ef043d8fa4ec18f6d9018140"><td class="memItemLeft" align="right" valign="top"><a id="a0ca02754ef043d8fa4ec18f6d9018140" name="a0ca02754ef043d8fa4ec18f6d9018140"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveAt</b> (int32 Index, int32 Count=1)</td></tr>
+<tr class="memdesc:a0ca02754ef043d8fa4ec18f6d9018140"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes Count elements from the array, starting from Index. <br /></td></tr>
+<tr class="separator:a0ca02754ef043d8fa4ec18f6d9018140"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a491c94797d486ee5571a26e142e4b3"><td class="memItemLeft" align="right" valign="top"><a id="a3a491c94797d486ee5571a26e142e4b3" name="a3a491c94797d486ee5571a26e142e4b3"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveAtUninitialized</b> (int32 Index, int32 Count=1)</td></tr>
+<tr class="memdesc:a3a491c94797d486ee5571a26e142e4b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes Count elements from the array, starting from Index, without destructing them. <br /></td></tr>
+<tr class="separator:a3a491c94797d486ee5571a26e142e4b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa2c43747b269738ea1aef90cdd6c02f2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#aa2c43747b269738ea1aef90cdd6c02f2">Reserve</a> (int32 ExpectedNumElements)</td></tr>
+<tr class="memdesc:aa2c43747b269738ea1aef90cdd6c02f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Preallocates enough memory to contain the specified number of elements.  <a href="../../d0/db8/classTSparseArray.html#aa2c43747b269738ea1aef90cdd6c02f2">更多...</a><br /></td></tr>
+<tr class="separator:aa2c43747b269738ea1aef90cdd6c02f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a76ee26ad018806858bdc5738fc1cbf13"><td class="memItemLeft" align="right" valign="top"><a id="a76ee26ad018806858bdc5738fc1cbf13" name="a76ee26ad018806858bdc5738fc1cbf13"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Reset</b> ()</td></tr>
+<tr class="memdesc:a76ee26ad018806858bdc5738fc1cbf13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Empties the array, but keep its allocated memory as slack. <br /></td></tr>
+<tr class="separator:a76ee26ad018806858bdc5738fc1cbf13"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a56f0f707e93e659bc3692d20e769873e"><td class="memItemLeft" align="right" valign="top"><a id="a56f0f707e93e659bc3692d20e769873e" name="a56f0f707e93e659bc3692d20e769873e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Shrink</b> ()</td></tr>
+<tr class="memdesc:a56f0f707e93e659bc3692d20e769873e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shrinks the array's storage to avoid slack. <br /></td></tr>
+<tr class="separator:a56f0f707e93e659bc3692d20e769873e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a928af05cf07ecc24dd4af3784c430f08"><td class="memItemLeft" align="right" valign="top"><a id="a928af05cf07ecc24dd4af3784c430f08" name="a928af05cf07ecc24dd4af3784c430f08"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Sort</b> ()</td></tr>
+<tr class="memdesc:a928af05cf07ecc24dd4af3784c430f08"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sorts the elements assuming &lt; operator is defined for ElementType. <br /></td></tr>
+<tr class="separator:a928af05cf07ecc24dd4af3784c430f08"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1a79d518a5d3700fa53158c60cb851a"><td class="memTemplParams" colspan="2"><a id="ad1a79d518a5d3700fa53158c60cb851a" name="ad1a79d518a5d3700fa53158c60cb851a"></a>
+template&lt;typename PREDICATE_CLASS &gt; </td></tr>
+<tr class="memitem:ad1a79d518a5d3700fa53158c60cb851a"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>Sort</b> (const PREDICATE_CLASS &amp;Predicate)</td></tr>
+<tr class="memdesc:ad1a79d518a5d3700fa53158c60cb851a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sorts the elements using the provided comparison class. <br /></td></tr>
+<tr class="separator:ad1a79d518a5d3700fa53158c60cb851a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1475a0bb86a0a28442b64f6e99ac0e4e"><td class="memItemLeft" align="right" valign="top"><a id="a1475a0bb86a0a28442b64f6e99ac0e4e" name="a1475a0bb86a0a28442b64f6e99ac0e4e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StableSort</b> ()</td></tr>
+<tr class="memdesc:a1475a0bb86a0a28442b64f6e99ac0e4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stable sorts the elements assuming &lt; operator is defined for ElementType. <br /></td></tr>
+<tr class="separator:a1475a0bb86a0a28442b64f6e99ac0e4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14aa165de7b67f8f5e238f956157c3c9"><td class="memTemplParams" colspan="2"><a id="a14aa165de7b67f8f5e238f956157c3c9" name="a14aa165de7b67f8f5e238f956157c3c9"></a>
+template&lt;typename PREDICATE_CLASS &gt; </td></tr>
+<tr class="memitem:a14aa165de7b67f8f5e238f956157c3c9"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>StableSort</b> (const PREDICATE_CLASS &amp;Predicate)</td></tr>
+<tr class="memdesc:a14aa165de7b67f8f5e238f956157c3c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stable sorts the elements using the provided comparison class. <br /></td></tr>
+<tr class="separator:a14aa165de7b67f8f5e238f956157c3c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d176cab5f4aad5bcc471b464a1af8ec"><td class="memItemLeft" align="right" valign="top"><a id="a0d176cab5f4aad5bcc471b464a1af8ec" name="a0d176cab5f4aad5bcc471b464a1af8ec"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TSparseArray</b> ()</td></tr>
+<tr class="memdesc:a0d176cab5f4aad5bcc471b464a1af8ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor. <br /></td></tr>
+<tr class="separator:a0d176cab5f4aad5bcc471b464a1af8ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30a0c34cddeced15fac8ab16520693c7"><td class="memItemLeft" align="right" valign="top"><a id="a30a0c34cddeced15fac8ab16520693c7" name="a30a0c34cddeced15fac8ab16520693c7"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TSparseArray</b> (const <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;InCopy)</td></tr>
+<tr class="memdesc:a30a0c34cddeced15fac8ab16520693c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy constructor. <br /></td></tr>
+<tr class="separator:a30a0c34cddeced15fac8ab16520693c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72ec68fa44530a3ff40e570fdc9469ae"><td class="memItemLeft" align="right" valign="top"><a id="a72ec68fa44530a3ff40e570fdc9469ae" name="a72ec68fa44530a3ff40e570fdc9469ae"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TSparseArray</b> (<a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;&amp;InCopy)</td></tr>
+<tr class="memdesc:a72ec68fa44530a3ff40e570fdc9469ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move constructor. <br /></td></tr>
+<tr class="separator:a72ec68fa44530a3ff40e570fdc9469ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a91c70e4265aee7e6477a03fc5c6a260a"><td class="memItemLeft" align="right" valign="top"><a id="a91c70e4265aee7e6477a03fc5c6a260a" name="a91c70e4265aee7e6477a03fc5c6a260a"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>~TSparseArray</b> ()</td></tr>
+<tr class="memdesc:a91c70e4265aee7e6477a03fc5c6a260a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor. <br /></td></tr>
+<tr class="separator:a91c70e4265aee7e6477a03fc5c6a260a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:a8726662ad24214f13ba1eb2f0cdfc59b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#a8726662ad24214f13ba1eb2f0cdfc59b">operator!=</a> (const <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;A, const <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;B)</td></tr>
+<tr class="memdesc:a8726662ad24214f13ba1eb2f0cdfc59b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inequality comparison operator.  <a href="../../d0/db8/classTSparseArray.html#a8726662ad24214f13ba1eb2f0cdfc59b">更多...</a><br /></td></tr>
+<tr class="separator:a8726662ad24214f13ba1eb2f0cdfc59b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afaeea1901dca17d3d260c807fad8d428"><td class="memItemLeft" align="right" valign="top"><a id="afaeea1901dca17d3d260c807fad8d428" name="afaeea1901dca17d3d260c807fad8d428"></a>
+<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator&lt;&lt;</b> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar, <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;Array)</td></tr>
+<tr class="memdesc:afaeea1901dca17d3d260c807fad8d428"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializer. <br /></td></tr>
+<tr class="separator:afaeea1901dca17d3d260c807fad8d428"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa7c8b075673a69464d6a23b3e0e33814"><td class="memItemLeft" align="right" valign="top"><a id="aa7c8b075673a69464d6a23b3e0e33814" name="aa7c8b075673a69464d6a23b3e0e33814"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>operator&lt;&lt;</b> (<a class="el" href="../../d0/dfd/classFStructuredArchiveSlot.html">FStructuredArchive::FSlot</a> Slot, <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;InArray)</td></tr>
+<tr class="memdesc:aa7c8b075673a69464d6a23b3e0e33814"><td class="mdescLeft">&#160;</td><td class="mdescRight">Structured archive serializer. <br /></td></tr>
+<tr class="separator:aa7c8b075673a69464d6a23b3e0e33814"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9533ac7f43029e855e0cf2dee8c37897"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db8/classTSparseArray.html#a9533ac7f43029e855e0cf2dee8c37897">operator==</a> (const <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;A, const <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a> &amp;B)</td></tr>
+<tr class="memdesc:a9533ac7f43029e855e0cf2dee8c37897"><td class="mdescLeft">&#160;</td><td class="mdescRight">Equality comparison operator.  <a href="../../d0/db8/classTSparseArray.html#a9533ac7f43029e855e0cf2dee8c37897">更多...</a><br /></td></tr>
+<tr class="separator:a9533ac7f43029e855e0cf2dee8c37897"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename InElementType, typename Allocator&gt;<br />
+class TSparseArray&lt; InElementType, Allocator &gt;</div><p >A dynamically sized array where element indices aren't necessarily contiguous. </p>
+<p >Memory is allocated for all elements in the array's index range, so it doesn't save memory; but it does allow O(1) element removal that doesn't invalidate the indices of subsequent elements. It uses <a class="el" href="../../d4/d52/classTArray.html" title="Templated dynamic array">TArray</a> to store the elements, and a <a class="el" href="../../d5/d67/classTBitArray.html" title="A dynamically sized bit array.">TBitArray</a> to store whether each element index is allocated (for fast iteration over allocated elements). </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a55d5bc0af46f2c31d062d7a375f1a315" name="a55d5bc0af46f2c31d062d7a375f1a315"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55d5bc0af46f2c31d062d7a375f1a315">&#9670;&#160;</a></span>AddAtLowestFreeIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt;::AddAtLowestFreeIndex </td>
+          <td>(</td>
+          <td class="paramtype">const ElementType &amp;&#160;</td>
+          <td class="paramname"><em>Element</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>LowestFreeIndexSearchStart</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add an element at the lowest free index, instead of the last freed index. </p>
+<p >This requires a search which can be accelerated with LowestFreeIndexSearchStart. </p>
+
+</div>
+</div>
+<a id="afb4ea400157f7a7f764568b45fc3bbad" name="afb4ea400157f7a7f764568b45fc3bbad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb4ea400157f7a7f764568b45fc3bbad">&#9670;&#160;</a></span>AddUninitialized()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d3/da4/structFSparseArrayAllocationInfo.html">FSparseArrayAllocationInfo</a> <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt;::AddUninitialized </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Allocates space for an element in the array. </p>
+<p >The element is not initialized, and you must use the corresponding placement new operator to construct the element in the allocated memory. </p>
+
+</div>
+</div>
+<a id="a8991ccd77013fd31f0d1e7db90883176" name="a8991ccd77013fd31f0d1e7db90883176"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8991ccd77013fd31f0d1e7db90883176">&#9670;&#160;</a></span>CheckAddress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt;::CheckAddress </td>
+          <td>(</td>
+          <td class="paramtype">const ElementType *&#160;</td>
+          <td class="paramname"><em>Addr</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks that the specified address is not part of an element within the container. </p>
+<p >Used for implementations to check that reference arguments aren't going to be invalidated by possible reallocation.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Addr</td><td>The address to check. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aeb21ce81104607939ecaea5e19bc9950" name="aeb21ce81104607939ecaea5e19bc9950"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb21ce81104607939ecaea5e19bc9950">&#9670;&#160;</a></span>Compact()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt;::Compact </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Compacts the allocated elements into a contiguous index range. </p>
+<p >Returns true if any elements were relocated, false otherwise. </p>
+
+</div>
+</div>
+<a id="adf0d4dec7c3f816cfc427cabfa4f5f59" name="adf0d4dec7c3f816cfc427cabfa4f5f59"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf0d4dec7c3f816cfc427cabfa4f5f59">&#9670;&#160;</a></span>CompactStable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt;::CompactStable </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Compacts the allocated elements into a contiguous index range. </p>
+<p >Does not change the iteration order of the elements. Returns true if any elements were relocated, false otherwise. </p>
+
+</div>
+</div>
+<a id="ac0b75baed8d321dd66f6edff2885bac7" name="ac0b75baed8d321dd66f6edff2885bac7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0b75baed8d321dd66f6edff2885bac7">&#9670;&#160;</a></span>Emplace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<div class="memtemplate">
+template&lt;typename... ArgsType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int32 <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt;::Emplace </td>
+          <td>(</td>
+          <td class="paramtype">ArgsType &amp;&amp;...&#160;</td>
+          <td class="paramname"><em>Args</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructs a new item at the last freed index of the array. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Args</td><td>The arguments to forward to the constructor of the new item. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Index to the new item </dd></dl>
+
+</div>
+</div>
+<a id="a9ed104e7bd55535b76e7a068b79df37e" name="a9ed104e7bd55535b76e7a068b79df37e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ed104e7bd55535b76e7a068b79df37e">&#9670;&#160;</a></span>EmplaceAtLowestFreeIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<div class="memtemplate">
+template&lt;typename... ArgsType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE int32 <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt;::EmplaceAtLowestFreeIndex </td>
+          <td>(</td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>LowestFreeIndexSearchStart</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ArgsType &amp;&amp;...&#160;</td>
+          <td class="paramname"><em>Args</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructs a new item at the lowest free index of the array. </p>
+<p >This requires a search which can be accelerated with LowestFreeIndexSearchStart.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">LowestFreeIndexSearchStart</td><td>Where to start the search for a free index. </td></tr>
+    <tr><td class="paramname">Args</td><td>The arguments to forward to the constructor of the new item. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Index to the new item </dd></dl>
+
+</div>
+</div>
+<a id="ae25f869d1bd2679c4573cbd7cefdc810" name="ae25f869d1bd2679c4573cbd7cefdc810"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae25f869d1bd2679c4573cbd7cefdc810">&#9670;&#160;</a></span>Empty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt;::Empty </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>ExpectedNumElements</em> = <code>0</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes all elements from the array, potentially leaving space allocated for an expected number of elements about to be added. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ExpectedNumElements</td><td>- The expected number of elements about to be added. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5d5d9ac5b93ed380f74f99318e86edf0" name="a5d5d9ac5b93ed380f74f99318e86edf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d5d9ac5b93ed380f74f99318e86edf0">&#9670;&#160;</a></span>GetAllocatedSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32 <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt;::GetAllocatedSize </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Helper function to return the amount of memory allocated by this container Only returns the size of allocations made directly by the container, not the elements themselves. </p>
+<dl class="section return"><dt>返回</dt><dd>number of bytes allocated by this container </dd></dl>
+
+</div>
+</div>
+<a id="ac6c8057e7cc7ee50a763e1e2603b93f1" name="ac6c8057e7cc7ee50a763e1e2603b93f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6c8057e7cc7ee50a763e1e2603b93f1">&#9670;&#160;</a></span>InsertUninitialized()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d3/da4/structFSparseArrayAllocationInfo.html">FSparseArrayAllocationInfo</a> <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt;::InsertUninitialized </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Allocates space for an element in the array at a given index. </p>
+<p >The element is not initialized, and you must use the corresponding placement new operator to construct the element in the allocated memory. </p>
+
+</div>
+</div>
+<a id="aa2c43747b269738ea1aef90cdd6c02f2" name="aa2c43747b269738ea1aef90cdd6c02f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2c43747b269738ea1aef90cdd6c02f2">&#9670;&#160;</a></span>Reserve()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt;::Reserve </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>ExpectedNumElements</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Preallocates enough memory to contain the specified number of elements. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ExpectedNumElements</td><td>the total number of elements that the array will have </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">友元及相关函数文档</h2>
+<a id="a8726662ad24214f13ba1eb2f0cdfc59b" name="a8726662ad24214f13ba1eb2f0cdfc59b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8726662ad24214f13ba1eb2f0cdfc59b">&#9670;&#160;</a></span>operator!=</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool operator!= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt; &amp;&#160;</td>
+          <td class="paramname"><em>A</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt; &amp;&#160;</td>
+          <td class="paramname"><em>B</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Inequality comparison operator. </p>
+<p >Checks that both arrays have the same elements and element indices; that means that unallocated elements are signifigant! </p>
+
+</div>
+</div>
+<a id="a9533ac7f43029e855e0cf2dee8c37897" name="a9533ac7f43029e855e0cf2dee8c37897"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9533ac7f43029e855e0cf2dee8c37897">&#9670;&#160;</a></span>operator==</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename InElementType , typename Allocator &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt; &amp;&#160;</td>
+          <td class="paramname"><em>A</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/db8/classTSparseArray.html">TSparseArray</a>&lt; InElementType, Allocator &gt; &amp;&#160;</td>
+          <td class="paramname"><em>B</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Equality comparison operator. </p>
+<p >Checks that both arrays have the same elements and element indices; that means that unallocated elements are signifigant! </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>SparseArray.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

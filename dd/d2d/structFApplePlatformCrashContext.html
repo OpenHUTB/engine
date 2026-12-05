@@ -1,0 +1,393 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FApplePlatformCrashContext结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../d3/dab/structFApplePlatformCrashContext-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FApplePlatformCrashContext结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Declaration for common crash context implementation for Apple platforms.  
+ <a href="../../dd/d2d/structFApplePlatformCrashContext.html#details">更多...</a></p>
+
+<p><code>#include &lt;ApplePlatformCrashContext.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FApplePlatformCrashContext 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../dd/d2d/structFApplePlatformCrashContext.png" usemap="#FApplePlatformCrashContext_map" alt=""/>
+  <map id="FApplePlatformCrashContext_map" name="FApplePlatformCrashContext_map">
+<area href="../../d5/dc2/structFGenericCrashContext.html" title="Contains a runtime crash&#39;s properties that are common for all platforms." alt="FGenericCrashContext" shape="rect" coords="0,0,175,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:af18162da829def53acff7237797bc37e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d2d/structFApplePlatformCrashContext.html#af18162da829def53acff7237797bc37e">InitFromSignal</a> (int32 InSignal, siginfo_t *InInfo, void *InContext)</td></tr>
+<tr class="memdesc:af18162da829def53acff7237797bc37e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inits the crash context from data provided by a signal handler.  <a href="../../dd/d2d/structFApplePlatformCrashContext.html#af18162da829def53acff7237797bc37e">更多...</a><br /></td></tr>
+<tr class="separator:af18162da829def53acff7237797bc37e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f8897fe452a82af4c2d0b5ccaf2e10d"><td class="memItemLeft" align="right" valign="top"><a id="a2f8897fe452a82af4c2d0b5ccaf2e10d" name="a2f8897fe452a82af4c2d0b5ccaf2e10d"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>ReportCrash</b> (void) const</td></tr>
+<tr class="memdesc:a2f8897fe452a82af4c2d0b5ccaf2e10d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialise context for reporting crash. <br /></td></tr>
+<tr class="separator:a2f8897fe452a82af4c2d0b5ccaf2e10d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_structFGenericCrashContext"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_structFGenericCrashContext')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d5/dc2/structFGenericCrashContext.html">FGenericCrashContext</a></td></tr>
+<tr class="memitem:aff241f68a889630b72787795aaaf03e5 inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="aff241f68a889630b72787795aaaf03e5" name="aff241f68a889630b72787795aaaf03e5"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddPortableThreadCallStack</b> (uint32 ThreadId, const TCHAR *ThreadName, const uint64 *StackFrames, int32 NumStackFrames)</td></tr>
+<tr class="memdesc:aff241f68a889630b72787795aaaf03e5 inherit pub_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a portable callstack for a thread <br /></td></tr>
+<tr class="separator:aff241f68a889630b72787795aaaf03e5 inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13909bf6c30188b7d6ccb83f8990ebed inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a13909bf6c30188b7d6ccb83f8990ebed" name="a13909bf6c30188b7d6ccb83f8990ebed"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CapturePortableCallStack</b> (int32 NumStackFramesToIgnore, void *Context)</td></tr>
+<tr class="memdesc:a13909bf6c30188b7d6ccb83f8990ebed inherit pub_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate raw call stack for crash report (image base + offset) <br /></td></tr>
+<tr class="separator:a13909bf6c30188b7d6ccb83f8990ebed inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1fa26a8b004eaed261b73d9790e567fa inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a1fa26a8b004eaed261b73d9790e567fa" name="a1fa26a8b004eaed261b73d9790e567fa"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>CopyPlatformSpecificFiles</b> (const TCHAR *OutputDirectory, void *Context)</td></tr>
+<tr class="memdesc:a1fa26a8b004eaed261b73d9790e567fa inherit pub_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allows platform implementations to copy files to report directory. <br /></td></tr>
+<tr class="separator:a1fa26a8b004eaed261b73d9790e567fa inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a354d80850c8a63197cd156f76f13707d inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a354d80850c8a63197cd156f76f13707d">FGenericCrashContext</a> (ECrashContextType InType, const TCHAR *ErrorMessage)</td></tr>
+<tr class="memdesc:a354d80850c8a63197cd156f76f13707d inherit pub_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor.  <a href="../../d5/dc2/structFGenericCrashContext.html#a354d80850c8a63197cd156f76f13707d">更多...</a><br /></td></tr>
+<tr class="separator:a354d80850c8a63197cd156f76f13707d inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad0b1800f2c87f534b7c43be8a038a5c inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#aad0b1800f2c87f534b7c43be8a038a5c">GetBuffer</a> () const</td></tr>
+<tr class="separator:aad0b1800f2c87f534b7c43be8a038a5c inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f1348dda4407375ce130090f5111f2e inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a6f1348dda4407375ce130090f5111f2e" name="a6f1348dda4407375ce130090f5111f2e"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>GetPortableCallStack</b> (const uint64 *StackFrames, int32 NumStackFrames, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/da2/structFCrashStackFrame.html">FCrashStackFrame</a> &gt; &amp;OutCallStack) const</td></tr>
+<tr class="memdesc:a6f1348dda4407375ce130090f5111f2e inherit pub_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the portable callstack to a specified stack and puts it into OutCallStack <br /></td></tr>
+<tr class="separator:a6f1348dda4407375ce130090f5111f2e inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af50535d112ba341417f3a4b8541b49fc inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">ECrashContextType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#af50535d112ba341417f3a4b8541b49fc">GetType</a> () const</td></tr>
+<tr class="separator:af50535d112ba341417f3a4b8541b49fc inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af530c5faf59f2f21fe7c23cfa5c0bf27 inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#af530c5faf59f2f21fe7c23cfa5c0bf27">GetUniqueCrashName</a> (TCHAR *GUIDBuffer, int32 BufferSize) const</td></tr>
+<tr class="separator:af530c5faf59f2f21fe7c23cfa5c0bf27 inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c25df05f734a167d3772646426c7ca2 inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">const bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a7c25df05f734a167d3772646426c7ca2">IsFullCrashDump</a> () const</td></tr>
+<tr class="separator:a7c25df05f734a167d3772646426c7ca2 inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ed2517d8aff8ee2caa9eab07adf4341 inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a6ed2517d8aff8ee2caa9eab07adf4341">SerializeAsXML</a> (const TCHAR *Filename) const</td></tr>
+<tr class="memdesc:a6ed2517d8aff8ee2caa9eab07adf4341 inherit pub_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes crash's informations to the specified filename.  <a href="../../d5/dc2/structFGenericCrashContext.html#a6ed2517d8aff8ee2caa9eab07adf4341">更多...</a><br /></td></tr>
+<tr class="separator:a6ed2517d8aff8ee2caa9eab07adf4341 inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adabe95e28ef7a10bba31b395bed139a7 inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="adabe95e28ef7a10bba31b395bed139a7" name="adabe95e28ef7a10bba31b395bed139a7"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SerializeContentToBuffer</b> () const</td></tr>
+<tr class="memdesc:adabe95e28ef7a10bba31b395bed139a7 inherit pub_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes all data to the buffer. <br /></td></tr>
+<tr class="separator:adabe95e28ef7a10bba31b395bed139a7 inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48d32c4c10b97dff4bc37eb3809ac1df inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a48d32c4c10b97dff4bc37eb3809ac1df">SetCrashedProcess</a> (const <a class="el" href="../../dd/d59/structFProcHandle.html">FProcHandle</a> &amp;Process)</td></tr>
+<tr class="memdesc:a48d32c4c10b97dff4bc37eb3809ac1df inherit pub_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the process id to that has crashed.  <a href="../../d5/dc2/structFGenericCrashContext.html#a48d32c4c10b97dff4bc37eb3809ac1df">更多...</a><br /></td></tr>
+<tr class="separator:a48d32c4c10b97dff4bc37eb3809ac1df inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af89ed30facddc622c98fe636a6087bd4 inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="af89ed30facddc622c98fe636a6087bd4" name="af89ed30facddc622c98fe636a6087bd4"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetCrashedThreadId</b> (uint32 InId)</td></tr>
+<tr class="memdesc:af89ed30facddc622c98fe636a6087bd4 inherit pub_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores crashing thread id. <br /></td></tr>
+<tr class="separator:af89ed30facddc622c98fe636a6087bd4 inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4561f20e6aeaa9e512f7b6ee5dbbaf88 inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a4561f20e6aeaa9e512f7b6ee5dbbaf88" name="a4561f20e6aeaa9e512f7b6ee5dbbaf88"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetNumMinidumpFramesToIgnore</b> (int32 InNumMinidumpFramesToIgnore)</td></tr>
+<tr class="memdesc:a4561f20e6aeaa9e512f7b6ee5dbbaf88 inherit pub_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the number of stack frames to ignore when symbolicating from a minidump <br /></td></tr>
+<tr class="separator:a4561f20e6aeaa9e512f7b6ee5dbbaf88 inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a383f1dfabfcff1fe5f2bb7bd16bb4a7f inherit pub_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a383f1dfabfcff1fe5f2bb7bd16bb4a7f" name="a383f1dfabfcff1fe5f2bb7bd16bb4a7f"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetPortableCallStack</b> (const uint64 *StackFrames, int32 NumStackFrames)</td></tr>
+<tr class="memdesc:a383f1dfabfcff1fe5f2bb7bd16bb4a7f inherit pub_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the portable callstack to a specified stack <br /></td></tr>
+<tr class="separator:a383f1dfabfcff1fe5f2bb7bd16bb4a7f inherit pub_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a6b4092a8baac00e64674ca4ac78b04c0"><td class="memItemLeft" align="right" valign="top"><a id="a6b4092a8baac00e64674ca4ac78b04c0" name="a6b4092a8baac00e64674ca4ac78b04c0"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>CreateExceptionInfoString</b> (int32 <a class="el" href="../../dd/d2d/structFApplePlatformCrashContext.html#a9c0747f74ab7e62ca01f76bd387bc8a9">Signal</a>, siginfo_t *<a class="el" href="../../dd/d2d/structFApplePlatformCrashContext.html#a5b6103457e64361debeaa0ad58fd3958">Info</a>)</td></tr>
+<tr class="memdesc:a6b4092a8baac00e64674ca4ac78b04c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generates a string representation for the execption/signal Info. <br /></td></tr>
+<tr class="separator:a6b4092a8baac00e64674ca4ac78b04c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8258eb8be080c811c279b70502c5df46"><td class="memItemLeft" align="right" valign="top"><a id="a8258eb8be080c811c279b70502c5df46" name="a8258eb8be080c811c279b70502c5df46"></a>
+static ANSICHAR *&#160;</td><td class="memItemRight" valign="bottom"><b>ItoANSI</b> (uint64 Val, uint64 Base, uint32 Len=0)</td></tr>
+<tr class="memdesc:a8258eb8be080c811c279b70502c5df46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Async-safe ItoA <br /></td></tr>
+<tr class="separator:a8258eb8be080c811c279b70502c5df46"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6ffb2c565cac7d0bb76bf0806994082"><td class="memItemLeft" align="right" valign="top"><a id="aa6ffb2c565cac7d0bb76bf0806994082" name="aa6ffb2c565cac7d0bb76bf0806994082"></a>
+static TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><b>ItoTCHAR</b> (uint64 Val, uint64 Base, uint32 Len=0)</td></tr>
+<tr class="memdesc:aa6ffb2c565cac7d0bb76bf0806994082"><td class="mdescLeft">&#160;</td><td class="mdescRight">Async-safe ItoT <br /></td></tr>
+<tr class="separator:aa6ffb2c565cac7d0bb76bf0806994082"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d28846eb5240e7952429ca822c509a5"><td class="memItemLeft" align="right" valign="top"><a id="a3d28846eb5240e7952429ca822c509a5" name="a3d28846eb5240e7952429ca822c509a5"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>WriteLine</b> (int ReportFile, const ANSICHAR *Line=NULL)</td></tr>
+<tr class="memdesc:a3d28846eb5240e7952429ca822c509a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write a line of UTF-8 to a file <br /></td></tr>
+<tr class="separator:a3d28846eb5240e7952429ca822c509a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab7d968eba99230e8b5ae4a455eb0bff9"><td class="memItemLeft" align="right" valign="top"><a id="ab7d968eba99230e8b5ae4a455eb0bff9" name="ab7d968eba99230e8b5ae4a455eb0bff9"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>WriteLine</b> (int ReportFile, const TCHAR *Line)</td></tr>
+<tr class="memdesc:ab7d968eba99230e8b5ae4a455eb0bff9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes UTF-16 line to a file <br /></td></tr>
+<tr class="separator:ab7d968eba99230e8b5ae4a455eb0bff9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3651106f32b46a4b3e956ac8fcdbff34"><td class="memItemLeft" align="right" valign="top"><a id="a3651106f32b46a4b3e956ac8fcdbff34" name="a3651106f32b46a4b3e956ac8fcdbff34"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>WriteUTF16String</b> (int ReportFile, const TCHAR *UTFString4BytesChar)</td></tr>
+<tr class="memdesc:a3651106f32b46a4b3e956ac8fcdbff34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes UTF string to UTF-16 <br /></td></tr>
+<tr class="separator:a3651106f32b46a4b3e956ac8fcdbff34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e04e919bac682d1208cd65abaa4aa06"><td class="memItemLeft" align="right" valign="top"><a id="a8e04e919bac682d1208cd65abaa4aa06" name="a8e04e919bac682d1208cd65abaa4aa06"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>WriteUTF16String</b> (int ReportFile, const TCHAR *UTFString4BytesChar, uint32 NumChars)</td></tr>
+<tr class="memdesc:a8e04e919bac682d1208cd65abaa4aa06"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes UTF string to UTF-16 <br /></td></tr>
+<tr class="separator:a8e04e919bac682d1208cd65abaa4aa06"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_static_methods_structFGenericCrashContext"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_structFGenericCrashContext')"><img src="../../closed.png" alt="-"/>&#160;静态 Public 成员函数 继承自 <a class="el" href="../../d5/dc2/structFGenericCrashContext.html">FGenericCrashContext</a></td></tr>
+<tr class="memitem:a197040fe83bfeae007b539380f18a6ed inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a197040fe83bfeae007b539380f18a6ed" name="a197040fe83bfeae007b539380f18a6ed"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>AddPlugin</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;PluginDesc)</td></tr>
+<tr class="memdesc:a197040fe83bfeae007b539380f18a6ed inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a plugin descriptor string to the enabled plugins list in the crash context <br /></td></tr>
+<tr class="separator:a197040fe83bfeae007b539380f18a6ed inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0239dc38d1d66f5539187a8fbbeaab62 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a0239dc38d1d66f5539187a8fbbeaab62" name="a0239dc38d1d66f5539187a8fbbeaab62"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>AppendEscapedXMLString</b> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutBuffer, const TCHAR *Text)</td></tr>
+<tr class="memdesc:a0239dc38d1d66f5539187a8fbbeaab62 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escapes and appends specified text to XML string <br /></td></tr>
+<tr class="separator:a0239dc38d1d66f5539187a8fbbeaab62 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2654207265e4c8dd65ff486acb9a9066 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a2654207265e4c8dd65ff486acb9a9066" name="a2654207265e4c8dd65ff486acb9a9066"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>CleanupPlatformSpecificFiles</b> ()</td></tr>
+<tr class="memdesc:a2654207265e4c8dd65ff486acb9a9066 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cleanup platform specific files - called on startup, implemented per platform <br /></td></tr>
+<tr class="separator:a2654207265e4c8dd65ff486acb9a9066 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f008dd1a458c4c9861a4b8e0f822dc8 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a5f008dd1a458c4c9861a4b8e0f822dc8">CopySharedCrashContext</a> (<a class="el" href="../../d6/dc1/structFSharedCrashContext.html">FSharedCrashContext</a> &amp;Dst)</td></tr>
+<tr class="memdesc:a5f008dd1a458c4c9861a4b8e0f822dc8 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes a shared crash context from current state.  <a href="../../d5/dc2/structFGenericCrashContext.html#a5f008dd1a458c4c9861a4b8e0f822dc8">更多...</a><br /></td></tr>
+<tr class="separator:a5f008dd1a458c4c9861a4b8e0f822dc8 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ca2e631b374fdd7d7878602d9a56a28 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a5ca2e631b374fdd7d7878602d9a56a28" name="a5ca2e631b374fdd7d7878602d9a56a28"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>CreateCrashReportDirectory</b> (const TCHAR *CrashGUIDRoot, int32 CrashIndex, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutCrashDirectoryAbsolute)</td></tr>
+<tr class="memdesc:a5ca2e631b374fdd7d7878602d9a56a28 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempts to create the output report directory. <br /></td></tr>
+<tr class="separator:a5ca2e631b374fdd7d7878602d9a56a28 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8ff48a00d9928b5c8dcbc1cfeae309fc inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a8ff48a00d9928b5c8dcbc1cfeae309fc">DumpLog</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;CrashFolderAbsolute)</td></tr>
+<tr class="memdesc:a8ff48a00d9928b5c8dcbc1cfeae309fc inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flushes the logs.  <a href="../../d5/dc2/structFGenericCrashContext.html#a8ff48a00d9928b5c8dcbc1cfeae309fc">更多...</a><br /></td></tr>
+<tr class="separator:a8ff48a00d9928b5c8dcbc1cfeae309fc inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb34210a1ac574f5ac17fb7fe32ab7f3 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="afb34210a1ac574f5ac17fb7fe32ab7f3" name="afb34210a1ac574f5ac17fb7fe32ab7f3"></a>
+static const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><b>GetCrashConfigFilePath</b> ()</td></tr>
+<tr class="memdesc:afb34210a1ac574f5ac17fb7fe32ab7f3 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper to get the crash report client config filepath saved by this instance and copied to each crash report folder. <br /></td></tr>
+<tr class="separator:afb34210a1ac574f5ac17fb7fe32ab7f3 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aebf70877e46754a49cadf757a901af82 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="aebf70877e46754a49cadf757a901af82" name="aebf70877e46754a49cadf757a901af82"></a>
+static const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><b>GetCrashConfigFolder</b> ()</td></tr>
+<tr class="memdesc:aebf70877e46754a49cadf757a901af82 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper to get the crash report client config folder used by <a class="el" href="../../d5/dc2/structFGenericCrashContext.html#afb34210a1ac574f5ac17fb7fe32ab7f3" title="Helper to get the crash report client config filepath saved by this instance and copied to each crash...">GetCrashConfigFilePath()</a>. <br /></td></tr>
+<tr class="separator:aebf70877e46754a49cadf757a901af82 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af453c68a6c104416c2b9aded858ff493 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="af453c68a6c104416c2b9aded858ff493" name="af453c68a6c104416c2b9aded858ff493"></a>
+static <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetCrashGameName</b> ()</td></tr>
+<tr class="memdesc:af453c68a6c104416c2b9aded858ff493 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the Game Name of the crash <br /></td></tr>
+<tr class="separator:af453c68a6c104416c2b9aded858ff493 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a778929b26604f0649e00a96041d5555d inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a778929b26604f0649e00a96041d5555d" name="a778929b26604f0649e00a96041d5555d"></a>
+static const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><b>GetCrashTypeString</b> (ECrashContextType Type)</td></tr>
+<tr class="memdesc:a778929b26604f0649e00a96041d5555d inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper to get the standard string for the crash type based on crash event bool values. <br /></td></tr>
+<tr class="separator:a778929b26604f0649e00a96041d5555d inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ab53e1ec86d7685131031056491dc2e inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d7/d70/structTOptional.html">TOptional</a>&lt; int32 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a2ab53e1ec86d7685131031056491dc2e">GetOutOfProcessCrashReporterExitCode</a> ()</td></tr>
+<tr class="memdesc:a2ab53e1ec86d7685131031056491dc2e inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the out-of-process crash reporter exit code if available.  <a href="../../d5/dc2/structFGenericCrashContext.html#a2ab53e1ec86d7685131031056491dc2e">更多...</a><br /></td></tr>
+<tr class="separator:a2ab53e1ec86d7685131031056491dc2e inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa33e0b05e119a5b7d7efd257e8449cf inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#afa33e0b05e119a5b7d7efd257e8449cf">GetOutOfProcessCrashReporterProcessId</a> ()</td></tr>
+<tr class="separator:afa33e0b05e119a5b7d7efd257e8449cf inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac2f8aba13c60a628ec854f49e33661f1 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="ac2f8aba13c60a628ec854f49e33661f1" name="ac2f8aba13c60a628ec854f49e33661f1"></a>
+static <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetTempSessionContextFilePath</b> (uint64 ProcessID)</td></tr>
+<tr class="memdesc:ac2f8aba13c60a628ec854f49e33661f1 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the file path to the temporary session context file that we create for the given process. <br /></td></tr>
+<tr class="separator:ac2f8aba13c60a628ec854f49e33661f1 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24f7ceb7431b05ca9fd6622f1880bee1 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a24f7ceb7431b05ca9fd6622f1880bee1" name="a24f7ceb7431b05ca9fd6622f1880bee1"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>Initialize</b> ()</td></tr>
+<tr class="memdesc:a24f7ceb7431b05ca9fd6622f1880bee1 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes crash context related platform specific data that can be impossible to obtain after a crash. <br /></td></tr>
+<tr class="separator:a24f7ceb7431b05ca9fd6622f1880bee1 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abdb2b564e81c0abafbbd864b665b2c4f inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#abdb2b564e81c0abafbbd864b665b2c4f">InitializeFromContext</a> (const <a class="el" href="../../da/d68/structFSessionContext.html">FSessionContext</a> &amp;Context, const TCHAR *EnabledPlugins, const TCHAR *EngineData, const TCHAR *GameData)</td></tr>
+<tr class="memdesc:abdb2b564e81c0abafbbd864b665b2c4f inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialized crash context, using a crash context (e.g.  <a href="../../d5/dc2/structFGenericCrashContext.html#abdb2b564e81c0abafbbd864b665b2c4f">更多...</a><br /></td></tr>
+<tr class="separator:abdb2b564e81c0abafbbd864b665b2c4f inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac1d04c883ad10109a4fc2509dedd30c4 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#ac1d04c883ad10109a4fc2509dedd30c4">IsInitalized</a> ()</td></tr>
+<tr class="separator:ac1d04c883ad10109a4fc2509dedd30c4 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af32fe4e2bf3c77f3b7a91a7893e9ec7c inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#af32fe4e2bf3c77f3b7a91a7893e9ec7c">IsOutOfProcessCrashReporter</a> ()</td></tr>
+<tr class="separator:af32fe4e2bf3c77f3b7a91a7893e9ec7c inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a636ac114d27e25aaa67d93dda7e7ccd5 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a636ac114d27e25aaa67d93dda7e7ccd5" name="a636ac114d27e25aaa67d93dda7e7ccd5"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>PurgeOldCrashConfig</b> ()</td></tr>
+<tr class="memdesc:a636ac114d27e25aaa67d93dda7e7ccd5 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper to clean out old files in the crash report client config folder. <br /></td></tr>
+<tr class="separator:a636ac114d27e25aaa67d93dda7e7ccd5 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace52d0e2f43e6a46a5022667cfa740ac inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="ace52d0e2f43e6a46a5022667cfa740ac" name="ace52d0e2f43e6a46a5022667cfa740ac"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>ResetEngineData</b> ()</td></tr>
+<tr class="memdesc:ace52d0e2f43e6a46a5022667cfa740ac inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears the engine data dictionary <br /></td></tr>
+<tr class="separator:ace52d0e2f43e6a46a5022667cfa740ac inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9439136f86920dea4282fea0c39956b7 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a9439136f86920dea4282fea0c39956b7" name="a9439136f86920dea4282fea0c39956b7"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>ResetGameData</b> ()</td></tr>
+<tr class="memdesc:a9439136f86920dea4282fea0c39956b7 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears the game data dictionary <br /></td></tr>
+<tr class="separator:a9439136f86920dea4282fea0c39956b7 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad22107c23ce9a6a9911ef6021862106e inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#ad22107c23ce9a6a9911ef6021862106e">SerializeSessionContext</a> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Buffer)</td></tr>
+<tr class="memdesc:ad22107c23ce9a6a9911ef6021862106e inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes session context to the given buffer.  <a href="../../d5/dc2/structFGenericCrashContext.html#ad22107c23ce9a6a9911ef6021862106e">更多...</a><br /></td></tr>
+<tr class="separator:ad22107c23ce9a6a9911ef6021862106e inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46079bf0f47064965bed8e1bc691c3b1 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a46079bf0f47064965bed8e1bc691c3b1">SetCrashTrigger</a> (ECrashTrigger Type)</td></tr>
+<tr class="memdesc:a46079bf0f47064965bed8e1bc691c3b1 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the type of crash triggered.  <a href="../../d5/dc2/structFGenericCrashContext.html#a46079bf0f47064965bed8e1bc691c3b1">更多...</a><br /></td></tr>
+<tr class="separator:a46079bf0f47064965bed8e1bc691c3b1 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f1973264214a151bcc6d44f9115aa20 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a3f1973264214a151bcc6d44f9115aa20">SetDeploymentName</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;EpicApp)</td></tr>
+<tr class="memdesc:a3f1973264214a151bcc6d44f9115aa20 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the current deployment name (ie.  <a href="../../d5/dc2/structFGenericCrashContext.html#a3f1973264214a151bcc6d44f9115aa20">更多...</a><br /></td></tr>
+<tr class="separator:a3f1973264214a151bcc6d44f9115aa20 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f33e1bc29a05d07e5421a53aaae238e inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a6f33e1bc29a05d07e5421a53aaae238e" name="a6f33e1bc29a05d07e5421a53aaae238e"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>SetEngineData</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Key, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Value)</td></tr>
+<tr class="memdesc:a6f33e1bc29a05d07e5421a53aaae238e inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates (or adds if not already present) arbitrary engine data to the crash context (will remove the key if passed an empty string) <br /></td></tr>
+<tr class="separator:a6f33e1bc29a05d07e5421a53aaae238e inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4a7b63a9de4a468fb4049c38dd20beef inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a4a7b63a9de4a468fb4049c38dd20beef" name="a4a7b63a9de4a468fb4049c38dd20beef"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>SetEngineExit</b> (bool bIsRequestExit)</td></tr>
+<tr class="memdesc:a4a7b63a9de4a468fb4049c38dd20beef inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notify the crash context exit has been requested. <br /></td></tr>
+<tr class="separator:a4a7b63a9de4a468fb4049c38dd20beef inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8dc6ed8f05f17ffcb08a7fd9c0ff6d67 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a8dc6ed8f05f17ffcb08a7fd9c0ff6d67" name="a8dc6ed8f05f17ffcb08a7fd9c0ff6d67"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>SetGameData</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Key, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Value)</td></tr>
+<tr class="memdesc:a8dc6ed8f05f17ffcb08a7fd9c0ff6d67 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates (or adds if not already present) arbitrary game data to the crash context (will remove the key if passed an empty string) <br /></td></tr>
+<tr class="separator:a8dc6ed8f05f17ffcb08a7fd9c0ff6d67 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a119a5a9292f9715e97a8860a883e2a08 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a119a5a9292f9715e97a8860a883e2a08" name="a119a5a9292f9715e97a8860a883e2a08"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>SetMemoryStats</b> (const <a class="el" href="../../d8/d8a/structFPlatformMemoryStats.html">FPlatformMemoryStats</a> &amp;MemoryStats)</td></tr>
+<tr class="memdesc:a119a5a9292f9715e97a8860a883e2a08 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">We can't gather memory stats in crash handling function, so we gather them just before raising exception and use in crash reporting. <br /></td></tr>
+<tr class="separator:a119a5a9292f9715e97a8860a883e2a08 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3bf0ca1b3fc3776265f5319790bbe2a6 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a3bf0ca1b3fc3776265f5319790bbe2a6">SetOutOfProcessCrashReporterExitCode</a> (int32 ExitCode)</td></tr>
+<tr class="memdesc:a3bf0ca1b3fc3776265f5319790bbe2a6 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the out of process crash reporter exit code if known.  <a href="../../d5/dc2/structFGenericCrashContext.html#a3bf0ca1b3fc3776265f5319790bbe2a6">更多...</a><br /></td></tr>
+<tr class="separator:a3bf0ca1b3fc3776265f5319790bbe2a6 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7cce0ce810235e479a3df3538062de9b inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a7cce0ce810235e479a3df3538062de9b">SetOutOfProcessCrashReporterPid</a> (uint32 ProcessId)</td></tr>
+<tr class="memdesc:a7cce0ce810235e479a3df3538062de9b inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set whether or not the out-of-process crash reporter is running.  <a href="../../d5/dc2/structFGenericCrashContext.html#a7cce0ce810235e479a3df3538062de9b">更多...</a><br /></td></tr>
+<tr class="separator:a7cce0ce810235e479a3df3538062de9b inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8954103c64adced4a12cb0011b184b57 inherit pub_static_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top"><a id="a8954103c64adced4a12cb0011b184b57" name="a8954103c64adced4a12cb0011b184b57"></a>
+static <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>UnescapeXMLString</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Text)</td></tr>
+<tr class="memdesc:a8954103c64adced4a12cb0011b184b57 inherit pub_static_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unescapes a specified XML string, naive implementation. <br /></td></tr>
+<tr class="separator:a8954103c64adced4a12cb0011b184b57 inherit pub_static_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:aa45fd6e2255f5631719c5fe6e71330d8"><td class="memItemLeft" align="right" valign="top"><a id="aa45fd6e2255f5631719c5fe6e71330d8" name="aa45fd6e2255f5631719c5fe6e71330d8"></a>
+ucontext_t *&#160;</td><td class="memItemRight" valign="bottom"><b>Context</b></td></tr>
+<tr class="memdesc:aa45fd6e2255f5631719c5fe6e71330d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Thread context <br /></td></tr>
+<tr class="separator:aa45fd6e2255f5631719c5fe6e71330d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a41484681395583d7e70286aae302bab3"><td class="memItemLeft" align="right" valign="top"><a id="a41484681395583d7e70286aae302bab3" name="a41484681395583d7e70286aae302bab3"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>IgnoreDepth</b></td></tr>
+<tr class="memdesc:a41484681395583d7e70286aae302bab3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of stack frames to ignore as they are crash handling/stack walking <br /></td></tr>
+<tr class="separator:a41484681395583d7e70286aae302bab3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b6103457e64361debeaa0ad58fd3958"><td class="memItemLeft" align="right" valign="top"><a id="a5b6103457e64361debeaa0ad58fd3958" name="a5b6103457e64361debeaa0ad58fd3958"></a>
+siginfo_t *&#160;</td><td class="memItemRight" valign="bottom"><b>Info</b></td></tr>
+<tr class="memdesc:a5b6103457e64361debeaa0ad58fd3958"><td class="mdescLeft">&#160;</td><td class="mdescRight">Additional signal info <br /></td></tr>
+<tr class="separator:a5b6103457e64361debeaa0ad58fd3958"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58bafb9dc44c1985b659825204357a43"><td class="memItemLeft" align="right" valign="top"><a id="a58bafb9dc44c1985b659825204357a43" name="a58bafb9dc44c1985b659825204357a43"></a>
+char&#160;</td><td class="memItemRight" valign="bottom"><b>MinidumpCallstackInfo</b> [65536]</td></tr>
+<tr class="memdesc:a58bafb9dc44c1985b659825204357a43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Memory reserved for minidump-style callstack info <br /></td></tr>
+<tr class="separator:a58bafb9dc44c1985b659825204357a43"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c0747f74ab7e62ca01f76bd387bc8a9"><td class="memItemLeft" align="right" valign="top"><a id="a9c0747f74ab7e62ca01f76bd387bc8a9" name="a9c0747f74ab7e62ca01f76bd387bc8a9"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>Signal</b></td></tr>
+<tr class="memdesc:a9c0747f74ab7e62ca01f76bd387bc8a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Signal number <br /></td></tr>
+<tr class="separator:a9c0747f74ab7e62ca01f76bd387bc8a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d4ff00bc0b2cf182c2130dbb9353d8a"><td class="memItemLeft" align="right" valign="top"><a id="a0d4ff00bc0b2cf182c2130dbb9353d8a" name="a0d4ff00bc0b2cf182c2130dbb9353d8a"></a>
+char&#160;</td><td class="memItemRight" valign="bottom"><b>SignalDescription</b> [128]</td></tr>
+<tr class="memdesc:a0d4ff00bc0b2cf182c2130dbb9353d8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Memory reserved for "exception" (signal) info <br /></td></tr>
+<tr class="separator:a0d4ff00bc0b2cf182c2130dbb9353d8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+额外继承的成员函数</h2></td></tr>
+<tr class="inherit_header pro_methods_structFGenericCrashContext"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_structFGenericCrashContext')"><img src="../../closed.png" alt="-"/>&#160;Protected 成员函数 继承自 <a class="el" href="../../d5/dc2/structFGenericCrashContext.html">FGenericCrashContext</a></td></tr>
+<tr class="memitem:af5a7ff06d7ccbb39db0e15a27e1c33d6 inherit pro_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">virtual const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#af5a7ff06d7ccbb39db0e15a27e1c33d6">GetCallstackProperty</a> () const</td></tr>
+<tr class="memdesc:af5a7ff06d7ccbb39db0e15a27e1c33d6 inherit pro_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allow platform implementations to provide a callstack property.  <a href="../../d5/dc2/structFGenericCrashContext.html#af5a7ff06d7ccbb39db0e15a27e1c33d6">更多...</a><br /></td></tr>
+<tr class="separator:af5a7ff06d7ccbb39db0e15a27e1c33d6 inherit pro_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a96d30d9d2932acf7cf0647a4364ae8d6 inherit pro_methods_structFGenericCrashContext"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/dc2/structFGenericCrashContext.html#a96d30d9d2932acf7cf0647a4364ae8d6">GetPlatformAllThreadContextsString</a> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutStr) const</td></tr>
+<tr class="memdesc:a96d30d9d2932acf7cf0647a4364ae8d6 inherit pro_methods_structFGenericCrashContext"><td class="mdescLeft">&#160;</td><td class="mdescRight">@OutStr - a stream of Thread XML elements containing info (e.g.  <a href="../../d5/dc2/structFGenericCrashContext.html#a96d30d9d2932acf7cf0647a4364ae8d6">更多...</a><br /></td></tr>
+<tr class="separator:a96d30d9d2932acf7cf0647a4364ae8d6 inherit pro_methods_structFGenericCrashContext"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Declaration for common crash context implementation for Apple platforms. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="af18162da829def53acff7237797bc37e" name="af18162da829def53acff7237797bc37e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af18162da829def53acff7237797bc37e">&#9670;&#160;</a></span>InitFromSignal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FApplePlatformCrashContext::InitFromSignal </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>InSignal</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">siginfo_t *&#160;</td>
+          <td class="paramname"><em>InInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>InContext</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inits the crash context from data provided by a signal handler. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InSignal</td><td>number (SIGSEGV, etc) </td></tr>
+    <tr><td class="paramname">InInfo</td><td>additional info (e.g. address we tried to read, etc) </td></tr>
+    <tr><td class="paramname">InContext</td><td>thread context </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>ApplePlatformCrashContext.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

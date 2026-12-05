@@ -1,0 +1,231 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FImagePixelPipe结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../db/dee/structFImagePixelPipe-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FImagePixelPipe结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A pipe that receives image data and forwards it onto 0 or more end points, copying the buffer as few times as possible  
+ <a href="../../d1/d57/structFImagePixelPipe.html#details">更多...</a></p>
+
+<p><code>#include &lt;ImageWriteStream.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a7063dcf38d8f13d670f10708666c30ba"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d57/structFImagePixelPipe.html#a7063dcf38d8f13d670f10708666c30ba">AddEndpoint</a> (const <a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void(TUniquePtr&lt; FImagePixelData &gt; &amp;&amp;)&gt; &amp;InHandler)</td></tr>
+<tr class="memdesc:a7063dcf38d8f13d670f10708666c30ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new end point handler to this pipe as a functor.  <a href="../../d1/d57/structFImagePixelPipe.html#a7063dcf38d8f13d670f10708666c30ba">更多...</a><br /></td></tr>
+<tr class="separator:a7063dcf38d8f13d670f10708666c30ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae6c591fc5e6328f02304b72efadcccbc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d57/structFImagePixelPipe.html#ae6c591fc5e6328f02304b72efadcccbc">AddEndpoint</a> (TUniquePtr&lt; <a class="el" href="../../d1/dfd/structFImageStreamEndpoint.html">FImageStreamEndpoint</a> &gt; &amp;&amp;InEndpoint)</td></tr>
+<tr class="memdesc:ae6c591fc5e6328f02304b72efadcccbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new end point handler to this pipe.  <a href="../../d1/d57/structFImagePixelPipe.html#ae6c591fc5e6328f02304b72efadcccbc">更多...</a><br /></td></tr>
+<tr class="separator:ae6c591fc5e6328f02304b72efadcccbc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad076aa83edf1de7c9d6cdca7baecc199"><td class="memItemLeft" align="right" valign="top"><a id="ad076aa83edf1de7c9d6cdca7baecc199" name="ad076aa83edf1de7c9d6cdca7baecc199"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FImagePixelPipe</b> ()</td></tr>
+<tr class="memdesc:ad076aa83edf1de7c9d6cdca7baecc199"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor (an empty pipe) <br /></td></tr>
+<tr class="separator:ad076aa83edf1de7c9d6cdca7baecc199"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade1f1cabc20cbb00aceb7b228ff3160f"><td class="memItemLeft" align="right" valign="top"><a id="ade1f1cabc20cbb00aceb7b228ff3160f" name="ade1f1cabc20cbb00aceb7b228ff3160f"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FImagePixelPipe</b> (const <a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void(TUniquePtr&lt; FImagePixelData &gt; &amp;&amp;)&gt; &amp;InEndpoint)</td></tr>
+<tr class="memdesc:ade1f1cabc20cbb00aceb7b228ff3160f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define a new pipe with a single initial endpoint <br /></td></tr>
+<tr class="separator:ade1f1cabc20cbb00aceb7b228ff3160f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acd117bf27786d8fdd54eca30a0040ac2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const TUniquePtr&lt; <a class="el" href="../../d1/dfd/structFImageStreamEndpoint.html">FImageStreamEndpoint</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d57/structFImagePixelPipe.html#acd117bf27786d8fdd54eca30a0040ac2">GetEndPoints</a> () const</td></tr>
+<tr class="memdesc:acd117bf27786d8fdd54eca30a0040ac2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access this pipe's current set of end points.  <a href="../../d1/d57/structFImagePixelPipe.html#acd117bf27786d8fdd54eca30a0040ac2">更多...</a><br /></td></tr>
+<tr class="separator:acd117bf27786d8fdd54eca30a0040ac2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a589509355deff348416447caffedb5f0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d57/structFImagePixelPipe.html#a589509355deff348416447caffedb5f0">Push</a> (TUniquePtr&lt; FImagePixelData &gt; &amp;&amp;InImagePixelData)</td></tr>
+<tr class="memdesc:a589509355deff348416447caffedb5f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Push the specified pixel data onto this pipe  <a href="../../d1/d57/structFImagePixelPipe.html#a589509355deff348416447caffedb5f0">更多...</a><br /></td></tr>
+<tr class="separator:a589509355deff348416447caffedb5f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A pipe that receives image data and forwards it onto 0 or more end points, copying the buffer as few times as possible </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a7063dcf38d8f13d670f10708666c30ba" name="a7063dcf38d8f13d670f10708666c30ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7063dcf38d8f13d670f10708666c30ba">&#9670;&#160;</a></span>AddEndpoint() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FImagePixelPipe::AddEndpoint </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void(TUniquePtr&lt; FImagePixelData &gt; &amp;&amp;)&gt; &amp;&#160;</td>
+          <td class="paramname"><em>InHandler</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Add a new end point handler to this pipe as a functor. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandler</td><td>A handler function implemented as an anonymous functor. Potentially called on any thread. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ae6c591fc5e6328f02304b72efadcccbc" name="ae6c591fc5e6328f02304b72efadcccbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6c591fc5e6328f02304b72efadcccbc">&#9670;&#160;</a></span>AddEndpoint() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FImagePixelPipe::AddEndpoint </td>
+          <td>(</td>
+          <td class="paramtype">TUniquePtr&lt; <a class="el" href="../../d1/dfd/structFImageStreamEndpoint.html">FImageStreamEndpoint</a> &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"><em>InEndpoint</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Add a new end point handler to this pipe. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InEndpoint</td><td>The new endpoint to add. Potentially used on any thread. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="acd117bf27786d8fdd54eca30a0040ac2" name="acd117bf27786d8fdd54eca30a0040ac2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd117bf27786d8fdd54eca30a0040ac2">&#9670;&#160;</a></span>GetEndPoints()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const TUniquePtr&lt; <a class="el" href="../../d1/dfd/structFImageStreamEndpoint.html">FImageStreamEndpoint</a> &gt; &gt; FImagePixelPipe::GetEndPoints </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Access this pipe's current set of end points. </p>
+<p >Warning: Not thread-safe - should only be called where no other modification to the end points can be happening. </p>
+
+</div>
+</div>
+<a id="a589509355deff348416447caffedb5f0" name="a589509355deff348416447caffedb5f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a589509355deff348416447caffedb5f0">&#9670;&#160;</a></span>Push()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FImagePixelPipe::Push </td>
+          <td>(</td>
+          <td class="paramtype">TUniquePtr&lt; FImagePixelData &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"><em>InImagePixelData</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Push the specified pixel data onto this pipe </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InImagePixelData</td><td>The data to push through this pipe </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>ImageWriteStream.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

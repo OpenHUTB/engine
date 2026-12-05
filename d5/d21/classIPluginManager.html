@@ -1,0 +1,808 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IPluginManager类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../db/d80/classIPluginManager-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IPluginManager类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>PluginManager manages available code and content extensions (both loaded and not loaded).  
+ <a href="../../d5/d21/classIPluginManager.html#details">更多...</a></p>
+
+<p><code>#include &lt;IPluginManager.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a47051bb3d517296c3c3814fd7f4ac940"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a47051bb3d517296c3c3814fd7f4ac940">AddPluginSearchPath</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ExtraDiscoveryPath, bool bRefresh=true)=0</td></tr>
+<tr class="memdesc:a47051bb3d517296c3c3814fd7f4ac940"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores the specified path, utilizing it in future search passes when searching for available plugins.  <a href="../../d5/d21/classIPluginManager.html#a47051bb3d517296c3c3814fd7f4ac940">更多...</a><br /></td></tr>
+<tr class="separator:a47051bb3d517296c3c3814fd7f4ac940"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52c80900972564c59f782eb9f3df1106"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a52c80900972564c59f782eb9f3df1106">AddToPluginsList</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;PluginFilename)=0</td></tr>
+<tr class="memdesc:a52c80900972564c59f782eb9f3df1106"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a single plugin to the list of plugins.  <a href="../../d5/d21/classIPluginManager.html#a52c80900972564c59f782eb9f3df1106">更多...</a><br /></td></tr>
+<tr class="separator:a52c80900972564c59f782eb9f3df1106"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8beaa5949b5beaa0095d8d887799e394"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a8beaa5949b5beaa0095d8d887799e394">AreRequiredPluginsAvailable</a> ()=0</td></tr>
+<tr class="memdesc:a8beaa5949b5beaa0095d8d887799e394"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if all the required plug-ins are available.  <a href="../../d5/d21/classIPluginManager.html#a8beaa5949b5beaa0095d8d887799e394">更多...</a><br /></td></tr>
+<tr class="separator:a8beaa5949b5beaa0095d8d887799e394"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ea0e0bb284c4c304d5eddb7672804ae"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a6ea0e0bb284c4c304d5eddb7672804ae">CheckModuleCompatibility</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;OutIncompatibleModules, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;OutIncompatibleEngineModules)=0</td></tr>
+<tr class="memdesc:a6ea0e0bb284c4c304d5eddb7672804ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether modules for the enabled plug-ins are up to date.  <a href="../../d5/d21/classIPluginManager.html#a6ea0e0bb284c4c304d5eddb7672804ae">更多...</a><br /></td></tr>
+<tr class="separator:a6ea0e0bb284c4c304d5eddb7672804ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65b64801c8c1134b45ab6e7520162cc8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a65b64801c8c1134b45ab6e7520162cc8">DECLARE_DELEGATE</a> (FUpdatePackageLocalizationCacheDelegate)</td></tr>
+<tr class="memdesc:a65b64801c8c1134b45ab6e7520162cc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Delegate type for updating the package localization cache.  <a href="../../d5/d21/classIPluginManager.html#a65b64801c8c1134b45ab6e7520162cc8">更多...</a><br /></td></tr>
+<tr class="separator:a65b64801c8c1134b45ab6e7520162cc8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a066170a3d7a9fba677c6e21ef66338b3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a066170a3d7a9fba677c6e21ef66338b3">DECLARE_DELEGATE_TwoParams</a> (FRegisterMountPointDelegate, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;)</td></tr>
+<tr class="memdesc:a066170a3d7a9fba677c6e21ef66338b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Delegate type for mounting content paths.  <a href="../../d5/d21/classIPluginManager.html#a066170a3d7a9fba677c6e21ef66338b3">更多...</a><br /></td></tr>
+<tr class="separator:a066170a3d7a9fba677c6e21ef66338b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd4ef17d642d886af5143b9823b8405e"><td class="memItemLeft" align="right" valign="top"><a id="afd4ef17d642d886af5143b9823b8405e" name="afd4ef17d642d886af5143b9823b8405e"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>DECLARE_EVENT_OneParam</b> (<a class="el" href="../../d5/d21/classIPluginManager.html">IPluginManager</a>, FNewPluginMountedEvent, <a class="el" href="../../d5/da4/classIPlugin.html">IPlugin</a> &amp;)</td></tr>
+<tr class="memdesc:afd4ef17d642d886af5143b9823b8405e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Event signature for being notified that a new plugin has been mounted <br /></td></tr>
+<tr class="separator:afd4ef17d642d886af5143b9823b8405e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f26d8fdb7842e2323691a2cd0334cd4"><td class="memItemLeft" align="right" valign="top"><a id="a6f26d8fdb7842e2323691a2cd0334cd4" name="a6f26d8fdb7842e2323691a2cd0334cd4"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>DECLARE_EVENT_TwoParams</b> (<a class="el" href="../../d5/d21/classIPluginManager.html">IPluginManager</a>, FLoadingModulesForPhaseEvent, <a class="el" href="../../d3/d85/namespaceELoadingPhase.html#a41586dde2991f855725692c1d7456f38">ELoadingPhase::Type</a>, bool)</td></tr>
+<tr class="memdesc:a6f26d8fdb7842e2323691a2cd0334cd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback for when modules for when <a class="el" href="../../d5/d21/classIPluginManager.html#aee1735678a35592496145fdd533e6dbb" title="Loads all plug-ins">LoadModulesForEnabledPlugins()</a> completes loading for a specific phase. <br /></td></tr>
+<tr class="separator:a6f26d8fdb7842e2323691a2cd0334cd4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7879480b241d734ae00af0c863db259f"><td class="memItemLeft" align="right" valign="top">virtual PROJECTS_API <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d5/da4/classIPlugin.html">IPlugin</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a7879480b241d734ae00af0c863db259f">FindPlugin</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Name)=0</td></tr>
+<tr class="memdesc:a7879480b241d734ae00af0c863db259f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds information for an enabled plugin.  <a href="../../d5/d21/classIPluginManager.html#a7879480b241d734ae00af0c863db259f">更多...</a><br /></td></tr>
+<tr class="separator:a7879480b241d734ae00af0c863db259f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a268f1406f214ebe6a99540eef22c3a07"><td class="memItemLeft" align="right" valign="top"><a id="a268f1406f214ebe6a99540eef22c3a07" name="a268f1406f214ebe6a99540eef22c3a07"></a>
+virtual const <a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetAdditionalPluginSearchPaths</b> () const =0</td></tr>
+<tr class="memdesc:a268f1406f214ebe6a99540eef22c3a07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the list of extra directories that are recursively searched for plugins (aside from the engine and project plugin directories). <br /></td></tr>
+<tr class="separator:a268f1406f214ebe6a99540eef22c3a07"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64a981a402dd9a5640baf70b0d767630"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d5/da4/classIPlugin.html">IPlugin</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a64a981a402dd9a5640baf70b0d767630">GetDiscoveredPlugins</a> ()=0</td></tr>
+<tr class="memdesc:a64a981a402dd9a5640baf70b0d767630"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an array of all the discovered plugins.  <a href="../../d5/d21/classIPluginManager.html#a64a981a402dd9a5640baf70b0d767630">更多...</a><br /></td></tr>
+<tr class="separator:a64a981a402dd9a5640baf70b0d767630"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a773403ca9836294eb68cbdb121ce41f7"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d5/da4/classIPlugin.html">IPlugin</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a773403ca9836294eb68cbdb121ce41f7">GetEnabledPlugins</a> ()=0</td></tr>
+<tr class="memdesc:a773403ca9836294eb68cbdb121ce41f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an array of all the enabled plugins.  <a href="../../d5/d21/classIPluginManager.html#a773403ca9836294eb68cbdb121ce41f7">更多...</a><br /></td></tr>
+<tr class="separator:a773403ca9836294eb68cbdb121ce41f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acaced98bd15187eb3da31985abe9edea"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d5/da4/classIPlugin.html">IPlugin</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#acaced98bd15187eb3da31985abe9edea">GetEnabledPluginsWithContent</a> () const =0</td></tr>
+<tr class="memdesc:acaced98bd15187eb3da31985abe9edea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an array of all enabled plugins that can have content.  <a href="../../d5/d21/classIPluginManager.html#acaced98bd15187eb3da31985abe9edea">更多...</a><br /></td></tr>
+<tr class="separator:acaced98bd15187eb3da31985abe9edea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3900ffdd92a7da1711c7b60d0fbc68dd"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a3900ffdd92a7da1711c7b60d0fbc68dd">GetLocalizationPathsForEnabledPlugins</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;OutLocResPaths)=0</td></tr>
+<tr class="memdesc:a3900ffdd92a7da1711c7b60d0fbc68dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the localization paths for all enabled plugins.  <a href="../../d5/d21/classIPluginManager.html#a3900ffdd92a7da1711c7b60d0fbc68dd">更多...</a><br /></td></tr>
+<tr class="separator:a3900ffdd92a7da1711c7b60d0fbc68dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ac10e887f4e8c42d48f15e454c2b027"><td class="memItemLeft" align="right" valign="top"><a id="a6ac10e887f4e8c42d48f15e454c2b027" name="a6ac10e887f4e8c42d48f15e454c2b027"></a>
+virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d5/da4/classIPlugin.html">IPlugin</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetPluginsWithPakFile</b> () const =0</td></tr>
+<tr class="memdesc:a6ac10e887f4e8c42d48f15e454c2b027"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an array of plugins that loaded their own content pak file <br /></td></tr>
+<tr class="separator:a6ac10e887f4e8c42d48f15e454c2b027"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee1735678a35592496145fdd533e6dbb"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#aee1735678a35592496145fdd533e6dbb">LoadModulesForEnabledPlugins</a> (const <a class="el" href="../../d3/d85/namespaceELoadingPhase.html#a41586dde2991f855725692c1d7456f38">ELoadingPhase::Type</a> LoadingPhase)=0</td></tr>
+<tr class="memdesc:aee1735678a35592496145fdd533e6dbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads all plug-ins  <a href="../../d5/d21/classIPluginManager.html#aee1735678a35592496145fdd533e6dbb">更多...</a><br /></td></tr>
+<tr class="separator:aee1735678a35592496145fdd533e6dbb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49cb0d891a0f0eb960ef88825f39f035"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a49cb0d891a0f0eb960ef88825f39f035">MountExplicitlyLoadedPlugin</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;PluginName)=0</td></tr>
+<tr class="memdesc:a49cb0d891a0f0eb960ef88825f39f035"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks an explicitly loaded plugin as enabled, mounts its content and tries to load its modules.  <a href="../../d5/d21/classIPluginManager.html#a49cb0d891a0f0eb960ef88825f39f035">更多...</a><br /></td></tr>
+<tr class="separator:a49cb0d891a0f0eb960ef88825f39f035"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0b86a5578ef4ff4711c4ad8720b6a1c5"><td class="memItemLeft" align="right" valign="top"><a id="a0b86a5578ef4ff4711c4ad8720b6a1c5" name="a0b86a5578ef4ff4711c4ad8720b6a1c5"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>MountNewlyCreatedPlugin</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;PluginName)=0</td></tr>
+<tr class="memdesc:a0b86a5578ef4ff4711c4ad8720b6a1c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks a newly created plugin as enabled, mounts its content and tries to load its modules <br /></td></tr>
+<tr class="separator:a0b86a5578ef4ff4711c4ad8720b6a1c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab94d5f60c85551d991709eb60864d1aa"><td class="memItemLeft" align="right" valign="top"><a id="ab94d5f60c85551d991709eb60864d1aa" name="ab94d5f60c85551d991709eb60864d1aa"></a>
+virtual FNewPluginMountedEvent &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>OnNewPluginMounted</b> ()=0</td></tr>
+<tr class="memdesc:ab94d5f60c85551d991709eb60864d1aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an array of plugins that loaded their own content pak file <br /></td></tr>
+<tr class="separator:ab94d5f60c85551d991709eb60864d1aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc13a1290291eaa49b74a6880aa4a98e"><td class="memItemLeft" align="right" valign="top"><a id="acc13a1290291eaa49b74a6880aa4a98e" name="acc13a1290291eaa49b74a6880aa4a98e"></a>
+virtual <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><b>PackageNameFromModuleName</b> (<a class="el" href="../../d0/d53/classFName.html">FName</a> ModuleName)=0</td></tr>
+<tr class="memdesc:acc13a1290291eaa49b74a6880aa4a98e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does a reverse lookup to try to figure out what the <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> package name is for a plugin <br /></td></tr>
+<tr class="separator:acc13a1290291eaa49b74a6880aa4a98e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a69f0f8bf74a907e141ac665697de1b6a"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/def/structFPluginStatus.html">FPluginStatus</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a69f0f8bf74a907e141ac665697de1b6a">QueryStatusForAllPlugins</a> () const =0</td></tr>
+<tr class="memdesc:a69f0f8bf74a907e141ac665697de1b6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets status about all currently known plug-ins.  <a href="../../d5/d21/classIPluginManager.html#a69f0f8bf74a907e141ac665697de1b6a">更多...</a><br /></td></tr>
+<tr class="separator:a69f0f8bf74a907e141ac665697de1b6a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a850614367c7a52351070004f1cbe56d2"><td class="memItemLeft" align="right" valign="top"><a id="a850614367c7a52351070004f1cbe56d2" name="a850614367c7a52351070004f1cbe56d2"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RefreshPluginsList</b> ()=0</td></tr>
+<tr class="memdesc:a850614367c7a52351070004f1cbe56d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the list of plugins. <br /></td></tr>
+<tr class="separator:a850614367c7a52351070004f1cbe56d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09cb2aa7dac03932eb16cdee30ab0d88"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a09cb2aa7dac03932eb16cdee30ab0d88">RequiresTempTargetForCodePlugin</a> (const <a class="el" href="../../d4/d3b/structFProjectDescriptor.html">FProjectDescriptor</a> *ProjectDescriptor, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Platform, EBuildConfiguration Configuration, EBuildTargetType TargetType, FText &amp;OutReason)=0</td></tr>
+<tr class="memdesc:a09cb2aa7dac03932eb16cdee30ab0d88"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines if a content-only project requires a temporary target due to having a plugin enabled  <a href="../../d5/d21/classIPluginManager.html#a09cb2aa7dac03932eb16cdee30ab0d88">更多...</a><br /></td></tr>
+<tr class="separator:a09cb2aa7dac03932eb16cdee30ab0d88"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1903d087dd6ad32c71eafdde522661a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#aa1903d087dd6ad32c71eafdde522661a">SetRegisterMountPointDelegate</a> (const FRegisterMountPointDelegate &amp;Delegate)=0</td></tr>
+<tr class="memdesc:aa1903d087dd6ad32c71eafdde522661a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the delegate to call to register a new content mount point.  <a href="../../d5/d21/classIPluginManager.html#aa1903d087dd6ad32c71eafdde522661a">更多...</a><br /></td></tr>
+<tr class="separator:aa1903d087dd6ad32c71eafdde522661a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a62d706c670976d7fd403b22e70ce08ca"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#a62d706c670976d7fd403b22e70ce08ca">SetUpdatePackageLocalizationCacheDelegate</a> (const FUpdatePackageLocalizationCacheDelegate &amp;Delegate)=0</td></tr>
+<tr class="memdesc:a62d706c670976d7fd403b22e70ce08ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the delegate to call to update the package localization cache.  <a href="../../d5/d21/classIPluginManager.html#a62d706c670976d7fd403b22e70ce08ca">更多...</a><br /></td></tr>
+<tr class="separator:a62d706c670976d7fd403b22e70ce08ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:aeb8bcd695a6e77a3e406ac643291ec21"><td class="memItemLeft" align="right" valign="top">static PROJECTS_API <a class="el" href="../../d5/d21/classIPluginManager.html">IPluginManager</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d21/classIPluginManager.html#aeb8bcd695a6e77a3e406ac643291ec21">Get</a> ()</td></tr>
+<tr class="memdesc:aeb8bcd695a6e77a3e406ac643291ec21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Static: Access singleton instance.  <a href="../../d5/d21/classIPluginManager.html#aeb8bcd695a6e77a3e406ac643291ec21">更多...</a><br /></td></tr>
+<tr class="separator:aeb8bcd695a6e77a3e406ac643291ec21"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >PluginManager manages available code and content extensions (both loaded and not loaded). </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a47051bb3d517296c3c3814fd7f4ac940" name="a47051bb3d517296c3c3814fd7f4ac940"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47051bb3d517296c3c3814fd7f4ac940">&#9670;&#160;</a></span>AddPluginSearchPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPluginManager::AddPluginSearchPath </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>ExtraDiscoveryPath</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bRefresh</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Stores the specified path, utilizing it in future search passes when searching for available plugins. </p>
+<p >Optionally refreshes the manager after the new path has been added.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ExtraDiscoveryPath</td><td>The path you want searched for additional plugins. </td></tr>
+    <tr><td class="paramname">bRefresh</td><td>Signals the function to refresh the plugin database after the new path has been added </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the plugin search path was modified </dd></dl>
+
+</div>
+</div>
+<a id="a52c80900972564c59f782eb9f3df1106" name="a52c80900972564c59f782eb9f3df1106"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52c80900972564c59f782eb9f3df1106">&#9670;&#160;</a></span>AddToPluginsList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPluginManager::AddToPluginsList </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>PluginFilename</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adds a single plugin to the list of plugins. </p>
+<p >Faster than refreshing all plugins with <a class="el" href="../../d5/d21/classIPluginManager.html#a850614367c7a52351070004f1cbe56d2" title="Updates the list of plugins.">RefreshPluginsList()</a> when you only want to add one. Does nothing if already in the list.</p>
+<dl class="section return"><dt>返回</dt><dd>True if the plugin was added or already in the list. False if it failed to load. </dd></dl>
+
+</div>
+</div>
+<a id="a8beaa5949b5beaa0095d8d887799e394" name="a8beaa5949b5beaa0095d8d887799e394"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8beaa5949b5beaa0095d8d887799e394">&#9670;&#160;</a></span>AreRequiredPluginsAvailable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPluginManager::AreRequiredPluginsAvailable </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks if all the required plug-ins are available. </p>
+<p >If not, will present an error dialog the first time a plug-in is loaded or this function is called.</p>
+<dl class="section return"><dt>返回</dt><dd>true if all the required plug-ins are available. </dd></dl>
+
+</div>
+</div>
+<a id="a6ea0e0bb284c4c304d5eddb7672804ae" name="a6ea0e0bb284c4c304d5eddb7672804ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ea0e0bb284c4c304d5eddb7672804ae">&#9670;&#160;</a></span>CheckModuleCompatibility()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPluginManager::CheckModuleCompatibility </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutIncompatibleModules</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutIncompatibleEngineModules</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks whether modules for the enabled plug-ins are up to date. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutIncompatibleModules</td><td>Array to receive a list of incompatible module names. </td></tr>
+    <tr><td class="paramname">OutIncompatibleEngineModules</td><td>Array to receive a list of incompatible engine module names. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the enabled plug-in modules are up to date. </dd></dl>
+
+</div>
+</div>
+<a id="a65b64801c8c1134b45ab6e7520162cc8" name="a65b64801c8c1134b45ab6e7520162cc8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65b64801c8c1134b45ab6e7520162cc8">&#9670;&#160;</a></span>DECLARE_DELEGATE()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">IPluginManager::DECLARE_DELEGATE </td>
+          <td>(</td>
+          <td class="paramtype">FUpdatePackageLocalizationCacheDelegate&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Delegate type for updating the package localization cache. </p>
+<p >Used internally by <a class="el" href="../../d7/d2e/classFPackageLocalizationManager.html" title="Singleton class that manages localized package data.">FPackageLocalizationManager</a> code. </p>
+
+</div>
+</div>
+<a id="a066170a3d7a9fba677c6e21ef66338b3" name="a066170a3d7a9fba677c6e21ef66338b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a066170a3d7a9fba677c6e21ef66338b3">&#9670;&#160;</a></span>DECLARE_DELEGATE_TwoParams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">IPluginManager::DECLARE_DELEGATE_TwoParams </td>
+          <td>(</td>
+          <td class="paramtype">FRegisterMountPointDelegate&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Delegate type for mounting content paths. </p>
+<p >Used internally by FPackageName code. </p>
+
+</div>
+</div>
+<a id="a7879480b241d734ae00af0c863db259f" name="a7879480b241d734ae00af0c863db259f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7879480b241d734ae00af0c863db259f">&#9670;&#160;</a></span>FindPlugin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual PROJECTS_API <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d5/da4/classIPlugin.html">IPlugin</a> &gt; IPluginManager::FindPlugin </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>Name</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds information for an enabled plugin. </p>
+<dl class="section return"><dt>返回</dt><dd>Pointer to the plugin's information, or nullptr. </dd></dl>
+
+</div>
+</div>
+<a id="aeb8bcd695a6e77a3e406ac643291ec21" name="aeb8bcd695a6e77a3e406ac643291ec21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb8bcd695a6e77a3e406ac643291ec21">&#9670;&#160;</a></span>Get()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static PROJECTS_API <a class="el" href="../../d5/d21/classIPluginManager.html">IPluginManager</a> &amp; IPluginManager::Get </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Static: Access singleton instance. </p>
+<dl class="section return"><dt>返回</dt><dd>Reference to the singleton object. </dd></dl>
+
+</div>
+</div>
+<a id="a64a981a402dd9a5640baf70b0d767630" name="a64a981a402dd9a5640baf70b0d767630"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64a981a402dd9a5640baf70b0d767630">&#9670;&#160;</a></span>GetDiscoveredPlugins()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d5/da4/classIPlugin.html">IPlugin</a> &gt; &gt; IPluginManager::GetDiscoveredPlugins </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets an array of all the discovered plugins. </p>
+<dl class="section return"><dt>返回</dt><dd>Array of the discovered plugins. </dd></dl>
+
+</div>
+</div>
+<a id="a773403ca9836294eb68cbdb121ce41f7" name="a773403ca9836294eb68cbdb121ce41f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a773403ca9836294eb68cbdb121ce41f7">&#9670;&#160;</a></span>GetEnabledPlugins()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d5/da4/classIPlugin.html">IPlugin</a> &gt; &gt; IPluginManager::GetEnabledPlugins </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets an array of all the enabled plugins. </p>
+<dl class="section return"><dt>返回</dt><dd>Array of the enabled plugins. </dd></dl>
+
+</div>
+</div>
+<a id="acaced98bd15187eb3da31985abe9edea" name="acaced98bd15187eb3da31985abe9edea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acaced98bd15187eb3da31985abe9edea">&#9670;&#160;</a></span>GetEnabledPluginsWithContent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d5/da4/classIPlugin.html">IPlugin</a> &gt; &gt; IPluginManager::GetEnabledPluginsWithContent </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets an array of all enabled plugins that can have content. </p>
+<dl class="section return"><dt>返回</dt><dd>Array of plugins with IsEnabled() and CanContainContent() both true. </dd></dl>
+
+</div>
+</div>
+<a id="a3900ffdd92a7da1711c7b60d0fbc68dd" name="a3900ffdd92a7da1711c7b60d0fbc68dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3900ffdd92a7da1711c7b60d0fbc68dd">&#9670;&#160;</a></span>GetLocalizationPathsForEnabledPlugins()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IPluginManager::GetLocalizationPathsForEnabledPlugins </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutLocResPaths</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the localization paths for all enabled plugins. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutLocResPaths</td><td>Array to populate with the localization paths for all enabled plugins. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aee1735678a35592496145fdd533e6dbb" name="aee1735678a35592496145fdd533e6dbb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee1735678a35592496145fdd533e6dbb">&#9670;&#160;</a></span>LoadModulesForEnabledPlugins()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPluginManager::LoadModulesForEnabledPlugins </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d3/d85/namespaceELoadingPhase.html#a41586dde2991f855725692c1d7456f38">ELoadingPhase::Type</a>&#160;</td>
+          <td class="paramname"><em>LoadingPhase</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Loads all plug-ins </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">LoadingPhase</td><td>Which loading phase we're loading plug-in modules from. Only modules that are configured to be loaded at the specified loading phase will be loaded during this call. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a49cb0d891a0f0eb960ef88825f39f035" name="a49cb0d891a0f0eb960ef88825f39f035"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49cb0d891a0f0eb960ef88825f39f035">&#9670;&#160;</a></span>MountExplicitlyLoadedPlugin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IPluginManager::MountExplicitlyLoadedPlugin </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>PluginName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Marks an explicitly loaded plugin as enabled, mounts its content and tries to load its modules. </p>
+<p >These plugins are not loaded implicitly, but instead wait for this function to be called. </p>
+
+</div>
+</div>
+<a id="a69f0f8bf74a907e141ac665697de1b6a" name="a69f0f8bf74a907e141ac665697de1b6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69f0f8bf74a907e141ac665697de1b6a">&#9670;&#160;</a></span>QueryStatusForAllPlugins()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/def/structFPluginStatus.html">FPluginStatus</a> &gt; IPluginManager::QueryStatusForAllPlugins </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets status about all currently known plug-ins. </p>
+<dl class="section return"><dt>返回</dt><dd>Array of plug-in status objects. </dd></dl>
+
+</div>
+</div>
+<a id="a09cb2aa7dac03932eb16cdee30ab0d88" name="a09cb2aa7dac03932eb16cdee30ab0d88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09cb2aa7dac03932eb16cdee30ab0d88">&#9670;&#160;</a></span>RequiresTempTargetForCodePlugin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IPluginManager::RequiresTempTargetForCodePlugin </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d3b/structFProjectDescriptor.html">FProjectDescriptor</a> *&#160;</td>
+          <td class="paramname"><em>ProjectDescriptor</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>Platform</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EBuildConfiguration&#160;</td>
+          <td class="paramname"><em>Configuration</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EBuildTargetType&#160;</td>
+          <td class="paramname"><em>TargetType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FText &amp;&#160;</td>
+          <td class="paramname"><em>OutReason</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Determines if a content-only project requires a temporary target due to having a plugin enabled </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ProjectDescriptor</td><td>The project being built </td></tr>
+    <tr><td class="paramname">Platform</td><td>The platform the target is being built for </td></tr>
+    <tr><td class="paramname">Configuration</td><td>The configuration being built </td></tr>
+    <tr><td class="paramname">TargetType</td><td>The type of target being built </td></tr>
+    <tr><td class="paramname">OutReason</td><td>If a temporary target is required, receives a message indicating why </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the project requires a temp target to be generated </dd></dl>
+
+</div>
+</div>
+<a id="aa1903d087dd6ad32c71eafdde522661a" name="aa1903d087dd6ad32c71eafdde522661a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1903d087dd6ad32c71eafdde522661a">&#9670;&#160;</a></span>SetRegisterMountPointDelegate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IPluginManager::SetRegisterMountPointDelegate </td>
+          <td>(</td>
+          <td class="paramtype">const FRegisterMountPointDelegate &amp;&#160;</td>
+          <td class="paramname"><em>Delegate</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the delegate to call to register a new content mount point. </p>
+<p >This is used internally by the plug-in manager system and should not be called by you. This is registered at application startup by FPackageName code in CoreUObject.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Delegate</td><td>The delegate to that will be called when plug-in manager needs to register a mount point </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a62d706c670976d7fd403b22e70ce08ca" name="a62d706c670976d7fd403b22e70ce08ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62d706c670976d7fd403b22e70ce08ca">&#9670;&#160;</a></span>SetUpdatePackageLocalizationCacheDelegate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IPluginManager::SetUpdatePackageLocalizationCacheDelegate </td>
+          <td>(</td>
+          <td class="paramtype">const FUpdatePackageLocalizationCacheDelegate &amp;&#160;</td>
+          <td class="paramname"><em>Delegate</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the delegate to call to update the package localization cache. </p>
+<p >This is used internally by the plug-in manager system and should not be called by you. This is registered at application startup by <a class="el" href="../../d7/d2e/classFPackageLocalizationManager.html" title="Singleton class that manages localized package data.">FPackageLocalizationManager</a> code in CoreUObject.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Delegate</td><td>The delegate to that will be called when plug-in manager needs to update the package localization cache </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IPluginManager.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

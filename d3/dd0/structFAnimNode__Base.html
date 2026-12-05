@@ -1,0 +1,626 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FAnimNode_Base结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../df/d87/structFAnimNode__Base-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FAnimNode_Base结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>This is the base of all runtime animation nodes  
+ <a href="../../d3/dd0/structFAnimNode__Base.html#details">更多...</a></p>
+
+<p><code>#include &lt;AnimNodeBase.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FAnimNode_Base 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d3/dd0/structFAnimNode__Base.png" usemap="#FAnimNode_5FBase_map" alt=""/>
+  <map id="FAnimNode_5FBase_map" name="FAnimNode_5FBase_map">
+<area href="../../d8/da1/structFAnimNode__CopyPoseFromMesh.html" title="Simple controller to copy a bone&#39;s transform to another one." alt="FAnimNode_CopyPoseFromMesh" shape="rect" coords="232,56,454,80"/>
+<area href="../../dc/d2a/structFAnimNode__CurveSource.html" title="Supply curves from some external source (e.g." alt="FAnimNode_CurveSource" shape="rect" coords="232,112,454,136"/>
+<area href="../../d0/dca/structFAnimNode__CustomProperty.html" title="Custom property node that you&#39;d like to expand pin by reflecting internal instance (we call TargetIns..." alt="FAnimNode_CustomProperty" shape="rect" coords="232,168,454,192"/>
+<area href="../../d1/dda/structFAnimNode__ModifyCurve.html" title="Easy way to modify curve values on a pose" alt="FAnimNode_ModifyCurve" shape="rect" coords="232,224,454,248"/>
+<area href="../../db/d79/structFAnimNode__PoseSnapshot.html" title="Provide a snapshot pose, either from the internal named pose cache or via a supplied snapshot" alt="FAnimNode_PoseSnapshot" shape="rect" coords="232,280,454,304"/>
+<area href="../../d9/d9e/structFAnimNode__ScaleChainLength.html" title="Scale the length of a chain of bones." alt="FAnimNode_ScaleChainLength" shape="rect" coords="232,336,454,360"/>
+<area href="../../d4/d03/structFAnimNode__SingleNode.html" title="Local anim node for extensible processing." alt="FAnimNode_SingleNode" shape="rect" coords="232,392,454,416"/>
+<area href="../../d5/de7/structFAnimNode__TransitionPoseEvaluator.html" title="Animation data node for state machine transitions." alt="FAnimNode_TransitionPoseEvaluator" shape="rect" coords="232,448,454,472"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a0f3aa58f556b61a8d454ea4db246d93b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#a0f3aa58f556b61a8d454ea4db246d93b">CacheBones_AnyThread</a> (const <a class="el" href="../../d1/d6d/structFAnimationCacheBonesContext.html">FAnimationCacheBonesContext</a> &amp;Context)</td></tr>
+<tr class="memdesc:a0f3aa58f556b61a8d454ea4db246d93b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to cache any bones that this node needs to track (e.g.  <a href="../../d3/dd0/structFAnimNode__Base.html#a0f3aa58f556b61a8d454ea4db246d93b">更多...</a><br /></td></tr>
+<tr class="separator:a0f3aa58f556b61a8d454ea4db246d93b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adaa0196098e044ae3ad37a056795e35e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#adaa0196098e044ae3ad37a056795e35e">CanUpdateInWorkerThread</a> () const</td></tr>
+<tr class="memdesc:adaa0196098e044ae3ad37a056795e35e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this node can run its Update() call on a worker thread.  <a href="../../d3/dd0/structFAnimNode__Base.html#adaa0196098e044ae3ad37a056795e35e">更多...</a><br /></td></tr>
+<tr class="separator:adaa0196098e044ae3ad37a056795e35e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4f8aa0e557936c79bb16cbd0165f6f5c"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#a4f8aa0e557936c79bb16cbd0165f6f5c">Evaluate_AnyThread</a> (<a class="el" href="../../d3/d94/structFPoseContext.html">FPoseContext</a> &amp;Output)</td></tr>
+<tr class="memdesc:a4f8aa0e557936c79bb16cbd0165f6f5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to evaluate local-space bones transforms according to the weights set up in Update().  <a href="../../d3/dd0/structFAnimNode__Base.html#a4f8aa0e557936c79bb16cbd0165f6f5c">更多...</a><br /></td></tr>
+<tr class="separator:a4f8aa0e557936c79bb16cbd0165f6f5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54c4299874b4222f3fc9cdaf39910c03"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#a54c4299874b4222f3fc9cdaf39910c03">EvaluateComponentSpace_AnyThread</a> (<a class="el" href="../../de/dd9/structFComponentSpacePoseContext.html">FComponentSpacePoseContext</a> &amp;Output)</td></tr>
+<tr class="memdesc:a54c4299874b4222f3fc9cdaf39910c03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to evaluate component-space bone transforms according to the weights set up in Update().  <a href="../../d3/dd0/structFAnimNode__Base.html#a54c4299874b4222f3fc9cdaf39910c03">更多...</a><br /></td></tr>
+<tr class="separator:a54c4299874b4222f3fc9cdaf39910c03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0dad887f70bc4d2d46bcf2b3a0d2d250"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#a0dad887f70bc4d2d46bcf2b3a0d2d250">GatherDebugData</a> (FNodeDebugData &amp;DebugData)</td></tr>
+<tr class="memdesc:a0dad887f70bc4d2d46bcf2b3a0d2d250"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to gather on-screen debug data.  <a href="../../d3/dd0/structFAnimNode__Base.html#a0dad887f70bc4d2d46bcf2b3a0d2d250">更多...</a><br /></td></tr>
+<tr class="separator:a0dad887f70bc4d2d46bcf2b3a0d2d250"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a86d3e28bf995e53509f8cdb40460a9b3"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#a86d3e28bf995e53509f8cdb40460a9b3">HasPreUpdate</a> () const</td></tr>
+<tr class="memdesc:a86d3e28bf995e53509f8cdb40460a9b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this to indicate that <a class="el" href="../../d3/dd0/structFAnimNode__Base.html#afbaa07577dad878ed13ee54ec50c697f" title="Override this to perform game-thread work prior to non-game thread Update() being called">PreUpdate()</a> should be called on the game thread (usually to gather non-thread safe data) before Update() is called.  <a href="../../d3/dd0/structFAnimNode__Base.html#a86d3e28bf995e53509f8cdb40460a9b3">更多...</a><br /></td></tr>
+<tr class="separator:a86d3e28bf995e53509f8cdb40460a9b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a8d6127e75e4c388ee37e21a3e38b8a"><td class="memItemLeft" align="right" valign="top"><a id="a3a8d6127e75e4c388ee37e21a3e38b8a" name="a3a8d6127e75e4c388ee37e21a3e38b8a"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Initialize</b> (const <a class="el" href="../../d8/d74/structFAnimationInitializeContext.html">FAnimationInitializeContext</a> &amp;Context)</td></tr>
+<tr class="memdesc:a3a8d6127e75e4c388ee37e21a3e38b8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deprecated functions <br /></td></tr>
+<tr class="separator:a3a8d6127e75e4c388ee37e21a3e38b8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c5b8e903f3c8d8d3bfa6a20205075ae"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#a3c5b8e903f3c8d8d3bfa6a20205075ae">Initialize_AnyThread</a> (const <a class="el" href="../../d8/d74/structFAnimationInitializeContext.html">FAnimationInitializeContext</a> &amp;Context)</td></tr>
+<tr class="memdesc:a3c5b8e903f3c8d8d3bfa6a20205075ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the node first runs.  <a href="../../d3/dd0/structFAnimNode__Base.html#a3c5b8e903f3c8d8d3bfa6a20205075ae">更多...</a><br /></td></tr>
+<tr class="separator:a3c5b8e903f3c8d8d3bfa6a20205075ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab28229c2243854abe813c294da55ee6c"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#ab28229c2243854abe813c294da55ee6c">NeedsDynamicReset</a> () const</td></tr>
+<tr class="memdesc:ab28229c2243854abe813c294da55ee6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">For nodes that implement some kind of simulation, return true here so ResetDynamics() gets called when things like teleports, time skips etc.  <a href="../../d3/dd0/structFAnimNode__Base.html#ab28229c2243854abe813c294da55ee6c">更多...</a><br /></td></tr>
+<tr class="separator:ab28229c2243854abe813c294da55ee6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49621ff62ee6b89fd299dccb2b3bdc76"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#a49621ff62ee6b89fd299dccb2b3bdc76">NeedsOnInitializeAnimInstance</a> () const</td></tr>
+<tr class="memdesc:a49621ff62ee6b89fd299dccb2b3bdc76"><td class="mdescLeft">&#160;</td><td class="mdescRight">For nodes that need some kind of initialization that is not dependent on node relevancy (i.e.  <a href="../../d3/dd0/structFAnimNode__Base.html#a49621ff62ee6b89fd299dccb2b3bdc76">更多...</a><br /></td></tr>
+<tr class="separator:a49621ff62ee6b89fd299dccb2b3bdc76"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad0aa3f5b41d5645d0bbad4fa96089aa8"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#ad0aa3f5b41d5645d0bbad4fa96089aa8">OnUpdatesSkipped</a> (<a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../d3/d61/structFAnimationUpdateContext.html">FAnimationUpdateContext</a> * &gt; SkippedUpdateContexts)</td></tr>
+<tr class="memdesc:ad0aa3f5b41d5645d0bbad4fa96089aa8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called on a tracked ancestor node when there are Update() calls that were skipped due to pose caching.  <a href="../../d3/dd0/structFAnimNode__Base.html#ad0aa3f5b41d5645d0bbad4fa96089aa8">更多...</a><br /></td></tr>
+<tr class="separator:ad0aa3f5b41d5645d0bbad4fa96089aa8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a133c0e22a72b6d334a5e73a983de5743"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#a133c0e22a72b6d334a5e73a983de5743">OverrideAsset</a> (class UAnimationAsset *NewAsset)</td></tr>
+<tr class="memdesc:a133c0e22a72b6d334a5e73a983de5743"><td class="mdescLeft">&#160;</td><td class="mdescRight">If a derived anim node should respond to asset overrides, OverrideAsset should be defined to handle changing the asset This is called during anim blueprint compilation to handle child anim blueprints.  <a href="../../d3/dd0/structFAnimNode__Base.html#a133c0e22a72b6d334a5e73a983de5743">更多...</a><br /></td></tr>
+<tr class="separator:a133c0e22a72b6d334a5e73a983de5743"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae634add94fa8c12cc79bff3230663c46"><td class="memItemLeft" align="right" valign="top"><a id="ae634add94fa8c12cc79bff3230663c46" name="ae634add94fa8c12cc79bff3230663c46"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>PostCompile</b> (const class <a class="el" href="../../d2/df8/classUSkeleton.html">USkeleton</a> *InSkeleton)</td></tr>
+<tr class="memdesc:ae634add94fa8c12cc79bff3230663c46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called after compilation <br /></td></tr>
+<tr class="separator:ae634add94fa8c12cc79bff3230663c46"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afbaa07577dad878ed13ee54ec50c697f"><td class="memItemLeft" align="right" valign="top"><a id="afbaa07577dad878ed13ee54ec50c697f" name="afbaa07577dad878ed13ee54ec50c697f"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>PreUpdate</b> (const UAnimInstance *InAnimInstance)</td></tr>
+<tr class="memdesc:afbaa07577dad878ed13ee54ec50c697f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this to perform game-thread work prior to non-game thread Update() being called <br /></td></tr>
+<tr class="separator:afbaa07577dad878ed13ee54ec50c697f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a305705e315df05414ba3e0cfb4b06976"><td class="memItemLeft" align="right" valign="top"><a id="a305705e315df05414ba3e0cfb4b06976" name="a305705e315df05414ba3e0cfb4b06976"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ResetDynamics</b> (ETeleportType InTeleportType)</td></tr>
+<tr class="memdesc:a305705e315df05414ba3e0cfb4b06976"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to help dynamics-based updates to recover correctly from large movements/teleports <br /></td></tr>
+<tr class="separator:a305705e315df05414ba3e0cfb4b06976"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2d76bbeebe7c779d1207d4cfd681883d"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#a2d76bbeebe7c779d1207d4cfd681883d">Update_AnyThread</a> (const <a class="el" href="../../d3/d61/structFAnimationUpdateContext.html">FAnimationUpdateContext</a> &amp;Context)</td></tr>
+<tr class="memdesc:a2d76bbeebe7c779d1207d4cfd681883d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to update the state of the graph relative to this node.  <a href="../../d3/dd0/structFAnimNode__Base.html#a2d76bbeebe7c779d1207d4cfd681883d">更多...</a><br /></td></tr>
+<tr class="separator:a2d76bbeebe7c779d1207d4cfd681883d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d55a74524bff7ccdece2f0eb529bf8c"><td class="memItemLeft" align="right" valign="top"><a id="a1d55a74524bff7ccdece2f0eb529bf8c" name="a1d55a74524bff7ccdece2f0eb529bf8c"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>WantsSkippedUpdates</b> () const</td></tr>
+<tr class="memdesc:a1d55a74524bff7ccdece2f0eb529bf8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this if your node uses ancestor tracking and wants to be informed of Update() calls that were skipped due to pose caching. <br /></td></tr>
+<tr class="separator:a1d55a74524bff7ccdece2f0eb529bf8c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a5047733ba4ae870705467ab73d781503"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dd0/structFAnimNode__Base.html#a5047733ba4ae870705467ab73d781503">IsLODEnabled</a> (<a class="el" href="../../df/d49/structFAnimInstanceProxy.html">FAnimInstanceProxy</a> *AnimInstanceProxy)</td></tr>
+<tr class="memdesc:a5047733ba4ae870705467ab73d781503"><td class="mdescLeft">&#160;</td><td class="mdescRight">return true if enabled, otherwise, return false.  <a href="../../d3/dd0/structFAnimNode__Base.html#a5047733ba4ae870705467ab73d781503">更多...</a><br /></td></tr>
+<tr class="separator:a5047733ba4ae870705467ab73d781503"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55e965e4cd1a6fd50fd36cd86712c5b4"><td class="memItemLeft" align="right" valign="top"><a id="a55e965e4cd1a6fd50fd36cd86712c5b4" name="a55e965e4cd1a6fd50fd36cd86712c5b4"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>OnInitializeAnimInstance</b> (const <a class="el" href="../../df/d49/structFAnimInstanceProxy.html">FAnimInstanceProxy</a> *InProxy, const UAnimInstance *InAnimInstance)</td></tr>
+<tr class="memdesc:a55e965e4cd1a6fd50fd36cd86712c5b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called once, from game thread as the parent anim instance is created <br /></td></tr>
+<tr class="separator:a55e965e4cd1a6fd50fd36cd86712c5b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acb7f22de1abc88116c52d646d18705e1"><td class="memItemLeft" align="right" valign="top"><a id="acb7f22de1abc88116c52d646d18705e1" name="acb7f22de1abc88116c52d646d18705e1"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RootInitialize</b> (const <a class="el" href="../../df/d49/structFAnimInstanceProxy.html">FAnimInstanceProxy</a> *InProxy)</td></tr>
+<tr class="memdesc:acb7f22de1abc88116c52d646d18705e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deprecated function <br /></td></tr>
+<tr class="separator:acb7f22de1abc88116c52d646d18705e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:af585d4a2c826f7df7dc905aeb95aa3ca"><td class="memItemLeft" align="right" valign="top"><a id="af585d4a2c826f7df7dc905aeb95aa3ca" name="af585d4a2c826f7df7dc905aeb95aa3ca"></a>
+struct&#160;</td><td class="memItemRight" valign="bottom"><b>FAnimInstanceProxy</b></td></tr>
+<tr class="separator:af585d4a2c826f7df7dc905aeb95aa3ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >This is the base of all runtime animation nodes </p>
+<p >To create a new animation node: Create a struct derived from <a class="el" href="../../d3/dd0/structFAnimNode__Base.html" title="This is the base of all runtime animation nodes">FAnimNode_Base</a> - this is your runtime node Create a class derived from UAnimGraphNode_Base, containing an instance of your runtime node as a member - this is your visual/editor-only node </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a0f3aa58f556b61a8d454ea4db246d93b" name="a0f3aa58f556b61a8d454ea4db246d93b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f3aa58f556b61a8d454ea4db246d93b">&#9670;&#160;</a></span>CacheBones_AnyThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FAnimNode_Base::CacheBones_AnyThread </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d1/d6d/structFAnimationCacheBonesContext.html">FAnimationCacheBonesContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>Context</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called to cache any bones that this node needs to track (e.g. </p>
+<p >in a FBoneReference). This is usually called at startup when LOD switches occur. This can be called on any thread. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Context</td><td>Context structure providing access to relevant data </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d6/ddb/structFAnimNode__AimOffsetLookAt.html#a694b3934b6be4c4d62977e4321263e30">FAnimNode_AimOffsetLookAt</a>, <a class="el" href="../../d8/da1/structFAnimNode__CopyPoseFromMesh.html#a869a5c020482751349da7d84870c0cc0">FAnimNode_CopyPoseFromMesh</a>, <a class="el" href="../../dc/d2a/structFAnimNode__CurveSource.html#a98d05dc1662e76b8a63cb5538a77a69b">FAnimNode_CurveSource</a>, <a class="el" href="../../d1/dda/structFAnimNode__ModifyCurve.html#a6136a4cb7f7abced906a8300e590ceeb">FAnimNode_ModifyCurve</a>, <a class="el" href="../../d6/d8a/structFAnimNode__PoseDriver.html#ab1bdab7660a2670bb431e8dd92ad6ca2">FAnimNode_PoseDriver</a>, <a class="el" href="../../d9/d9e/structFAnimNode__ScaleChainLength.html#a9b77c9cf518de2816c4e89a880b6825e">FAnimNode_ScaleChainLength</a>, <a class="el" href="../../d0/dc5/structFAnimNode__SpringBone.html#a3cd542134f37db8b500ad43269a2d9b9">FAnimNode_SpringBone</a>, <a class="el" href="../../d8/dfe/structFAnimNode__TwistCorrectiveNode.html#a422afc1a4af6f22707f7e32f653f50a7">FAnimNode_TwistCorrectiveNode</a> , 以及 <a class="el" href="../../d5/de7/structFAnimNode__TransitionPoseEvaluator.html#a5b1d1ec6e637c7782b579ad69539f90f">FAnimNode_TransitionPoseEvaluator</a> 重载.</p>
+
+</div>
+</div>
+<a id="adaa0196098e044ae3ad37a056795e35e" name="adaa0196098e044ae3ad37a056795e35e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adaa0196098e044ae3ad37a056795e35e">&#9670;&#160;</a></span>CanUpdateInWorkerThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FAnimNode_Base::CanUpdateInWorkerThread </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether this node can run its Update() call on a worker thread. </p>
+<p >This is called on the game thread. If any node in a graph returns false from this function, then ALL nodes will update on the game thread. </p>
+
+</div>
+</div>
+<a id="a4f8aa0e557936c79bb16cbd0165f6f5c" name="a4f8aa0e557936c79bb16cbd0165f6f5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f8aa0e557936c79bb16cbd0165f6f5c">&#9670;&#160;</a></span>Evaluate_AnyThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FAnimNode_Base::Evaluate_AnyThread </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d3/d94/structFPoseContext.html">FPoseContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>Output</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called to evaluate local-space bones transforms according to the weights set up in Update(). </p>
+<p >You should implement either Evaluate or EvaluateComponentSpace, but not both of these. This can be called on any thread. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Output</td><td>Output structure to write pose or curve data to. Also provides access to relevant data as a context. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d6/ddb/structFAnimNode__AimOffsetLookAt.html#a2c3bf912b86ca1e877fcf97ee34aa9b4">FAnimNode_AimOffsetLookAt</a>, <a class="el" href="../../d8/da1/structFAnimNode__CopyPoseFromMesh.html#aa0dff2fd6d852a17f14b0d09998931dc">FAnimNode_CopyPoseFromMesh</a>, <a class="el" href="../../dc/d2a/structFAnimNode__CurveSource.html#a377d37bfa7a6d391a7d2673a99fc940e">FAnimNode_CurveSource</a>, <a class="el" href="../../d1/dda/structFAnimNode__ModifyCurve.html#a86e968412240ed3c9c817f1079d58873">FAnimNode_ModifyCurve</a>, <a class="el" href="../../d6/d8a/structFAnimNode__PoseDriver.html#af35158cc4abe9dc6c79619eda59c5e55">FAnimNode_PoseDriver</a>, <a class="el" href="../../db/d79/structFAnimNode__PoseSnapshot.html#a8794e22e5284a049005271f8e2bb546e">FAnimNode_PoseSnapshot</a>, <a class="el" href="../../d9/d9e/structFAnimNode__ScaleChainLength.html#a8f836dcccc96490b77d6e73f12832102">FAnimNode_ScaleChainLength</a>, <a class="el" href="../../d5/de7/structFAnimNode__TransitionPoseEvaluator.html#ae1746ecd2708b5aca49a688cf9e7cf83">FAnimNode_TransitionPoseEvaluator</a> , 以及 <a class="el" href="../../d4/d03/structFAnimNode__SingleNode.html#a254c03703544942d9d5bf3e93e6d65ae">FAnimNode_SingleNode</a> 重载.</p>
+
+</div>
+</div>
+<a id="a54c4299874b4222f3fc9cdaf39910c03" name="a54c4299874b4222f3fc9cdaf39910c03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54c4299874b4222f3fc9cdaf39910c03">&#9670;&#160;</a></span>EvaluateComponentSpace_AnyThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FAnimNode_Base::EvaluateComponentSpace_AnyThread </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/dd9/structFComponentSpacePoseContext.html">FComponentSpacePoseContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>Output</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called to evaluate component-space bone transforms according to the weights set up in Update(). </p>
+<p >You should implement either Evaluate or EvaluateComponentSpace, but not both of these. This can be called on any thread. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Output</td><td>Output structure to write pose or curve data to. Also provides access to relevant data as a context. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0dad887f70bc4d2d46bcf2b3a0d2d250" name="a0dad887f70bc4d2d46bcf2b3a0d2d250"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0dad887f70bc4d2d46bcf2b3a0d2d250">&#9670;&#160;</a></span>GatherDebugData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FAnimNode_Base::GatherDebugData </td>
+          <td>(</td>
+          <td class="paramtype">FNodeDebugData &amp;&#160;</td>
+          <td class="paramname"><em>DebugData</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called to gather on-screen debug data. </p>
+<p >This is called on the game thread. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">DebugData</td><td>Debug data structure used to output any relevant data </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d6/ddb/structFAnimNode__AimOffsetLookAt.html#a75406e2f4ca85397d4133f1ef034bcbd">FAnimNode_AimOffsetLookAt</a>, <a class="el" href="../../d8/da1/structFAnimNode__CopyPoseFromMesh.html#a9afd940ea597bea256c2acbded303260">FAnimNode_CopyPoseFromMesh</a>, <a class="el" href="../../dc/d2a/structFAnimNode__CurveSource.html#a9de963dbfa88771bee5fee799e6d7bf0">FAnimNode_CurveSource</a>, <a class="el" href="../../d6/d8a/structFAnimNode__PoseDriver.html#ac640fe85770f6da10ccc7416a5ba7920">FAnimNode_PoseDriver</a>, <a class="el" href="../../db/d79/structFAnimNode__PoseSnapshot.html#ac1346107302cc9319fb47868eb51c604">FAnimNode_PoseSnapshot</a>, <a class="el" href="../../d2/d02/structFAnimNode__BoneDrivenController.html#a4d0aa3fd92b62fd13605efd4b80c576b">FAnimNode_BoneDrivenController</a>, <a class="el" href="../../db/d55/structFAnimNode__CCDIK.html#aced0f383315933f7bdd3bc4383a01d63">FAnimNode_CCDIK</a>, <a class="el" href="../../d6/d84/structFAnimNode__Constraint.html#abe8bcbbd6f6ba6df70551fd3a949bfd8">FAnimNode_Constraint</a>, <a class="el" href="../../d5/d8f/structFAnimNode__CopyBone.html#a09444dceb95a79645f5089aa9a2caf02">FAnimNode_CopyBone</a>, <a class="el" href="../../d2/d28/structFAnimNode__CopyBoneDelta.html#a945c058037537cee1b1bac9773e6e038">FAnimNode_CopyBoneDelta</a>, <a class="el" href="../../d6/d5f/structFAnimNode__Fabrik.html#a59884a46a2557c35c8f78a502cc2916f">FAnimNode_Fabrik</a>, <a class="el" href="../../dd/d63/structFAnimNode__HandIKRetargeting.html#aafa35c606729dbffa1a2fd7d915b8416">FAnimNode_HandIKRetargeting</a>, <a class="el" href="../../d9/d32/structFAnimNode__LookAt.html#a1555a9c881edfeb6b3a335d286a74fa4">FAnimNode_LookAt</a>, <a class="el" href="../../d2/d2c/structFAnimNode__ModifyBone.html#a0ccd588a8240d43717115b883caddb0c">FAnimNode_ModifyBone</a>, <a class="el" href="../../df/d84/structFAnimNode__ObserveBone.html#a2ded78cf2f656aea5883b3918be208fb">FAnimNode_ObserveBone</a>, <a class="el" href="../../dc/da6/structFAnimNode__RigidBody.html#ad563b8691f0e24da7090392e59df8157">FAnimNode_RigidBody</a>, <a class="el" href="../../d5/ddd/structFAnimNode__RotationMultiplier.html#a171bdfb3a3e5c86f10a0fa1641b5e90f">FAnimNode_RotationMultiplier</a>, <a class="el" href="../../d9/d9e/structFAnimNode__ScaleChainLength.html#a66b38465e3bfd086dd5abcb063e34fa5">FAnimNode_ScaleChainLength</a>, <a class="el" href="../../d0/dc5/structFAnimNode__SpringBone.html#a8a7af2a0e7c25495b5a80e9e01c98c3a">FAnimNode_SpringBone</a>, <a class="el" href="../../d6/d9a/structFAnimNode__Trail.html#a4b4b9bf3ba928f63333cddfb65b2b293">FAnimNode_Trail</a>, <a class="el" href="../../d8/dfe/structFAnimNode__TwistCorrectiveNode.html#a4da4bc6cdf44de9fe1184545c874450b">FAnimNode_TwistCorrectiveNode</a>, <a class="el" href="../../d3/d99/structFAnimNode__TwoBoneIK.html#a80e6e86ef9a5af0dadb0729f8c239c1f">FAnimNode_TwoBoneIK</a> , 以及 <a class="el" href="../../d5/de7/structFAnimNode__TransitionPoseEvaluator.html#aa5c22006e11dca31446ac142152c5d32">FAnimNode_TransitionPoseEvaluator</a> 重载.</p>
+
+</div>
+</div>
+<a id="a86d3e28bf995e53509f8cdb40460a9b3" name="a86d3e28bf995e53509f8cdb40460a9b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86d3e28bf995e53509f8cdb40460a9b3">&#9670;&#160;</a></span>HasPreUpdate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FAnimNode_Base::HasPreUpdate </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Override this to indicate that <a class="el" href="../../d3/dd0/structFAnimNode__Base.html#afbaa07577dad878ed13ee54ec50c697f" title="Override this to perform game-thread work prior to non-game thread Update() being called">PreUpdate()</a> should be called on the game thread (usually to gather non-thread safe data) before Update() is called. </p>
+<p >Note that this is called at load on the UAnimInstance CDO to avoid needing to call this at runtime. This is called on the game thread. </p>
+
+<p>被 <a class="el" href="../../d8/da1/structFAnimNode__CopyPoseFromMesh.html#a5140297aa34e780315f2c400e9847d53">FAnimNode_CopyPoseFromMesh</a>, <a class="el" href="../../dc/d2a/structFAnimNode__CurveSource.html#a3233d7acbb08889c8a5013906559fc9d">FAnimNode_CurveSource</a>, <a class="el" href="../../db/d79/structFAnimNode__PoseSnapshot.html#abcadd8d527623767e44512c6a19f3e9d">FAnimNode_PoseSnapshot</a>, <a class="el" href="../../dc/da6/structFAnimNode__RigidBody.html#acf36f1b061e7dc3d7d5b7ff346f72d65">FAnimNode_RigidBody</a>, <a class="el" href="../../d0/dc5/structFAnimNode__SpringBone.html#a98da05ae9172e9903c2c432c59e573eb">FAnimNode_SpringBone</a> , 以及 <a class="el" href="../../d0/dca/structFAnimNode__CustomProperty.html#a867539f04301113156b5add058560218">FAnimNode_CustomProperty</a> 重载.</p>
+
+</div>
+</div>
+<a id="a3c5b8e903f3c8d8d3bfa6a20205075ae" name="a3c5b8e903f3c8d8d3bfa6a20205075ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c5b8e903f3c8d8d3bfa6a20205075ae">&#9670;&#160;</a></span>Initialize_AnyThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FAnimNode_Base::Initialize_AnyThread </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/d74/structFAnimationInitializeContext.html">FAnimationInitializeContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>Context</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when the node first runs. </p>
+<p >If the node is inside a state machine or cached pose branch then this can be called multiple times. This can be called on any thread. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Context</td><td>Context structure providing access to relevant data </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d6/ddb/structFAnimNode__AimOffsetLookAt.html#a641ae4c314806d6fd8efe626064f9f8c">FAnimNode_AimOffsetLookAt</a>, <a class="el" href="../../d8/da1/structFAnimNode__CopyPoseFromMesh.html#aa7e9244d0c24c78dae6568d38fc7e2dd">FAnimNode_CopyPoseFromMesh</a>, <a class="el" href="../../dc/d2a/structFAnimNode__CurveSource.html#a5b5c01399d105ba20933b1fa50d89908">FAnimNode_CurveSource</a>, <a class="el" href="../../d1/dda/structFAnimNode__ModifyCurve.html#a4dff2c1914589a10b405977fd17a049c">FAnimNode_ModifyCurve</a>, <a class="el" href="../../d6/d8a/structFAnimNode__PoseDriver.html#a25828742e53dc44ce22703412a798341">FAnimNode_PoseDriver</a>, <a class="el" href="../../d6/d5f/structFAnimNode__Fabrik.html#a889e2f341b3ced741b50be7d183a4fa5">FAnimNode_Fabrik</a>, <a class="el" href="../../d9/d32/structFAnimNode__LookAt.html#a427bb0044a605276b0cbba8a2e5621db">FAnimNode_LookAt</a>, <a class="el" href="../../d9/d9e/structFAnimNode__ScaleChainLength.html#aad7cb919cedfb1faf3dfca2c2b5a8942">FAnimNode_ScaleChainLength</a>, <a class="el" href="../../d0/dc5/structFAnimNode__SpringBone.html#af5596d5b4e322ab35a0336f1df817f71">FAnimNode_SpringBone</a>, <a class="el" href="../../d6/d9a/structFAnimNode__Trail.html#ab181e805119f68e7c9aec8d5605a2777">FAnimNode_Trail</a>, <a class="el" href="../../d8/dfe/structFAnimNode__TwistCorrectiveNode.html#a09684337707d5fcca691aa8c7d6b3863">FAnimNode_TwistCorrectiveNode</a>, <a class="el" href="../../d3/d99/structFAnimNode__TwoBoneIK.html#a7f1775f4334d5d8cb771ee1161f2f70b">FAnimNode_TwoBoneIK</a> , 以及 <a class="el" href="../../d5/de7/structFAnimNode__TransitionPoseEvaluator.html#a812fbd89ba6f85c4ffa87f3bea4baea5">FAnimNode_TransitionPoseEvaluator</a> 重载.</p>
+
+</div>
+</div>
+<a id="a5047733ba4ae870705467ab73d781503" name="a5047733ba4ae870705467ab73d781503"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5047733ba4ae870705467ab73d781503">&#9670;&#160;</a></span>IsLODEnabled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FAnimNode_Base::IsLODEnabled </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/d49/structFAnimInstanceProxy.html">FAnimInstanceProxy</a> *&#160;</td>
+          <td class="paramname"><em>AnimInstanceProxy</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return true if enabled, otherwise, return false. </p>
+<p >This is utility function that can be used per node level </p>
+
+</div>
+</div>
+<a id="ab28229c2243854abe813c294da55ee6c" name="ab28229c2243854abe813c294da55ee6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab28229c2243854abe813c294da55ee6c">&#9670;&#160;</a></span>NeedsDynamicReset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FAnimNode_Base::NeedsDynamicReset </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>For nodes that implement some kind of simulation, return true here so ResetDynamics() gets called when things like teleports, time skips etc. </p>
+<p >occur that might require special handling. Note that this is called at load on the UAnimInstance CDO to avoid needing to call this at runtime. This is called on the game thread. </p>
+
+<p>被 <a class="el" href="../../dc/da6/structFAnimNode__RigidBody.html#a994ec468b055edd84ce9c1929bdf70fe">FAnimNode_RigidBody</a> 重载.</p>
+
+</div>
+</div>
+<a id="a49621ff62ee6b89fd299dccb2b3bdc76" name="a49621ff62ee6b89fd299dccb2b3bdc76"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49621ff62ee6b89fd299dccb2b3bdc76">&#9670;&#160;</a></span>NeedsOnInitializeAnimInstance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FAnimNode_Base::NeedsOnInitializeAnimInstance </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>For nodes that need some kind of initialization that is not dependent on node relevancy (i.e. </p>
+<p >it is insufficent or inefficent to use Initialize_AnyThread), return true here. Note that this is called at load on the UAnimInstance CDO to avoid needing to call this at runtime. </p>
+
+<p>被 <a class="el" href="../../d6/ddb/structFAnimNode__AimOffsetLookAt.html#a5e1a9b57580c61a52e95dce5aa4dbcfb">FAnimNode_AimOffsetLookAt</a> , 以及 <a class="el" href="../../dc/da6/structFAnimNode__RigidBody.html#af249e51813521d7abdc89ff0572b7316">FAnimNode_RigidBody</a> 重载.</p>
+
+</div>
+</div>
+<a id="ad0aa3f5b41d5645d0bbad4fa96089aa8" name="ad0aa3f5b41d5645d0bbad4fa96089aa8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0aa3f5b41d5645d0bbad4fa96089aa8">&#9670;&#160;</a></span>OnUpdatesSkipped()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FAnimNode_Base::OnUpdatesSkipped </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../d3/d61/structFAnimationUpdateContext.html">FAnimationUpdateContext</a> * &gt;&#160;</td>
+          <td class="paramname"><em>SkippedUpdateContexts</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called on a tracked ancestor node when there are Update() calls that were skipped due to pose caching. </p>
+<p >Your node must implement WantsSkippedUpdates to receive this callback. </p>
+
+</div>
+</div>
+<a id="a133c0e22a72b6d334a5e73a983de5743" name="a133c0e22a72b6d334a5e73a983de5743"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a133c0e22a72b6d334a5e73a983de5743">&#9670;&#160;</a></span>OverrideAsset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FAnimNode_Base::OverrideAsset </td>
+          <td>(</td>
+          <td class="paramtype">class UAnimationAsset *&#160;</td>
+          <td class="paramname"><em>NewAsset</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>If a derived anim node should respond to asset overrides, OverrideAsset should be defined to handle changing the asset This is called during anim blueprint compilation to handle child anim blueprints. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NewAsset</td><td>The new asset that is being set </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2d76bbeebe7c779d1207d4cfd681883d" name="a2d76bbeebe7c779d1207d4cfd681883d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d76bbeebe7c779d1207d4cfd681883d">&#9670;&#160;</a></span>Update_AnyThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FAnimNode_Base::Update_AnyThread </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d3/d61/structFAnimationUpdateContext.html">FAnimationUpdateContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>Context</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called to update the state of the graph relative to this node. </p>
+<p >Generally this should configure any weights (etc.) that could affect the poses that will need to be evaluated. This function is what usually executes EvaluateGraphExposedInputs. This can be called on any thread. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Context</td><td>Context structure providing access to relevant data </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>被 <a class="el" href="../../d8/da1/structFAnimNode__CopyPoseFromMesh.html#ad2094b7fe099f901e41cfca896ef9d60">FAnimNode_CopyPoseFromMesh</a>, <a class="el" href="../../dc/d2a/structFAnimNode__CurveSource.html#abfe0cb1429e47c0fafa31ea455cfd67a">FAnimNode_CurveSource</a>, <a class="el" href="../../d1/dda/structFAnimNode__ModifyCurve.html#a4d31686ca7874a2ea716eeb9d52eafe3">FAnimNode_ModifyCurve</a>, <a class="el" href="../../db/d79/structFAnimNode__PoseSnapshot.html#a0d235ab03f5f8d71ebe5351ef3cd3a8b">FAnimNode_PoseSnapshot</a>, <a class="el" href="../../d9/d9e/structFAnimNode__ScaleChainLength.html#ac83a2e99555c850dcd8b9659bb478444">FAnimNode_ScaleChainLength</a>, <a class="el" href="../../d5/de7/structFAnimNode__TransitionPoseEvaluator.html#a7535cdff84ae591cdae59b30ca38158a">FAnimNode_TransitionPoseEvaluator</a> , 以及 <a class="el" href="../../d4/d03/structFAnimNode__SingleNode.html#a6da72039075a5e63fd47ab411b604adb">FAnimNode_SingleNode</a> 重载.</p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>AnimNodeBase.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

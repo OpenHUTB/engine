@@ -1,0 +1,470 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FAnimationCompression_PerTrackUtils类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d2/dfd/classFAnimationCompression__PerTrackUtils-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FAnimationCompression_PerTrackUtils类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>This class contains helper methods for dealing with animations compressed with the per-track codec  
+ <a href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#details">更多...</a></p>
+
+<p><code>#include &lt;AnimationCompression.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a083c353821f0f195361e79609d1c8850"><td class="memItemLeft" align="right" valign="top">static uint16&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a083c353821f0f195361e79609d1c8850">CompressFixed16</a> (float Value, int32 Log2MaxValue=0)</td></tr>
+<tr class="memdesc:a083c353821f0f195361e79609d1c8850"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compresses a float into a signed fixed point number, which can range from the symmetrical values of -2^Log2MaxValue .  <a href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a083c353821f0f195361e79609d1c8850">更多...</a><br /></td></tr>
+<tr class="separator:a083c353821f0f195361e79609d1c8850"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16d0f3287256f9f8398736e255fa0838"><td class="memItemLeft" align="right" valign="top">static FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a16d0f3287256f9f8398736e255fa0838">DecomposeHeader</a> (int32 Header, int32 &amp;KeyFormat, int32 &amp;NumKeys, int32 &amp;FormatFlags)</td></tr>
+<tr class="memdesc:a16d0f3287256f9f8398736e255fa0838"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decomposes a header created with MakeHeader into three/four fields (two are still left packed into FormatFlags):  <a href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a16d0f3287256f9f8398736e255fa0838">更多...</a><br /></td></tr>
+<tr class="separator:a16d0f3287256f9f8398736e255fa0838"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a205031c8b39e3f386f2011a87987030e"><td class="memItemLeft" align="right" valign="top">static FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a205031c8b39e3f386f2011a87987030e">DecomposeHeader</a> (int32 Header, int32 &amp;KeyFormat, int32 &amp;NumKeys, int32 &amp;FormatFlags, int32 &amp;BytesPerKey, int32 &amp;FixedBytes)</td></tr>
+<tr class="memdesc:a205031c8b39e3f386f2011a87987030e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decomposes a header created with MakeHeader into three/four fields (two are still left packed into FormatFlags):  <a href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a205031c8b39e3f386f2011a87987030e">更多...</a><br /></td></tr>
+<tr class="separator:a205031c8b39e3f386f2011a87987030e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ea858b802ea8524e73a408c006e1239"><td class="memTemplParams" colspan="2">template&lt;int32 Log2MaxValue&gt; </td></tr>
+<tr class="memitem:a5ea858b802ea8524e73a408c006e1239"><td class="memTemplItemLeft" align="right" valign="top">static float&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a5ea858b802ea8524e73a408c006e1239">DecompressFixed16</a> (uint16 Value)</td></tr>
+<tr class="memdesc:a5ea858b802ea8524e73a408c006e1239"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decompresses a fixed point number encoded by ComrpessFixed16  <a href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a5ea858b802ea8524e73a408c006e1239">更多...</a><br /></td></tr>
+<tr class="separator:a5ea858b802ea8524e73a408c006e1239"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc4589fe6929b152ff7a81d55853b367"><td class="memTemplParams" colspan="2"><a id="abc4589fe6929b152ff7a81d55853b367" name="abc4589fe6929b152ff7a81d55853b367"></a>
+template&lt;bool bIsDataAligned = true&gt; </td></tr>
+<tr class="memitem:abc4589fe6929b152ff7a81d55853b367"><td class="memTemplItemLeft" align="right" valign="top">static FORCEINLINE_DEBUGGABLE void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>DecompressRotation</b> (int32 Format, int32 FormatFlags, FQuat &amp;Out, const uint8 *RESTRICT TopOfStream, const uint8 *RESTRICT KeyData)</td></tr>
+<tr class="memdesc:abc4589fe6929b152ff7a81d55853b367"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decompress a single rotation key from a single track that was compressed with the PerTrack codec (scalar) <br /></td></tr>
+<tr class="separator:abc4589fe6929b152ff7a81d55853b367"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a307783e0d3f4b05b98fb740a24cbeea9"><td class="memTemplParams" colspan="2"><a id="a307783e0d3f4b05b98fb740a24cbeea9" name="a307783e0d3f4b05b98fb740a24cbeea9"></a>
+template&lt;bool bIsDataAligned = true&gt; </td></tr>
+<tr class="memitem:a307783e0d3f4b05b98fb740a24cbeea9"><td class="memTemplItemLeft" align="right" valign="top">static FORCEINLINE_DEBUGGABLE void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>DecompressScale</b> (int32 Format, int32 FormatFlags, <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Out, const uint8 *RESTRICT TopOfStream, const uint8 *RESTRICT KeyData)</td></tr>
+<tr class="memdesc:a307783e0d3f4b05b98fb740a24cbeea9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decompress a single Scale key from a single track that was compressed with the PerTrack codec (scalar) <br /></td></tr>
+<tr class="separator:a307783e0d3f4b05b98fb740a24cbeea9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26f7d75ebf6d21d5c0335d8e565c69d8"><td class="memTemplParams" colspan="2"><a id="a26f7d75ebf6d21d5c0335d8e565c69d8" name="a26f7d75ebf6d21d5c0335d8e565c69d8"></a>
+template&lt;bool bIsDataAligned = true&gt; </td></tr>
+<tr class="memitem:a26f7d75ebf6d21d5c0335d8e565c69d8"><td class="memTemplItemLeft" align="right" valign="top">static FORCEINLINE_DEBUGGABLE void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>DecompressTranslation</b> (int32 Format, int32 FormatFlags, <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Out, const uint8 *RESTRICT TopOfStream, const uint8 *RESTRICT KeyData)</td></tr>
+<tr class="memdesc:a26f7d75ebf6d21d5c0335d8e565c69d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decompress a single translation key from a single track that was compressed with the PerTrack codec (scalar) <br /></td></tr>
+<tr class="separator:a26f7d75ebf6d21d5c0335d8e565c69d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a530adb7c1ed4279afe8e7328277b3c65"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a530adb7c1ed4279afe8e7328277b3c65">GetAllSizesFromFormat</a> (int32 KeyFormat, int32 FormatFlags, int32 &amp;KeyComponentCount, int32 &amp;KeyComponentSize, int32 &amp;FixedComponentCount, int32 &amp;FixedComponentSize)</td></tr>
+<tr class="memdesc:a530adb7c1ed4279afe8e7328277b3c65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Figures out the size of various parts of a compressed track from the format and format flags combo  <a href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a530adb7c1ed4279afe8e7328277b3c65">更多...</a><br /></td></tr>
+<tr class="separator:a530adb7c1ed4279afe8e7328277b3c65"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4efa0b40b7b9e7fdf406ebcfac800524"><td class="memItemLeft" align="right" valign="top">static int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a4efa0b40b7b9e7fdf406ebcfac800524">GetKeyCountFromHeader</a> (int32 Header)</td></tr>
+<tr class="memdesc:a4efa0b40b7b9e7fdf406ebcfac800524"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the number of keys from a header created by MakeHeader  <a href="../../d8/d21/classFAnimationCompression__PerTrackUtils.html#a4efa0b40b7b9e7fdf406ebcfac800524">更多...</a><br /></td></tr>
+<tr class="separator:a4efa0b40b7b9e7fdf406ebcfac800524"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30c1e5de45d999be931bd730ebfb4f97"><td class="memItemLeft" align="right" valign="top"><a id="a30c1e5de45d999be931bd730ebfb4f97" name="a30c1e5de45d999be931bd730ebfb4f97"></a>
+static int32&#160;</td><td class="memItemRight" valign="bottom"><b>MakeHeader</b> (const int32 NumKeys, const int32 KeyFormat, const int32 KeyFlags, bool bReallyNeedsFrameTable)</td></tr>
+<tr class="memdesc:a30c1e5de45d999be931bd730ebfb4f97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a header integer with four fields: NumKeys can be no more than 24 bits (positions 0..23) KeyFlags can be no more than 3 bits (positions 24..27) bReallyNeedsFrameTable is a single bit (position 27) KeyFormat can be no more than 4 bits (positions 31..28) <br /></td></tr>
+<tr class="separator:a30c1e5de45d999be931bd730ebfb4f97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >This class contains helper methods for dealing with animations compressed with the per-track codec </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a083c353821f0f195361e79609d1c8850" name="a083c353821f0f195361e79609d1c8850"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a083c353821f0f195361e79609d1c8850">&#9670;&#160;</a></span>CompressFixed16()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static uint16 FAnimationCompression_PerTrackUtils::CompressFixed16 </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>Value</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Log2MaxValue</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Compresses a float into a signed fixed point number, which can range from the symmetrical values of -2^Log2MaxValue . </p>
+<p >. 2^Log2MaxValue. No clamping is done, values that don't fit will overflow.</p>
+<p >For example, a Log2MaxValue of 0 can encode -1..1, and 7 can encode -128..128.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Value</td><td>Value to encode </td></tr>
+    <tr><td class="paramname">Log2MaxValue</td><td>Encoding range (can be 0..15)</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The quantized value </dd></dl>
+
+</div>
+</div>
+<a id="a16d0f3287256f9f8398736e255fa0838" name="a16d0f3287256f9f8398736e255fa0838"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16d0f3287256f9f8398736e255fa0838">&#9670;&#160;</a></span>DecomposeHeader() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static FORCEINLINE void FAnimationCompression_PerTrackUtils::DecomposeHeader </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Header</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>KeyFormat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>NumKeys</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>FormatFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Decomposes a header created with MakeHeader into three/four fields (two are still left packed into FormatFlags): </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Header</td><td>The header to decompose </td></tr>
+    <tr><td class="paramname">KeyFormat</td><td>[OUT] The encoding format used for each key </td></tr>
+    <tr><td class="paramname">NumKeys</td><td>[OUT] The number of keys in this track </td></tr>
+    <tr><td class="paramname">FormatFlags</td><td>[OUT] Three bits of format-specific information and a single bit to indicate if a key-&gt;frame table follows the keys </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a205031c8b39e3f386f2011a87987030e" name="a205031c8b39e3f386f2011a87987030e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a205031c8b39e3f386f2011a87987030e">&#9670;&#160;</a></span>DecomposeHeader() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static FORCEINLINE void FAnimationCompression_PerTrackUtils::DecomposeHeader </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Header</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>KeyFormat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>NumKeys</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>FormatFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>BytesPerKey</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>FixedBytes</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Decomposes a header created with MakeHeader into three/four fields (two are still left packed into FormatFlags): </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Header</td><td>The header to decompose </td></tr>
+    <tr><td class="paramname">KeyFormat</td><td>[OUT] The encoding format used for each key </td></tr>
+    <tr><td class="paramname">NumKeys</td><td>[OUT] The number of keys in this track </td></tr>
+    <tr><td class="paramname">FormatFlags</td><td>[OUT] Three bits of format-specific information and a single bit to indicate if a key-&gt;frame table follows the keys</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>And some derived values: </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">BytesPerKey</td><td>[OUT] The number of bytes each key takes up </td></tr>
+    <tr><td class="paramname">FixedBytes</td><td>[OUT] The number of fixed bytes at the head of the track stream </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5ea858b802ea8524e73a408c006e1239" name="a5ea858b802ea8524e73a408c006e1239"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ea858b802ea8524e73a408c006e1239">&#9670;&#160;</a></span>DecompressFixed16()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;int32 Log2MaxValue&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static float FAnimationCompression_PerTrackUtils::DecompressFixed16 </td>
+          <td>(</td>
+          <td class="paramtype">uint16&#160;</td>
+          <td class="paramname"><em>Value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Decompresses a fixed point number encoded by ComrpessFixed16 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Value</td><td>Value to decode </td></tr>
+    <tr><td class="paramname">Log2MaxValue</td><td>Encoding range (can be 0..15)</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The decompressed value </dd></dl>
+
+</div>
+</div>
+<a id="a530adb7c1ed4279afe8e7328277b3c65" name="a530adb7c1ed4279afe8e7328277b3c65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a530adb7c1ed4279afe8e7328277b3c65">&#9670;&#160;</a></span>GetAllSizesFromFormat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimationCompression_PerTrackUtils::GetAllSizesFromFormat </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>KeyFormat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>FormatFlags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>KeyComponentCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>KeyComponentSize</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>FixedComponentCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>FixedComponentSize</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Figures out the size of various parts of a compressed track from the format and format flags combo </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">KeyFormat</td><td>The encoding format used for each key </td></tr>
+    <tr><td class="paramname">FormatFlags</td><td>Three bits of format-specific information and a single bit to indicate if a key-&gt;frame table follows the keys </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4efa0b40b7b9e7fdf406ebcfac800524" name="a4efa0b40b7b9e7fdf406ebcfac800524"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4efa0b40b7b9e7fdf406ebcfac800524">&#9670;&#160;</a></span>GetKeyCountFromHeader()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static int32 FAnimationCompression_PerTrackUtils::GetKeyCountFromHeader </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>Header</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Extracts the number of keys from a header created by MakeHeader </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Header</td><td>Header to extract the number of keys from </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The number of keys encoded in the header </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>AnimationCompression.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

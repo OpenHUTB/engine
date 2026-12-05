@@ -1,0 +1,970 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FSlateFontCache类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../dc/d73/classFSlateFontCache-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FSlateFontCache类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Font caching implementation Caches characters into textures as needed  
+ <a href="../../de/d59/classFSlateFontCache.html#details">更多...</a></p>
+
+<p><code>#include &lt;FontCache.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FSlateFontCache 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../de/d59/classFSlateFontCache.png" usemap="#FSlateFontCache_map" alt=""/>
+  <map id="FSlateFontCache_map" name="FSlateFontCache_map">
+<area href="../../de/de8/classISlateAtlasProvider.html" title="Interface to allow the Slate atlas visualizer to query atlas page information for an atlas provider" alt="ISlateAtlasProvider" shape="rect" coords="0,0,120,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a604cbb9fbbc7924995433c1ea36e0ce3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a604cbb9fbbc7924995433c1ea36e0ce3">AddNewEntry</a> (const <a class="el" href="../../dd/d58/structFShapedGlyphEntry.html">FShapedGlyphEntry</a> &amp;InShapedGlyph, const <a class="el" href="../../d7/dbc/structFFontOutlineSettings.html">FFontOutlineSettings</a> &amp;InOutlineSettings, <a class="el" href="../../d8/d26/structFShapedGlyphFontAtlasData.html">FShapedGlyphFontAtlasData</a> &amp;OutAtlasData)</td></tr>
+<tr class="memdesc:a604cbb9fbbc7924995433c1ea36e0ce3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new entries into a cache atlas  <a href="../../de/d59/classFSlateFontCache.html#a604cbb9fbbc7924995433c1ea36e0ce3">更多...</a><br /></td></tr>
+<tr class="separator:a604cbb9fbbc7924995433c1ea36e0ce3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a2ef35af378d4f7e8bd63253fdee9fc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a6a2ef35af378d4f7e8bd63253fdee9fc">CanLoadCodepoint</a> (const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp;InFontData, const UTF32CHAR InCodepoint, EFontFallback MaxFallbackLevel=EFontFallback::FF_NoFallback) const</td></tr>
+<tr class="memdesc:a6a2ef35af378d4f7e8bd63253fdee9fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not the specified character, within the specified font, can be loaded with the specified maximum font fallback level  <a href="../../de/d59/classFSlateFontCache.html#a6a2ef35af378d4f7e8bd63253fdee9fc">更多...</a><br /></td></tr>
+<tr class="separator:a6a2ef35af378d4f7e8bd63253fdee9fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae914c9d75d69f6a36b1d5983a56b4747"><td class="memItemLeft" align="right" valign="top"><a id="ae914c9d75d69f6a36b1d5983a56b4747" name="ae914c9d75d69f6a36b1d5983a56b4747"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ConditionalFlushCache</b> ()</td></tr>
+<tr class="memdesc:ae914c9d75d69f6a36b1d5983a56b4747"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flush the cache if needed <br /></td></tr>
+<tr class="separator:ae914c9d75d69f6a36b1d5983a56b4747"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfe5147b8db64329bcc871abce5ab001"><td class="memItemLeft" align="right" valign="top"><a id="acfe5147b8db64329bcc871abce5ab001" name="acfe5147b8db64329bcc871abce5ab001"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>FlushCompositeFont</b> (const FCompositeFont &amp;InCompositeFont)</td></tr>
+<tr class="memdesc:acfe5147b8db64329bcc871abce5ab001"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flush the given composite font out of the cache <br /></td></tr>
+<tr class="separator:acfe5147b8db64329bcc871abce5ab001"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af3c1d83b86cb1c6045d18c23321db99f"><td class="memItemLeft" align="right" valign="top"><a id="af3c1d83b86cb1c6045d18c23321db99f" name="af3c1d83b86cb1c6045d18c23321db99f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>FlushData</b> ()</td></tr>
+<tr class="memdesc:af3c1d83b86cb1c6045d18c23321db99f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears just the cached font data, but leaves the atlases alone <br /></td></tr>
+<tr class="separator:af3c1d83b86cb1c6045d18c23321db99f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2f51b2ae49e52f37a16ea9937ad57f0"><td class="memItemLeft" align="right" valign="top"><a id="ab2f51b2ae49e52f37a16ea9937ad57f0" name="ab2f51b2ae49e52f37a16ea9937ad57f0"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>FlushObject</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *const InObject)</td></tr>
+<tr class="memdesc:ab2f51b2ae49e52f37a16ea9937ad57f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flush the given object out of the cache <br /></td></tr>
+<tr class="separator:ab2f51b2ae49e52f37a16ea9937ad57f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af9a8b828f95334ef92a839cafea386ec"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#af9a8b828f95334ef92a839cafea386ec">FSlateFontCache</a> (<a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; ISlateFontAtlasFactory &gt; InFontAtlasFactory, ESlateTextureAtlasThreadId InOwningThread)</td></tr>
+<tr class="memdesc:af9a8b828f95334ef92a839cafea386ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor  <a href="../../de/d59/classFSlateFontCache.html#af9a8b828f95334ef92a839cafea386ec">更多...</a><br /></td></tr>
+<tr class="separator:af9a8b828f95334ef92a839cafea386ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adddda49a26732e1a8657545fd8018fae"><td class="memItemLeft" align="right" valign="top"><a id="adddda49a26732e1a8657545fd8018fae" name="adddda49a26732e1a8657545fd8018fae"></a>
+virtual <a class="el" href="../../dd/dae/classFSlateShaderResource.html">FSlateShaderResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetAtlasPageResource</b> (const int32 InIndex) const override</td></tr>
+<tr class="memdesc:adddda49a26732e1a8657545fd8018fae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the page resource for the given index (verify with GetNumAtlasPages) <br /></td></tr>
+<tr class="separator:adddda49a26732e1a8657545fd8018fae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60c7ad93d836ef540a63b79d58443498"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a60c7ad93d836ef540a63b79d58443498">GetAvailableFontSubFaces</a> (<a class="el" href="../../de/df2/classTSharedRef.html">FFontFaceDataConstRef</a> InMemory) const</td></tr>
+<tr class="memdesc:a60c7ad93d836ef540a63b79d58443498"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the available sub-face data from the given font.  <a href="../../de/d59/classFSlateFontCache.html#a60c7ad93d836ef540a63b79d58443498">更多...</a><br /></td></tr>
+<tr class="separator:a60c7ad93d836ef540a63b79d58443498"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaae7478ed6b9472a4cf42440b5e7f9fa"><td class="memItemLeft" align="right" valign="top">int16&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#aaae7478ed6b9472a4cf42440b5e7f9fa">GetBaseline</a> (const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;InFontInfo, float FontScale) const</td></tr>
+<tr class="memdesc:aaae7478ed6b9472a4cf42440b5e7f9fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the baseline for the specified font.  <a href="../../de/d59/classFSlateFontCache.html#aaae7478ed6b9472a4cf42440b5e7f9fa">更多...</a><br /></td></tr>
+<tr class="separator:aaae7478ed6b9472a4cf42440b5e7f9fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a98195acff04ed4c5a8cbe296aa1b6ab0"><td class="memItemLeft" align="right" valign="top">class <a class="el" href="../../dc/dda/classFCharacterList.html">FCharacterList</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a98195acff04ed4c5a8cbe296aa1b6ab0">GetCharacterList</a> (const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;InFontInfo, float FontScale, const <a class="el" href="../../d7/dbc/structFFontOutlineSettings.html">FFontOutlineSettings</a> &amp;InOutlineSettings=FFontOutlineSettings::NoOutline)</td></tr>
+<tr class="memdesc:a98195acff04ed4c5a8cbe296aa1b6ab0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets information for how to draw all non-shaped characters in the specified string.  <a href="../../de/d59/classFSlateFontCache.html#a98195acff04ed4c5a8cbe296aa1b6ab0">更多...</a><br /></td></tr>
+<tr class="separator:a98195acff04ed4c5a8cbe296aa1b6ab0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a736efdbd47871342a5b39b1a647ce170"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a736efdbd47871342a5b39b1a647ce170">GetDefaultFontData</a> (const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;InFontInfo) const</td></tr>
+<tr class="memdesc:a736efdbd47871342a5b39b1a647ce170"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the font to use from the default typeface  <a href="../../de/d59/classFSlateFontCache.html#a736efdbd47871342a5b39b1a647ce170">更多...</a><br /></td></tr>
+<tr class="separator:a736efdbd47871342a5b39b1a647ce170"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adbe2567e21240415ca4e63ed0a2e742c"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../d0/d53/classFName.html">FName</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#adbe2567e21240415ca4e63ed0a2e742c">GetFontAttributes</a> (const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp;InFontData) const</td></tr>
+<tr class="memdesc:adbe2567e21240415ca4e63ed0a2e742c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the font attributes for the specified font.  <a href="../../de/d59/classFSlateFontCache.html#adbe2567e21240415ca4e63ed0a2e742c">更多...</a><br /></td></tr>
+<tr class="separator:adbe2567e21240415ca4e63ed0a2e742c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a79b7a130b0e939076472be4039c44275"><td class="memItemLeft" align="right" valign="top"><a id="a79b7a130b0e939076472be4039c44275" name="a79b7a130b0e939076472be4039c44275"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>GetFontDataAssetResidentMemory</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *FontDataAsset) const</td></tr>
+<tr class="memdesc:a79b7a130b0e939076472be4039c44275"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the allocated font face data for a font data asset <br /></td></tr>
+<tr class="separator:a79b7a130b0e939076472be4039c44275"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a631b8a61fdc28794e605992afbca50ec"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a631b8a61fdc28794e605992afbca50ec">GetFontDataForCodepoint</a> (const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;InFontInfo, const UTF32CHAR InCodepoint, float &amp;OutScalingFactor) const</td></tr>
+<tr class="memdesc:a631b8a61fdc28794e605992afbca50ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the font to use from the typeface associated with the given codepoint  <a href="../../de/d59/classFSlateFontCache.html#a631b8a61fdc28794e605992afbca50ec">更多...</a><br /></td></tr>
+<tr class="separator:a631b8a61fdc28794e605992afbca50ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d0ea6b7f13e061f26fcf03be1b470a4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d33/classISlateFontTexture.html">ISlateFontTexture</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a4d0ea6b7f13e061f26fcf03be1b470a4">GetFontTexture</a> (uint32 Index)</td></tr>
+<tr class="memdesc:a4d0ea6b7f13e061f26fcf03be1b470a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the texture resource for a font atlas at a given index  <a href="../../de/d59/classFSlateFontCache.html#a4d0ea6b7f13e061f26fcf03be1b470a4">更多...</a><br /></td></tr>
+<tr class="separator:a4d0ea6b7f13e061f26fcf03be1b470a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d69b71b547a92576989e050bbbce304"><td class="memItemLeft" align="right" valign="top">int8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a0d69b71b547a92576989e050bbbce304">GetKerning</a> (const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp;InFontData, const int32 InSize, TCHAR First, TCHAR Second, float Scale) const</td></tr>
+<tr class="memdesc:a0d69b71b547a92576989e050bbbce304"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the kerning amount for a pair of characters  <a href="../../de/d59/classFSlateFontCache.html#a0d69b71b547a92576989e050bbbce304">更多...</a><br /></td></tr>
+<tr class="separator:a0d69b71b547a92576989e050bbbce304"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31f0dc774b4ea115160b56fb7a6fd238"><td class="memItemLeft" align="right" valign="top">uint16&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a31f0dc774b4ea115160b56fb7a6fd238">GetMaxCharacterHeight</a> (const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;InFontInfo, float FontScale) const</td></tr>
+<tr class="memdesc:a31f0dc774b4ea115160b56fb7a6fd238"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the height of the largest character in the font.  <a href="../../de/d59/classFSlateFontCache.html#a31f0dc774b4ea115160b56fb7a6fd238">更多...</a><br /></td></tr>
+<tr class="separator:a31f0dc774b4ea115160b56fb7a6fd238"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a32e5f141e7a08c73abd1972ec36be108"><td class="memItemLeft" align="right" valign="top"><a id="a32e5f141e7a08c73abd1972ec36be108" name="a32e5f141e7a08c73abd1972ec36be108"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetNumAtlasPages</b> () const override</td></tr>
+<tr class="memdesc:a32e5f141e7a08c73abd1972ec36be108"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../de/de8/classISlateAtlasProvider.html" title="Interface to allow the Slate atlas visualizer to query atlas page information for an atlas provider">ISlateAtlasProvider</a> <br /></td></tr>
+<tr class="separator:a32e5f141e7a08c73abd1972ec36be108"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67496449a50819c69ffec15005db7e01"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/d26/structFShapedGlyphFontAtlasData.html">FShapedGlyphFontAtlasData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a67496449a50819c69ffec15005db7e01">GetShapedGlyphFontAtlasData</a> (const <a class="el" href="../../dd/d58/structFShapedGlyphEntry.html">FShapedGlyphEntry</a> &amp;InShapedGlyph, const <a class="el" href="../../d7/dbc/structFFontOutlineSettings.html">FFontOutlineSettings</a> &amp;InOutlineSettings)</td></tr>
+<tr class="memdesc:a67496449a50819c69ffec15005db7e01"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the atlas information for the given shaped glyph.  <a href="../../de/d59/classFSlateFontCache.html#a67496449a50819c69ffec15005db7e01">更多...</a><br /></td></tr>
+<tr class="separator:a67496449a50819c69ffec15005db7e01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5627895526efa6270f7b13734fe3d02b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a5627895526efa6270f7b13734fe3d02b">GetStrikeMetrics</a> (const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;InFontInfo, const float FontScale, int16 &amp;OutStrikeLinePos, int16 &amp;OutStrikeLineThickness) const</td></tr>
+<tr class="memdesc:a5627895526efa6270f7b13734fe3d02b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the strike metrics for the specified font.  <a href="../../de/d59/classFSlateFontCache.html#a5627895526efa6270f7b13734fe3d02b">更多...</a><br /></td></tr>
+<tr class="separator:a5627895526efa6270f7b13734fe3d02b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e9487412948b285275de431f927ed35"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a1e9487412948b285275de431f927ed35">GetUnderlineMetrics</a> (const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;InFontInfo, const float FontScale, int16 &amp;OutUnderlinePos, int16 &amp;OutUnderlineThickness) const</td></tr>
+<tr class="memdesc:a1e9487412948b285275de431f927ed35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the underline metrics for the specified font.  <a href="../../de/d59/classFSlateFontCache.html#a1e9487412948b285275de431f927ed35">更多...</a><br /></td></tr>
+<tr class="separator:a1e9487412948b285275de431f927ed35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a984bea0adae98b5bb7dac4f7caa427c1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a984bea0adae98b5bb7dac4f7caa427c1">HasKerning</a> (const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp;InFontData) const</td></tr>
+<tr class="separator:a984bea0adae98b5bb7dac4f7caa427c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8159f3269824b46df2fb49ef609253c3"><td class="memItemLeft" align="right" valign="top"><a id="a8159f3269824b46df2fb49ef609253c3" name="a8159f3269824b46df2fb49ef609253c3"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsAtlasPageResourceAlphaOnly</b> (const int32 InIndex) const override</td></tr>
+<tr class="memdesc:a8159f3269824b46df2fb49ef609253c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does the page resources for the given index only contain alpha information? This affects how the atlas visualizer will sample them (verify with GetNumAtlasPages) <br /></td></tr>
+<tr class="separator:a8159f3269824b46df2fb49ef609253c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aba0094592f7ce374a9cbec268a03ae8e"><td class="memItemLeft" align="right" valign="top"><a id="aba0094592f7ce374a9cbec268a03ae8e" name="aba0094592f7ce374a9cbec268a03ae8e"></a>
+FOnReleaseFontResources &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>OnReleaseResources</b> ()</td></tr>
+<tr class="memdesc:aba0094592f7ce374a9cbec268a03ae8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Event called after releasing the rendering resources in ReleaseResources <br /></td></tr>
+<tr class="separator:aba0094592f7ce374a9cbec268a03ae8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4f3e9e8189cc85792ac95e02c79709b0"><td class="memItemLeft" align="right" valign="top"><a id="a4f3e9e8189cc85792ac95e02c79709b0" name="a4f3e9e8189cc85792ac95e02c79709b0"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReleaseResources</b> ()</td></tr>
+<tr class="memdesc:a4f3e9e8189cc85792ac95e02c79709b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases rendering resources <br /></td></tr>
+<tr class="separator:a4f3e9e8189cc85792ac95e02c79709b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e4e2d3083000094ccd1659978ae3ee1"><td class="memItemLeft" align="right" valign="top"><a id="a5e4e2d3083000094ccd1659978ae3ee1" name="a5e4e2d3083000094ccd1659978ae3ee1"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RequestFlushCache</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;FlushReason)</td></tr>
+<tr class="memdesc:a5e4e2d3083000094ccd1659978ae3ee1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Issues a request to clear all cached data from the cache <br /></td></tr>
+<tr class="separator:a5e4e2d3083000094ccd1659978ae3ee1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a976f602eaef1185a6e8f9c40e0503615"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/df2/classTSharedRef.html">FShapedGlyphSequenceRef</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a976f602eaef1185a6e8f9c40e0503615">ShapeBidirectionalText</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InText, const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;InFontInfo, const float InFontScale, const <a class="el" href="../../db/d5d/namespaceTextBiDi.html#ad83ac80c1a436059e1ba131fc6f1cba5">TextBiDi::ETextDirection</a> InBaseDirection, const ETextShapingMethod InTextShapingMethod) const</td></tr>
+<tr class="memdesc:a976f602eaef1185a6e8f9c40e0503615"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs text shaping on the given string using the given font info.  <a href="../../de/d59/classFSlateFontCache.html#a976f602eaef1185a6e8f9c40e0503615">更多...</a><br /></td></tr>
+<tr class="separator:a976f602eaef1185a6e8f9c40e0503615"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a999991b6bf13f3b1a5274ded5336c4d0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/df2/classTSharedRef.html">FShapedGlyphSequenceRef</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d59/classFSlateFontCache.html#a999991b6bf13f3b1a5274ded5336c4d0">ShapeUnidirectionalText</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InText, const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;InFontInfo, const float InFontScale, const <a class="el" href="../../db/d5d/namespaceTextBiDi.html#ad83ac80c1a436059e1ba131fc6f1cba5">TextBiDi::ETextDirection</a> InTextDirection, const ETextShapingMethod InTextShapingMethod) const</td></tr>
+<tr class="memdesc:a999991b6bf13f3b1a5274ded5336c4d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs text shaping on the given range of the string using the given font info.  <a href="../../de/d59/classFSlateFontCache.html#a999991b6bf13f3b1a5274ded5336c4d0">更多...</a><br /></td></tr>
+<tr class="separator:a999991b6bf13f3b1a5274ded5336c4d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ca0ce36fbb0661b3788685e856e06a0"><td class="memItemLeft" align="right" valign="top"><a id="a4ca0ce36fbb0661b3788685e856e06a0" name="a4ca0ce36fbb0661b3788685e856e06a0"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateCache</b> ()</td></tr>
+<tr class="memdesc:a4ca0ce36fbb0661b3788685e856e06a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the texture used for rendering <br /></td></tr>
+<tr class="separator:a4ca0ce36fbb0661b3788685e856e06a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classISlateAtlasProvider"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classISlateAtlasProvider')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../de/de8/classISlateAtlasProvider.html">ISlateAtlasProvider</a></td></tr>
+<tr class="memitem:a6c56bcc32cc49dba83b298ee263dcec6 inherit pub_methods_classISlateAtlasProvider"><td class="memItemLeft" align="right" valign="top"><a id="a6c56bcc32cc49dba83b298ee263dcec6" name="a6c56bcc32cc49dba83b298ee263dcec6"></a>
+virtual class <a class="el" href="../../dd/dae/classFSlateShaderResource.html">FSlateShaderResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetAtlasPageResource</b> (const int32 InIndex) const =0</td></tr>
+<tr class="memdesc:a6c56bcc32cc49dba83b298ee263dcec6 inherit pub_methods_classISlateAtlasProvider"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the page resource for the given index (verify with GetNumAtlasPages) <br /></td></tr>
+<tr class="separator:a6c56bcc32cc49dba83b298ee263dcec6 inherit pub_methods_classISlateAtlasProvider"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a9646e0280a7f9156ae6392a2bfa75e inherit pub_methods_classISlateAtlasProvider"><td class="memItemLeft" align="right" valign="top"><a id="a1a9646e0280a7f9156ae6392a2bfa75e" name="a1a9646e0280a7f9156ae6392a2bfa75e"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetNumAtlasPages</b> () const =0</td></tr>
+<tr class="memdesc:a1a9646e0280a7f9156ae6392a2bfa75e inherit pub_methods_classISlateAtlasProvider"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of atlas pages this atlas provider has available when calling GetAtlasPageResource <br /></td></tr>
+<tr class="separator:a1a9646e0280a7f9156ae6392a2bfa75e inherit pub_methods_classISlateAtlasProvider"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab495e6b1c5cd61f9a1c5bca446d71757 inherit pub_methods_classISlateAtlasProvider"><td class="memItemLeft" align="right" valign="top"><a id="ab495e6b1c5cd61f9a1c5bca446d71757" name="ab495e6b1c5cd61f9a1c5bca446d71757"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsAtlasPageResourceAlphaOnly</b> (const int32 InIndex) const =0</td></tr>
+<tr class="memdesc:ab495e6b1c5cd61f9a1c5bca446d71757 inherit pub_methods_classISlateAtlasProvider"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does the page resources for the given index only contain alpha information? This affects how the atlas visualizer will sample them (verify with GetNumAtlasPages) <br /></td></tr>
+<tr class="separator:ab495e6b1c5cd61f9a1c5bca446d71757 inherit pub_methods_classISlateAtlasProvider"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7124d64d6c961d10168ddb3b2d2d3f16 inherit pub_methods_classISlateAtlasProvider"><td class="memItemLeft" align="right" valign="top"><a id="a7124d64d6c961d10168ddb3b2d2d3f16" name="a7124d64d6c961d10168ddb3b2d2d3f16"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~ISlateAtlasProvider</b> ()</td></tr>
+<tr class="memdesc:a7124d64d6c961d10168ddb3b2d2d3f16 inherit pub_methods_classISlateAtlasProvider"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor <br /></td></tr>
+<tr class="separator:a7124d64d6c961d10168ddb3b2d2d3f16 inherit pub_methods_classISlateAtlasProvider"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Font caching implementation Caches characters into textures as needed </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="af9a8b828f95334ef92a839cafea386ec" name="af9a8b828f95334ef92a839cafea386ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9a8b828f95334ef92a839cafea386ec">&#9670;&#160;</a></span>FSlateFontCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FSlateFontCache::FSlateFontCache </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; ISlateFontAtlasFactory &gt;&#160;</td>
+          <td class="paramname"><em>InFontAtlasFactory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ESlateTextureAtlasThreadId&#160;</td>
+          <td class="paramname"><em>InOwningThread</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Constructor </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InTextureSize</td><td>The size of the atlas texture </td></tr>
+    <tr><td class="paramname">InFontAlas</td><td>Platform specific font atlas resource </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a604cbb9fbbc7924995433c1ea36e0ce3" name="a604cbb9fbbc7924995433c1ea36e0ce3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a604cbb9fbbc7924995433c1ea36e0ce3">&#9670;&#160;</a></span>AddNewEntry()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FSlateFontCache::AddNewEntry </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dd/d58/structFShapedGlyphEntry.html">FShapedGlyphEntry</a> &amp;&#160;</td>
+          <td class="paramname"><em>InShapedGlyph</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d7/dbc/structFFontOutlineSettings.html">FFontOutlineSettings</a> &amp;&#160;</td>
+          <td class="paramname"><em>InOutlineSettings</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d26/structFShapedGlyphFontAtlasData.html">FShapedGlyphFontAtlasData</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutAtlasData</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Add a new entries into a cache atlas </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFontInfo</td><td>Information about the font being used for the characters </td></tr>
+    <tr><td class="paramname">Characters</td><td>The characters to cache </td></tr>
+    <tr><td class="paramname">FontScale</td><td>The font scale to use </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the characters could be cached. false if the cache is full </dd></dl>
+
+</div>
+</div>
+<a id="a6a2ef35af378d4f7e8bd63253fdee9fc" name="a6a2ef35af378d4f7e8bd63253fdee9fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a2ef35af378d4f7e8bd63253fdee9fc">&#9670;&#160;</a></span>CanLoadCodepoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FSlateFontCache::CanLoadCodepoint </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const UTF32CHAR&#160;</td>
+          <td class="paramname"><em>InCodepoint</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EFontFallback&#160;</td>
+          <td class="paramname"><em>MaxFallbackLevel</em> = <code>EFontFallback::FF_NoFallback</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Whether or not the specified character, within the specified font, can be loaded with the specified maximum font fallback level </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFontData</td><td>Information about the font to load </td></tr>
+    <tr><td class="paramname">InCodepoint</td><td>The codepoint being loaded </td></tr>
+    <tr><td class="paramname">MaxFallbackLevel</td><td>The maximum fallback level to try for the font </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether or not the character can be loaded </dd></dl>
+
+</div>
+</div>
+<a id="a60c7ad93d836ef540a63b79d58443498" name="a60c7ad93d836ef540a63b79d58443498"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60c7ad93d836ef540a63b79d58443498">&#9670;&#160;</a></span>GetAvailableFontSubFaces()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; FSlateFontCache::GetAvailableFontSubFaces </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/df2/classTSharedRef.html">FFontFaceDataConstRef</a>&#160;</td>
+          <td class="paramname"><em>InMemory</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the available sub-face data from the given font. </p>
+<p >Typically there will only be one face unless this is a TTC/OTC font. The index of the returned entry can be passed as InFaceIndex to the FFreeTypeFace constructor. </p>
+
+</div>
+</div>
+<a id="aaae7478ed6b9472a4cf42440b5e7f9fa" name="aaae7478ed6b9472a4cf42440b5e7f9fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaae7478ed6b9472a4cf42440b5e7f9fa">&#9670;&#160;</a></span>GetBaseline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int16 FSlateFontCache::GetBaseline </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>FontScale</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the baseline for the specified font. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFontInfo</td><td>A descriptor of the font to get character size for </td></tr>
+    <tr><td class="paramname">FontScale</td><td>The scale to apply to the font</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The offset from the bottom of the max character height to the baseline. </dd></dl>
+
+</div>
+</div>
+<a id="a98195acff04ed4c5a8cbe296aa1b6ab0" name="a98195acff04ed4c5a8cbe296aa1b6ab0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98195acff04ed4c5a8cbe296aa1b6ab0">&#9670;&#160;</a></span>GetCharacterList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">class <a class="el" href="../../dc/dda/classFCharacterList.html">FCharacterList</a> &amp; FSlateFontCache::GetCharacterList </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>FontScale</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d7/dbc/structFFontOutlineSettings.html">FFontOutlineSettings</a> &amp;&#160;</td>
+          <td class="paramname"><em>InOutlineSettings</em> = <code>FFontOutlineSettings::NoOutline</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets information for how to draw all non-shaped characters in the specified string. </p>
+<p >Caches characters as they are found</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFontInfo</td><td>Information about the font that the string is drawn with </td></tr>
+    <tr><td class="paramname">FontScale</td><td>The scale to apply to the font </td></tr>
+    <tr><td class="paramname">OutCharacterEntries</td><td>Populated array of character entries. Indices of characters in Text match indices in this array </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a736efdbd47871342a5b39b1a647ce170" name="a736efdbd47871342a5b39b1a647ce170"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a736efdbd47871342a5b39b1a647ce170">&#9670;&#160;</a></span>GetDefaultFontData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp; FSlateFontCache::GetDefaultFontData </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontInfo</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the font to use from the default typeface </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFontInfo</td><td>A descriptor of the font to get the default typeface for</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The raw font data </dd></dl>
+
+</div>
+</div>
+<a id="adbe2567e21240415ca4e63ed0a2e742c" name="adbe2567e21240415ca4e63ed0a2e742c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbe2567e21240415ca4e63ed0a2e742c">&#9670;&#160;</a></span>GetFontAttributes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../d0/d53/classFName.html">FName</a> &gt; &amp; FSlateFontCache::GetFontAttributes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontData</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the font attributes for the specified font. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFontData</td><td>The font to get attributes for</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The font attributes for the specified font. </dd></dl>
+
+</div>
+</div>
+<a id="a631b8a61fdc28794e605992afbca50ec" name="a631b8a61fdc28794e605992afbca50ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a631b8a61fdc28794e605992afbca50ec">&#9670;&#160;</a></span>GetFontDataForCodepoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp; FSlateFontCache::GetFontDataForCodepoint </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const UTF32CHAR&#160;</td>
+          <td class="paramname"><em>InCodepoint</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;&#160;</td>
+          <td class="paramname"><em>OutScalingFactor</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the font to use from the typeface associated with the given codepoint </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFontInfo</td><td>A descriptor of the font to get the typeface for </td></tr>
+    <tr><td class="paramname">InCodepoint</td><td>The codepoint to get the typeface associated with </td></tr>
+    <tr><td class="paramname">OutScalingFactor</td><td>The scaling factor applied to characters rendered with the given font</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The raw font data </dd></dl>
+
+</div>
+</div>
+<a id="a4d0ea6b7f13e061f26fcf03be1b470a4" name="a4d0ea6b7f13e061f26fcf03be1b470a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d0ea6b7f13e061f26fcf03be1b470a4">&#9670;&#160;</a></span>GetFontTexture()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d33/classISlateFontTexture.html">ISlateFontTexture</a> * FSlateFontCache::GetFontTexture </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the texture resource for a font atlas at a given index </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Index</td><td>The index of the texture </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Handle to the texture resource </dd></dl>
+
+</div>
+</div>
+<a id="a0d69b71b547a92576989e050bbbce304" name="a0d69b71b547a92576989e050bbbce304"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d69b71b547a92576989e050bbbce304">&#9670;&#160;</a></span>GetKerning()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int8 FSlateFontCache::GetKerning </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int32&#160;</td>
+          <td class="paramname"><em>InSize</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TCHAR&#160;</td>
+          <td class="paramname"><em>First</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TCHAR&#160;</td>
+          <td class="paramname"><em>Second</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>Scale</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calculates the kerning amount for a pair of characters </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFontData</td><td>The font that used to draw the string with the first and second characters </td></tr>
+    <tr><td class="paramname">InSize</td><td>The size of the font to draw </td></tr>
+    <tr><td class="paramname">First</td><td>The first character in the pair </td></tr>
+    <tr><td class="paramname">Second</td><td>The second character in the pair </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The kerning amount, 0 if no kerning </dd></dl>
+
+</div>
+</div>
+<a id="a31f0dc774b4ea115160b56fb7a6fd238" name="a31f0dc774b4ea115160b56fb7a6fd238"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31f0dc774b4ea115160b56fb7a6fd238">&#9670;&#160;</a></span>GetMaxCharacterHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint16 FSlateFontCache::GetMaxCharacterHeight </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>FontScale</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the height of the largest character in the font. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFontInfo</td><td>A descriptor of the font to get character size for </td></tr>
+    <tr><td class="paramname">FontScale</td><td>The scale to apply to the font</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The largest character height </dd></dl>
+
+</div>
+</div>
+<a id="a67496449a50819c69ffec15005db7e01" name="a67496449a50819c69ffec15005db7e01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67496449a50819c69ffec15005db7e01">&#9670;&#160;</a></span>GetShapedGlyphFontAtlasData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d8/d26/structFShapedGlyphFontAtlasData.html">FShapedGlyphFontAtlasData</a> FSlateFontCache::GetShapedGlyphFontAtlasData </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dd/d58/structFShapedGlyphEntry.html">FShapedGlyphEntry</a> &amp;&#160;</td>
+          <td class="paramname"><em>InShapedGlyph</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d7/dbc/structFFontOutlineSettings.html">FFontOutlineSettings</a> &amp;&#160;</td>
+          <td class="paramname"><em>InOutlineSettings</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the atlas information for the given shaped glyph. </p>
+<p >This information will be cached if required </p>
+
+</div>
+</div>
+<a id="a5627895526efa6270f7b13734fe3d02b" name="a5627895526efa6270f7b13734fe3d02b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5627895526efa6270f7b13734fe3d02b">&#9670;&#160;</a></span>GetStrikeMetrics()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FSlateFontCache::GetStrikeMetrics </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>FontScale</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int16 &amp;&#160;</td>
+          <td class="paramname"><em>OutStrikeLinePos</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int16 &amp;&#160;</td>
+          <td class="paramname"><em>OutStrikeLineThickness</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the strike metrics for the specified font. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFontInfo</td><td>A descriptor of the font to get character size for </td></tr>
+    <tr><td class="paramname">FontScale</td><td>The scale to apply to the font </td></tr>
+    <tr><td class="paramname">OutStrikeLinePos</td><td>The offset from the baseline to the center of the strike bar </td></tr>
+    <tr><td class="paramname">OutStrikeLineThickness</td><td>The thickness of the strike bar </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1e9487412948b285275de431f927ed35" name="a1e9487412948b285275de431f927ed35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e9487412948b285275de431f927ed35">&#9670;&#160;</a></span>GetUnderlineMetrics()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FSlateFontCache::GetUnderlineMetrics </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>FontScale</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int16 &amp;&#160;</td>
+          <td class="paramname"><em>OutUnderlinePos</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int16 &amp;&#160;</td>
+          <td class="paramname"><em>OutUnderlineThickness</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the underline metrics for the specified font. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InFontInfo</td><td>A descriptor of the font to get character size for </td></tr>
+    <tr><td class="paramname">FontScale</td><td>The scale to apply to the font </td></tr>
+    <tr><td class="paramname">OutUnderlinePos</td><td>The offset from the baseline to the center of the underline bar </td></tr>
+    <tr><td class="paramname">OutUnderlineThickness</td><td>The thickness of the underline bar </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a984bea0adae98b5bb7dac4f7caa427c1" name="a984bea0adae98b5bb7dac4f7caa427c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a984bea0adae98b5bb7dac4f7caa427c1">&#9670;&#160;</a></span>HasKerning()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FSlateFontCache::HasKerning </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d5/d7e/structFFontData.html">FFontData</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontData</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>Whether or not the font used has kerning information </dd></dl>
+
+</div>
+</div>
+<a id="a976f602eaef1185a6e8f9c40e0503615" name="a976f602eaef1185a6e8f9c40e0503615"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a976f602eaef1185a6e8f9c40e0503615">&#9670;&#160;</a></span>ShapeBidirectionalText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../de/df2/classTSharedRef.html">FShapedGlyphSequenceRef</a> FSlateFontCache::ShapeBidirectionalText </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InText</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>InFontScale</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../db/d5d/namespaceTextBiDi.html#ad83ac80c1a436059e1ba131fc6f1cba5">TextBiDi::ETextDirection</a>&#160;</td>
+          <td class="paramname"><em>InBaseDirection</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const ETextShapingMethod&#160;</td>
+          <td class="paramname"><em>InTextShapingMethod</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Performs text shaping on the given string using the given font info. </p>
+<p >Returns you the shaped text sequence to use for text rendering via <a class="el" href="../../d8/d5e/classFSlateDrawElement.html#a0e6d5e5598bb66b690261bd9228126d8" title="Creates a text element which displays a series of shaped glyphs on the screen">FSlateDrawElement::MakeShapedText</a>. When using the version which takes a start point and length, the text outside of the given range won't be shaped, but will provide context information to allow the shaping to function correctly. ShapeBidirectionalText is used when you have text that may contain a mixture of LTR and RTL text runs.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InText</td><td>The string to shape </td></tr>
+    <tr><td class="paramname">InTextStart</td><td>The start position of the text to shape </td></tr>
+    <tr><td class="paramname">InTextLen</td><td>The length of the text to shape </td></tr>
+    <tr><td class="paramname">InFontInfo</td><td>Information about the font that the string is drawn with </td></tr>
+    <tr><td class="paramname">InFontScale</td><td>The scale to apply to the font </td></tr>
+    <tr><td class="paramname">InBaseDirection</td><td>The overall reading direction of the text (see <a class="el" href="../../db/d5d/namespaceTextBiDi.html#a48489caf817929c708f53c9b460c35d3" title="Utility function which will compute the base direction of the given text.">TextBiDi::ComputeBaseDirection</a>). This will affect where some characters (such as brackets and quotes) are placed within the resultant shaped text </td></tr>
+    <tr><td class="paramname">InTextShapingMethod</td><td>The text shaping method to use </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a999991b6bf13f3b1a5274ded5336c4d0" name="a999991b6bf13f3b1a5274ded5336c4d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a999991b6bf13f3b1a5274ded5336c4d0">&#9670;&#160;</a></span>ShapeUnidirectionalText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../de/df2/classTSharedRef.html">FShapedGlyphSequenceRef</a> FSlateFontCache::ShapeUnidirectionalText </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InText</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../db/d5e/structFSlateFontInfo.html">FSlateFontInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>InFontInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>InFontScale</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../db/d5d/namespaceTextBiDi.html#ad83ac80c1a436059e1ba131fc6f1cba5">TextBiDi::ETextDirection</a>&#160;</td>
+          <td class="paramname"><em>InTextDirection</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const ETextShapingMethod&#160;</td>
+          <td class="paramname"><em>InTextShapingMethod</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Performs text shaping on the given range of the string using the given font info. </p>
+<p >Returns you the shaped text sequence to use for text rendering via <a class="el" href="../../d8/d5e/classFSlateDrawElement.html#a0e6d5e5598bb66b690261bd9228126d8" title="Creates a text element which displays a series of shaped glyphs on the screen">FSlateDrawElement::MakeShapedText</a>. When using the version which takes a start point and length, the text outside of the given range won't be shaped, but will provide context information to allow the shaping to function correctly. ShapeUnidirectionalText is used when you have text that all reads in the same direction (either LTR or RTL).</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InText</td><td>The string containing the sub-string to shape </td></tr>
+    <tr><td class="paramname">InTextStart</td><td>The start position of the text to shape </td></tr>
+    <tr><td class="paramname">InTextLen</td><td>The length of the text to shape </td></tr>
+    <tr><td class="paramname">InFontInfo</td><td>Information about the font that the string is drawn with </td></tr>
+    <tr><td class="paramname">InFontScale</td><td>The scale to apply to the font </td></tr>
+    <tr><td class="paramname">InTextDirection</td><td>The reading direction of the text to shape (valid values are LeftToRight or RightToLeft) </td></tr>
+    <tr><td class="paramname">InTextShapingMethod</td><td>The text shaping method to use </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>FontCache.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

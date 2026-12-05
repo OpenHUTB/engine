@@ -1,0 +1,791 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FLegacyAudioStreamingManager结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="../../db/d46/structFLegacyAudioStreamingManager-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FLegacyAudioStreamingManager结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Streaming manager dealing with audio.  
+ <a href="../../d1/df6/structFLegacyAudioStreamingManager.html#details">更多...</a></p>
+
+<p><code>#include &lt;AudioStreaming.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FLegacyAudioStreamingManager 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d1/df6/structFLegacyAudioStreamingManager.png" usemap="#FLegacyAudioStreamingManager_map" alt=""/>
+  <map id="FLegacyAudioStreamingManager_map" name="FLegacyAudioStreamingManager_map">
+<area href="../../d9/dc0/structIAudioStreamingManager.html" title="Interface to add functions specifically related to audio streaming" alt="IAudioStreamingManager" shape="rect" coords="0,56,202,80"/>
+<area href="../../d7/dca/structIStreamingManager.html" title="Pure virtual base class of a streaming manager." alt="IStreamingManager" shape="rect" coords="0,0,202,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ac91eba7bac518ecfa83bc775d4fc2c10"><td class="memItemLeft" align="right" valign="top"><a id="ac91eba7bac518ecfa83bc775d4fc2c10" name="ac91eba7bac518ecfa83bc775d4fc2c10"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddDecoder</b> (<a class="el" href="../../d8/da6/classICompressedAudioInfo.html">ICompressedAudioInfo</a> *CompressedAudioInfo) override</td></tr>
+<tr class="memdesc:ac91eba7bac518ecfa83bc775d4fc2c10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the decoder to the streaming manager to prevent stream chunks from getting reaped from underneath it <br /></td></tr>
+<tr class="separator:ac91eba7bac518ecfa83bc775d4fc2c10"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a918e1cc2b80adbedb97fbdb51ee4a789"><td class="memItemLeft" align="right" valign="top"><a id="a918e1cc2b80adbedb97fbdb51ee4a789" name="a918e1cc2b80adbedb97fbdb51ee4a789"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddLevel</b> (class <a class="el" href="../../da/d88/classULevel.html">ULevel</a> *Level) override</td></tr>
+<tr class="memdesc:a918e1cc2b80adbedb97fbdb51ee4a789"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a <a class="el" href="../../da/d88/classULevel.html" title="A Level is a collection of Actors (lights, volumes, mesh instances etc.).">ULevel</a> that has already prepared StreamingData to the streaming manager. <br /></td></tr>
+<tr class="separator:a918e1cc2b80adbedb97fbdb51ee4a789"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a17355fd366fe11f96d58df9950b3e4"><td class="memItemLeft" align="right" valign="top"><a id="a3a17355fd366fe11f96d58df9950b3e4" name="a3a17355fd366fe11f96d58df9950b3e4"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddStreamingSoundSource</b> (FSoundSource *SoundSource) override</td></tr>
+<tr class="memdesc:a3a17355fd366fe11f96d58df9950b3e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new Sound Source to the streaming manager. <br /></td></tr>
+<tr class="separator:a3a17355fd366fe11f96d58df9950b3e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e775d947e1a1941a1f66d0b0ff64bab"><td class="memItemLeft" align="right" valign="top"><a id="a8e775d947e1a1941a1f66d0b0ff64bab" name="a8e775d947e1a1941a1f66d0b0ff64bab"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddStreamingSoundWave</b> (USoundWave *SoundWave) override</td></tr>
+<tr class="memdesc:a8e775d947e1a1941a1f66d0b0ff64bab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new Sound Wave to the streaming manager. <br /></td></tr>
+<tr class="separator:a8e775d947e1a1941a1f66d0b0ff64bab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b73aed9618e3a2effb72ed9c564dead"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df6/structFLegacyAudioStreamingManager.html#a3b73aed9618e3a2effb72ed9c564dead">BlockTillAllRequestsFinished</a> (float TimeLimit=0.0f, bool bLogResults=false) override</td></tr>
+<tr class="memdesc:a3b73aed9618e3a2effb72ed9c564dead"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blocks till all pending requests are fulfilled.  <a href="../../d1/df6/structFLegacyAudioStreamingManager.html#a3b73aed9618e3a2effb72ed9c564dead">更多...</a><br /></td></tr>
+<tr class="separator:a3b73aed9618e3a2effb72ed9c564dead"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae506993ae40b5c2a4d79a0e42bd6701a"><td class="memItemLeft" align="right" valign="top"><a id="ae506993ae40b5c2a4d79a0e42bd6701a" name="ae506993ae40b5c2a4d79a0e42bd6701a"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>CancelForcedResources</b> () override</td></tr>
+<tr class="memdesc:ae506993ae40b5c2a4d79a0e42bd6701a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cancels the timed Forced resources (i.e used the Kismet action "Stream In Textures"). <br /></td></tr>
+<tr class="separator:ae506993ae40b5c2a4d79a0e42bd6701a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab63f2ad4019c250f7168cd2f0e291959"><td class="memItemLeft" align="right" valign="top"><a id="ab63f2ad4019c250f7168cd2f0e291959" name="ab63f2ad4019c250f7168cd2f0e291959"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FLegacyAudioStreamingManager</b> ()</td></tr>
+<tr class="memdesc:ab63f2ad4019c250f7168cd2f0e291959"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor, initializing all members <br /></td></tr>
+<tr class="separator:ab63f2ad4019c250f7168cd2f0e291959"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0df85515e077994f75fe2524dfd4be09"><td class="memItemLeft" align="right" valign="top"><a id="a0df85515e077994f75fe2524dfd4be09" name="a0df85515e077994f75fe2524dfd4be09"></a>
+virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GenerateMemoryReport</b> () override</td></tr>
+<tr class="memdesc:a0df85515e077994f75fe2524dfd4be09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate a memory report as a formatted string for this streaming manager. <br /></td></tr>
+<tr class="separator:a0df85515e077994f75fe2524dfd4be09"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a79f06d54483f80376f20bc0c6a53610d"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../da/dab/classFAudioChunkHandle.html">FAudioChunkHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df6/structFLegacyAudioStreamingManager.html#a79f06d54483f80376f20bc0c6a53610d">GetLoadedChunk</a> (const USoundWave *SoundWave, uint32 ChunkIndex, bool bBlockForLoad=false, bool bForImmediatePlayback=false) const override</td></tr>
+<tr class="memdesc:a79f06d54483f80376f20bc0c6a53610d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a pointer to a chunk of audio data  <a href="../../d1/df6/structFLegacyAudioStreamingManager.html#a79f06d54483f80376f20bc0c6a53610d">更多...</a><br /></td></tr>
+<tr class="separator:a79f06d54483f80376f20bc0c6a53610d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9bfe80ab91ad63d43a9305a1feb7eb0"><td class="memItemLeft" align="right" valign="top"><a id="ac9bfe80ab91ad63d43a9305a1feb7eb0" name="ac9bfe80ab91ad63d43a9305a1feb7eb0"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsManagedStreamingSoundSource</b> (const FSoundSource *SoundSource) const override</td></tr>
+<tr class="memdesc:ac9bfe80ab91ad63d43a9305a1feb7eb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this is a streaming Sound Source that is managed by the streaming manager. <br /></td></tr>
+<tr class="separator:ac9bfe80ab91ad63d43a9305a1feb7eb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75213982dcb0a19ec6d75b53c94956ca"><td class="memItemLeft" align="right" valign="top"><a id="a75213982dcb0a19ec6d75b53c94956ca" name="a75213982dcb0a19ec6d75b53c94956ca"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsManagedStreamingSoundWave</b> (const USoundWave *SoundWave) const override</td></tr>
+<tr class="memdesc:a75213982dcb0a19ec6d75b53c94956ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this is a Sound Wave that is managed by the streaming manager. <br /></td></tr>
+<tr class="separator:a75213982dcb0a19ec6d75b53c94956ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa335c44fc772d5f26d63f2c5f855c6bf"><td class="memItemLeft" align="right" valign="top"><a id="aa335c44fc772d5f26d63f2c5f855c6bf" name="aa335c44fc772d5f26d63f2c5f855c6bf"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsStreamingInProgress</b> (const USoundWave *SoundWave) override</td></tr>
+<tr class="memdesc:aa335c44fc772d5f26d63f2c5f855c6bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this Sound Wave is currently streaming a chunk. <br /></td></tr>
+<tr class="separator:aa335c44fc772d5f26d63f2c5f855c6bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf879a0dc831cf185f2496e888813d94"><td class="memItemLeft" align="right" valign="top"><a id="abf879a0dc831cf185f2496e888813d94" name="abf879a0dc831cf185f2496e888813d94"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyLevelChange</b> () override</td></tr>
+<tr class="memdesc:abf879a0dc831cf185f2496e888813d94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notifies manager of "level" change. <br /></td></tr>
+<tr class="separator:abf879a0dc831cf185f2496e888813d94"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6132addec0d90815546f62ef96928656"><td class="memItemLeft" align="right" valign="top"><a id="a6132addec0d90815546f62ef96928656" name="a6132addec0d90815546f62ef96928656"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyLevelOffset</b> (class <a class="el" href="../../da/d88/classULevel.html">ULevel</a> *Level, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Offset) override</td></tr>
+<tr class="memdesc:a6132addec0d90815546f62ef96928656"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notifies manager that level primitives were shifted <br /></td></tr>
+<tr class="separator:a6132addec0d90815546f62ef96928656"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e34dd76ddd6d7547ce0bca05a588c67"><td class="memItemLeft" align="right" valign="top"><a id="a0e34dd76ddd6d7547ce0bca05a588c67" name="a0e34dd76ddd6d7547ce0bca05a588c67"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>OnAsyncFileCallback</b> (<a class="el" href="../../df/df3/structFStreamingWaveData.html">FStreamingWaveData</a> *StreamingWaveData, int32 LoadedAudioChunkIndex, <a class="el" href="../../d0/dab/classIBulkDataIORequest.html">IBulkDataIORequest</a> *ReadRequest)</td></tr>
+<tr class="memdesc:a0e34dd76ddd6d7547ce0bca05a588c67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an async callback is made on an async loading audio chunk request. <br /></td></tr>
+<tr class="separator:a0e34dd76ddd6d7547ce0bca05a588c67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a99bd29c981290e56b2269e85df83960f"><td class="memItemLeft" align="right" valign="top"><a id="a99bd29c981290e56b2269e85df83960f" name="a99bd29c981290e56b2269e85df83960f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ProcessPendingAsyncFileResults</b> ()</td></tr>
+<tr class="memdesc:a99bd29c981290e56b2269e85df83960f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Processes pending async file IO results. <br /></td></tr>
+<tr class="separator:a99bd29c981290e56b2269e85df83960f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61366d9db3c8fd5ecef6684e5d97b318"><td class="memItemLeft" align="right" valign="top"><a id="a61366d9db3c8fd5ecef6684e5d97b318" name="a61366d9db3c8fd5ecef6684e5d97b318"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveDecoder</b> (<a class="el" href="../../d8/da6/classICompressedAudioInfo.html">ICompressedAudioInfo</a> *CompressedAudioInfo) override</td></tr>
+<tr class="memdesc:a61366d9db3c8fd5ecef6684e5d97b318"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the decoder from the streaming manager. <br /></td></tr>
+<tr class="separator:a61366d9db3c8fd5ecef6684e5d97b318"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a998cd0b26004da1c0187222bd496da44"><td class="memItemLeft" align="right" valign="top"><a id="a998cd0b26004da1c0187222bd496da44" name="a998cd0b26004da1c0187222bd496da44"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveLevel</b> (class <a class="el" href="../../da/d88/classULevel.html">ULevel</a> *Level) override</td></tr>
+<tr class="memdesc:a998cd0b26004da1c0187222bd496da44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a <a class="el" href="../../da/d88/classULevel.html" title="A Level is a collection of Actors (lights, volumes, mesh instances etc.).">ULevel</a> from the streaming manager. <br /></td></tr>
+<tr class="separator:a998cd0b26004da1c0187222bd496da44"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24d83d8f3cd0c121bde414568a90c9be"><td class="memItemLeft" align="right" valign="top"><a id="a24d83d8f3cd0c121bde414568a90c9be" name="a24d83d8f3cd0c121bde414568a90c9be"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveStreamingSoundSource</b> (FSoundSource *SoundSource) override</td></tr>
+<tr class="memdesc:a24d83d8f3cd0c121bde414568a90c9be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a Sound Source from the streaming manager. <br /></td></tr>
+<tr class="separator:a24d83d8f3cd0c121bde414568a90c9be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acee35362b90ba54c2d9dce5d58f65996"><td class="memItemLeft" align="right" valign="top"><a id="acee35362b90ba54c2d9dce5d58f65996" name="acee35362b90ba54c2d9dce5d58f65996"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveStreamingSoundWave</b> (USoundWave *SoundWave) override</td></tr>
+<tr class="memdesc:acee35362b90ba54c2d9dce5d58f65996"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a Sound Wave from the streaming manager. <br /></td></tr>
+<tr class="separator:acee35362b90ba54c2d9dce5d58f65996"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10d6fbb1362d2c38d25c808ed06be80e"><td class="memItemLeft" align="right" valign="top"><a id="a10d6fbb1362d2c38d25c808ed06be80e" name="a10d6fbb1362d2c38d25c808ed06be80e"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>RenderStatAudioStreaming</b> (<a class="el" href="../../dc/db2/classUWorld.html">UWorld</a> *World, <a class="el" href="../../d7/d9d/classFViewport.html">FViewport</a> *Viewport, <a class="el" href="../../de/df4/classFCanvas.html">FCanvas</a> *Canvas, int32 X, int32 Y, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> *ViewLocation, const <a class="el" href="../../de/daa/structFRotator.html">FRotator</a> *ViewRotation) override</td></tr>
+<tr class="memdesc:a10d6fbb1362d2c38d25c808ed06be80e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used for rendering debug info: <br /></td></tr>
+<tr class="separator:a10d6fbb1362d2c38d25c808ed06be80e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a08bec688211c1996eb16e12c9029306d"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df6/structFLegacyAudioStreamingManager.html#a08bec688211c1996eb16e12c9029306d">RequestChunk</a> (USoundWave *SoundWave, uint32 ChunkIndex, <a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void(EAudioChunkLoadResult)&gt; OnLoadCompleted, <a class="el" href="../../db/d7c/namespaceENamedThreads.html#ad413e20a13b83ad03a220af37d52ff75">ENamedThreads::Type</a> ThreadToCallOnLoadCompletedOn, bool bForImmediatePlayback=false) override</td></tr>
+<tr class="memdesc:a08bec688211c1996eb16e12c9029306d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Manually prepare a chunk to start playing back.  <a href="../../d1/df6/structFLegacyAudioStreamingManager.html#a08bec688211c1996eb16e12c9029306d">更多...</a><br /></td></tr>
+<tr class="separator:a08bec688211c1996eb16e12c9029306d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24e83889a9be94e3515b98514f015a7e"><td class="memItemLeft" align="right" valign="top"><a id="a24e83889a9be94e3515b98514f015a7e" name="a24e83889a9be94e3515b98514f015a7e"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetDisregardWorldResourcesForFrames</b> (int32 NumFrames) override</td></tr>
+<tr class="memdesc:a24e83889a9be94e3515b98514f015a7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Don't stream world resources for the next NumFrames. <br /></td></tr>
+<tr class="separator:a24e83889a9be94e3515b98514f015a7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aba061b893d6ab3c58c3cf93a8a544286"><td class="memItemLeft" align="right" valign="top"><a id="aba061b893d6ab3c58c3cf93a8a544286" name="aba061b893d6ab3c58c3cf93a8a544286"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetProfilingMode</b> (bool bEnabled) override</td></tr>
+<tr class="memdesc:aba061b893d6ab3c58c3cf93a8a544286"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether to toggle a performance intensive profiling mode the streaming manager. <br /></td></tr>
+<tr class="separator:aba061b893d6ab3c58c3cf93a8a544286"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aac9423cc032f588bf61356f1cdb0fce6"><td class="memItemLeft" align="right" valign="top">virtual uint64&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df6/structFLegacyAudioStreamingManager.html#aac9423cc032f588bf61356f1cdb0fce6">TrimMemory</a> (uint64 NumBytesToFree) override</td></tr>
+<tr class="memdesc:aac9423cc032f588bf61356f1cdb0fce6"><td class="mdescLeft">&#160;</td><td class="mdescRight">This will start evicting elements from the cache until either hit our target of bytes or run out of chunks we can free.  <a href="../../d1/df6/structFLegacyAudioStreamingManager.html#aac9423cc032f588bf61356f1cdb0fce6">更多...</a><br /></td></tr>
+<tr class="separator:aac9423cc032f588bf61356f1cdb0fce6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf5454e3350115da6027da7fccb77f09"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df6/structFLegacyAudioStreamingManager.html#acf5454e3350115da6027da7fccb77f09">UpdateResourceStreaming</a> (float DeltaTime, bool bProcessEverything=false) override</td></tr>
+<tr class="memdesc:acf5454e3350115da6027da7fccb77f09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates streaming, taking into account all current view infos.  <a href="../../d1/df6/structFLegacyAudioStreamingManager.html#acf5454e3350115da6027da7fccb77f09">更多...</a><br /></td></tr>
+<tr class="separator:acf5454e3350115da6027da7fccb77f09"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8908bf223ceaa18e545595e42be38da4"><td class="memItemLeft" align="right" valign="top"><a id="a8908bf223ceaa18e545595e42be38da4" name="a8908bf223ceaa18e545595e42be38da4"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddDecoder</b> (<a class="el" href="../../d8/da6/classICompressedAudioInfo.html">ICompressedAudioInfo</a> *CompressedAudioInfo)=0</td></tr>
+<tr class="memdesc:a8908bf223ceaa18e545595e42be38da4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the decoder to the streaming manager to prevent stream chunks from getting reaped from underneath it <br /></td></tr>
+<tr class="separator:a8908bf223ceaa18e545595e42be38da4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89bacb048731ffdd4c52a86531fdad0e"><td class="memItemLeft" align="right" valign="top"><a id="a89bacb048731ffdd4c52a86531fdad0e" name="a89bacb048731ffdd4c52a86531fdad0e"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddStreamingSoundSource</b> (FSoundSource *SoundSource)=0</td></tr>
+<tr class="memdesc:a89bacb048731ffdd4c52a86531fdad0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new Sound Source to the streaming manager. <br /></td></tr>
+<tr class="separator:a89bacb048731ffdd4c52a86531fdad0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c8614fb84cdf48f9d8eb0b263e33dc5"><td class="memItemLeft" align="right" valign="top"><a id="a4c8614fb84cdf48f9d8eb0b263e33dc5" name="a4c8614fb84cdf48f9d8eb0b263e33dc5"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddStreamingSoundWave</b> (USoundWave *SoundWave)=0</td></tr>
+<tr class="memdesc:a4c8614fb84cdf48f9d8eb0b263e33dc5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new Sound Wave to the streaming manager. <br /></td></tr>
+<tr class="separator:a4c8614fb84cdf48f9d8eb0b263e33dc5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4e06dfa33f3bc677c7058dc03f393106"><td class="memItemLeft" align="right" valign="top"><a id="a4e06dfa33f3bc677c7058dc03f393106" name="a4e06dfa33f3bc677c7058dc03f393106"></a>
+virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GenerateMemoryReport</b> ()=0</td></tr>
+<tr class="memdesc:a4e06dfa33f3bc677c7058dc03f393106"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate a memory report as a formatted string for this streaming manager. <br /></td></tr>
+<tr class="separator:a4e06dfa33f3bc677c7058dc03f393106"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17bf5585a633e295d127066390b9268a"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../da/dab/classFAudioChunkHandle.html">FAudioChunkHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc0/structIAudioStreamingManager.html#a17bf5585a633e295d127066390b9268a">GetLoadedChunk</a> (const USoundWave *SoundWave, uint32 ChunkIndex, bool bBlockForLoad=false, bool bForImmediatePlayback=false) const =0</td></tr>
+<tr class="memdesc:a17bf5585a633e295d127066390b9268a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a pointer to a chunk of audio data  <a href="../../d9/dc0/structIAudioStreamingManager.html#a17bf5585a633e295d127066390b9268a">更多...</a><br /></td></tr>
+<tr class="separator:a17bf5585a633e295d127066390b9268a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8320ed869852da5894060fdc7cb4665c"><td class="memItemLeft" align="right" valign="top"><a id="a8320ed869852da5894060fdc7cb4665c" name="a8320ed869852da5894060fdc7cb4665c"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsManagedStreamingSoundSource</b> (const FSoundSource *SoundSource) const =0</td></tr>
+<tr class="memdesc:a8320ed869852da5894060fdc7cb4665c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this is a streaming Sound Source that is managed by the streaming manager. <br /></td></tr>
+<tr class="separator:a8320ed869852da5894060fdc7cb4665c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45eb33c4154551d935d186a20f19f509"><td class="memItemLeft" align="right" valign="top"><a id="a45eb33c4154551d935d186a20f19f509" name="a45eb33c4154551d935d186a20f19f509"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsManagedStreamingSoundWave</b> (const USoundWave *SoundWave) const =0</td></tr>
+<tr class="memdesc:a45eb33c4154551d935d186a20f19f509"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this is a Sound Wave that is managed by the streaming manager. <br /></td></tr>
+<tr class="separator:a45eb33c4154551d935d186a20f19f509"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b8d6e9a7f4b3953d07d31d5519461eb"><td class="memItemLeft" align="right" valign="top"><a id="a2b8d6e9a7f4b3953d07d31d5519461eb" name="a2b8d6e9a7f4b3953d07d31d5519461eb"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsStreamingInProgress</b> (const USoundWave *SoundWave)=0</td></tr>
+<tr class="memdesc:a2b8d6e9a7f4b3953d07d31d5519461eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this Sound Wave is currently streaming a chunk. <br /></td></tr>
+<tr class="separator:a2b8d6e9a7f4b3953d07d31d5519461eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b3e6deaabe3d94cf1baecb336f5d907"><td class="memItemLeft" align="right" valign="top"><a id="a8b3e6deaabe3d94cf1baecb336f5d907" name="a8b3e6deaabe3d94cf1baecb336f5d907"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveDecoder</b> (<a class="el" href="../../d8/da6/classICompressedAudioInfo.html">ICompressedAudioInfo</a> *CompressedAudioInfo)=0</td></tr>
+<tr class="memdesc:a8b3e6deaabe3d94cf1baecb336f5d907"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the decoder from the streaming manager. <br /></td></tr>
+<tr class="separator:a8b3e6deaabe3d94cf1baecb336f5d907"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:addd360765605124163e83862fa84cbc2"><td class="memItemLeft" align="right" valign="top"><a id="addd360765605124163e83862fa84cbc2" name="addd360765605124163e83862fa84cbc2"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveStreamingSoundSource</b> (FSoundSource *SoundSource)=0</td></tr>
+<tr class="memdesc:addd360765605124163e83862fa84cbc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a Sound Source from the streaming manager. <br /></td></tr>
+<tr class="separator:addd360765605124163e83862fa84cbc2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a995502e868ea9446143db3c41e24e926"><td class="memItemLeft" align="right" valign="top"><a id="a995502e868ea9446143db3c41e24e926" name="a995502e868ea9446143db3c41e24e926"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveStreamingSoundWave</b> (USoundWave *SoundWave)=0</td></tr>
+<tr class="memdesc:a995502e868ea9446143db3c41e24e926"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a Sound Wave from the streaming manager. <br /></td></tr>
+<tr class="separator:a995502e868ea9446143db3c41e24e926"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65d115a7e552bb65bc51b2dcee86cf63"><td class="memItemLeft" align="right" valign="top"><a id="a65d115a7e552bb65bc51b2dcee86cf63" name="a65d115a7e552bb65bc51b2dcee86cf63"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>RenderStatAudioStreaming</b> (<a class="el" href="../../dc/db2/classUWorld.html">UWorld</a> *World, <a class="el" href="../../d7/d9d/classFViewport.html">FViewport</a> *Viewport, <a class="el" href="../../de/df4/classFCanvas.html">FCanvas</a> *Canvas, int32 X, int32 Y, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> *ViewLocation, const <a class="el" href="../../de/daa/structFRotator.html">FRotator</a> *ViewRotation)=0</td></tr>
+<tr class="memdesc:a65d115a7e552bb65bc51b2dcee86cf63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used for rendering debug info: <br /></td></tr>
+<tr class="separator:a65d115a7e552bb65bc51b2dcee86cf63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24102aee20ae94da6cc42ed7183ba39c"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc0/structIAudioStreamingManager.html#a24102aee20ae94da6cc42ed7183ba39c">RequestChunk</a> (USoundWave *SoundWave, uint32 ChunkIndex, <a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void(EAudioChunkLoadResult)&gt; OnLoadCompleted=[](EAudioChunkLoadResult) {}, <a class="el" href="../../db/d7c/namespaceENamedThreads.html#ad413e20a13b83ad03a220af37d52ff75">ENamedThreads::Type</a> ThreadToCallOnLoadCompletedOn=<a class="el" href="../../db/d7c/namespaceENamedThreads.html#ad413e20a13b83ad03a220af37d52ff75af5137bb398640f9b890bbca3c3747d87">ENamedThreads::AnyThread</a>, bool bForImmediatePlayback=false)=0</td></tr>
+<tr class="memdesc:a24102aee20ae94da6cc42ed7183ba39c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Manually prepare a chunk to start playing back.  <a href="../../d9/dc0/structIAudioStreamingManager.html#a24102aee20ae94da6cc42ed7183ba39c">更多...</a><br /></td></tr>
+<tr class="separator:a24102aee20ae94da6cc42ed7183ba39c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9de6970277f2e70b1397de8817becb71"><td class="memItemLeft" align="right" valign="top"><a id="a9de6970277f2e70b1397de8817becb71" name="a9de6970277f2e70b1397de8817becb71"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetProfilingMode</b> (bool bEnabled)=0</td></tr>
+<tr class="memdesc:a9de6970277f2e70b1397de8817becb71"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether to toggle a performance intensive profiling mode the streaming manager. <br /></td></tr>
+<tr class="separator:a9de6970277f2e70b1397de8817becb71"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1fbfb13864c49589eafb9bd3ac9655c0"><td class="memItemLeft" align="right" valign="top">virtual uint64&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc0/structIAudioStreamingManager.html#a1fbfb13864c49589eafb9bd3ac9655c0">TrimMemory</a> (uint64 NumBytesToFree)=0</td></tr>
+<tr class="memdesc:a1fbfb13864c49589eafb9bd3ac9655c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">This will start evicting elements from the cache until either hit our target of bytes or run out of chunks we can free.  <a href="../../d9/dc0/structIAudioStreamingManager.html#a1fbfb13864c49589eafb9bd3ac9655c0">更多...</a><br /></td></tr>
+<tr class="separator:a1fbfb13864c49589eafb9bd3ac9655c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_structIStreamingManager"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_structIStreamingManager')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d7/dca/structIStreamingManager.html">IStreamingManager</a></td></tr>
+<tr class="memitem:a936a03933d7a1500ca7d4de1e5189330 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a936a03933d7a1500ca7d4de1e5189330" name="a936a03933d7a1500ca7d4de1e5189330"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddLevel</b> (class <a class="el" href="../../da/d88/classULevel.html">ULevel</a> *Level)=0</td></tr>
+<tr class="memdesc:a936a03933d7a1500ca7d4de1e5189330 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a <a class="el" href="../../da/d88/classULevel.html" title="A Level is a collection of Actors (lights, volumes, mesh instances etc.).">ULevel</a> that has already prepared StreamingData to the streaming manager. <br /></td></tr>
+<tr class="separator:a936a03933d7a1500ca7d4de1e5189330 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a755d7ee36ad3fd33eb16bf720320db3c inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#a755d7ee36ad3fd33eb16bf720320db3c">AddViewInformation</a> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;ViewOrigin, float ScreenSize, float FOVScreenSize, float BoostFactor=1.0f, bool bOverrideLocation=false, float Duration=0.0f, <a class="el" href="../../d3/daa/structTWeakObjectPtr.html">TWeakObjectPtr</a>&lt; <a class="el" href="../../d1/da4/classAActor.html">AActor</a> &gt; InActorToBoost=NULL)</td></tr>
+<tr class="memdesc:a755d7ee36ad3fd33eb16bf720320db3c inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the passed in view information to the static array.  <a href="../../d7/dca/structIStreamingManager.html#a755d7ee36ad3fd33eb16bf720320db3c">更多...</a><br /></td></tr>
+<tr class="separator:a755d7ee36ad3fd33eb16bf720320db3c inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab4a1eac76dd1a85bc095ce3e758d546e inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#ab4a1eac76dd1a85bc095ce3e758d546e">AddViewSlaveLocation</a> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;SlaveLocation, float BoostFactor=1.0f, bool bOverrideLocation=false, float Duration=0.0f)</td></tr>
+<tr class="memdesc:ab4a1eac76dd1a85bc095ce3e758d546e inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Queue up view "slave" locations to the streaming system.  <a href="../../d7/dca/structIStreamingManager.html#ab4a1eac76dd1a85bc095ce3e758d546e">更多...</a><br /></td></tr>
+<tr class="separator:ab4a1eac76dd1a85bc095ce3e758d546e inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad0d78b961002a305671137508e98d6be inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#ad0d78b961002a305671137508e98d6be">BlockTillAllRequestsFinished</a> (float TimeLimit=0.0f, bool bLogResults=false)=0</td></tr>
+<tr class="memdesc:ad0d78b961002a305671137508e98d6be inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blocks till all pending requests are fulfilled.  <a href="../../d7/dca/structIStreamingManager.html#ad0d78b961002a305671137508e98d6be">更多...</a><br /></td></tr>
+<tr class="separator:ad0d78b961002a305671137508e98d6be inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9afd3327c1b4ecf3e230401bb28a39da inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a9afd3327c1b4ecf3e230401bb28a39da" name="a9afd3327c1b4ecf3e230401bb28a39da"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>CancelForcedResources</b> ()=0</td></tr>
+<tr class="memdesc:a9afd3327c1b4ecf3e230401bb28a39da inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cancels the timed Forced resources (i.e used the Kismet action "Stream In Textures"). <br /></td></tr>
+<tr class="separator:a9afd3327c1b4ecf3e230401bb28a39da inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a436a7aa221a8598fcb9db00b5dbfade5 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#a436a7aa221a8598fcb9db00b5dbfade5">Exec</a> (<a class="el" href="../../dc/db2/classUWorld.html">UWorld</a> *InWorld, const TCHAR *Cmd, FOutputDevice &amp;Ar)</td></tr>
+<tr class="memdesc:a436a7aa221a8598fcb9db00b5dbfade5 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allows the streaming manager to process exec commands.  <a href="../../d7/dca/structIStreamingManager.html#a436a7aa221a8598fcb9db00b5dbfade5">更多...</a><br /></td></tr>
+<tr class="separator:a436a7aa221a8598fcb9db00b5dbfade5 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55c023d0dd168bd350fe7b3564aa8ef3 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a55c023d0dd168bd350fe7b3564aa8ef3" name="a55c023d0dd168bd350fe7b3564aa8ef3"></a>
+ENGINE_API int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetNumViews</b> () const</td></tr>
+<tr class="memdesc:a55c023d0dd168bd350fe7b3564aa8ef3 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of view infos. <br /></td></tr>
+<tr class="separator:a55c023d0dd168bd350fe7b3564aa8ef3 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae1f5bc36ff57ccc43e33d9f863251c4e inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="ae1f5bc36ff57ccc43e33d9f863251c4e" name="ae1f5bc36ff57ccc43e33d9f863251c4e"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetNumWantingResources</b> () const</td></tr>
+<tr class="memdesc:ae1f5bc36ff57ccc43e33d9f863251c4e inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of resources that currently wants to be streamed in. <br /></td></tr>
+<tr class="separator:ae1f5bc36ff57ccc43e33d9f863251c4e inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab20ee1a9672d1a0efff53e7f1476896c inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#ab20ee1a9672d1a0efff53e7f1476896c">GetNumWantingResourcesID</a> () const</td></tr>
+<tr class="memdesc:ab20ee1a9672d1a0efff53e7f1476896c inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the current ID for <a class="el" href="../../d7/dca/structIStreamingManager.html#ae1f5bc36ff57ccc43e33d9f863251c4e" title="Returns the number of resources that currently wants to be streamed in.">GetNumWantingResources()</a>.  <a href="../../d7/dca/structIStreamingManager.html#ab20ee1a9672d1a0efff53e7f1476896c">更多...</a><br /></td></tr>
+<tr class="separator:ab20ee1a9672d1a0efff53e7f1476896c inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8a010f0edc0e7279a677bffe6c0a908 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="ad8a010f0edc0e7279a677bffe6c0a908" name="ad8a010f0edc0e7279a677bffe6c0a908"></a>
+ENGINE_API const <a class="el" href="../../d2/d5d/structFStreamingViewInfo.html">FStreamingViewInfo</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetViewInformation</b> (int32 ViewIndex) const</td></tr>
+<tr class="memdesc:ad8a010f0edc0e7279a677bffe6c0a908 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the view info by the specified index. <br /></td></tr>
+<tr class="separator:ad8a010f0edc0e7279a677bffe6c0a908 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6925e5a698762def7cdce9f2014d5a96 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a6925e5a698762def7cdce9f2014d5a96" name="a6925e5a698762def7cdce9f2014d5a96"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyActorDestroyed</b> (<a class="el" href="../../d1/da4/classAActor.html">AActor</a> *Actor)</td></tr>
+<tr class="memdesc:a6925e5a698762def7cdce9f2014d5a96 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a spawned actor is destroyed. <br /></td></tr>
+<tr class="separator:a6925e5a698762def7cdce9f2014d5a96 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a549c84f7c44a2ab8b74e8d082826dde0 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a549c84f7c44a2ab8b74e8d082826dde0" name="a549c84f7c44a2ab8b74e8d082826dde0"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyLevelChange</b> ()=0</td></tr>
+<tr class="memdesc:a549c84f7c44a2ab8b74e8d082826dde0 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notifies manager of "level" change. <br /></td></tr>
+<tr class="separator:a549c84f7c44a2ab8b74e8d082826dde0 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4540f75da005155b12aba1c26bb74941 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a4540f75da005155b12aba1c26bb74941" name="a4540f75da005155b12aba1c26bb74941"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyLevelOffset</b> (class <a class="el" href="../../da/d88/classULevel.html">ULevel</a> *Level, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Offset)=0</td></tr>
+<tr class="memdesc:a4540f75da005155b12aba1c26bb74941 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notifies manager that level primitives were shifted <br /></td></tr>
+<tr class="separator:a4540f75da005155b12aba1c26bb74941 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7eeb2bf06277106a11d55f97b8cf1849 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a7eeb2bf06277106a11d55f97b8cf1849" name="a7eeb2bf06277106a11d55f97b8cf1849"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyPrimitiveDetached</b> (const <a class="el" href="../../d9/d6d/classUPrimitiveComponent.html">UPrimitiveComponent</a> *Primitive)</td></tr>
+<tr class="memdesc:a7eeb2bf06277106a11d55f97b8cf1849 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a primitive is detached from an actor or another component. <br /></td></tr>
+<tr class="separator:a7eeb2bf06277106a11d55f97b8cf1849 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51584ebe772a9e36933663316e19e20a inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a51584ebe772a9e36933663316e19e20a" name="a51584ebe772a9e36933663316e19e20a"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyPrimitiveUpdated</b> (const <a class="el" href="../../d9/d6d/classUPrimitiveComponent.html">UPrimitiveComponent</a> *Primitive)</td></tr>
+<tr class="memdesc:a51584ebe772a9e36933663316e19e20a inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a primitive streaming data needs to be updated. <br /></td></tr>
+<tr class="separator:a51584ebe772a9e36933663316e19e20a inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a708594cfcb13747de1c6d4cd00f6956b inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a708594cfcb13747de1c6d4cd00f6956b" name="a708594cfcb13747de1c6d4cd00f6956b"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyPrimitiveUpdated_Concurrent</b> (const <a class="el" href="../../d9/d6d/classUPrimitiveComponent.html">UPrimitiveComponent</a> *Primitive)</td></tr>
+<tr class="memdesc:a708594cfcb13747de1c6d4cd00f6956b inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a primitive streaming data needs to be updated in the last stage of the frame. <br /></td></tr>
+<tr class="separator:a708594cfcb13747de1c6d4cd00f6956b inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a11636e4f372fbc156b3136f03b2475 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a6a11636e4f372fbc156b3136f03b2475" name="a6a11636e4f372fbc156b3136f03b2475"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>PropagateLightingScenarioChange</b> ()</td></tr>
+<tr class="memdesc:a6a11636e4f372fbc156b3136f03b2475 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Propagates a change to the active lighting scenario. <br /></td></tr>
+<tr class="separator:a6a11636e4f372fbc156b3136f03b2475 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab4a304816b4cb7bb0f5c419ec254166b inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="ab4a304816b4cb7bb0f5c419ec254166b" name="ab4a304816b4cb7bb0f5c419ec254166b"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveLevel</b> (class <a class="el" href="../../da/d88/classULevel.html">ULevel</a> *Level)=0</td></tr>
+<tr class="memdesc:ab4a304816b4cb7bb0f5c419ec254166b inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a <a class="el" href="../../da/d88/classULevel.html" title="A Level is a collection of Actors (lights, volumes, mesh instances etc.).">ULevel</a> from the streaming manager. <br /></td></tr>
+<tr class="separator:ab4a304816b4cb7bb0f5c419ec254166b inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc63e19868a73bb4cc45df05c0ec9d96 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#afc63e19868a73bb4cc45df05c0ec9d96">RemoveStreamingViews</a> (ERemoveStreamingViews RemovalType)</td></tr>
+<tr class="memdesc:afc63e19868a73bb4cc45df05c0ec9d96 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes streaming views from the streaming manager.  <a href="../../d7/dca/structIStreamingManager.html#afc63e19868a73bb4cc45df05c0ec9d96">更多...</a><br /></td></tr>
+<tr class="separator:afc63e19868a73bb4cc45df05c0ec9d96 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acad2cd836d68915cd6006e1eaf2d734e inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="acad2cd836d68915cd6006e1eaf2d734e" name="acad2cd836d68915cd6006e1eaf2d734e"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetDisregardWorldResourcesForFrames</b> (int32 NumFrames)=0</td></tr>
+<tr class="memdesc:acad2cd836d68915cd6006e1eaf2d734e inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Don't stream world resources for the next NumFrames. <br /></td></tr>
+<tr class="separator:acad2cd836d68915cd6006e1eaf2d734e inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab678507c229933fbb5f0e7c7dd217ebb inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#ab678507c229933fbb5f0e7c7dd217ebb">StreamAllResources</a> (float TimeLimit=0.0f)</td></tr>
+<tr class="memdesc:ab678507c229933fbb5f0e7c7dd217ebb inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Streams in/out all resources that wants to and blocks until it's done.  <a href="../../d7/dca/structIStreamingManager.html#ab678507c229933fbb5f0e7c7dd217ebb">更多...</a><br /></td></tr>
+<tr class="separator:ab678507c229933fbb5f0e7c7dd217ebb inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1e002baa3a01f37548ede37fafe3f99 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#aa1e002baa3a01f37548ede37fafe3f99">Tick</a> (float DeltaTime, bool bProcessEverything=false)</td></tr>
+<tr class="memdesc:aa1e002baa3a01f37548ede37fafe3f99 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls <a class="el" href="../../d7/dca/structIStreamingManager.html#a35bf032d3bc30892d752e78ab63182b9" title="Updates streaming, taking into account all current view infos.">UpdateResourceStreaming()</a>, and does per-frame cleaning.  <a href="../../d7/dca/structIStreamingManager.html#aa1e002baa3a01f37548ede37fafe3f99">更多...</a><br /></td></tr>
+<tr class="separator:aa1e002baa3a01f37548ede37fafe3f99 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35bf032d3bc30892d752e78ab63182b9 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#a35bf032d3bc30892d752e78ab63182b9">UpdateResourceStreaming</a> (float DeltaTime, bool bProcessEverything=false)=0</td></tr>
+<tr class="memdesc:a35bf032d3bc30892d752e78ab63182b9 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates streaming, taking into account all current view infos.  <a href="../../d7/dca/structIStreamingManager.html#a35bf032d3bc30892d752e78ab63182b9">更多...</a><br /></td></tr>
+<tr class="separator:a35bf032d3bc30892d752e78ab63182b9 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af14385ee67106c8604d9ce8be419b090 inherit pub_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="af14385ee67106c8604d9ce8be419b090" name="af14385ee67106c8604d9ce8be419b090"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IStreamingManager</b> ()</td></tr>
+<tr class="memdesc:af14385ee67106c8604d9ce8be419b090 inherit pub_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor <br /></td></tr>
+<tr class="separator:af14385ee67106c8604d9ce8be419b090 inherit pub_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a16de10df9e701ed870ce648d745da545"><td class="memItemLeft" align="right" valign="top"><a id="a16de10df9e701ed870ce648d745da545" name="a16de10df9e701ed870ce648d745da545"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddReferenceToChunk</b> (const <a class="el" href="../../da/dab/classFAudioChunkHandle.html">FAudioChunkHandle</a> &amp;InHandle) override</td></tr>
+<tr class="memdesc:a16de10df9e701ed870ce648d745da545"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unused by the legacy audio streaming manager. <br /></td></tr>
+<tr class="separator:a16de10df9e701ed870ce648d745da545"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f40a8266cb8fe2d08d288e237712871"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/d1b/structFWaveRequest.html">FWaveRequest</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df6/structFLegacyAudioStreamingManager.html#a5f40a8266cb8fe2d08d288e237712871">GetWaveRequest</a> (USoundWave *SoundWave)</td></tr>
+<tr class="memdesc:a5f40a8266cb8fe2d08d288e237712871"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets Wave request associated with a specific wave  <a href="../../d1/df6/structFLegacyAudioStreamingManager.html#a5f40a8266cb8fe2d08d288e237712871">更多...</a><br /></td></tr>
+<tr class="separator:a5f40a8266cb8fe2d08d288e237712871"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e020c1d5a0d99e21402a80b084dcc2a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df6/structFLegacyAudioStreamingManager.html#a7e020c1d5a0d99e21402a80b084dcc2a">RemoveReferenceToChunk</a> (const <a class="el" href="../../da/dab/classFAudioChunkHandle.html">FAudioChunkHandle</a> &amp;InHandle) override</td></tr>
+<tr class="memdesc:a7e020c1d5a0d99e21402a80b084dcc2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">This can be used to decrement reference counted handles to audio chunks.  <a href="../../d1/df6/structFLegacyAudioStreamingManager.html#a7e020c1d5a0d99e21402a80b084dcc2a">更多...</a><br /></td></tr>
+<tr class="separator:a7e020c1d5a0d99e21402a80b084dcc2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae83ebff02e636ff1a7653d59f2eb74d0"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc0/structIAudioStreamingManager.html#ae83ebff02e636ff1a7653d59f2eb74d0">AddReferenceToChunk</a> (const <a class="el" href="../../da/dab/classFAudioChunkHandle.html">FAudioChunkHandle</a> &amp;InHandle)=0</td></tr>
+<tr class="memdesc:ae83ebff02e636ff1a7653d59f2eb74d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">This can be used to increment reference counted handles to audio chunks.  <a href="../../d9/dc0/structIAudioStreamingManager.html#ae83ebff02e636ff1a7653d59f2eb74d0">更多...</a><br /></td></tr>
+<tr class="separator:ae83ebff02e636ff1a7653d59f2eb74d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf09c0df9b59e184457750c3f4c3a962"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dc0/structIAudioStreamingManager.html#acf09c0df9b59e184457750c3f4c3a962">RemoveReferenceToChunk</a> (const <a class="el" href="../../da/dab/classFAudioChunkHandle.html">FAudioChunkHandle</a> &amp;InHandle)=0</td></tr>
+<tr class="memdesc:acf09c0df9b59e184457750c3f4c3a962"><td class="mdescLeft">&#160;</td><td class="mdescRight">This can be used to decrement reference counted handles to audio chunks.  <a href="../../d9/dc0/structIAudioStreamingManager.html#acf09c0df9b59e184457750c3f4c3a962">更多...</a><br /></td></tr>
+<tr class="separator:acf09c0df9b59e184457750c3f4c3a962"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_methods_structIStreamingManager"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_structIStreamingManager')"><img src="../../closed.png" alt="-"/>&#160;Protected 成员函数 继承自 <a class="el" href="../../d7/dca/structIStreamingManager.html">IStreamingManager</a></td></tr>
+<tr class="memitem:a3b4f8506070de30b088b882a3fdb00d8 inherit pro_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#a3b4f8506070de30b088b882a3fdb00d8">SetupViewInfos</a> (float DeltaTime)</td></tr>
+<tr class="memdesc:a3b4f8506070de30b088b882a3fdb00d8 inherit pro_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets up the CurrentViewInfos array based on PendingViewInfos, LastingViewInfos and SlaveLocations.  <a href="../../d7/dca/structIStreamingManager.html#a3b4f8506070de30b088b882a3fdb00d8">更多...</a><br /></td></tr>
+<tr class="separator:a3b4f8506070de30b088b882a3fdb00d8 inherit pro_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:aad42704e7f7c9be9b50985750a75a8c6"><td class="memItemLeft" align="right" valign="top"><a id="aad42704e7f7c9be9b50985750a75a8c6" name="aad42704e7f7c9be9b50985750a75a8c6"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/d94/structFASyncAudioChunkLoadResult.html">FASyncAudioChunkLoadResult</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>AsyncAudioStreamChunkResults</b></td></tr>
+<tr class="memdesc:aad42704e7f7c9be9b50985750a75a8c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Results of async loading audio chunks. <br /></td></tr>
+<tr class="separator:aad42704e7f7c9be9b50985750a75a8c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0224811c5ce25f162978cda5529a35fd"><td class="memItemLeft" align="right" valign="top"><a id="a0224811c5ce25f162978cda5529a35fd" name="a0224811c5ce25f162978cda5529a35fd"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/da6/classICompressedAudioInfo.html">ICompressedAudioInfo</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CompressedAudioInfos</b></td></tr>
+<tr class="memdesc:a0224811c5ce25f162978cda5529a35fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compressed audio info objects which are used to avoid deleting chunks with in-fligth decodes. <br /></td></tr>
+<tr class="separator:a0224811c5ce25f162978cda5529a35fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75ce00cdb19d8b92b585ff00da4f30d7"><td class="memItemLeft" align="right" valign="top"><a id="a75ce00cdb19d8b92b585ff00da4f30d7" name="a75ce00cdb19d8b92b585ff00da4f30d7"></a>
+<a class="el" href="../../dd/de2/classFPThreadsCriticalSection.html">FCriticalSection</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CriticalSection</b></td></tr>
+<tr class="memdesc:a75ce00cdb19d8b92b585ff00da4f30d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Critical section to protect usage of shared gamethread/audiothread members <br /></td></tr>
+<tr class="separator:a75ce00cdb19d8b92b585ff00da4f30d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aff9ed1679d7cd38fc622fb3c4a752ab0"><td class="memItemLeft" align="right" valign="top"><a id="aff9ed1679d7cd38fc622fb3c4a752ab0" name="aff9ed1679d7cd38fc622fb3c4a752ab0"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FSoundSource * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>StreamingSoundSources</b></td></tr>
+<tr class="memdesc:aff9ed1679d7cd38fc622fb3c4a752ab0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sound Sources being managed. <br /></td></tr>
+<tr class="separator:aff9ed1679d7cd38fc622fb3c4a752ab0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae202d2e26991dd03275439baa84d6af2"><td class="memItemLeft" align="right" valign="top"><a id="ae202d2e26991dd03275439baa84d6af2" name="ae202d2e26991dd03275439baa84d6af2"></a>
+<a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; USoundWave *, <a class="el" href="../../df/df3/structFStreamingWaveData.html">FStreamingWaveData</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>StreamingSoundWaves</b></td></tr>
+<tr class="memdesc:ae202d2e26991dd03275439baa84d6af2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sound Waves being managed. <br /></td></tr>
+<tr class="separator:ae202d2e26991dd03275439baa84d6af2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af394b046559465d741b62fdb0b3804d4"><td class="memItemLeft" align="right" valign="top"><a id="af394b046559465d741b62fdb0b3804d4" name="af394b046559465d741b62fdb0b3804d4"></a>
+<a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; USoundWave *, <a class="el" href="../../d0/d1b/structFWaveRequest.html">FWaveRequest</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>WaveRequests</b></td></tr>
+<tr class="memdesc:af394b046559465d741b62fdb0b3804d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Map of requests to make next time sound waves are ready <br /></td></tr>
+<tr class="separator:af394b046559465d741b62fdb0b3804d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_attribs_structIStreamingManager"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_structIStreamingManager')"><img src="../../closed.png" alt="-"/>&#160;Protected 属性 继承自 <a class="el" href="../../d7/dca/structIStreamingManager.html">IStreamingManager</a></td></tr>
+<tr class="memitem:a4e60070daacf5f90a35c6ce1bc777bcd inherit pro_attribs_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a4e60070daacf5f90a35c6ce1bc777bcd" name="a4e60070daacf5f90a35c6ce1bc777bcd"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>NumWantingResources</b></td></tr>
+<tr class="memdesc:a4e60070daacf5f90a35c6ce1bc777bcd inherit pro_attribs_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of resources that currently wants to be streamed in. <br /></td></tr>
+<tr class="separator:a4e60070daacf5f90a35c6ce1bc777bcd inherit pro_attribs_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab9095b56f24c5bc7a829d9fc80ed59e4 inherit pro_attribs_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#ab9095b56f24c5bc7a829d9fc80ed59e4">NumWantingResourcesCounter</a></td></tr>
+<tr class="memdesc:ab9095b56f24c5bc7a829d9fc80ed59e4 inherit pro_attribs_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">The current counter for NumWantingResources.  <a href="../../d7/dca/structIStreamingManager.html#ab9095b56f24c5bc7a829d9fc80ed59e4">更多...</a><br /></td></tr>
+<tr class="separator:ab9095b56f24c5bc7a829d9fc80ed59e4 inherit pro_attribs_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+额外继承的成员函数</h2></td></tr>
+<tr class="inherit_header pub_static_methods_structIStreamingManager"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_structIStreamingManager')"><img src="../../closed.png" alt="-"/>&#160;静态 Public 成员函数 继承自 <a class="el" href="../../d7/dca/structIStreamingManager.html">IStreamingManager</a></td></tr>
+<tr class="memitem:a232e710a8e29464c7c9ebd059218d9b8 inherit pub_static_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a232e710a8e29464c7c9ebd059218d9b8" name="a232e710a8e29464c7c9ebd059218d9b8"></a>
+static ENGINE_API struct <a class="el" href="../../d2/d23/structFStreamingManagerCollection.html">FStreamingManagerCollection</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>Get_Concurrent</b> ()</td></tr>
+<tr class="memdesc:a232e710a8e29464c7c9ebd059218d9b8 inherit pub_static_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same as get but could fail if state not allocated or shutdown. <br /></td></tr>
+<tr class="separator:a232e710a8e29464c7c9ebd059218d9b8 inherit pub_static_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf588b64860e2acf58acefeb6a84d8d7 inherit pub_static_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="abf588b64860e2acf58acefeb6a84d8d7" name="abf588b64860e2acf58acefeb6a84d8d7"></a>
+static ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasShutdown</b> ()</td></tr>
+<tr class="memdesc:abf588b64860e2acf58acefeb6a84d8d7 inherit pub_static_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the streaming manager has already been shut down. <br /></td></tr>
+<tr class="separator:abf588b64860e2acf58acefeb6a84d8d7 inherit pub_static_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_static_methods_structIAudioStreamingManager"><td colspan="2" onclick="javascript:toggleInherit('pro_static_methods_structIAudioStreamingManager')"><img src="../../closed.png" alt="-"/>&#160;静态 Protected 成员函数 继承自 <a class="el" href="../../d9/dc0/structIAudioStreamingManager.html">IAudioStreamingManager</a></td></tr>
+<tr class="memitem:a28b21276c96e47879346c38d5ca4d539 inherit pro_static_methods_structIAudioStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a28b21276c96e47879346c38d5ca4d539" name="a28b21276c96e47879346c38d5ca4d539"></a>
+static <a class="el" href="../../da/dab/classFAudioChunkHandle.html">FAudioChunkHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><b>BuildChunkHandle</b> (const uint8 *InData, uint32 NumBytes, const USoundWave *InSoundWave, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;SoundWaveName, uint32 InChunkIndex, uint64 CacheLookupID)</td></tr>
+<tr class="memdesc:a28b21276c96e47879346c38d5ca4d539 inherit pro_static_methods_structIAudioStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">This can be called by implementers of <a class="el" href="../../d9/dc0/structIAudioStreamingManager.html" title="Interface to add functions specifically related to audio streaming">IAudioStreamingManager</a> to construct an <a class="el" href="../../da/dab/classFAudioChunkHandle.html" title="This structure allows audio chunk data to be accessed, and guarantees that the chunk in question will...">FAudioChunkHandle</a> using an otherwise inaccessible constructor. <br /></td></tr>
+<tr class="separator:a28b21276c96e47879346c38d5ca4d539 inherit pro_static_methods_structIAudioStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_static_methods_structIStreamingManager"><td colspan="2" onclick="javascript:toggleInherit('pro_static_methods_structIStreamingManager')"><img src="../../closed.png" alt="-"/>&#160;静态 Protected 成员函数 继承自 <a class="el" href="../../d7/dca/structIStreamingManager.html">IStreamingManager</a></td></tr>
+<tr class="memitem:afb79485e664db8bc73fd442bb61b21a8 inherit pro_static_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#afb79485e664db8bc73fd442bb61b21a8">AddViewInfoToArray</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d2/d5d/structFStreamingViewInfo.html">FStreamingViewInfo</a> &gt; &amp;ViewInfos, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;ViewOrigin, float ScreenSize, float FOVScreenSize, float BoostFactor, bool bOverrideLocation, float Duration, <a class="el" href="../../d3/daa/structTWeakObjectPtr.html">TWeakObjectPtr</a>&lt; <a class="el" href="../../d1/da4/classAActor.html">AActor</a> &gt; InActorToBoost)</td></tr>
+<tr class="memdesc:afb79485e664db8bc73fd442bb61b21a8 inherit pro_static_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the passed in view information to the static array.  <a href="../../d7/dca/structIStreamingManager.html#afb79485e664db8bc73fd442bb61b21a8">更多...</a><br /></td></tr>
+<tr class="separator:afb79485e664db8bc73fd442bb61b21a8 inherit pro_static_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9755a8e8786566c77b2e1f676b749771 inherit pro_static_methods_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#a9755a8e8786566c77b2e1f676b749771">RemoveViewInfoFromArray</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d2/d5d/structFStreamingViewInfo.html">FStreamingViewInfo</a> &gt; &amp;ViewInfos, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;ViewOrigin)</td></tr>
+<tr class="memdesc:a9755a8e8786566c77b2e1f676b749771 inherit pro_static_methods_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove view infos with the same location from the given array.  <a href="../../d7/dca/structIStreamingManager.html#a9755a8e8786566c77b2e1f676b749771">更多...</a><br /></td></tr>
+<tr class="separator:a9755a8e8786566c77b2e1f676b749771 inherit pro_static_methods_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_static_attribs_structIStreamingManager"><td colspan="2" onclick="javascript:toggleInherit('pro_static_attribs_structIStreamingManager')"><img src="../../closed.png" alt="-"/>&#160;静态 Protected 属性 继承自 <a class="el" href="../../d7/dca/structIStreamingManager.html">IStreamingManager</a></td></tr>
+<tr class="memitem:a7a106162190af260454fdb5c4b8de4dc inherit pro_static_attribs_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#a7a106162190af260454fdb5c4b8de4dc">bPendingRemoveViews</a></td></tr>
+<tr class="memdesc:a7a106162190af260454fdb5c4b8de4dc inherit pro_static_attribs_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set when Tick() has been called.  <a href="../../d7/dca/structIStreamingManager.html#a7a106162190af260454fdb5c4b8de4dc">更多...</a><br /></td></tr>
+<tr class="separator:a7a106162190af260454fdb5c4b8de4dc inherit pro_static_attribs_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7471ef6f199df5712ee30f37b40c2645 inherit pro_static_attribs_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">static ENGINE_API <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d2/d5d/structFStreamingViewInfo.html">FStreamingViewInfo</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#a7471ef6f199df5712ee30f37b40c2645">CurrentViewInfos</a></td></tr>
+<tr class="memdesc:a7471ef6f199df5712ee30f37b40c2645 inherit pro_static_attribs_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Current collection of views that need to be taken into account for streaming.  <a href="../../d7/dca/structIStreamingManager.html#a7471ef6f199df5712ee30f37b40c2645">更多...</a><br /></td></tr>
+<tr class="separator:a7471ef6f199df5712ee30f37b40c2645 inherit pro_static_attribs_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11ed03e0e332c34961359f0d801cb2d9 inherit pro_static_attribs_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d2/d5d/structFStreamingViewInfo.html">FStreamingViewInfo</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#a11ed03e0e332c34961359f0d801cb2d9">LastingViewInfos</a></td></tr>
+<tr class="memdesc:a11ed03e0e332c34961359f0d801cb2d9 inherit pro_static_attribs_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Views that stick around for a while.  <a href="../../d7/dca/structIStreamingManager.html#a11ed03e0e332c34961359f0d801cb2d9">更多...</a><br /></td></tr>
+<tr class="separator:a11ed03e0e332c34961359f0d801cb2d9 inherit pro_static_attribs_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae7f1152468a3f0a15916d73494d01ff inherit pro_static_attribs_structIStreamingManager"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d2/d5d/structFStreamingViewInfo.html">FStreamingViewInfo</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dca/structIStreamingManager.html#aae7f1152468a3f0a15916d73494d01ff">PendingViewInfos</a></td></tr>
+<tr class="memdesc:aae7f1152468a3f0a15916d73494d01ff inherit pro_static_attribs_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pending views.  <a href="../../d7/dca/structIStreamingManager.html#aae7f1152468a3f0a15916d73494d01ff">更多...</a><br /></td></tr>
+<tr class="separator:aae7f1152468a3f0a15916d73494d01ff inherit pro_static_attribs_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4a2aaf85219cfcd4f3029224ae500bcf inherit pro_static_attribs_structIStreamingManager"><td class="memItemLeft" align="right" valign="top"><a id="a4a2aaf85219cfcd4f3029224ae500bcf" name="a4a2aaf85219cfcd4f3029224ae500bcf"></a>
+static <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FSlaveLocation &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>SlaveLocations</b></td></tr>
+<tr class="memdesc:a4a2aaf85219cfcd4f3029224ae500bcf inherit pro_static_attribs_structIStreamingManager"><td class="mdescLeft">&#160;</td><td class="mdescRight">Collection of view locations that will be added at the next call to AddViewInformation. <br /></td></tr>
+<tr class="separator:a4a2aaf85219cfcd4f3029224ae500bcf inherit pro_static_attribs_structIStreamingManager"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Streaming manager dealing with audio. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a3b73aed9618e3a2effb72ed9c564dead" name="a3b73aed9618e3a2effb72ed9c564dead"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b73aed9618e3a2effb72ed9c564dead">&#9670;&#160;</a></span>BlockTillAllRequestsFinished()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int32 FLegacyAudioStreamingManager::BlockTillAllRequestsFinished </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>TimeLimit</em> = <code>0.0f</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bLogResults</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Blocks till all pending requests are fulfilled. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">TimeLimit</td><td>Optional time limit for processing, in seconds. Specifying 0 means infinite time limit. </td></tr>
+    <tr><td class="paramname">bLogResults</td><td>Whether to dump the results to the log. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Number of streaming requests still in flight, if the time limit was reached before they were finished. </dd></dl>
+
+<p>实现了 <a class="el" href="../../d7/dca/structIStreamingManager.html#ad0d78b961002a305671137508e98d6be">IStreamingManager</a>.</p>
+
+</div>
+</div>
+<a id="a79f06d54483f80376f20bc0c6a53610d" name="a79f06d54483f80376f20bc0c6a53610d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79f06d54483f80376f20bc0c6a53610d">&#9670;&#160;</a></span>GetLoadedChunk()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../da/dab/classFAudioChunkHandle.html">FAudioChunkHandle</a> FLegacyAudioStreamingManager::GetLoadedChunk </td>
+          <td>(</td>
+          <td class="paramtype">const USoundWave *&#160;</td>
+          <td class="paramname"><em>SoundWave</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>ChunkIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bBlockForLoad</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bForImmediatePlayback</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets a pointer to a chunk of audio data </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SoundWave</td><td>SoundWave we want a chunk from </td></tr>
+    <tr><td class="paramname">ChunkIndex</td><td>Index of the chunk we want </td></tr>
+    <tr><td class="paramname">bBlockForLoad</td><td>if true, will block this thread until we finish loading this chunk. </td></tr>
+    <tr><td class="paramname">bForImmediatePlayback</td><td>if true, will optionally reprioritize this chunk's load request. See au.streamcaching.PlaybackRequestPriority. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>a handle to the loaded chunk. Can return a default constructed <a class="el" href="../../da/dab/classFAudioChunkHandle.html" title="This structure allows audio chunk data to be accessed, and guarantees that the chunk in question will...">FAudioChunkHandle</a> if the chunk is not loaded yet. </dd></dl>
+
+<p>实现了 <a class="el" href="../../d9/dc0/structIAudioStreamingManager.html#a17bf5585a633e295d127066390b9268a">IAudioStreamingManager</a>.</p>
+
+</div>
+</div>
+<a id="a5f40a8266cb8fe2d08d288e237712871" name="a5f40a8266cb8fe2d08d288e237712871"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f40a8266cb8fe2d08d288e237712871">&#9670;&#160;</a></span>GetWaveRequest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d0/d1b/structFWaveRequest.html">FWaveRequest</a> &amp; FLegacyAudioStreamingManager::GetWaveRequest </td>
+          <td>(</td>
+          <td class="paramtype">USoundWave *&#160;</td>
+          <td class="paramname"><em>SoundWave</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets Wave request associated with a specific wave </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SoundWave</td><td>SoundWave we want request for </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Existing or new request structure </dd></dl>
+
+</div>
+</div>
+<a id="a7e020c1d5a0d99e21402a80b084dcc2a" name="a7e020c1d5a0d99e21402a80b084dcc2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e020c1d5a0d99e21402a80b084dcc2a">&#9670;&#160;</a></span>RemoveReferenceToChunk()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FLegacyAudioStreamingManager::RemoveReferenceToChunk </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../da/dab/classFAudioChunkHandle.html">FAudioChunkHandle</a> &amp;&#160;</td>
+          <td class="paramname"><em>InHandle</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>This can be used to decrement reference counted handles to audio chunks. </p>
+<p >Called by the destructor of <a class="el" href="../../da/dab/classFAudioChunkHandle.html" title="This structure allows audio chunk data to be accessed, and guarantees that the chunk in question will...">FAudioChunkHandle</a>. </p>
+
+<p>实现了 <a class="el" href="../../d9/dc0/structIAudioStreamingManager.html#acf09c0df9b59e184457750c3f4c3a962">IAudioStreamingManager</a>.</p>
+
+</div>
+</div>
+<a id="a08bec688211c1996eb16e12c9029306d" name="a08bec688211c1996eb16e12c9029306d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08bec688211c1996eb16e12c9029306d">&#9670;&#160;</a></span>RequestChunk()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FLegacyAudioStreamingManager::RequestChunk </td>
+          <td>(</td>
+          <td class="paramtype">USoundWave *&#160;</td>
+          <td class="paramname"><em>SoundWave</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>ChunkIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void(EAudioChunkLoadResult)&gt;&#160;</td>
+          <td class="paramname"><em>OnLoadCompleted</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d7c/namespaceENamedThreads.html#ad413e20a13b83ad03a220af37d52ff75">ENamedThreads::Type</a>&#160;</td>
+          <td class="paramname"><em>ThreadToCallOnLoadCompletedOn</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bForImmediatePlayback</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Manually prepare a chunk to start playing back. </p>
+<p >This should only be used when the Load On Demand feature is enabled, and returns false on failure. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SoundWave</td><td>SoundWave we would like to request a chunk of. </td></tr>
+    <tr><td class="paramname">ChunkIndex</td><td>the index of that soundwave we'd like to request a chunk of. </td></tr>
+    <tr><td class="paramname">OnLoadCompleted</td><td>optional callback when the load completes. </td></tr>
+    <tr><td class="paramname">ThreadToCallOnLoadCompleteOn.</td><td>Optional specifier for which thread OnLoadCompleted should be called on. </td></tr>
+    <tr><td class="paramname">bForImmediatePlaybac</td><td>if true, this will optionally reprioritize this chunk's load request. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>实现了 <a class="el" href="../../d9/dc0/structIAudioStreamingManager.html#a24102aee20ae94da6cc42ed7183ba39c">IAudioStreamingManager</a>.</p>
+
+</div>
+</div>
+<a id="aac9423cc032f588bf61356f1cdb0fce6" name="aac9423cc032f588bf61356f1cdb0fce6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac9423cc032f588bf61356f1cdb0fce6">&#9670;&#160;</a></span>TrimMemory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint64 FLegacyAudioStreamingManager::TrimMemory </td>
+          <td>(</td>
+          <td class="paramtype">uint64&#160;</td>
+          <td class="paramname"><em>NumBytesToFree</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>This will start evicting elements from the cache until either hit our target of bytes or run out of chunks we can free. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NumBytesToFree</td><td>The amount of memory we would like to free, in bytes. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>the amount of bytes we managed to free. </dd></dl>
+
+<p>实现了 <a class="el" href="../../d9/dc0/structIAudioStreamingManager.html#a1fbfb13864c49589eafb9bd3ac9655c0">IAudioStreamingManager</a>.</p>
+
+</div>
+</div>
+<a id="acf5454e3350115da6027da7fccb77f09" name="acf5454e3350115da6027da7fccb77f09"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf5454e3350115da6027da7fccb77f09">&#9670;&#160;</a></span>UpdateResourceStreaming()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FLegacyAudioStreamingManager::UpdateResourceStreaming </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DeltaTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bProcessEverything</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Updates streaming, taking into account all current view infos. </p>
+<p >Can be called multiple times per frame.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">DeltaTime</td><td>Time since last call in seconds </td></tr>
+    <tr><td class="paramname">bProcessEverything</td><td>[opt] If true, process all resources with no throttling limits </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>实现了 <a class="el" href="../../d7/dca/structIStreamingManager.html#a35bf032d3bc30892d752e78ab63182b9">IStreamingManager</a>.</p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>AudioStreaming.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

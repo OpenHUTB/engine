@@ -1,0 +1,1083 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FRepLayout类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../d3/d26/classFRepLayout-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FRepLayout类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>This class holds all replicated properties for a given type (either a <a class="el" href="../../d4/d77/classUClass.html" title="An object class.">UClass</a>, <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a>, or UFunction).  
+ <a href="../../d6/ddf/classFRepLayout.html#details">更多...</a></p>
+
+<p><code>#include &lt;RepLayout.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FRepLayout 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d6/ddf/classFRepLayout.png" usemap="#FRepLayout_map" alt=""/>
+  <map id="FRepLayout_map" name="FRepLayout_map">
+<area href="../../d1/d9e/classFGCObject.html" title="This class provides common registration for garbage collection for non-UObject classes." alt="FGCObject" shape="rect" coords="0,0,204,24"/>
+<area href="../../db/d15/classTSharedFromThis.html" alt="TSharedFromThis&lt; FRepLayout &gt;" shape="rect" coords="214,0,418,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a3c16976bf516e0206d6738a37439ec3a"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#a3c16976bf516e0206d6738a37439ec3a">AddReferencedObjects</a> (<a class="el" href="../../d9/d05/classFReferenceCollector.html">FReferenceCollector</a> &amp;Collector) override</td></tr>
+<tr class="memdesc:a3c16976bf516e0206d6738a37439ec3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pure virtual that must be overloaded by the inheriting class.  <a href="../../d6/ddf/classFRepLayout.html#a3c16976bf516e0206d6738a37439ec3a">更多...</a><br /></td></tr>
+<tr class="separator:a3c16976bf516e0206d6738a37439ec3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a149528c38af138e0465876ed7eddfb85"><td class="memItemLeft" align="right" valign="top"><a id="a149528c38af138e0465876ed7eddfb85" name="a149528c38af138e0465876ed7eddfb85"></a>
+void ENGINE_API&#160;</td><td class="memItemRight" valign="bottom"><b>BuildSharedSerializationForRPC</b> (const <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FConstRepObjectDataBuffer</a> Data)</td></tr>
+<tr class="memdesc:a149528c38af138e0465876ed7eddfb85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds shared serialization state for a multicast rpc <br /></td></tr>
+<tr class="separator:a149528c38af138e0465876ed7eddfb85"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adaeba8580b61170f47111c4090c49fc9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#adaeba8580b61170f47111c4090c49fc9">CallRepNotifies</a> (<a class="el" href="../../d3/d36/classFReceivingRepState.html">FReceivingRepState</a> *RepState, <a class="el" href="../../df/def/classUObject.html">UObject</a> *Object) const</td></tr>
+<tr class="memdesc:adaeba8580b61170f47111c4090c49fc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fire any RepNotifies that have been queued for an object while receiving properties.  <a href="../../d6/ddf/classFRepLayout.html#adaeba8580b61170f47111c4090c49fc9">更多...</a><br /></td></tr>
+<tr class="separator:adaeba8580b61170f47111c4090c49fc9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb878a50872907d2ae0ad3df00a60b3d"><td class="memItemLeft" align="right" valign="top"><a id="adb878a50872907d2ae0ad3df00a60b3d" name="adb878a50872907d2ae0ad3df00a60b3d"></a>
+void ENGINE_API&#160;</td><td class="memItemRight" valign="bottom"><b>ClearSharedSerializationForRPC</b> ()</td></tr>
+<tr class="memdesc:adb878a50872907d2ae0ad3df00a60b3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears shared serialization state for a multicast rpc <br /></td></tr>
+<tr class="separator:adb878a50872907d2ae0ad3df00a60b3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afec793180a3eab4505363458e65af2fa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../db/d42/classFReplicationChangelistMgr.html">FReplicationChangelistMgr</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#afec793180a3eab4505363458e65af2fa">CreateReplicationChangelistMgr</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *InObject, const ECreateReplicationChangelistMgrFlags CreateFlags) const</td></tr>
+<tr class="memdesc:afec793180a3eab4505363458e65af2fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates and initializes a new <a class="el" href="../../db/d42/classFReplicationChangelistMgr.html" title="FReplicationChangelistMgr manages a list of change lists for a particular replicated object that have...">FReplicationChangelistMgr</a>.  <a href="../../d6/ddf/classFRepLayout.html#afec793180a3eab4505363458e65af2fa">更多...</a><br /></td></tr>
+<tr class="separator:afec793180a3eab4505363458e65af2fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa73e13cce923ed5b3930ae3781e5061e"><td class="memItemLeft" align="right" valign="top">TUniquePtr&lt; <a class="el" href="../../d5/dcd/classFRepState.html">FRepState</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#aa73e13cce923ed5b3930ae3781e5061e">CreateRepState</a> (const <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FConstRepObjectDataBuffer</a> Source, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d5/d0d/classFRepChangedPropertyTracker.html">FRepChangedPropertyTracker</a> &gt; &amp;InRepChangedPropertyTracker, ECreateRepStateFlags Flags) const</td></tr>
+<tr class="memdesc:aa73e13cce923ed5b3930ae3781e5061e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates and initializes a new <a class="el" href="../../d5/dcd/classFRepState.html" title="Replication State that is unique Per Object Per Net Connection.">FRepState</a>.  <a href="../../d6/ddf/classFRepLayout.html#aa73e13cce923ed5b3930ae3781e5061e">更多...</a><br /></td></tr>
+<tr class="separator:aa73e13cce923ed5b3930ae3781e5061e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae8ba8228c585ce39e915ffc62b54d6a9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d05/structFRepStateStaticBuffer.html">FRepStateStaticBuffer</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#ae8ba8228c585ce39e915ffc62b54d6a9">CreateShadowBuffer</a> (const <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FConstRepObjectDataBuffer</a> Source) const</td></tr>
+<tr class="memdesc:ae8ba8228c585ce39e915ffc62b54d6a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates and initialize a new Shadow Buffer.  <a href="../../d6/ddf/classFRepLayout.html#ae8ba8228c585ce39e915ffc62b54d6a9">更多...</a><br /></td></tr>
+<tr class="separator:ae8ba8228c585ce39e915ffc62b54d6a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ea145fb51007a26ac12c78a2b1deea7"><td class="memTemplParams" colspan="2">template&lt;ERepDataBufferType DstType, ERepDataBufferType SrcType&gt; </td></tr>
+<tr class="memitem:a2ea145fb51007a26ac12c78a2b1deea7"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#a2ea145fb51007a26ac12c78a2b1deea7">DiffProperties</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FProperty * &gt; *RepNotifies, <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">TRepDataBuffer</a>&lt; DstType &gt; Destination, <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">TConstRepDataBuffer</a>&lt; SrcType &gt; Source, const EDiffPropertiesFlags Flags) const</td></tr>
+<tr class="memdesc:a2ea145fb51007a26ac12c78a2b1deea7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compare all properties between source and destination buffer, and optionally update the destination buffer to match the state of the source buffer if they don't match.  <a href="../../d6/ddf/classFRepLayout.html#a2ea145fb51007a26ac12c78a2b1deea7">更多...</a><br /></td></tr>
+<tr class="separator:a2ea145fb51007a26ac12c78a2b1deea7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aef57e285c9378be5a510d386f1ae1052"><td class="memTemplParams" colspan="2">template&lt;ERepDataBufferType DstType, ERepDataBufferType SrcType&gt; </td></tr>
+<tr class="memitem:aef57e285c9378be5a510d386f1ae1052"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#aef57e285c9378be5a510d386f1ae1052">DiffStableProperties</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FProperty * &gt; *RepNotifies, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt; *ObjReferences, <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">TRepDataBuffer</a>&lt; DstType &gt; Destination, <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">TConstRepDataBuffer</a>&lt; SrcType &gt; Source) const</td></tr>
+<tr class="separator:aef57e285c9378be5a510d386f1ae1052"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa2298eeda25b58e4aa471e39d40487eb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#aa2298eeda25b58e4aa471e39d40487eb">GatherGuidReferences</a> (<a class="el" href="../../d3/d36/classFReceivingRepState.html">FReceivingRepState</a> *RESTRICT RepState, struct <a class="el" href="../../d0/dea/structFNetDeltaSerializeInfo.html">FNetDeltaSerializeInfo</a> &amp;Params, <a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../d1/df4/classFNetworkGUID.html">FNetworkGUID</a> &gt; &amp;OutReferencedGuids, int32 &amp;OutTrackedGuidMemoryBytes) const</td></tr>
+<tr class="memdesc:aa2298eeda25b58e4aa471e39d40487eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds any properties in the Shadow Buffer of the given Rep State that are currently valid (mapped or unmapped) references to other network objects, and retrieves the associated Net GUIDS.  <a href="../../d6/ddf/classFRepLayout.html#aa2298eeda25b58e4aa471e39d40487eb">更多...</a><br /></td></tr>
+<tr class="separator:aa2298eeda25b58e4aa471e39d40487eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb0588569008572960cd22100514aafb"><td class="memItemLeft" align="right" valign="top"><a id="abb0588569008572960cd22100514aafb" name="abb0588569008572960cd22100514aafb"></a>
+virtual ENGINE_API <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetReferencerName</b> () const override</td></tr>
+<tr class="memdesc:abb0588569008572960cd22100514aafb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use this method to report a name for your referencer. <br /></td></tr>
+<tr class="separator:abb0588569008572960cd22100514aafb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee6fafba2452263f3f3924614a48679a"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:aee6fafba2452263f3f3924614a48679a"><td class="memTemplItemLeft" align="right" valign="top">T *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#aee6fafba2452263f3f3924614a48679a">GetShadowStateValue</a> (<a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FRepShadowDataBuffer</a> Data, const <a class="el" href="../../d0/d53/classFName.html">FName</a> PropertyName)</td></tr>
+<tr class="memdesc:aee6fafba2452263f3f3924614a48679a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a pointer to the value of the given property in the Shadow State.  <a href="../../d6/ddf/classFRepLayout.html#aee6fafba2452263f3f3924614a48679a">更多...</a><br /></td></tr>
+<tr class="separator:aee6fafba2452263f3f3924614a48679a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f6e89f6bff33acddc520a01cfb6bb57"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#a2f6e89f6bff33acddc520a01cfb6bb57">MoveMappedObjectToUnmapped</a> (<a class="el" href="../../d3/d36/classFReceivingRepState.html">FReceivingRepState</a> *RESTRICT RepState, struct <a class="el" href="../../d0/dea/structFNetDeltaSerializeInfo.html">FNetDeltaSerializeInfo</a> &amp;Params, const <a class="el" href="../../d1/df4/classFNetworkGUID.html">FNetworkGUID</a> &amp;GUID) const</td></tr>
+<tr class="memdesc:a2f6e89f6bff33acddc520a01cfb6bb57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to indicate that the object referenced by the <a class="el" href="../../d1/df4/classFNetworkGUID.html" title="Implements a globally unique identifier for network related use.">FNetworkGUID</a> is no longer mapped.  <a href="../../d6/ddf/classFRepLayout.html#a2f6e89f6bff33acddc520a01cfb6bb57">更多...</a><br /></td></tr>
+<tr class="separator:a2f6e89f6bff33acddc520a01cfb6bb57"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48cd4d7915cc3dd7dd8bac81b268d955"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#a48cd4d7915cc3dd7dd8bac81b268d955">ReceiveProperties</a> (<a class="el" href="../../d7/d07/classUActorChannel.html">UActorChannel</a> *OwningChannel, <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *InObjectClass, <a class="el" href="../../d3/d36/classFReceivingRepState.html">FReceivingRepState</a> *RESTRICT RepState, <a class="el" href="../../df/def/classUObject.html">UObject</a> *Object, <a class="el" href="../../db/dbb/classFNetBitReader.html">FNetBitReader</a> &amp;InBunch, bool &amp;bOutHasUnmapped, bool &amp;bOutGuidsChanged, const EReceivePropertiesFlags InFlags) const</td></tr>
+<tr class="memdesc:a48cd4d7915cc3dd7dd8bac81b268d955"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads all property values from the received buffer, and applies them to the property memory.  <a href="../../d6/ddf/classFRepLayout.html#a48cd4d7915cc3dd7dd8bac81b268d955">更多...</a><br /></td></tr>
+<tr class="separator:a48cd4d7915cc3dd7dd8bac81b268d955"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb2b07d4b541fc05cd616d82ccf20c31"><td class="memItemLeft" align="right" valign="top"><a id="afb2b07d4b541fc05cd616d82ccf20c31" name="afb2b07d4b541fc05cd616d82ccf20c31"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ReceiveProperties_BackwardsCompatible</b> (UNetConnection *Connection, <a class="el" href="../../d3/d36/classFReceivingRepState.html">FReceivingRepState</a> *RESTRICT RepState, <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FRepObjectDataBuffer</a> Data, <a class="el" href="../../db/dbb/classFNetBitReader.html">FNetBitReader</a> &amp;InBunch, bool &amp;bOutHasUnmapped, const bool bEnableRepNotifies, bool &amp;bOutGuidsChanged) const</td></tr>
+<tr class="memdesc:afb2b07d4b541fc05cd616d82ccf20c31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Currently only used for Replays / with the <a class="el" href="../../dd/d2d/classUDemoNetDriver.html" title="Simulated network driver for recording and playing back game sessions.">UDemoNetDriver</a>. <br /></td></tr>
+<tr class="separator:afb2b07d4b541fc05cd616d82ccf20c31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad785ea4d54a3e8735552caa58f6fc9e5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#ad785ea4d54a3e8735552caa58f6fc9e5">ReceivePropertiesForRPC</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object, UFunction *Function, <a class="el" href="../../d7/d07/classUActorChannel.html">UActorChannel</a> *Channel, <a class="el" href="../../db/dbb/classFNetBitReader.html">FNetBitReader</a> &amp;Reader, <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FRepObjectDataBuffer</a> Data, <a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../d1/df4/classFNetworkGUID.html">FNetworkGUID</a> &gt; &amp;UnmappedGuids) const</td></tr>
+<tr class="separator:ad785ea4d54a3e8735552caa58f6fc9e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ba1daf200a2e784cf829c76c77a11dc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#a1ba1daf200a2e784cf829c76c77a11dc">ReplicateProperties</a> (<a class="el" href="../../d2/d12/classFSendingRepState.html">FSendingRepState</a> *RESTRICT RepState, <a class="el" href="../../d8/de7/classFRepChangelistState.html">FRepChangelistState</a> *RESTRICT RepChangelistState, const <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FConstRepObjectDataBuffer</a> Data, <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *ObjectClass, <a class="el" href="../../d7/d07/classUActorChannel.html">UActorChannel</a> *OwningChannel, <a class="el" href="../../d1/d1a/classFNetBitWriter.html">FNetBitWriter</a> &amp;Writer, const <a class="el" href="../../dc/d50/structFReplicationFlags.html">FReplicationFlags</a> &amp;RepFlags) const</td></tr>
+<tr class="memdesc:a1ba1daf200a2e784cf829c76c77a11dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes out any changed properties for an Object into the given data buffer, and does book keeping for the RepState of the object.  <a href="../../d6/ddf/classFRepLayout.html#a1ba1daf200a2e784cf829c76c77a11dc">更多...</a><br /></td></tr>
+<tr class="separator:a1ba1daf200a2e784cf829c76c77a11dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a638a8e532675afc48fc36480d6d98589"><td class="memItemLeft" align="right" valign="top"><a id="a638a8e532675afc48fc36480d6d98589" name="a638a8e532675afc48fc36480d6d98589"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SendProperties_BackwardsCompatible</b> (<a class="el" href="../../d2/d12/classFSendingRepState.html">FSendingRepState</a> *RESTRICT RepState, <a class="el" href="../../d5/d0d/classFRepChangedPropertyTracker.html">FRepChangedPropertyTracker</a> *ChangedTracker, const <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FConstRepObjectDataBuffer</a> Data, UNetConnection *Connection, <a class="el" href="../../d1/d1a/classFNetBitWriter.html">FNetBitWriter</a> &amp;Writer, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint16 &gt; &amp;Changed) const</td></tr>
+<tr class="memdesc:a638a8e532675afc48fc36480d6d98589"><td class="mdescLeft">&#160;</td><td class="mdescRight">Currently only used for Replays / with the <a class="el" href="../../dd/d2d/classUDemoNetDriver.html" title="Simulated network driver for recording and playing back game sessions.">UDemoNetDriver</a>. <br /></td></tr>
+<tr class="separator:a638a8e532675afc48fc36480d6d98589"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a741a2cd4acb0377103a1b9a1e77d3d50"><td class="memItemLeft" align="right" valign="top">void ENGINE_API&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#a741a2cd4acb0377103a1b9a1e77d3d50">SendPropertiesForRPC</a> (UFunction *Function, <a class="el" href="../../d7/d07/classUActorChannel.html">UActorChannel</a> *Channel, <a class="el" href="../../d1/d1a/classFNetBitWriter.html">FNetBitWriter</a> &amp;Writer, const <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FConstRepObjectDataBuffer</a> Data) const</td></tr>
+<tr class="separator:a741a2cd4acb0377103a1b9a1e77d3d50"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abbf9d0f61755ef2a991c992ebbdc43cb"><td class="memItemLeft" align="right" valign="top"><a id="abbf9d0f61755ef2a991c992ebbdc43cb" name="abbf9d0f61755ef2a991c992ebbdc43cb"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>SerializeObjectReplicatedProperties</b> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object, <a class="el" href="../../d3/dfc/classFBitArchive.html">FBitArchive</a> &amp;Ar) const</td></tr>
+<tr class="memdesc:abbf9d0f61755ef2a991c992ebbdc43cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes all replicated properties of a <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> in or out of an archive (depending on what type of archive it is). <br /></td></tr>
+<tr class="separator:abbf9d0f61755ef2a991c992ebbdc43cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a257037c2f7a997f0c510c0e84dee4ad7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/ddf/classFRepLayout.html#a257037c2f7a997f0c510c0e84dee4ad7">UpdateUnmappedObjects</a> (<a class="el" href="../../d3/d36/classFReceivingRepState.html">FReceivingRepState</a> *RESTRICT RepState, UPackageMap *PackageMap, <a class="el" href="../../df/def/classUObject.html">UObject</a> *Object, struct <a class="el" href="../../d0/dea/structFNetDeltaSerializeInfo.html">FNetDeltaSerializeInfo</a> &amp;Params, bool &amp;bCalledPreNetReceive, bool &amp;bOutSomeObjectsWereMapped, bool &amp;bOutHasMoreUnmapped) const</td></tr>
+<tr class="memdesc:a257037c2f7a997f0c510c0e84dee4ad7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempts to update any unmapped network guids referenced by the RepState.  <a href="../../d6/ddf/classFRepLayout.html#a257037c2f7a997f0c510c0e84dee4ad7">更多...</a><br /></td></tr>
+<tr class="separator:a257037c2f7a997f0c510c0e84dee4ad7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classFGCObject"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classFGCObject')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d1/d9e/classFGCObject.html">FGCObject</a></td></tr>
+<tr class="memitem:a1189bba040b07de8b5e172a4998ad42a inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d9e/classFGCObject.html#a1189bba040b07de8b5e172a4998ad42a">AddReferencedObjects</a> (<a class="el" href="../../d9/d05/classFReferenceCollector.html">FReferenceCollector</a> &amp;Collector)=0</td></tr>
+<tr class="memdesc:a1189bba040b07de8b5e172a4998ad42a inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pure virtual that must be overloaded by the inheriting class.  <a href="../../d1/d9e/classFGCObject.html#a1189bba040b07de8b5e172a4998ad42a">更多...</a><br /></td></tr>
+<tr class="separator:a1189bba040b07de8b5e172a4998ad42a inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e3ce7a82b8f2d1c6f1cb74ac89d5761 inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a9e3ce7a82b8f2d1c6f1cb74ac89d5761" name="a9e3ce7a82b8f2d1c6f1cb74ac89d5761"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FGCObject</b> (<a class="el" href="../../d1/d9e/classFGCObject.html">FGCObject</a> &amp;&amp;)</td></tr>
+<tr class="memdesc:a9e3ce7a82b8f2d1c6f1cb74ac89d5761 inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move constructor <br /></td></tr>
+<tr class="separator:a9e3ce7a82b8f2d1c6f1cb74ac89d5761 inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1785586f576b8ca7e84967694624ccc4 inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a1785586f576b8ca7e84967694624ccc4" name="a1785586f576b8ca7e84967694624ccc4"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FGCObject</b> (<a class="el" href="../../d1/d9e/classFGCObject.html">FGCObject</a> const &amp;)</td></tr>
+<tr class="memdesc:a1785586f576b8ca7e84967694624ccc4 inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy constructor <br /></td></tr>
+<tr class="separator:a1785586f576b8ca7e84967694624ccc4 inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ebd0be5265ef55210676dc337e5e354 inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a4ebd0be5265ef55210676dc337e5e354" name="a4ebd0be5265ef55210676dc337e5e354"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FGCObject</b> (void)</td></tr>
+<tr class="memdesc:a4ebd0be5265ef55210676dc337e5e354 inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells the global object that forwards AddReferencedObjects calls on to objects that a new object is requiring AddReferencedObjects call. <br /></td></tr>
+<tr class="separator:a4ebd0be5265ef55210676dc337e5e354 inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcfd514b7a7507431d19c4b305feff1a inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="adcfd514b7a7507431d19c4b305feff1a" name="adcfd514b7a7507431d19c4b305feff1a"></a>
+virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetReferencerName</b> () const</td></tr>
+<tr class="memdesc:adcfd514b7a7507431d19c4b305feff1a inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use this method to report a name for your referencer. <br /></td></tr>
+<tr class="separator:adcfd514b7a7507431d19c4b305feff1a inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b972073a327ebe7d4cfe480bfdbdf61 inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a3b972073a327ebe7d4cfe480bfdbdf61" name="a3b972073a327ebe7d4cfe480bfdbdf61"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetReferencerPropertyName</b> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object, <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OutPropertyName) const</td></tr>
+<tr class="memdesc:a3b972073a327ebe7d4cfe480bfdbdf61 inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use this method to report how the specified object is referenced, if necessary <br /></td></tr>
+<tr class="separator:a3b972073a327ebe7d4cfe480bfdbdf61 inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4659abf1672fb6f7f5110ec1c28ed123 inherit pub_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a4659abf1672fb6f7f5110ec1c28ed123" name="a4659abf1672fb6f7f5110ec1c28ed123"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FGCObject</b> (void)</td></tr>
+<tr class="memdesc:a4659abf1672fb6f7f5110ec1c28ed123 inherit pub_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes this instance from the global referencer's list <br /></td></tr>
+<tr class="separator:a4659abf1672fb6f7f5110ec1c28ed123 inherit pub_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classTSharedFromThis"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classTSharedFromThis')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../db/d15/classTSharedFromThis.html">TSharedFromThis&lt; FRepLayout &gt;</a></td></tr>
+<tr class="memitem:a0b742f8052994008faeb3abd20b66637 inherit pub_methods_classTSharedFromThis"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d6/ddf/classFRepLayout.html">FRepLayout</a>, Mode &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d15/classTSharedFromThis.html#a0b742f8052994008faeb3abd20b66637">AsShared</a> ()</td></tr>
+<tr class="memdesc:a0b742f8052994008faeb3abd20b66637 inherit pub_methods_classTSharedFromThis"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provides access to a shared reference to this object.  <a href="../../db/d15/classTSharedFromThis.html#a0b742f8052994008faeb3abd20b66637">更多...</a><br /></td></tr>
+<tr class="separator:a0b742f8052994008faeb3abd20b66637 inherit pub_methods_classTSharedFromThis"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e5d69944061d7f5cc6995b1b77c236a inherit pub_methods_classTSharedFromThis"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d6/ddf/classFRepLayout.html">FRepLayout</a> const, Mode &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d15/classTSharedFromThis.html#a9e5d69944061d7f5cc6995b1b77c236a">AsShared</a> () const</td></tr>
+<tr class="memdesc:a9e5d69944061d7f5cc6995b1b77c236a inherit pub_methods_classTSharedFromThis"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provides access to a shared reference to this object (const.) Note that is only valid to call this after a shared reference (or shared pointer) to the object has already been created.  <a href="../../db/d15/classTSharedFromThis.html#a9e5d69944061d7f5cc6995b1b77c236a">更多...</a><br /></td></tr>
+<tr class="separator:a9e5d69944061d7f5cc6995b1b77c236a inherit pub_methods_classTSharedFromThis"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af154d3438bf3c785c1e170bd71179495 inherit pub_methods_classTSharedFromThis"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d15/classTSharedFromThis.html#af154d3438bf3c785c1e170bd71179495">DoesSharedInstanceExist</a> () const</td></tr>
+<tr class="memdesc:af154d3438bf3c785c1e170bd71179495 inherit pub_methods_classTSharedFromThis"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether our referenced instance is valid (ie, whether it's safe to call AsShared).  <a href="../../db/d15/classTSharedFromThis.html#af154d3438bf3c785c1e170bd71179495">更多...</a><br /></td></tr>
+<tr class="separator:af154d3438bf3c785c1e170bd71179495 inherit pub_methods_classTSharedFromThis"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8739bb205cff8dc172766d75f17191ec inherit pub_methods_classTSharedFromThis"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d15/classTSharedFromThis.html#a8739bb205cff8dc172766d75f17191ec">UpdateWeakReferenceInternal</a> (<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; SharedPtrType, Mode &gt; const *InSharedPtr, OtherType *InObject) const</td></tr>
+<tr class="memdesc:a8739bb205cff8dc172766d75f17191ec inherit pub_methods_classTSharedFromThis"><td class="mdescLeft">&#160;</td><td class="mdescRight">INTERNAL USE ONLY &ndash; Do not call this method.  <a href="../../db/d15/classTSharedFromThis.html#a8739bb205cff8dc172766d75f17191ec">更多...</a><br /></td></tr>
+<tr class="separator:a8739bb205cff8dc172766d75f17191ec inherit pub_methods_classTSharedFromThis"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a3290aea8ee10c05ff9f85e7a9862e8 inherit pub_methods_classTSharedFromThis"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d15/classTSharedFromThis.html#a0a3290aea8ee10c05ff9f85e7a9862e8">UpdateWeakReferenceInternal</a> (<a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; SharedRefType, Mode &gt; const *InSharedRef, OtherType *InObject) const</td></tr>
+<tr class="memdesc:a0a3290aea8ee10c05ff9f85e7a9862e8 inherit pub_methods_classTSharedFromThis"><td class="mdescLeft">&#160;</td><td class="mdescRight">INTERNAL USE ONLY &ndash; Do not call this method.  <a href="../../db/d15/classTSharedFromThis.html#a0a3290aea8ee10c05ff9f85e7a9862e8">更多...</a><br /></td></tr>
+<tr class="separator:a0a3290aea8ee10c05ff9f85e7a9862e8 inherit pub_methods_classTSharedFromThis"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a70b72026202fe48d519ceb0ef5d69ea5"><td class="memItemLeft" align="right" valign="top"><a id="a70b72026202fe48d519ceb0ef5d69ea5" name="a70b72026202fe48d519ceb0ef5d69ea5"></a>
+static ENGINE_API <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d6/ddf/classFRepLayout.html">FRepLayout</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CreateFromClass</b> (<a class="el" href="../../d4/d77/classUClass.html">UClass</a> *InObjectClass, const UNetConnection *ServerConnection=nullptr, const ECreateRepLayoutFlags Flags=ECreateRepLayoutFlags::None)</td></tr>
+<tr class="memdesc:a70b72026202fe48d519ceb0ef5d69ea5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a new <a class="el" href="../../d6/ddf/classFRepLayout.html" title="This class holds all replicated properties for a given type (either a UClass, UStruct,...">FRepLayout</a> for the given class. <br /></td></tr>
+<tr class="separator:a70b72026202fe48d519ceb0ef5d69ea5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab04f0c54e7dc02bced1e70e51c6482e1"><td class="memItemLeft" align="right" valign="top"><a id="ab04f0c54e7dc02bced1e70e51c6482e1" name="ab04f0c54e7dc02bced1e70e51c6482e1"></a>
+static <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d6/ddf/classFRepLayout.html">FRepLayout</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CreateFromFunction</b> (UFunction *InFunction, const UNetConnection *ServerConnection=nullptr, const ECreateRepLayoutFlags Flags=ECreateRepLayoutFlags::None)</td></tr>
+<tr class="memdesc:ab04f0c54e7dc02bced1e70e51c6482e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a new <a class="el" href="../../d6/ddf/classFRepLayout.html" title="This class holds all replicated properties for a given type (either a UClass, UStruct,...">FRepLayout</a> for the given function. <br /></td></tr>
+<tr class="separator:ab04f0c54e7dc02bced1e70e51c6482e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67298efa2a029ac3695be1e2cca15a9f"><td class="memItemLeft" align="right" valign="top"><a id="a67298efa2a029ac3695be1e2cca15a9f" name="a67298efa2a029ac3695be1e2cca15a9f"></a>
+static ENGINE_API <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d6/ddf/classFRepLayout.html">FRepLayout</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CreateFromStruct</b> (<a class="el" href="../../dc/d19/classUStruct.html">UStruct</a> *InStruct, const UNetConnection *ServerConnection=nullptr, const ECreateRepLayoutFlags Flags=ECreateRepLayoutFlags::None)</td></tr>
+<tr class="memdesc:a67298efa2a029ac3695be1e2cca15a9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a new <a class="el" href="../../d6/ddf/classFRepLayout.html" title="This class holds all replicated properties for a given type (either a UClass, UStruct,...">FRepLayout</a> for the given struct. <br /></td></tr>
+<tr class="separator:a67298efa2a029ac3695be1e2cca15a9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_static_methods_classFGCObject"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classFGCObject')"><img src="../../closed.png" alt="-"/>&#160;静态 Public 成员函数 继承自 <a class="el" href="../../d1/d9e/classFGCObject.html">FGCObject</a></td></tr>
+<tr class="memitem:ad396e272cb4484eb7c29679e2168d8f2 inherit pub_static_methods_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="ad396e272cb4484eb7c29679e2168d8f2" name="ad396e272cb4484eb7c29679e2168d8f2"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>StaticInit</b> (void)</td></tr>
+<tr class="memdesc:ad396e272cb4484eb7c29679e2168d8f2 inherit pub_static_methods_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the global object referencer and adds it to the root set. <br /></td></tr>
+<tr class="separator:ad396e272cb4484eb7c29679e2168d8f2 inherit pub_static_methods_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:ac4338b38b148b2721783b121a51bb28a"><td class="memItemLeft" align="right" valign="top"><a id="ac4338b38b148b2721783b121a51bb28a" name="ac4338b38b148b2721783b121a51bb28a"></a>
+struct&#160;</td><td class="memItemRight" valign="bottom"><b>FRepStateStaticBuffer</b></td></tr>
+<tr class="separator:ac4338b38b148b2721783b121a51bb28a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+额外继承的成员函数</h2></td></tr>
+<tr class="inherit_header pub_static_attribs_classFGCObject"><td colspan="2" onclick="javascript:toggleInherit('pub_static_attribs_classFGCObject')"><img src="../../closed.png" alt="-"/>&#160;静态 Public 属性 继承自 <a class="el" href="../../d1/d9e/classFGCObject.html">FGCObject</a></td></tr>
+<tr class="memitem:a1bf203feb7a8e711418bdae875238fe7 inherit pub_static_attribs_classFGCObject"><td class="memItemLeft" align="right" valign="top"><a id="a1bf203feb7a8e711418bdae875238fe7" name="a1bf203feb7a8e711418bdae875238fe7"></a>
+static <a class="el" href="../../de/d83/classUGCObjectReferencer.html">UGCObjectReferencer</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GGCObjectReferencer</b></td></tr>
+<tr class="memdesc:a1bf203feb7a8e711418bdae875238fe7 inherit pub_static_attribs_classFGCObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">The static object referencer object that is shared across all garbage collectible non-UObject objects. <br /></td></tr>
+<tr class="separator:a1bf203feb7a8e711418bdae875238fe7 inherit pub_static_attribs_classFGCObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_methods_classTSharedFromThis"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classTSharedFromThis')"><img src="../../closed.png" alt="-"/>&#160;Protected 成员函数 继承自 <a class="el" href="../../db/d15/classTSharedFromThis.html">TSharedFromThis&lt; FRepLayout &gt;</a></td></tr>
+<tr class="memitem:a51e08b18cb038f79f0e61572f9a46fb7 inherit pro_methods_classTSharedFromThis"><td class="memItemLeft" align="right" valign="top"><a id="a51e08b18cb038f79f0e61572f9a46fb7" name="a51e08b18cb038f79f0e61572f9a46fb7"></a>
+FORCEINLINE <a class="el" href="../../db/d15/classTSharedFromThis.html">TSharedFromThis</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (<a class="el" href="../../db/d15/classTSharedFromThis.html">TSharedFromThis</a> const &amp;)</td></tr>
+<tr class="memdesc:a51e08b18cb038f79f0e61572f9a46fb7 inherit pro_methods_classTSharedFromThis"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hidden stub assignment operator <br /></td></tr>
+<tr class="separator:a51e08b18cb038f79f0e61572f9a46fb7 inherit pro_methods_classTSharedFromThis"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6cc09cf0ecc6ea61782a53d7d5a89c85 inherit pro_methods_classTSharedFromThis"><td class="memItemLeft" align="right" valign="top"><a id="a6cc09cf0ecc6ea61782a53d7d5a89c85" name="a6cc09cf0ecc6ea61782a53d7d5a89c85"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TSharedFromThis</b> ()</td></tr>
+<tr class="memdesc:a6cc09cf0ecc6ea61782a53d7d5a89c85 inherit pro_methods_classTSharedFromThis"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hidden stub constructor <br /></td></tr>
+<tr class="separator:a6cc09cf0ecc6ea61782a53d7d5a89c85 inherit pro_methods_classTSharedFromThis"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ebee2bea635f88e513b96255c561bd4 inherit pro_methods_classTSharedFromThis"><td class="memItemLeft" align="right" valign="top"><a id="a7ebee2bea635f88e513b96255c561bd4" name="a7ebee2bea635f88e513b96255c561bd4"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TSharedFromThis</b> (<a class="el" href="../../db/d15/classTSharedFromThis.html">TSharedFromThis</a> const &amp;)</td></tr>
+<tr class="memdesc:a7ebee2bea635f88e513b96255c561bd4 inherit pro_methods_classTSharedFromThis"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hidden stub copy constructor <br /></td></tr>
+<tr class="separator:a7ebee2bea635f88e513b96255c561bd4 inherit pro_methods_classTSharedFromThis"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7f8c3f90d862febbe810c5de1a28748 inherit pro_methods_classTSharedFromThis"><td class="memItemLeft" align="right" valign="top"><a id="af7f8c3f90d862febbe810c5de1a28748" name="af7f8c3f90d862febbe810c5de1a28748"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>~TSharedFromThis</b> ()</td></tr>
+<tr class="memdesc:af7f8c3f90d862febbe810c5de1a28748 inherit pro_methods_classTSharedFromThis"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hidden destructor <br /></td></tr>
+<tr class="separator:af7f8c3f90d862febbe810c5de1a28748 inherit pro_methods_classTSharedFromThis"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_static_methods_classTSharedFromThis"><td colspan="2" onclick="javascript:toggleInherit('pro_static_methods_classTSharedFromThis')"><img src="../../closed.png" alt="-"/>&#160;静态 Protected 成员函数 继承自 <a class="el" href="../../db/d15/classTSharedFromThis.html">TSharedFromThis&lt; FRepLayout &gt;</a></td></tr>
+<tr class="memitem:a5215c4db0bf47085bf4fc8c2b68d4250 inherit pro_static_methods_classTSharedFromThis"><td class="memItemLeft" align="right" valign="top">static FORCEINLINE <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; OtherType const, Mode &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d15/classTSharedFromThis.html#a5215c4db0bf47085bf4fc8c2b68d4250">SharedThis</a> (const OtherType *ThisPtr)</td></tr>
+<tr class="memdesc:a5215c4db0bf47085bf4fc8c2b68d4250 inherit pro_static_methods_classTSharedFromThis"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provides access to a shared reference to an object, given the object's 'this' pointer.  <a href="../../db/d15/classTSharedFromThis.html#a5215c4db0bf47085bf4fc8c2b68d4250">更多...</a><br /></td></tr>
+<tr class="separator:a5215c4db0bf47085bf4fc8c2b68d4250 inherit pro_static_methods_classTSharedFromThis"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a580aa3a336a57bab9cdfd3c57916963b inherit pro_static_methods_classTSharedFromThis"><td class="memItemLeft" align="right" valign="top">static FORCEINLINE <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; OtherType, Mode &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d15/classTSharedFromThis.html#a580aa3a336a57bab9cdfd3c57916963b">SharedThis</a> (OtherType *ThisPtr)</td></tr>
+<tr class="memdesc:a580aa3a336a57bab9cdfd3c57916963b inherit pro_static_methods_classTSharedFromThis"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provides access to a shared reference to an object, given the object's 'this' pointer.  <a href="../../db/d15/classTSharedFromThis.html#a580aa3a336a57bab9cdfd3c57916963b">更多...</a><br /></td></tr>
+<tr class="separator:a580aa3a336a57bab9cdfd3c57916963b inherit pro_static_methods_classTSharedFromThis"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >This class holds all replicated properties for a given type (either a <a class="el" href="../../d4/d77/classUClass.html" title="An object class.">UClass</a>, <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a>, or UFunction). </p>
+<p >Helpers functions exist to read, write, and compare property state.</p>
+<p >There is only one <a class="el" href="../../d6/ddf/classFRepLayout.html" title="This class holds all replicated properties for a given type (either a UClass, UStruct,...">FRepLayout</a> for a given type, meaning all instances of the type share the <a class="el" href="../../d5/dcd/classFRepState.html" title="Replication State that is unique Per Object Per Net Connection.">FRepState</a>.</p>
+<p >COMMANDS:</p>
+<p >All Properties in a RepLayout are represented as Layout Commands. These commands dictate:</p><ul>
+<li>What the underlying data type is.</li>
+<li>How the data is laid out in memory.</li>
+<li>How the data should be serialized.</li>
+<li>How the data should be compared (between instances of Objects, Structs, etc.).</li>
+<li>Whether or not the data should trigger notifications on change (RepNotifies).</li>
+<li>Whether or not the data is conditional (e.g. may be skipped when sending to some or all connections).</li>
+</ul>
+<p >Commands are split into 2 main types: Parent Commands (</p><dl class="section see"><dt>参见</dt><dd><a class="el" href="../../dc/d6a/classFRepParentCmd.html" title="A Top Level Property of a UClass, UStruct, or UFunction (arguments to a UFunction).">FRepParentCmd</a>) and Child Commands (</dd>
+<dd>
+<a class="el" href="../../d2/de5/classFRepLayoutCmd.html" title="Represents a single property, which could be either a Top Level Property, a Nested Struct Property,...">FRepLayoutCmd</a>).</dd></dl>
+<p>A Parent Command represents a Top Level Property of the type represented by an <a class="el" href="../../d6/ddf/classFRepLayout.html" title="This class holds all replicated properties for a given type (either a UClass, UStruct,...">FRepLayout</a>. A Child Command represents any Property (even nested properties).</p>
+<p >E.G., Imagine an Object O, with 4 Properties, CA, DA, I, and S. CA is a fixed size C-Style array. This will generate 1 Parent Command and 1 Child Command for <em>each</em> element in the array. DA is a dynamic array (<a class="el" href="../../d4/d52/classTArray.html" title="Templated dynamic array">TArray</a>). This will generate only 1 Parent Command and 1 Child Command, both referencing the array. Additionally, Child Commands will be added recursively for the element type of the array. S is a <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a>. All struct types generate 1 Parent Command for the Struct Property. Additionally: If the struct has a native NetSerialize method then it will generate 1 Child Command referencing the struct. If the struct has a native NetDeltaSerialize method then it will generate no Child Commands. All other structs will recursively generate Child Commands for each nested Net Property in the struct. Note, in this case there is no Child Command associated with the top level struct property. I is an integer (or other supported non-Struct type, or object reference). This will generate 1 Parent Command and 1 Child Command.</p>
+<p >CHANGELISTS</p>
+<p >Along with Layout Commands that describe the Properties in a type, RepLayout uses changelists to know what Properties have changed between frames. </p><dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d7/d61/classFRepChangedHistory.html" title="Represents a single changelist, tracking changed properties.">FRepChangedHistory</a>.</dd></dl>
+<p>Changelists are arrays of Property Handles that describe what Properties have changed, however they don't track the actual values of the Properties.</p>
+<p >Changelists can contain "sub-changelists" for arrays. Formally, they can be described as the following grammar: </p><pre class="fragment">Terminator          ::= 0
+Handle              ::= Integer between 1 ~ 65535
+Number              ::= Integer between 0 ~ 65535
+Changelist          ::= &lt;Terminator&gt; | &lt;Handle&gt;&lt;Changelist&gt; | &lt;Handle&gt;&lt;Array-Changelist&gt;&lt;Changelist&gt;
+Array-Changelist:   ::= &lt;Number&gt;&lt;Changelist&gt;
+</pre><p> An important distinction is that Handles do not have a 1:1 mapping with RepLayoutCommands. Handles are 1-based (as opposed to 0-based), and track a relative command index within a single level of a changelist. Each Array Command, regardless of the number of child Commands it has, will only be count as a single handle in its owning changelist. Each time we recurse into an Array-Changelist, our handles restart at 1 for that "depth", and they correspond to the Commands associated with the Array's element type.</p>
+<p >In order to generate Changelists, Layout Commands are sequentially applied that compare the values of an object's cached state to a object's current state. Any properties that are found to be different will have their handle written into the changelist. This means handles within a changelists are inherently ordered (with arrays inserted whose Handles are also ordered).</p>
+<p >When we want to replicate properties for an object, merge together any outstanding changelists and then iterate over it using Layout Commands that serialize the necessary property data.</p>
+<p >Receiving is very similar, except the Handles are baked into the serialized data so no explicit changelist is required. As each Handle is read, a Layout Command is applied that serializes the data from the network bunch and applies it to an object.</p>
+<p >RETRIES AND RELIABLES</p>
+<p >@FSendingRepState maintains a circular buffer that tracks recently sent Changelists (@FRepChangedHistory). These history items track the Changelist alongside the Packet ID that the bunches were sent in.</p>
+<p >Once we receive ACKs for all associated packets, the history will be removed from the buffer. If NAKs are received for any of the packets, we will merge the changelist into the next set of properties we replicate.</p>
+<p >If we receive no NAKs or ACKs for an extended period, to prevent overflows in the history buffer, we will merge the entire buffer into a single monolithic changelist which will be sent alongside the next set of properties.</p>
+<p >In both cases of NAKs or no response, the merged changelists will be tracked in the latest history item alongside with other sent properties.</p>
+<p >When "net.PartialBunchReliableThreshold" is non-zero and property data bunches are split into partial bunches above the threshold, we will not generate a history item. Instead, we will rely on the reliable bunch framework for resends and replication of the Object will be completely paused until the property bunches are acknowledged. However, this will not affect other history items since they are still unreliable. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a3c16976bf516e0206d6738a37439ec3a" name="a3c16976bf516e0206d6738a37439ec3a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c16976bf516e0206d6738a37439ec3a">&#9670;&#160;</a></span>AddReferencedObjects()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ENGINE_API void FRepLayout::AddReferencedObjects </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d05/classFReferenceCollector.html">FReferenceCollector</a> &amp;&#160;</td>
+          <td class="paramname"><em>Collector</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Pure virtual that must be overloaded by the inheriting class. </p>
+<p >Use this method to serialize any UObjects contained that you wish to keep around.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Collector</td><td>The collector of referenced objects. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>实现了 <a class="el" href="../../d1/d9e/classFGCObject.html#a1189bba040b07de8b5e172a4998ad42a">FGCObject</a>.</p>
+
+</div>
+</div>
+<a id="adaeba8580b61170f47111c4090c49fc9" name="adaeba8580b61170f47111c4090c49fc9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adaeba8580b61170f47111c4090c49fc9">&#9670;&#160;</a></span>CallRepNotifies()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FRepLayout::CallRepNotifies </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d3/d36/classFReceivingRepState.html">FReceivingRepState</a> *&#160;</td>
+          <td class="paramname"><em>RepState</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Object</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fire any RepNotifies that have been queued for an object while receiving properties. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">RepState</td><td>The ReceivingRepState associated with the Object. This is expected to be valid. </td></tr>
+    <tr><td class="paramname">Object</td><td>The Object that received properties. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afec793180a3eab4505363458e65af2fa" name="afec793180a3eab4505363458e65af2fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afec793180a3eab4505363458e65af2fa">&#9670;&#160;</a></span>CreateReplicationChangelistMgr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../db/d42/classFReplicationChangelistMgr.html">FReplicationChangelistMgr</a> &gt; FRepLayout::CreateReplicationChangelistMgr </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>InObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const ECreateReplicationChangelistMgrFlags&#160;</td>
+          <td class="paramname"><em>CreateFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates and initializes a new <a class="el" href="../../db/d42/classFReplicationChangelistMgr.html" title="FReplicationChangelistMgr manages a list of change lists for a particular replicated object that have...">FReplicationChangelistMgr</a>. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InObject</td><td>The Object that is being managed. </td></tr>
+    <tr><td class="paramname">CreateFlags</td><td>Flags modifying how the manager is created. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa73e13cce923ed5b3930ae3781e5061e" name="aa73e13cce923ed5b3930ae3781e5061e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa73e13cce923ed5b3930ae3781e5061e">&#9670;&#160;</a></span>CreateRepState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TUniquePtr&lt; <a class="el" href="../../d5/dcd/classFRepState.html">FRepState</a> &gt; FRepLayout::CreateRepState </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FConstRepObjectDataBuffer</a>&#160;</td>
+          <td class="paramname"><em>Source</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d5/d0d/classFRepChangedPropertyTracker.html">FRepChangedPropertyTracker</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InRepChangedPropertyTracker</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ECreateRepStateFlags&#160;</td>
+          <td class="paramname"><em>Flags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates and initializes a new <a class="el" href="../../d5/dcd/classFRepState.html" title="Replication State that is unique Per Object Per Net Connection.">FRepState</a>. </p>
+<p >This includes:</p><ul>
+<li>Initializing the ShadowData.</li>
+<li>Associating and validating the appropriate ChangedPropertyTracker.</li>
+<li>Building initial ConditionMap.</li>
+</ul>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">RepState</td><td>The RepState to initialize. </td></tr>
+    <tr><td class="paramname">Class</td><td>The class of the object represented by the input memory. </td></tr>
+    <tr><td class="paramname">Src</td><td>Memory buffer storing object property data. </td></tr>
+    <tr><td class="paramname">InRepChangedPropertyTracker</td><td>The PropertyTracker we want to associate with the RepState.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A new RepState. Note, maybe a a FRepStateBase or FRepStateSending based on parameters. </dd></dl>
+
+</div>
+</div>
+<a id="ae8ba8228c585ce39e915ffc62b54d6a9" name="ae8ba8228c585ce39e915ffc62b54d6a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8ba8228c585ce39e915ffc62b54d6a9">&#9670;&#160;</a></span>CreateShadowBuffer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dc/d05/structFRepStateStaticBuffer.html">FRepStateStaticBuffer</a> FRepLayout::CreateShadowBuffer </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FConstRepObjectDataBuffer</a>&#160;</td>
+          <td class="paramname"><em>Source</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates and initialize a new Shadow Buffer. </p>
+<p >Shadow Data / Shadow States are used to cache property data so that the Object's state can be compared between frames to see if any properties have changed. They are also used on clients to keep track of RepNotify state.</p>
+<p >This includes:</p><ul>
+<li>Allocating memory for all Properties in the class.</li>
+<li>Constructing instances of each Property.</li>
+<li>Copying the values of the Properties from given object.</li>
+</ul>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Source</td><td>Memory buffer storing object property data. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2ea145fb51007a26ac12c78a2b1deea7" name="a2ea145fb51007a26ac12c78a2b1deea7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ea145fb51007a26ac12c78a2b1deea7">&#9670;&#160;</a></span>DiffProperties()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;ERepDataBufferType DstType, ERepDataBufferType SrcType&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FRepLayout::DiffProperties </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FProperty * &gt; *&#160;</td>
+          <td class="paramname"><em>RepNotifies</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">TRepDataBuffer</a>&lt; DstType &gt;&#160;</td>
+          <td class="paramname"><em>Destination</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">TConstRepDataBuffer</a>&lt; SrcType &gt;&#160;</td>
+          <td class="paramname"><em>Source</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const EDiffPropertiesFlags&#160;</td>
+          <td class="paramname"><em>Flags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Compare all properties between source and destination buffer, and optionally update the destination buffer to match the state of the source buffer if they don't match. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">RepNotifies</td><td>RepNotifies that should be fired if we're changing properties. </td></tr>
+    <tr><td class="paramname">Destination</td><td>Destination buffer that will be changed if we're changing properties. </td></tr>
+    <tr><td class="paramname">Source</td><td>Source buffer containing desired property values. </td></tr>
+    <tr><td class="paramname">Flags</td><td>Controls how DiffProperties behaves.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if there were any properties with different values. </dd></dl>
+
+</div>
+</div>
+<a id="aef57e285c9378be5a510d386f1ae1052" name="aef57e285c9378be5a510d386f1ae1052"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef57e285c9378be5a510d386f1ae1052">&#9670;&#160;</a></span>DiffStableProperties()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;ERepDataBufferType DstType, ERepDataBufferType SrcType&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FRepLayout::DiffStableProperties </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FProperty * &gt; *&#160;</td>
+          <td class="paramname"><em>RepNotifies</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt; *&#160;</td>
+          <td class="paramname"><em>ObjReferences</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">TRepDataBuffer</a>&lt; DstType &gt;&#160;</td>
+          <td class="paramname"><em>Destination</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">TConstRepDataBuffer</a>&lt; SrcType &gt;&#160;</td>
+          <td class="paramname"><em>Source</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/ddf/classFRepLayout.html#a2ea145fb51007a26ac12c78a2b1deea7" title="Compare all properties between source and destination buffer, and optionally update the destination b...">DiffProperties</a></dd></dl>
+<p>The main difference between this method and DiffProperties is that this method will skip any properties that are:</p>
+<ul>
+<li>Transient</li>
+<li>Point to Actors or ActorComponents</li>
+<li>Point to Objects that are non-stably named for networking.</li>
+</ul>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">RepNotifies</td><td>RepNotifies that should be fired if we're changing properties. </td></tr>
+    <tr><td class="paramname">Destination</td><td>Destination buffer that will be changed if we're changing properties. </td></tr>
+    <tr><td class="paramname">Source</td><td>Source buffer containing desired property values. </td></tr>
+    <tr><td class="paramname">Flags</td><td>Controls how DiffProperties behaves.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if there were any properties with different values. </dd></dl>
+
+</div>
+</div>
+<a id="aa2298eeda25b58e4aa471e39d40487eb" name="aa2298eeda25b58e4aa471e39d40487eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2298eeda25b58e4aa471e39d40487eb">&#9670;&#160;</a></span>GatherGuidReferences()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FRepLayout::GatherGuidReferences </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d3/d36/classFReceivingRepState.html">FReceivingRepState</a> *RESTRICT&#160;</td>
+          <td class="paramname"><em>RepState</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">struct <a class="el" href="../../d0/dea/structFNetDeltaSerializeInfo.html">FNetDeltaSerializeInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>Params</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../d1/df4/classFNetworkGUID.html">FNetworkGUID</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutReferencedGuids</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32 &amp;&#160;</td>
+          <td class="paramname"><em>OutTrackedGuidMemoryBytes</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Finds any properties in the Shadow Buffer of the given Rep State that are currently valid (mapped or unmapped) references to other network objects, and retrieves the associated Net GUIDS. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">RepState</td><td>The RepState whose shadow buffer we'll inspect. This is expected to be valid. </td></tr>
+    <tr><td class="paramname">OutReferencedGuids</td><td>Set of Net GUIDs being referenced by the RepState. </td></tr>
+    <tr><td class="paramname">OutTrackedGuidMemoryBytes</td><td>Total memory usage of properties containing GUID references. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aee6fafba2452263f3f3924614a48679a" name="aee6fafba2452263f3f3924614a48679a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee6fafba2452263f3f3924614a48679a">&#9670;&#160;</a></span>GetShadowStateValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T * FRepLayout::GetShadowStateValue </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FRepShadowDataBuffer</a>&#160;</td>
+          <td class="paramname"><em>Data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>PropertyName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets a pointer to the value of the given property in the Shadow State. </p>
+<dl class="section return"><dt>返回</dt><dd>A pointer to the property value in the shadow state, or nullptr if the property wasn't found. </dd></dl>
+
+</div>
+</div>
+<a id="a2f6e89f6bff33acddc520a01cfb6bb57" name="a2f6e89f6bff33acddc520a01cfb6bb57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f6e89f6bff33acddc520a01cfb6bb57">&#9670;&#160;</a></span>MoveMappedObjectToUnmapped()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FRepLayout::MoveMappedObjectToUnmapped </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d3/d36/classFReceivingRepState.html">FReceivingRepState</a> *RESTRICT&#160;</td>
+          <td class="paramname"><em>RepState</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">struct <a class="el" href="../../d0/dea/structFNetDeltaSerializeInfo.html">FNetDeltaSerializeInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>Params</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d1/df4/classFNetworkGUID.html">FNetworkGUID</a> &amp;&#160;</td>
+          <td class="paramname"><em>GUID</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Called to indicate that the object referenced by the <a class="el" href="../../d1/df4/classFNetworkGUID.html" title="Implements a globally unique identifier for network related use.">FNetworkGUID</a> is no longer mapped. </p>
+<p >This can happen if the Object was destroyed, if its level was streamed out, or for any other reason that may cause the Server (or client) to no longer be able to properly reference the object. Note, it's possible the object may become valid again later.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">RepState</td><td>The RepState that holds a reference to the object. This is expected to be valid. </td></tr>
+    <tr><td class="paramname">GUID</td><td>The Network GUID of the object to unmap. </td></tr>
+    <tr><td class="paramname">Params</td><td>Delta Serialization Params used for Custom Delta Properties. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a48cd4d7915cc3dd7dd8bac81b268d955" name="a48cd4d7915cc3dd7dd8bac81b268d955"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48cd4d7915cc3dd7dd8bac81b268d955">&#9670;&#160;</a></span>ReceiveProperties()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FRepLayout::ReceiveProperties </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d07/classUActorChannel.html">UActorChannel</a> *&#160;</td>
+          <td class="paramname"><em>OwningChannel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>InObjectClass</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d3/d36/classFReceivingRepState.html">FReceivingRepState</a> *RESTRICT&#160;</td>
+          <td class="paramname"><em>RepState</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Object</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/dbb/classFNetBitReader.html">FNetBitReader</a> &amp;&#160;</td>
+          <td class="paramname"><em>InBunch</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;&#160;</td>
+          <td class="paramname"><em>bOutHasUnmapped</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;&#160;</td>
+          <td class="paramname"><em>bOutGuidsChanged</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const EReceivePropertiesFlags&#160;</td>
+          <td class="paramname"><em>InFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reads all property values from the received buffer, and applies them to the property memory. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OwningChannel</td><td>The channel of the Actor that owns the object whose properties we're reading. </td></tr>
+    <tr><td class="paramname">InObjectClass</td><td>Class of the object. </td></tr>
+    <tr><td class="paramname">RepState</td><td>RepState for the object. This is expected to be valid. </td></tr>
+    <tr><td class="paramname">Data</td><td>Pointer to memory where read property data should be stored. </td></tr>
+    <tr><td class="paramname">InBunch</td><td>The data that should be read. </td></tr>
+    <tr><td class="paramname">bOutHasUnmapped</td><td>Whether or not unmapped GUIDs were read. </td></tr>
+    <tr><td class="paramname">bOutGuidsChanged</td><td>Whether or not any GUIDs were changed. </td></tr>
+    <tr><td class="paramname">Flags</td><td>Controls how ReceiveProperties behaves. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad785ea4d54a3e8735552caa58f6fc9e5" name="ad785ea4d54a3e8735552caa58f6fc9e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad785ea4d54a3e8735552caa58f6fc9e5">&#9670;&#160;</a></span>ReceivePropertiesForRPC()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FRepLayout::ReceivePropertiesForRPC </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Object</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UFunction *&#160;</td>
+          <td class="paramname"><em>Function</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d7/d07/classUActorChannel.html">UActorChannel</a> *&#160;</td>
+          <td class="paramname"><em>Channel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/dbb/classFNetBitReader.html">FNetBitReader</a> &amp;&#160;</td>
+          <td class="paramname"><em>Reader</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FRepObjectDataBuffer</a>&#160;</td>
+          <td class="paramname"><em>Data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/d15/classTSet.html">TSet</a>&lt; <a class="el" href="../../d1/df4/classFNetworkGUID.html">FNetworkGUID</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>UnmappedGuids</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/ddf/classFRepLayout.html#a48cd4d7915cc3dd7dd8bac81b268d955" title="Reads all property values from the received buffer, and applies them to the property memory.">ReceiveProperties</a>. </dd></dl>
+
+</div>
+</div>
+<a id="a1ba1daf200a2e784cf829c76c77a11dc" name="a1ba1daf200a2e784cf829c76c77a11dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ba1daf200a2e784cf829c76c77a11dc">&#9670;&#160;</a></span>ReplicateProperties()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FRepLayout::ReplicateProperties </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d2/d12/classFSendingRepState.html">FSendingRepState</a> *RESTRICT&#160;</td>
+          <td class="paramname"><em>RepState</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/de7/classFRepChangelistState.html">FRepChangelistState</a> *RESTRICT&#160;</td>
+          <td class="paramname"><em>RepChangelistState</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FConstRepObjectDataBuffer</a>&#160;</td>
+          <td class="paramname"><em>Data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td>
+          <td class="paramname"><em>ObjectClass</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d7/d07/classUActorChannel.html">UActorChannel</a> *&#160;</td>
+          <td class="paramname"><em>OwningChannel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d1a/classFNetBitWriter.html">FNetBitWriter</a> &amp;&#160;</td>
+          <td class="paramname"><em>Writer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dc/d50/structFReplicationFlags.html">FReplicationFlags</a> &amp;&#160;</td>
+          <td class="paramname"><em>RepFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Writes out any changed properties for an Object into the given data buffer, and does book keeping for the RepState of the object. </p>
+<p >Note, this does not compare properties or send them on the wire, it's only used to serialize properties.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">RepState</td><td>RepState for the object. This is expected to be valid. </td></tr>
+    <tr><td class="paramname">RepChangelistState</td><td>RepChangelistState for the object. </td></tr>
+    <tr><td class="paramname">Data</td><td>Pointer to memory where property data is stored. </td></tr>
+    <tr><td class="paramname">ObjectClass</td><td>Class of the object. </td></tr>
+    <tr><td class="paramname">Writer</td><td>Writer used to store / write out the replicated properties. </td></tr>
+    <tr><td class="paramname">RepFlags</td><td>Flags used for replication. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a741a2cd4acb0377103a1b9a1e77d3d50" name="a741a2cd4acb0377103a1b9a1e77d3d50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a741a2cd4acb0377103a1b9a1e77d3d50">&#9670;&#160;</a></span>SendPropertiesForRPC()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ENGINE_API FRepLayout::SendPropertiesForRPC </td>
+          <td>(</td>
+          <td class="paramtype">UFunction *&#160;</td>
+          <td class="paramname"><em>Function</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d7/d07/classUActorChannel.html">UActorChannel</a> *&#160;</td>
+          <td class="paramname"><em>Channel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d1a/classFNetBitWriter.html">FNetBitWriter</a> &amp;&#160;</td>
+          <td class="paramname"><em>Writer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../de/d9b/structUE4__RepLayout__Private_1_1TRepDataBufferBase.html">FConstRepObjectDataBuffer</a>&#160;</td>
+          <td class="paramname"><em>Data</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section see"><dt>参见</dt><dd>SendProperties. </dd></dl>
+
+</div>
+</div>
+<a id="a257037c2f7a997f0c510c0e84dee4ad7" name="a257037c2f7a997f0c510c0e84dee4ad7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a257037c2f7a997f0c510c0e84dee4ad7">&#9670;&#160;</a></span>UpdateUnmappedObjects()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FRepLayout::UpdateUnmappedObjects </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d3/d36/classFReceivingRepState.html">FReceivingRepState</a> *RESTRICT&#160;</td>
+          <td class="paramname"><em>RepState</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UPackageMap *&#160;</td>
+          <td class="paramname"><em>PackageMap</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Object</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">struct <a class="el" href="../../d0/dea/structFNetDeltaSerializeInfo.html">FNetDeltaSerializeInfo</a> &amp;&#160;</td>
+          <td class="paramname"><em>Params</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;&#160;</td>
+          <td class="paramname"><em>bCalledPreNetReceive</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;&#160;</td>
+          <td class="paramname"><em>bOutSomeObjectsWereMapped</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;&#160;</td>
+          <td class="paramname"><em>bOutHasMoreUnmapped</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Attempts to update any unmapped network guids referenced by the RepState. </p>
+<p >If any guids become mapped, we will update corresponding properties on the given object to point to the referenced object.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">RepState</td><td>The RepState associated with the Object. This is expected to be valid. </td></tr>
+    <tr><td class="paramname">PackageMap</td><td>The package map that controls <a class="el" href="../../d1/df4/classFNetworkGUID.html" title="Implements a globally unique identifier for network related use.">FNetworkGUID</a> associations. </td></tr>
+    <tr><td class="paramname">Object</td><td>The live game object whose properties should be updated if we map any objects. </td></tr>
+    <tr><td class="paramname">bOutSomeObjectsWereMapped</td><td>Whether or not we successfully mapped any references. </td></tr>
+    <tr><td class="paramname">bOutHasMoreUnamapped</td><td>Whether or not there are more unmapped references in the RepState. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>RepLayout.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

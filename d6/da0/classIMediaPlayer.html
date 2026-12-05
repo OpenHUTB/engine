@@ -1,0 +1,936 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IMediaPlayer类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d3/db5/classIMediaPlayer-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IMediaPlayer类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for media players.  
+ <a href="../../d6/da0/classIMediaPlayer.html#details">更多...</a></p>
+
+<p><code>#include &lt;IMediaPlayer.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:a0cb423f37a82058c8bdc9e18aa34e9b8"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a0cb423f37a82058c8bdc9e18aa34e9b8">EFeatureFlag</a> { <a class="el" href="../../d6/da0/classIMediaPlayer.html#a0cb423f37a82058c8bdc9e18aa34e9b8a26f1a3747b28d9121ef67d31d12d0821">AllowShutdownOnClose</a> = 0
+, <a class="el" href="../../d6/da0/classIMediaPlayer.html#a0cb423f37a82058c8bdc9e18aa34e9b8af72c6e51ae2dcf41c1c8047263f08024">UsePlaybackTimingV2</a>
+, <a class="el" href="../../d6/da0/classIMediaPlayer.html#a0cb423f37a82058c8bdc9e18aa34e9b8ab4fa95cc2718ea5233a5ffbfc86f3c37">UseRealtimeWithVideoOnly</a>
+, <a class="el" href="../../d6/da0/classIMediaPlayer.html#a0cb423f37a82058c8bdc9e18aa34e9b8af5023fad0e15b43f7cc890f8258ab219">AlwaysPullNewestVideoFrame</a>
+ }</td></tr>
+<tr class="separator:a0cb423f37a82058c8bdc9e18aa34e9b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ad184b5fcbbbcbf44a11210ef847de40a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#ad184b5fcbbbcbf44a11210ef847de40a">Close</a> ()=0</td></tr>
+<tr class="memdesc:ad184b5fcbbbcbf44a11210ef847de40a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Close a previously opened media source.  <a href="../../d6/da0/classIMediaPlayer.html#ad184b5fcbbbcbf44a11210ef847de40a">更多...</a><br /></td></tr>
+<tr class="separator:ad184b5fcbbbcbf44a11210ef847de40a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab640dee12666d93ac3f1e5f8443e762e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#ab640dee12666d93ac3f1e5f8443e762e">FlushOnSeekCompleted</a> () const</td></tr>
+<tr class="memdesc:ab640dee12666d93ac3f1e5f8443e762e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flush sinks when seek ends  <a href="../../d6/da0/classIMediaPlayer.html#ab640dee12666d93ac3f1e5f8443e762e">更多...</a><br /></td></tr>
+<tr class="separator:ab640dee12666d93ac3f1e5f8443e762e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a020aa4e7de430fbb233f78f9bb6d34d4"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a020aa4e7de430fbb233f78f9bb6d34d4">FlushOnSeekStarted</a> () const</td></tr>
+<tr class="memdesc:a020aa4e7de430fbb233f78f9bb6d34d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flush sinks when seek begins  <a href="../../d6/da0/classIMediaPlayer.html#a020aa4e7de430fbb233f78f9bb6d34d4">更多...</a><br /></td></tr>
+<tr class="separator:a020aa4e7de430fbb233f78f9bb6d34d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8cb0120389a09b3b843b54618def1acf"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../db/d78/classIMediaCache.html">IMediaCache</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a8cb0120389a09b3b843b54618def1acf">GetCache</a> ()=0</td></tr>
+<tr class="memdesc:a8cb0120389a09b3b843b54618def1acf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the player's cache controls.  <a href="../../d6/da0/classIMediaPlayer.html#a8cb0120389a09b3b843b54618def1acf">更多...</a><br /></td></tr>
+<tr class="separator:a8cb0120389a09b3b843b54618def1acf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74e0119eecef6adf31a1e4e6b4c1304b"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../dc/dd1/classIMediaControls.html">IMediaControls</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a74e0119eecef6adf31a1e4e6b4c1304b">GetControls</a> ()=0</td></tr>
+<tr class="memdesc:a74e0119eecef6adf31a1e4e6b4c1304b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the player's playback controls.  <a href="../../d6/da0/classIMediaPlayer.html#a74e0119eecef6adf31a1e4e6b4c1304b">更多...</a><br /></td></tr>
+<tr class="separator:a74e0119eecef6adf31a1e4e6b4c1304b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7913d5d0d2f3b8457482872a319b1760"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a7913d5d0d2f3b8457482872a319b1760">GetInfo</a> () const =0</td></tr>
+<tr class="memdesc:a7913d5d0d2f3b8457482872a319b1760"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get debug information about the player and currently opened media.  <a href="../../d6/da0/classIMediaPlayer.html#a7913d5d0d2f3b8457482872a319b1760">更多...</a><br /></td></tr>
+<tr class="separator:a7913d5d0d2f3b8457482872a319b1760"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a941b60341480c75a8a9d77b18724ac7d"><td class="memItemLeft" align="right" valign="top">virtual FText&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a941b60341480c75a8a9d77b18724ac7d">GetMediaName</a> () const</td></tr>
+<tr class="memdesc:a941b60341480c75a8a9d77b18724ac7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the human readable name of the currently loaded media source.  <a href="../../d6/da0/classIMediaPlayer.html#a941b60341480c75a8a9d77b18724ac7d">更多...</a><br /></td></tr>
+<tr class="separator:a941b60341480c75a8a9d77b18724ac7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3e78090cd1ada26cf2411ada05afd8d8"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a3e78090cd1ada26cf2411ada05afd8d8">GetPlayerPluginGUID</a> () const =0</td></tr>
+<tr class="memdesc:a3e78090cd1ada26cf2411ada05afd8d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the GUID for this player plugin.  <a href="../../d6/da0/classIMediaPlayer.html#a3e78090cd1ada26cf2411ada05afd8d8">更多...</a><br /></td></tr>
+<tr class="separator:a3e78090cd1ada26cf2411ada05afd8d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af03da8a79fc72016717d0b3796eb9500"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d7/deb/classIMediaSamples.html">IMediaSamples</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#af03da8a79fc72016717d0b3796eb9500">GetSamples</a> ()=0</td></tr>
+<tr class="memdesc:af03da8a79fc72016717d0b3796eb9500"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the player's sample queue.  <a href="../../d6/da0/classIMediaPlayer.html#af03da8a79fc72016717d0b3796eb9500">更多...</a><br /></td></tr>
+<tr class="separator:af03da8a79fc72016717d0b3796eb9500"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae977e9ba8f6e9e0a5af16d11dceb3554"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#ae977e9ba8f6e9e0a5af16d11dceb3554">GetStats</a> () const =0</td></tr>
+<tr class="memdesc:ae977e9ba8f6e9e0a5af16d11dceb3554"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get playback statistics information.  <a href="../../d6/da0/classIMediaPlayer.html#ae977e9ba8f6e9e0a5af16d11dceb3554">更多...</a><br /></td></tr>
+<tr class="separator:ae977e9ba8f6e9e0a5af16d11dceb3554"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38f5c7ae90f64b732d517d154956a60e"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d5/d4d/classIMediaTracks.html">IMediaTracks</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a38f5c7ae90f64b732d517d154956a60e">GetTracks</a> ()=0</td></tr>
+<tr class="memdesc:a38f5c7ae90f64b732d517d154956a60e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the player's track collection.  <a href="../../d6/da0/classIMediaPlayer.html#a38f5c7ae90f64b732d517d154956a60e">更多...</a><br /></td></tr>
+<tr class="separator:a38f5c7ae90f64b732d517d154956a60e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf65052848f62e01e68d495e60c59796"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#abf65052848f62e01e68d495e60c59796">GetUrl</a> () const =0</td></tr>
+<tr class="memdesc:abf65052848f62e01e68d495e60c59796"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the URL of the currently loaded media.  <a href="../../d6/da0/classIMediaPlayer.html#abf65052848f62e01e68d495e60c59796">更多...</a><br /></td></tr>
+<tr class="separator:abf65052848f62e01e68d495e60c59796"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac7a05facff4e1895d2daf4573619629e"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d6/d1a/classIMediaView.html">IMediaView</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#ac7a05facff4e1895d2daf4573619629e">GetView</a> ()=0</td></tr>
+<tr class="memdesc:ac7a05facff4e1895d2daf4573619629e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the player's view settings.  <a href="../../d6/da0/classIMediaPlayer.html#ac7a05facff4e1895d2daf4573619629e">更多...</a><br /></td></tr>
+<tr class="separator:ac7a05facff4e1895d2daf4573619629e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe3b98cfda310661fac056141cd1fe13"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#afe3b98cfda310661fac056141cd1fe13">Open</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Url, const <a class="el" href="../../d9/d87/classIMediaOptions.html">IMediaOptions</a> *Options)=0</td></tr>
+<tr class="memdesc:afe3b98cfda310661fac056141cd1fe13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open a media source from a URL with optional parameters.  <a href="../../d6/da0/classIMediaPlayer.html#afe3b98cfda310661fac056141cd1fe13">更多...</a><br /></td></tr>
+<tr class="separator:afe3b98cfda310661fac056141cd1fe13"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d2bafab62c1253b254ae69d7967c25f"><td class="memItemLeft" align="right" valign="top"><a id="a5d2bafab62c1253b254ae69d7967c25f" name="a5d2bafab62c1253b254ae69d7967c25f"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>Open</b> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Url, const <a class="el" href="../../d9/d87/classIMediaOptions.html">IMediaOptions</a> *Options, const FMediaPlayerOptions *PlayerOptions)</td></tr>
+<tr class="memdesc:a5d2bafab62c1253b254ae69d7967c25f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open a media source from a URL with optional asset and player parameters. <br /></td></tr>
+<tr class="separator:a5d2bafab62c1253b254ae69d7967c25f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0cc3665b7f2a1f2f6b888076c670bf79"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a0cc3665b7f2a1f2f6b888076c670bf79">Open</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a>, ESPMode::ThreadSafe &gt; &amp;Archive, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;OriginalUrl, const <a class="el" href="../../d9/d87/classIMediaOptions.html">IMediaOptions</a> *Options)=0</td></tr>
+<tr class="memdesc:a0cc3665b7f2a1f2f6b888076c670bf79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open a media source from a file or memory archive with optional parameters.  <a href="../../d6/da0/classIMediaPlayer.html#a0cc3665b7f2a1f2f6b888076c670bf79">更多...</a><br /></td></tr>
+<tr class="separator:a0cc3665b7f2a1f2f6b888076c670bf79"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14bcd0e24be343c6a548b3a1f7cd0615"><td class="memItemLeft" align="right" valign="top"><a id="a14bcd0e24be343c6a548b3a1f7cd0615" name="a14bcd0e24be343c6a548b3a1f7cd0615"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ProcessVideoSamples</b> ()</td></tr>
+<tr class="memdesc:a14bcd0e24be343c6a548b3a1f7cd0615"><td class="mdescLeft">&#160;</td><td class="mdescRight">Any extra processing that the player should do when <a class="el" href="../../d7/d68/classFMediaPlayerFacade.html#a670281279c39df0bab8278516d126019" title="Fetch video samples from the player and forward them to the registered sinks.">FMediaPlayerFacade::ProcessVideoSamples</a> is run should be put here. <br /></td></tr>
+<tr class="separator:a14bcd0e24be343c6a548b3a1f7cd0615"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a808d024fbde84db42f84d0344eb177bd"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a808d024fbde84db42f84d0344eb177bd">SetGuid</a> (const <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &amp;Guid)</td></tr>
+<tr class="memdesc:a808d024fbde84db42f84d0344eb177bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the player's globally unique identifier.  <a href="../../d6/da0/classIMediaPlayer.html#a808d024fbde84db42f84d0344eb177bd">更多...</a><br /></td></tr>
+<tr class="separator:a808d024fbde84db42f84d0344eb177bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d93fef68f8045ee1e0d8f1f63d883d2"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a5d93fef68f8045ee1e0d8f1f63d883d2">SetLastAudioRenderedSampleTime</a> (<a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> SampleTime)</td></tr>
+<tr class="memdesc:a5d93fef68f8045ee1e0d8f1f63d883d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notify player of last sample time of audio used.  <a href="../../d6/da0/classIMediaPlayer.html#a5d93fef68f8045ee1e0d8f1f63d883d2">更多...</a><br /></td></tr>
+<tr class="separator:a5d93fef68f8045ee1e0d8f1f63d883d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46f798a36647995fcb633cdfd40f708c"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a46f798a36647995fcb633cdfd40f708c">SetNativeVolume</a> (float Volume)</td></tr>
+<tr class="memdesc:a46f798a36647995fcb633cdfd40f708c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the player's native volume if supported.  <a href="../../d6/da0/classIMediaPlayer.html#a46f798a36647995fcb633cdfd40f708c">更多...</a><br /></td></tr>
+<tr class="separator:a46f798a36647995fcb633cdfd40f708c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a468fdd1cffc44fd9e596b0b2055048be"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a468fdd1cffc44fd9e596b0b2055048be">TickAudio</a> ()</td></tr>
+<tr class="memdesc:a468fdd1cffc44fd9e596b0b2055048be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tick the player's audio related code.  <a href="../../d6/da0/classIMediaPlayer.html#a468fdd1cffc44fd9e596b0b2055048be">更多...</a><br /></td></tr>
+<tr class="separator:a468fdd1cffc44fd9e596b0b2055048be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac27b0f0ea3af670e3cc1aa3f3eb745d3"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#ac27b0f0ea3af670e3cc1aa3f3eb745d3">TickFetch</a> (<a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> DeltaTime, <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> Timecode)</td></tr>
+<tr class="memdesc:ac27b0f0ea3af670e3cc1aa3f3eb745d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tick the player in the Fetch phase.  <a href="../../d6/da0/classIMediaPlayer.html#ac27b0f0ea3af670e3cc1aa3f3eb745d3">更多...</a><br /></td></tr>
+<tr class="separator:ac27b0f0ea3af670e3cc1aa3f3eb745d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53f64a0f49e1974528b5f5a2ff7753d4"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/da0/classIMediaPlayer.html#a53f64a0f49e1974528b5f5a2ff7753d4">TickInput</a> (<a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> DeltaTime, <a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a> Timecode)</td></tr>
+<tr class="memdesc:a53f64a0f49e1974528b5f5a2ff7753d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tick the player in the Input phase.  <a href="../../d6/da0/classIMediaPlayer.html#a53f64a0f49e1974528b5f5a2ff7753d4">更多...</a><br /></td></tr>
+<tr class="separator:a53f64a0f49e1974528b5f5a2ff7753d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a02d6b405b4f299d1cfe7df5492eca2de"><td class="memItemLeft" align="right" valign="top"><a id="a02d6b405b4f299d1cfe7df5492eca2de" name="a02d6b405b4f299d1cfe7df5492eca2de"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IMediaPlayer</b> ()</td></tr>
+<tr class="memdesc:a02d6b405b4f299d1cfe7df5492eca2de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:a02d6b405b4f299d1cfe7df5492eca2de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for media players. </p>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../dc/d83/classIMediaPlayerFactory.html" title="Interface for media player factories.">IMediaPlayerFactory</a> </dd></dl>
+</div><h2 class="groupheader">成员枚举类型说明</h2>
+<a id="a0cb423f37a82058c8bdc9e18aa34e9b8" name="a0cb423f37a82058c8bdc9e18aa34e9b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0cb423f37a82058c8bdc9e18aa34e9b8">&#9670;&#160;</a></span>EFeatureFlag</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="../../d6/da0/classIMediaPlayer.html#a0cb423f37a82058c8bdc9e18aa34e9b8">IMediaPlayer::EFeatureFlag</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a0cb423f37a82058c8bdc9e18aa34e9b8a26f1a3747b28d9121ef67d31d12d0821" name="a0cb423f37a82058c8bdc9e18aa34e9b8a26f1a3747b28d9121ef67d31d12d0821"></a>AllowShutdownOnClose&#160;</td><td class="fielddoc"><p >Allow player to be shutdown right after 'close' event is received from it </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a0cb423f37a82058c8bdc9e18aa34e9b8af72c6e51ae2dcf41c1c8047263f08024" name="a0cb423f37a82058c8bdc9e18aa34e9b8af72c6e51ae2dcf41c1c8047263f08024"></a>UsePlaybackTimingV2&#160;</td><td class="fielddoc"><p >Use v2 playback timing and AV sync </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a0cb423f37a82058c8bdc9e18aa34e9b8ab4fa95cc2718ea5233a5ffbfc86f3c37" name="a0cb423f37a82058c8bdc9e18aa34e9b8ab4fa95cc2718ea5233a5ffbfc86f3c37"></a>UseRealtimeWithVideoOnly&#160;</td><td class="fielddoc"><p >Use realtime rather then game deltatime to control video playback if no audio is present </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a0cb423f37a82058c8bdc9e18aa34e9b8af5023fad0e15b43f7cc890f8258ab219" name="a0cb423f37a82058c8bdc9e18aa34e9b8af5023fad0e15b43f7cc890f8258ab219"></a>AlwaysPullNewestVideoFrame&#160;</td><td class="fielddoc"><p >Mediaframework will not gate video frame output with its own timing, but assumes "ASAP" as output time for every sample </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="ad184b5fcbbbcbf44a11210ef847de40a" name="ad184b5fcbbbcbf44a11210ef847de40a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad184b5fcbbbcbf44a11210ef847de40a">&#9670;&#160;</a></span>Close()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMediaPlayer::Close </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Close a previously opened media source. </p>
+<p >Call this method to free up all resources associated with an opened media source. If no media is open, this function has no effect.</p>
+<p >The media may not necessarily be closed after this function succeeds, because closing may happen asynchronously. Subscribe to the MediaClosed event to detect when the media finished closing. This events is only triggered if Close returns true.</p>
+<dl class="section see"><dt>参见</dt><dd>IsReady, <a class="el" href="../../d6/da0/classIMediaPlayer.html#afe3b98cfda310661fac056141cd1fe13" title="Open a media source from a URL with optional parameters.">Open</a> </dd></dl>
+
+</div>
+</div>
+<a id="ab640dee12666d93ac3f1e5f8443e762e" name="ab640dee12666d93ac3f1e5f8443e762e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab640dee12666d93ac3f1e5f8443e762e">&#9670;&#160;</a></span>FlushOnSeekCompleted()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMediaPlayer::FlushOnSeekCompleted </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Flush sinks when seek ends </p>
+<dl class="section return"><dt>返回</dt><dd>true if sinks should be flushed when a seek finishes </dd></dl>
+
+</div>
+</div>
+<a id="a020aa4e7de430fbb233f78f9bb6d34d4" name="a020aa4e7de430fbb233f78f9bb6d34d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a020aa4e7de430fbb233f78f9bb6d34d4">&#9670;&#160;</a></span>FlushOnSeekStarted()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMediaPlayer::FlushOnSeekStarted </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Flush sinks when seek begins </p>
+<dl class="section return"><dt>返回</dt><dd>true if sinks should be flushed when a seek starts </dd></dl>
+
+</div>
+</div>
+<a id="a8cb0120389a09b3b843b54618def1acf" name="a8cb0120389a09b3b843b54618def1acf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8cb0120389a09b3b843b54618def1acf">&#9670;&#160;</a></span>GetCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../db/d78/classIMediaCache.html">IMediaCache</a> &amp; IMediaPlayer::GetCache </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the player's cache controls. </p>
+<p >The interface returned by this method must remain valid for the player's life time.</p>
+<dl class="section return"><dt>返回</dt><dd>Cache controls. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#a74e0119eecef6adf31a1e4e6b4c1304b" title="Get the player&#39;s playback controls.">GetControls</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#af03da8a79fc72016717d0b3796eb9500" title="Get the player&#39;s sample queue.">GetSamples</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#a38f5c7ae90f64b732d517d154956a60e" title="Get the player&#39;s track collection.">GetTracks</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#ac7a05facff4e1895d2daf4573619629e" title="Get the player&#39;s view settings.">GetView</a> </dd></dl>
+
+</div>
+</div>
+<a id="a74e0119eecef6adf31a1e4e6b4c1304b" name="a74e0119eecef6adf31a1e4e6b4c1304b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74e0119eecef6adf31a1e4e6b4c1304b">&#9670;&#160;</a></span>GetControls()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../dc/dd1/classIMediaControls.html">IMediaControls</a> &amp; IMediaPlayer::GetControls </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the player's playback controls. </p>
+<p >The interface returned by this method must remain valid for the player's life time.</p>
+<dl class="section return"><dt>返回</dt><dd>Playback controls. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#a8cb0120389a09b3b843b54618def1acf" title="Get the player&#39;s cache controls.">GetCache</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#af03da8a79fc72016717d0b3796eb9500" title="Get the player&#39;s sample queue.">GetSamples</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#a38f5c7ae90f64b732d517d154956a60e" title="Get the player&#39;s track collection.">GetTracks</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#ac7a05facff4e1895d2daf4573619629e" title="Get the player&#39;s view settings.">GetView</a> </dd></dl>
+
+</div>
+</div>
+<a id="a7913d5d0d2f3b8457482872a319b1760" name="a7913d5d0d2f3b8457482872a319b1760"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7913d5d0d2f3b8457482872a319b1760">&#9670;&#160;</a></span>GetInfo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> IMediaPlayer::GetInfo </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get debug information about the player and currently opened media. </p>
+<dl class="section return"><dt>返回</dt><dd>Information string. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#ae977e9ba8f6e9e0a5af16d11dceb3554" title="Get playback statistics information.">GetStats</a> </dd></dl>
+
+</div>
+</div>
+<a id="a941b60341480c75a8a9d77b18724ac7d" name="a941b60341480c75a8a9d77b18724ac7d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a941b60341480c75a8a9d77b18724ac7d">&#9670;&#160;</a></span>GetMediaName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FText IMediaPlayer::GetMediaName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the human readable name of the currently loaded media source. </p>
+<p >Depending on the type of media source, this might be the name of a file, the display name of a capture device, or some other identifying string. If the player does not provide a specialized implementation for this method, the media name will be derived from the current media URL.</p>
+<dl class="section return"><dt>返回</dt><dd>Media source name, or empty text if no media is opened </dd></dl>
+<dl class="section see"><dt>参见</dt><dd>GetPlayerName, <a class="el" href="../../d6/da0/classIMediaPlayer.html#abf65052848f62e01e68d495e60c59796" title="Get the URL of the currently loaded media.">GetUrl</a> </dd></dl>
+
+</div>
+</div>
+<a id="a3e78090cd1ada26cf2411ada05afd8d8" name="a3e78090cd1ada26cf2411ada05afd8d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e78090cd1ada26cf2411ada05afd8d8">&#9670;&#160;</a></span>GetPlayerPluginGUID()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> IMediaPlayer::GetPlayerPluginGUID </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the GUID for this player plugin. </p>
+<dl class="section return"><dt>返回</dt><dd>Media player GUID (usually corresponds to a player name) </dd></dl>
+<dl class="section see"><dt>参见</dt><dd>GetPlayerName </dd></dl>
+
+</div>
+</div>
+<a id="af03da8a79fc72016717d0b3796eb9500" name="af03da8a79fc72016717d0b3796eb9500"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af03da8a79fc72016717d0b3796eb9500">&#9670;&#160;</a></span>GetSamples()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d7/deb/classIMediaSamples.html">IMediaSamples</a> &amp; IMediaPlayer::GetSamples </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the player's sample queue. </p>
+<p >The interface returned by this method must remain valid for the player's life time.</p>
+<dl class="section return"><dt>返回</dt><dd>Cache interface. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#a8cb0120389a09b3b843b54618def1acf" title="Get the player&#39;s cache controls.">GetCache</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#a74e0119eecef6adf31a1e4e6b4c1304b" title="Get the player&#39;s playback controls.">GetControls</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#a38f5c7ae90f64b732d517d154956a60e" title="Get the player&#39;s track collection.">GetTracks</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#ac7a05facff4e1895d2daf4573619629e" title="Get the player&#39;s view settings.">GetView</a> </dd></dl>
+
+</div>
+</div>
+<a id="ae977e9ba8f6e9e0a5af16d11dceb3554" name="ae977e9ba8f6e9e0a5af16d11dceb3554"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae977e9ba8f6e9e0a5af16d11dceb3554">&#9670;&#160;</a></span>GetStats()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> IMediaPlayer::GetStats </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get playback statistics information. </p>
+<dl class="section return"><dt>返回</dt><dd>Information string. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#a7913d5d0d2f3b8457482872a319b1760" title="Get debug information about the player and currently opened media.">GetInfo</a> </dd></dl>
+
+</div>
+</div>
+<a id="a38f5c7ae90f64b732d517d154956a60e" name="a38f5c7ae90f64b732d517d154956a60e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38f5c7ae90f64b732d517d154956a60e">&#9670;&#160;</a></span>GetTracks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d5/d4d/classIMediaTracks.html">IMediaTracks</a> &amp; IMediaPlayer::GetTracks </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the player's track collection. </p>
+<p >The interface returned by this method must remain valid for the player's life time.</p>
+<dl class="section return"><dt>返回</dt><dd>Tracks interface. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#a8cb0120389a09b3b843b54618def1acf" title="Get the player&#39;s cache controls.">GetCache</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#a74e0119eecef6adf31a1e4e6b4c1304b" title="Get the player&#39;s playback controls.">GetControls</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#af03da8a79fc72016717d0b3796eb9500" title="Get the player&#39;s sample queue.">GetSamples</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#ac7a05facff4e1895d2daf4573619629e" title="Get the player&#39;s view settings.">GetView</a> </dd></dl>
+
+</div>
+</div>
+<a id="abf65052848f62e01e68d495e60c59796" name="abf65052848f62e01e68d495e60c59796"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf65052848f62e01e68d495e60c59796">&#9670;&#160;</a></span>GetUrl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> IMediaPlayer::GetUrl </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the URL of the currently loaded media. </p>
+<dl class="section return"><dt>返回</dt><dd>Media URL. </dd></dl>
+
+</div>
+</div>
+<a id="ac7a05facff4e1895d2daf4573619629e" name="ac7a05facff4e1895d2daf4573619629e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7a05facff4e1895d2daf4573619629e">&#9670;&#160;</a></span>GetView()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d6/d1a/classIMediaView.html">IMediaView</a> &amp; IMediaPlayer::GetView </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the player's view settings. </p>
+<p >The interface returned by this method must remain valid for the player's life time.</p>
+<dl class="section return"><dt>返回</dt><dd>View interface. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#a8cb0120389a09b3b843b54618def1acf" title="Get the player&#39;s cache controls.">GetCache</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#a74e0119eecef6adf31a1e4e6b4c1304b" title="Get the player&#39;s playback controls.">GetControls</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#af03da8a79fc72016717d0b3796eb9500" title="Get the player&#39;s sample queue.">GetSamples</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#a38f5c7ae90f64b732d517d154956a60e" title="Get the player&#39;s track collection.">GetTracks</a> </dd></dl>
+
+</div>
+</div>
+<a id="afe3b98cfda310661fac056141cd1fe13" name="afe3b98cfda310661fac056141cd1fe13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe3b98cfda310661fac056141cd1fe13">&#9670;&#160;</a></span>Open() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMediaPlayer::Open </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>Url</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d87/classIMediaOptions.html">IMediaOptions</a> *&#160;</td>
+          <td class="paramname"><em>Options</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Open a media source from a URL with optional parameters. </p>
+<p >The media may not necessarily be opened after this function succeeds, because opening may happen asynchronously. Subscribe to the MediaOpened and MediaOpenFailed events to detect when the media finished or failed to open. These events are only triggered if Open returns true.</p>
+<p >The optional parameters can be used to configure aspects of media playback and are specific to the type of media source and the underlying player. Check their documentation for available keys and values.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Url</td><td>The URL of the media to open (file name or web address). </td></tr>
+    <tr><td class="paramname">Options</td><td>Optional media parameters. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the media is being opened, false otherwise. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#ad184b5fcbbbcbf44a11210ef847de40a" title="Close a previously opened media source.">Close</a>, IsReady, OnOpen, OnOpenFailed </dd></dl>
+
+</div>
+</div>
+<a id="a0cc3665b7f2a1f2f6b888076c670bf79" name="a0cc3665b7f2a1f2f6b888076c670bf79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0cc3665b7f2a1f2f6b888076c670bf79">&#9670;&#160;</a></span>Open() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMediaPlayer::Open </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Archive</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>OriginalUrl</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d87/classIMediaOptions.html">IMediaOptions</a> *&#160;</td>
+          <td class="paramname"><em>Options</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Open a media source from a file or memory archive with optional parameters. </p>
+<p >The media may not necessarily be opened after this function succeeds, because opening may happen asynchronously. Subscribe to the MediaOpened and MediaOpenFailed events to detect when the media finished or failed to open. These events are only triggered if Open returns true.</p>
+<p >The optional parameters can be used to configure aspects of media playback and are specific to the type of media source and the underlying player. Check their documentation for available keys and values.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Archive</td><td>The archive holding the media data. </td></tr>
+    <tr><td class="paramname">OriginalUrl</td><td>The original URL of the media that was loaded into the buffer. </td></tr>
+    <tr><td class="paramname">Options</td><td>Optional media parameters. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the media is being opened, false otherwise. </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#ad184b5fcbbbcbf44a11210ef847de40a" title="Close a previously opened media source.">Close</a>, IsReady, OnOpen, OnOpenFailed </dd></dl>
+
+</div>
+</div>
+<a id="a808d024fbde84db42f84d0344eb177bd" name="a808d024fbde84db42f84d0344eb177bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a808d024fbde84db42f84d0344eb177bd">&#9670;&#160;</a></span>SetGuid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMediaPlayer::SetGuid </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &amp;&#160;</td>
+          <td class="paramname"><em>Guid</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the player's globally unique identifier. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Guid</td><td>The GUID to set. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5d93fef68f8045ee1e0d8f1f63d883d2" name="a5d93fef68f8045ee1e0d8f1f63d883d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d93fef68f8045ee1e0d8f1f63d883d2">&#9670;&#160;</a></span>SetLastAudioRenderedSampleTime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMediaPlayer::SetLastAudioRenderedSampleTime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a>&#160;</td>
+          <td class="paramname"><em>SampleTime</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Notify player of last sample time of audio used. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SampleTime</td><td>The last audio sample dequeued by one of the audio sinks. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a46f798a36647995fcb633cdfd40f708c" name="a46f798a36647995fcb633cdfd40f708c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46f798a36647995fcb633cdfd40f708c">&#9670;&#160;</a></span>SetNativeVolume()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IMediaPlayer::SetNativeVolume </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>Volume</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the player's native volume if supported. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Volume</td><td>The volume to set. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true on success, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a468fdd1cffc44fd9e596b0b2055048be" name="a468fdd1cffc44fd9e596b0b2055048be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a468fdd1cffc44fd9e596b0b2055048be">&#9670;&#160;</a></span>TickAudio()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMediaPlayer::TickAudio </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tick the player's audio related code. </p>
+<p >This is a high-frequency tick function. Media players override this method to fetch and process audio samples, or to perform other time critical tasks.</p>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#a53f64a0f49e1974528b5f5a2ff7753d4" title="Tick the player in the Input phase.">TickInput</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#ac27b0f0ea3af670e3cc1aa3f3eb745d3" title="Tick the player in the Fetch phase.">TickFetch</a> </dd></dl>
+
+</div>
+</div>
+<a id="ac27b0f0ea3af670e3cc1aa3f3eb745d3" name="ac27b0f0ea3af670e3cc1aa3f3eb745d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac27b0f0ea3af670e3cc1aa3f3eb745d3">&#9670;&#160;</a></span>TickFetch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMediaPlayer::TickFetch </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a>&#160;</td>
+          <td class="paramname"><em>DeltaTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a>&#160;</td>
+          <td class="paramname"><em>Timecode</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tick the player in the Fetch phase. </p>
+<p >Media players may override this method to fetch newly decoded input samples before they are rendered on textures or audio components.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">DeltaTime</td><td>Time since last tick. </td></tr>
+    <tr><td class="paramname">Timecode</td><td>The current media time code. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#a468fdd1cffc44fd9e596b0b2055048be" title="Tick the player&#39;s audio related code.">TickAudio</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#a53f64a0f49e1974528b5f5a2ff7753d4" title="Tick the player in the Input phase.">TickInput</a> </dd></dl>
+
+</div>
+</div>
+<a id="a53f64a0f49e1974528b5f5a2ff7753d4" name="a53f64a0f49e1974528b5f5a2ff7753d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53f64a0f49e1974528b5f5a2ff7753d4">&#9670;&#160;</a></span>TickInput()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IMediaPlayer::TickInput </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a>&#160;</td>
+          <td class="paramname"><em>DeltaTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d12/structFTimespan.html">FTimespan</a>&#160;</td>
+          <td class="paramname"><em>Timecode</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tick the player in the Input phase. </p>
+<p >Media players may override this method to update their state before the Engine is being ticked, or to initiate the processing of input samples.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">DeltaTime</td><td>Time since last tick. </td></tr>
+    <tr><td class="paramname">Timecode</td><td>The current media time code. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d6/da0/classIMediaPlayer.html#a468fdd1cffc44fd9e596b0b2055048be" title="Tick the player&#39;s audio related code.">TickAudio</a>, <a class="el" href="../../d6/da0/classIMediaPlayer.html#ac27b0f0ea3af670e3cc1aa3f3eb745d3" title="Tick the player in the Fetch phase.">TickFetch</a> </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IMediaPlayer.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

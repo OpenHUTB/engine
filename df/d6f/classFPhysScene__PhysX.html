@@ -1,0 +1,340 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FPhysScene_PhysX类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-static-attribs">静态 Public 属性</a> &#124;
+<a href="../../dd/dcf/classFPhysScene__PhysX-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FPhysScene_PhysX类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Container object for a physics engine 'scene'.  
+ <a href="../../df/d6f/classFPhysScene__PhysX.html#details">更多...</a></p>
+
+<p><code>#include &lt;PhysScene_PhysX.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a8f97ee89e75208cfd4b9f5e092a3a664"><td class="memItemLeft" align="right" valign="top"><a id="a8f97ee89e75208cfd4b9f5e092a3a664" name="a8f97ee89e75208cfd4b9f5e092a3a664"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddCustomPhysics_AssumesLocked</b> (<a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *BodyInstance, FCalculateCustomPhysics &amp;CalculateCustomPhysics)</td></tr>
+<tr class="memdesc:a8f97ee89e75208cfd4b9f5e092a3a664"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a custom callback for next step that will be called on every substep <br /></td></tr>
+<tr class="separator:a8f97ee89e75208cfd4b9f5e092a3a664"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a071fa89d7af14d0cd4568497220407"><td class="memItemLeft" align="right" valign="top"><a id="a9a071fa89d7af14d0cd4568497220407" name="a9a071fa89d7af14d0cd4568497220407"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddForce_AssumesLocked</b> (<a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *BodyInstance, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Force, bool bAllowSubstepping, bool bAccelChange)</td></tr>
+<tr class="memdesc:a9a071fa89d7af14d0cd4568497220407"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a force to a body - We need to go through scene to support substepping <br /></td></tr>
+<tr class="separator:a9a071fa89d7af14d0cd4568497220407"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c24d3ab44b5b579bc3d3e42d2e69fdf"><td class="memItemLeft" align="right" valign="top"><a id="a3c24d3ab44b5b579bc3d3e42d2e69fdf" name="a3c24d3ab44b5b579bc3d3e42d2e69fdf"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddForceAtPosition_AssumesLocked</b> (<a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *BodyInstance, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Force, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Position, bool bAllowSubstepping, bool bIsLocalForce=false)</td></tr>
+<tr class="memdesc:a3c24d3ab44b5b579bc3d3e42d2e69fdf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a force to a body at a specific position - We need to go through scene to support substepping <br /></td></tr>
+<tr class="separator:a3c24d3ab44b5b579bc3d3e42d2e69fdf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abcbb91c79b5734035c1e51985a31c08b"><td class="memItemLeft" align="right" valign="top"><a id="abcbb91c79b5734035c1e51985a31c08b" name="abcbb91c79b5734035c1e51985a31c08b"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>AddPendingOnConstraintBreak</b> (<a class="el" href="../../d5/d91/structFConstraintInstance.html">FConstraintInstance</a> *ConstraintInstance)</td></tr>
+<tr class="memdesc:abcbb91c79b5734035c1e51985a31c08b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pending constraint break events <br /></td></tr>
+<tr class="separator:abcbb91c79b5734035c1e51985a31c08b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ef0a038098c4cd66cca4a04346ca379"><td class="memItemLeft" align="right" valign="top"><a id="a5ef0a038098c4cd66cca4a04346ca379" name="a5ef0a038098c4cd66cca4a04346ca379"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>AddPendingSleepingEvent</b> (<a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *BI, ESleepEvent SleepEventType)</td></tr>
+<tr class="memdesc:a5ef0a038098c4cd66cca4a04346ca379"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pending wake/sleep events <br /></td></tr>
+<tr class="separator:a5ef0a038098c4cd66cca4a04346ca379"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7254b8aba019658dc8d26637e504a941"><td class="memItemLeft" align="right" valign="top"><a id="a7254b8aba019658dc8d26637e504a941" name="a7254b8aba019658dc8d26637e504a941"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddRadialForceToBody_AssumesLocked</b> (<a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *BodyInstance, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Origin, const float Radius, const float Strength, const uint8 Falloff, bool bAccelChange, bool bAllowSubstepping)</td></tr>
+<tr class="memdesc:a7254b8aba019658dc8d26637e504a941"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a radial force to a body - We need to go through scene to support substepping <br /></td></tr>
+<tr class="separator:a7254b8aba019658dc8d26637e504a941"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a972509944811c69fc006fec436efad"><td class="memItemLeft" align="right" valign="top"><a id="a2a972509944811c69fc006fec436efad" name="a2a972509944811c69fc006fec436efad"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddTorque_AssumesLocked</b> (<a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *BodyInstance, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Torque, bool bAllowSubstepping, bool bAccelChange)</td></tr>
+<tr class="memdesc:a2a972509944811c69fc006fec436efad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds torque to a body - We need to go through scene to support substepping <br /></td></tr>
+<tr class="separator:a2a972509944811c69fc006fec436efad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81b30c45b071eb63806372160b6a5114"><td class="memItemLeft" align="right" valign="top"><a id="a81b30c45b071eb63806372160b6a5114" name="a81b30c45b071eb63806372160b6a5114"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ApplyWorldOffset</b> (<a class="el" href="../../d9/d59/structFVector.html">FVector</a> InOffset)</td></tr>
+<tr class="memdesc:a81b30c45b071eb63806372160b6a5114"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shifts physics scene origin by specified offset <br /></td></tr>
+<tr class="separator:a81b30c45b071eb63806372160b6a5114"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83eeb9385e7af2995ed10427582999b1"><td class="memItemLeft" align="right" valign="top"><a id="a83eeb9385e7af2995ed10427582999b1" name="a83eeb9385e7af2995ed10427582999b1"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearForces_AssumesLocked</b> (<a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *BodyInstance, bool bAllowSubstepping)</td></tr>
+<tr class="memdesc:a83eeb9385e7af2995ed10427582999b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears currently accumulated forces on a specified body instance <br /></td></tr>
+<tr class="separator:a83eeb9385e7af2995ed10427582999b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a96008f72dc78d333255a10ee7a0538ee"><td class="memItemLeft" align="right" valign="top"><a id="a96008f72dc78d333255a10ee7a0538ee" name="a96008f72dc78d333255a10ee7a0538ee"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearPreSimKinematicUpdate</b> (<a class="el" href="../../d2/d04/classUSkeletalMeshComponent.html">USkeletalMeshComponent</a> *InSkelComp)</td></tr>
+<tr class="memdesc:a96008f72dc78d333255a10ee7a0538ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove this SkeletalMeshComponent from set needing kinematic update before simulating physics <br /></td></tr>
+<tr class="separator:a96008f72dc78d333255a10ee7a0538ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb1eb93861d36f1e6712804b8bb2392b"><td class="memItemLeft" align="right" valign="top"><a id="afb1eb93861d36f1e6712804b8bb2392b" name="afb1eb93861d36f1e6712804b8bb2392b"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearTorques_AssumesLocked</b> (<a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *BodyInstance, bool bAllowSubstepping)</td></tr>
+<tr class="memdesc:afb1eb93861d36f1e6712804b8bb2392b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears currently accumulated torques on a specified body instance <br /></td></tr>
+<tr class="separator:afb1eb93861d36f1e6712804b8bb2392b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a796366f495f98c8e5c9c2e4be468b539"><td class="memItemLeft" align="right" valign="top"><a id="a796366f495f98c8e5c9c2e4be468b539" name="a796366f495f98c8e5c9c2e4be468b539"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>DeferredAddCollisionDisableTable</b> (uint32 SkelMeshCompID, <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; struct <a class="el" href="../../da/d55/structFRigidBodyIndexPair.html">FRigidBodyIndexPair</a>, bool &gt; *CollisionDisableTable)</td></tr>
+<tr class="memdesc:a796366f495f98c8e5c9c2e4be468b539"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds to queue of skelmesh we want to add to collision disable table <br /></td></tr>
+<tr class="separator:a796366f495f98c8e5c9c2e4be468b539"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a57f0604f4dc56d9f099eb9d357f89c5e"><td class="memItemLeft" align="right" valign="top"><a id="a57f0604f4dc56d9f099eb9d357f89c5e" name="a57f0604f4dc56d9f099eb9d357f89c5e"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>DeferredRemoveCollisionDisableTable</b> (uint32 SkelMeshCompID)</td></tr>
+<tr class="memdesc:a57f0604f4dc56d9f099eb9d357f89c5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds to queue of skelmesh we want to remove from collision disable table <br /></td></tr>
+<tr class="separator:a57f0604f4dc56d9f099eb9d357f89c5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24edcaa96eb3e4343c87bbc83667efe5"><td class="memItemLeft" align="right" valign="top"><a id="a24edcaa96eb3e4343c87bbc83667efe5" name="a24edcaa96eb3e4343c87bbc83667efe5"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>EndFrame</b> (<a class="el" href="../../dd/d26/classULineBatchComponent.html">ULineBatchComponent</a> *InLineBatcher)</td></tr>
+<tr class="memdesc:a24edcaa96eb3e4343c87bbc83667efe5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ends a frame <br /></td></tr>
+<tr class="separator:a24edcaa96eb3e4343c87bbc83667efe5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aede4898b1fee9133912fc719221d23a5"><td class="memItemLeft" align="right" valign="top"><a id="aede4898b1fee9133912fc719221d23a5" name="aede4898b1fee9133912fc719221d23a5"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>EnsureCollisionTreeIsBuilt</b> (<a class="el" href="../../dc/db2/classUWorld.html">UWorld</a> *World)</td></tr>
+<tr class="memdesc:aede4898b1fee9133912fc719221d23a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ensures that the collision tree is built. <br /></td></tr>
+<tr class="separator:aede4898b1fee9133912fc719221d23a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09e98051cc9132b699f2b91b4c48c5db"><td class="memItemLeft" align="right" valign="top"><a id="a09e98051cc9132b699f2b91b4c48c5db" name="a09e98051cc9132b699f2b91b4c48c5db"></a>
+const <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; uint32, <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; struct <a class="el" href="../../da/d55/structFRigidBodyIndexPair.html">FRigidBodyIndexPair</a>, bool &gt; * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetCollisionDisableTableLookup</b> ()</td></tr>
+<tr class="memdesc:a09e98051cc9132b699f2b91b4c48c5db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the collision disable table <br /></td></tr>
+<tr class="separator:a09e98051cc9132b699f2b91b4c48c5db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54c0fc106b7290256422633efe392dd3"><td class="memItemLeft" align="right" valign="top"><a id="a54c0fc106b7290256422633efe392dd3" name="a54c0fc106b7290256422633efe392dd3"></a>
+<a class="el" href="../../da/da2/classTRefCountPtr.html">FGraphEventRef</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetCompletionEvent</b> ()</td></tr>
+<tr class="memdesc:a54c0fc106b7290256422633efe392dd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the completion event for a frame <br /></td></tr>
+<tr class="separator:a54c0fc106b7290256422633efe392dd3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad2c6b432996a88a0f204ee472d318fc6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d6f/classFPhysScene__PhysX.html#ad2c6b432996a88a0f204ee472d318fc6">GetKinematicTarget_AssumesLocked</a> (const <a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *BodyInstance, <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;OutTM) const</td></tr>
+<tr class="memdesc:ad2c6b432996a88a0f204ee472d318fc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a Kinematic actor's target position - We need to do this here to support substepping Returns true if kinematic target has been set.  <a href="../../df/d6f/classFPhysScene__PhysX.html#ad2c6b432996a88a0f204ee472d318fc6">更多...</a><br /></td></tr>
+<tr class="separator:ad2c6b432996a88a0f204ee472d318fc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33f4dc68ccceb4255226736e07e6e9c2"><td class="memItemLeft" align="right" valign="top"><a id="a33f4dc68ccceb4255226736e07e6e9c2" name="a33f4dc68ccceb4255226736e07e6e9c2"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../dc/d95/structFCollisionNotifyInfo.html">FCollisionNotifyInfo</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetPendingCollisionNotifies</b> ()</td></tr>
+<tr class="memdesc:a33f4dc68ccceb4255226736e07e6e9c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the array of collision notifications, pending execution at the end of the physics engine run. <br /></td></tr>
+<tr class="separator:a33f4dc68ccceb4255226736e07e6e9c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0ed5f7fc38d2dc55cb856dd7cb18d1c"><td class="memItemLeft" align="right" valign="top"><a id="aa0ed5f7fc38d2dc55cb856dd7cb18d1c" name="aa0ed5f7fc38d2dc55cb856dd7cb18d1c"></a>
+ENGINE_API physx::PxScene *&#160;</td><td class="memItemRight" valign="bottom"><b>GetPxScene</b> () const</td></tr>
+<tr class="memdesc:aa0ed5f7fc38d2dc55cb856dd7cb18d1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the PxScene <br /></td></tr>
+<tr class="separator:aa0ed5f7fc38d2dc55cb856dd7cb18d1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b6e9e625cbf29e15ed640df0c46a929"><td class="memItemLeft" align="right" valign="top"><a id="a7b6e9e625cbf29e15ed640df0c46a929" name="a7b6e9e625cbf29e15ed640df0c46a929"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HandleExecCommands</b> (const TCHAR *Cmd, FOutputDevice *Ar)</td></tr>
+<tr class="memdesc:a7b6e9e625cbf29e15ed640df0c46a929"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handle exec commands related to scene (PXVIS and APEXVIS) <br /></td></tr>
+<tr class="separator:a7b6e9e625cbf29e15ed640df0c46a929"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa916913c4c66f9722ae7b17282cb8a3"><td class="memItemLeft" align="right" valign="top"><a id="aaa916913c4c66f9722ae7b17282cb8a3" name="aaa916913c4c66f9722ae7b17282cb8a3"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>KillVisualDebugger</b> ()</td></tr>
+<tr class="memdesc:aaa916913c4c66f9722ae7b17282cb8a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Kill the visual debugger <br /></td></tr>
+<tr class="separator:aaa916913c4c66f9722ae7b17282cb8a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab6d23319efd6806346cedca63fb6319d"><td class="memItemLeft" align="right" valign="top"><a id="ab6d23319efd6806346cedca63fb6319d" name="ab6d23319efd6806346cedca63fb6319d"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>MarkForPreSimKinematicUpdate</b> (<a class="el" href="../../d2/d04/classUSkeletalMeshComponent.html">USkeletalMeshComponent</a> *InSkelComp, ETeleportType InTeleport, bool bNeedsSkinning)</td></tr>
+<tr class="memdesc:ab6d23319efd6806346cedca63fb6319d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add this SkeletalMeshComponent to the list needing kinematic bodies updated before simulating physics <br /></td></tr>
+<tr class="separator:ab6d23319efd6806346cedca63fb6319d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85a498f737dd6249758cb5ea06af32e5"><td class="memItemLeft" align="right" valign="top"><a id="a85a498f737dd6249758cb5ea06af32e5" name="a85a498f737dd6249758cb5ea06af32e5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveBodyInstanceFromPendingLists_AssumesLocked</b> (<a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *BodyInstance)</td></tr>
+<tr class="memdesc:a85a498f737dd6249758cb5ea06af32e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lets the scene update anything related to this BodyInstance as it's now being terminated <br /></td></tr>
+<tr class="separator:a85a498f737dd6249758cb5ea06af32e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9be7180cdaacb4aa0541913068e4ab39"><td class="memItemLeft" align="right" valign="top"><a id="a9be7180cdaacb4aa0541913068e4ab39" name="a9be7180cdaacb4aa0541913068e4ab39"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetKinematicTarget_AssumesLocked</b> (<a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *BodyInstance, const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;TargetTM, bool bAllowSubstepping)</td></tr>
+<tr class="memdesc:a9be7180cdaacb4aa0541913068e4ab39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a Kinematic actor's target position - We need to do this here to support substepping <br /></td></tr>
+<tr class="separator:a9be7180cdaacb4aa0541913068e4ab39"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26661a51d0c0e7fd3bd5bb7dfd738fc3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d6f/classFPhysScene__PhysX.html#a26661a51d0c0e7fd3bd5bb7dfd738fc3">SetPhysXTreeRebuildRate</a> (int32 RebuildRate)</td></tr>
+<tr class="memdesc:a26661a51d0c0e7fd3bd5bb7dfd738fc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The number of frames it takes to rebuild the PhysX scene query AABB tree.  <a href="../../df/d6f/classFPhysScene__PhysX.html#a26661a51d0c0e7fd3bd5bb7dfd738fc3">更多...</a><br /></td></tr>
+<tr class="separator:a26661a51d0c0e7fd3bd5bb7dfd738fc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af45ac567c6cb7742f326b6b78da4c091"><td class="memItemLeft" align="right" valign="top"><a id="af45ac567c6cb7742f326b6b78da4c091" name="af45ac567c6cb7742f326b6b78da4c091"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>SetUpForFrame</b> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> *NewGrav, float InDeltaSeconds=0.0f, float InMaxPhysicsDeltaTime=0.0f, float InMaxSubstepDeltaTime=0.f, int32 InMaxSubsteps=1, bool bUnused=false)</td></tr>
+<tr class="memdesc:af45ac567c6cb7742f326b6b78da4c091"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the gravity and timing of all physics scenes <br /></td></tr>
+<tr class="separator:af45ac567c6cb7742f326b6b78da4c091"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa95b0191ed55b10cd43f624488a6efb"><td class="memItemLeft" align="right" valign="top"><a id="aaa95b0191ed55b10cd43f624488a6efb" name="aaa95b0191ed55b10cd43f624488a6efb"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>StartFrame</b> ()</td></tr>
+<tr class="memdesc:aaa95b0191ed55b10cd43f624488a6efb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts a frame <br /></td></tr>
+<tr class="separator:aaa95b0191ed55b10cd43f624488a6efb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83c07ec06f211b9c18c46e1a3e914c2d"><td class="memItemLeft" align="right" valign="top"><a id="a83c07ec06f211b9c18c46e1a3e914c2d" name="a83c07ec06f211b9c18c46e1a3e914c2d"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>WaitPhysScenes</b> ()</td></tr>
+<tr class="memdesc:a83c07ec06f211b9c18c46e1a3e914c2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Waits for all physics scenes to complete <br /></td></tr>
+<tr class="separator:a83c07ec06f211b9c18c46e1a3e914c2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:aa8973f56d07c55e38e482b0d278dd591"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d6f/classFPhysScene__PhysX.html#aa8973f56d07c55e38e482b0d278dd591">SupportsOriginShifting</a> ()</td></tr>
+<tr class="separator:aa8973f56d07c55e38e482b0d278dd591"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静态 Public 属性</h2></td></tr>
+<tr class="memitem:a2ec962b00184036b6f525073b4920d1d"><td class="memItemLeft" align="right" valign="top"><a id="a2ec962b00184036b6f525073b4920d1d" name="a2ec962b00184036b6f525073b4920d1d"></a>
+static ENGINE_API <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d1/da6/classIContactModifyCallbackFactory.html">IContactModifyCallbackFactory</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ContactModifyCallbackFactory</b></td></tr>
+<tr class="memdesc:a2ec962b00184036b6f525073b4920d1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Static factories used to override the simulation contact modify callback from other modules. <br /></td></tr>
+<tr class="separator:a2ec962b00184036b6f525073b4920d1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58dd4a6908cb84a71be63367ef188cb8"><td class="memItemLeft" align="right" valign="top">static ENGINE_API <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d4/d48/classIPhysicsReplicationFactory.html">IPhysicsReplicationFactory</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d6f/classFPhysScene__PhysX.html#a58dd4a6908cb84a71be63367ef188cb8">PhysicsReplicationFactory</a></td></tr>
+<tr class="memdesc:a58dd4a6908cb84a71be63367ef188cb8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Static factory used to override the physics replication manager from other modules.  <a href="../../df/d6f/classFPhysScene__PhysX.html#a58dd4a6908cb84a71be63367ef188cb8">更多...</a><br /></td></tr>
+<tr class="separator:a58dd4a6908cb84a71be63367ef188cb8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Container object for a physics engine 'scene'. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ad2c6b432996a88a0f204ee472d318fc6" name="ad2c6b432996a88a0f204ee472d318fc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2c6b432996a88a0f204ee472d318fc6">&#9670;&#160;</a></span>GetKinematicTarget_AssumesLocked()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FPhysScene_PhysX::GetKinematicTarget_AssumesLocked </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d7b/structFBodyInstance.html">FBodyInstance</a> *&#160;</td>
+          <td class="paramname"><em>BodyInstance</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutTM</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets a Kinematic actor's target position - We need to do this here to support substepping Returns true if kinematic target has been set. </p>
+<p >If false the OutTM is invalid </p>
+
+</div>
+</div>
+<a id="a26661a51d0c0e7fd3bd5bb7dfd738fc3" name="a26661a51d0c0e7fd3bd5bb7dfd738fc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26661a51d0c0e7fd3bd5bb7dfd738fc3">&#9670;&#160;</a></span>SetPhysXTreeRebuildRate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FPhysScene_PhysX::SetPhysXTreeRebuildRate </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>RebuildRate</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The number of frames it takes to rebuild the PhysX scene query AABB tree. </p>
+<p >The bigger the number, the smaller fetchResults takes per frame, but the more the tree deteriorates until a new tree is built </p>
+
+</div>
+</div>
+<a id="aa8973f56d07c55e38e482b0d278dd591" name="aa8973f56d07c55e38e482b0d278dd591"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8973f56d07c55e38e482b0d278dd591">&#9670;&#160;</a></span>SupportsOriginShifting()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FPhysScene_PhysX::SupportsOriginShifting </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>Whether physics scene supports scene origin shifting </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a58dd4a6908cb84a71be63367ef188cb8" name="a58dd4a6908cb84a71be63367ef188cb8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58dd4a6908cb84a71be63367ef188cb8">&#9670;&#160;</a></span>PhysicsReplicationFactory</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt;<a class="el" href="../../d4/d48/classIPhysicsReplicationFactory.html">IPhysicsReplicationFactory</a>&gt; FPhysScene_PhysX::PhysicsReplicationFactory</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Static factory used to override the physics replication manager from other modules. </p>
+<p >This is useful for custom game logic. If not set it defaults to using FPhysicsReplication. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>PhysScene_PhysX.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

@@ -1,0 +1,1110 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FAnimPhys类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../db/dc4/classFAnimPhys-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FAnimPhys类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Lightweight rigid body motion solver (no collision) used for cosmetic secondary motion in an animation graph without invoking something heavier like using PhysX to simulate constraints which could be cost prohibitive  
+ <a href="../../d7/d97/classFAnimPhys.html#details">更多...</a></p>
+
+<p><code>#include &lt;AnimPhysicsSolver.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a9145f742094be7cf9c56fdd622346be9"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a9145f742094be7cf9c56fdd622346be9">ApplyImpulse</a> (<a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *InOutRigidBody, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InWorldOrientedImpactPoint, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InImpulse)</td></tr>
+<tr class="memdesc:a9145f742094be7cf9c56fdd622346be9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply an impulse to a body  <a href="../../d7/d97/classFAnimPhys.html#a9145f742094be7cf9c56fdd622346be9">更多...</a><br /></td></tr>
+<tr class="separator:a9145f742094be7cf9c56fdd622346be9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee4944461b245a3713310539fc06a09a"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#aee4944461b245a3713310539fc06a09a">CalculateCenterOfMass</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysShape &gt; &amp;InShapes)</td></tr>
+<tr class="memdesc:aee4944461b245a3713310539fc06a09a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the centre of mass of a collection of shapes  <a href="../../d7/d97/classFAnimPhys.html#aee4944461b245a3713310539fc06a09a">更多...</a><br /></td></tr>
+<tr class="separator:aee4944461b245a3713310539fc06a09a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a77638201f2d8e6e7d519564602d861dc"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a77638201f2d8e6e7d519564602d861dc">CalculateCenterOfMass</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &gt; &amp;InVertices, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/df3/structFIntVector.html">FIntVector</a> &gt; &amp;InTriangles)</td></tr>
+<tr class="memdesc:a77638201f2d8e6e7d519564602d861dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the center of mass of a shape  <a href="../../d7/d97/classFAnimPhys.html#a77638201f2d8e6e7d519564602d861dc">更多...</a><br /></td></tr>
+<tr class="separator:a77638201f2d8e6e7d519564602d861dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a41e4672a2b1164dd16d9d92e54cd022e"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a41e4672a2b1164dd16d9d92e54cd022e">CalculateInertia</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysShape &gt; &amp;InShapes, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InCenterOfMass)</td></tr>
+<tr class="memdesc:a41e4672a2b1164dd16d9d92e54cd022e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the inertia tensor of a collection of shapes  <a href="../../d7/d97/classFAnimPhys.html#a41e4672a2b1164dd16d9d92e54cd022e">更多...</a><br /></td></tr>
+<tr class="separator:a41e4672a2b1164dd16d9d92e54cd022e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a882970457b2170c922727735a72d82d9"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a882970457b2170c922727735a72d82d9">CalculateInertia</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &gt; &amp;InVertices, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/df3/structFIntVector.html">FIntVector</a> &gt; &amp;InTriangles, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InCenterOfMass)</td></tr>
+<tr class="memdesc:a882970457b2170c922727735a72d82d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the inertia tensor of a shape  <a href="../../d7/d97/classFAnimPhys.html#a882970457b2170c922727735a72d82d9">更多...</a><br /></td></tr>
+<tr class="separator:a882970457b2170c922727735a72d82d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ee6838b48c2f513aab458617a9dfbaa"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a7ee6838b48c2f513aab458617a9dfbaa">CalculateVolume</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysShape &gt; &amp;InShapes)</td></tr>
+<tr class="memdesc:a7ee6838b48c2f513aab458617a9dfbaa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the volume of a collection of shapes  <a href="../../d7/d97/classFAnimPhys.html#a7ee6838b48c2f513aab458617a9dfbaa">更多...</a><br /></td></tr>
+<tr class="separator:a7ee6838b48c2f513aab458617a9dfbaa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26a9170c5a3b2dadfd59eeba5d0a5e7f"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a26a9170c5a3b2dadfd59eeba5d0a5e7f">CalculateVolume</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &gt; &amp;InVertices, const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/df3/structFIntVector.html">FIntVector</a> &gt; &amp;InTriangles)</td></tr>
+<tr class="memdesc:a26a9170c5a3b2dadfd59eeba5d0a5e7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the volume of a shape  <a href="../../d7/d97/classFAnimPhys.html#a26a9170c5a3b2dadfd59eeba5d0a5e7f">更多...</a><br /></td></tr>
+<tr class="separator:a26a9170c5a3b2dadfd59eeba5d0a5e7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85416c81955e415f368923b7ee7a0fe8"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a85416c81955e415f368923b7ee7a0fe8">ConstrainAlongDirection</a> (float DeltaTime, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;LimitContainer, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *FirstBody, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;FirstPosition, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *SecondBody, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;SecondPosition, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;AxisToConstrain, const <a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a> Limits, float MinimumForce=-MAX_flt, float MaximumForce=MAX_flt)</td></tr>
+<tr class="memdesc:a85416c81955e415f368923b7ee7a0fe8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constrain bodies along a provided axis  <a href="../../d7/d97/classFAnimPhys.html#a85416c81955e415f368923b7ee7a0fe8">更多...</a><br /></td></tr>
+<tr class="separator:a85416c81955e415f368923b7ee7a0fe8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a19495706c5e48e9789afa853e0fe765b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a19495706c5e48e9789afa853e0fe765b">ConstrainAngularRange</a> (float DeltaTime, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d76/classFAnimPhysAngularLimit.html">FAnimPhysAngularLimit</a> &gt; &amp;LimitContainer, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *FirstBody, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *SecondBody, const FQuat &amp;JointFrame, AnimPhysTwistAxis TwistAxis, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;JointLimitMin, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;JointLimitMax, float InJointBias)</td></tr>
+<tr class="memdesc:a19495706c5e48e9789afa853e0fe765b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constraint two bodies together with angular limits, limiting the relative rotation between them.  <a href="../../d7/d97/classFAnimPhys.html#a19495706c5e48e9789afa853e0fe765b">更多...</a><br /></td></tr>
+<tr class="separator:a19495706c5e48e9789afa853e0fe765b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ada3b56d9bffe3786c109dbe265b5f8"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a0ada3b56d9bffe3786c109dbe265b5f8">ConstrainConeAngle</a> (float DeltaTime, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d76/classFAnimPhysAngularLimit.html">FAnimPhysAngularLimit</a> &gt; &amp;LimitContainer, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *FirstBody, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Normal0, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *SecondBody, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Normal1, float LimitAngle, float InJointBias)</td></tr>
+<tr class="memdesc:a0ada3b56d9bffe3786c109dbe265b5f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constraints the rotation between two bodies into a cone  <a href="../../d7/d97/classFAnimPhys.html#a0ada3b56d9bffe3786c109dbe265b5f8">更多...</a><br /></td></tr>
+<tr class="separator:a0ada3b56d9bffe3786c109dbe265b5f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d53a4f06e76e039f3b7564f3f02b8a2"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a4d53a4f06e76e039f3b7564f3f02b8a2">ConstrainPlanar</a> (float DeltaTime, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;LimitContainer, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *Body, const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;PlaneTransform)</td></tr>
+<tr class="memdesc:a4d53a4f06e76e039f3b7564f3f02b8a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constrains the position of a body to one side of a plane placed at PlaneTransform (plane normal is Z axis)  <a href="../../d7/d97/classFAnimPhys.html#a4d53a4f06e76e039f3b7564f3f02b8a2">更多...</a><br /></td></tr>
+<tr class="separator:a4d53a4f06e76e039f3b7564f3f02b8a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a1b26ca964aed81793d02cbc685ada0"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a6a1b26ca964aed81793d02cbc685ada0">ConstrainPositionNailed</a> (float DeltaTime, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;LimitContainer, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *FirstBody, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;FirstPosition, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *SecondBody, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;SecondPosition)</td></tr>
+<tr class="memdesc:a6a1b26ca964aed81793d02cbc685ada0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constrain bodies together as if fixed or nailed (linear only, bodies can still rotate)  <a href="../../d7/d97/classFAnimPhys.html#a6a1b26ca964aed81793d02cbc685ada0">更多...</a><br /></td></tr>
+<tr class="separator:a6a1b26ca964aed81793d02cbc685ada0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9956b8ba1d32c9c800705971eb736b30"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a9956b8ba1d32c9c800705971eb736b30">ConstrainPositionPrismatic</a> (float DeltaTime, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;LimitContainer, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *FirstBody, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;FirstPosition, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *SecondBody, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;SecondPosition, const FQuat &amp;PrismRotation, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;LimitsMin, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;LimitsMax)</td></tr>
+<tr class="memdesc:a9956b8ba1d32c9c800705971eb736b30"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constrain bodies together with linear limits forming a box or prism around the constraint  <a href="../../d7/d97/classFAnimPhys.html#a9956b8ba1d32c9c800705971eb736b30">更多...</a><br /></td></tr>
+<tr class="separator:a9956b8ba1d32c9c800705971eb736b30"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a9be5a50eed253a697bd9a3db47e5be"><td class="memItemLeft" align="right" valign="top"><a id="a3a9be5a50eed253a697bd9a3db47e5be" name="a3a9be5a50eed253a697bd9a3db47e5be"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>ConstrainSphericalInner</b> (float DeltaTime, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;LimitContainer, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *Body, const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;SphereTransform, float SphereRadius)</td></tr>
+<tr class="memdesc:a3a9be5a50eed253a697bd9a3db47e5be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constrains the position of a body within the requested sphere <br /></td></tr>
+<tr class="separator:a3a9be5a50eed253a697bd9a3db47e5be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb10393c35804230b14ac060708ed2e3"><td class="memItemLeft" align="right" valign="top"><a id="adb10393c35804230b14ac060708ed2e3" name="adb10393c35804230b14ac060708ed2e3"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>ConstrainSphericalOuter</b> (float DeltaTime, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;LimitContainer, <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *Body, const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;SphereTransform, float SphereRadius)</td></tr>
+<tr class="memdesc:adb10393c35804230b14ac060708ed2e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constrains the position of a body outside of the requested sphere <br /></td></tr>
+<tr class="separator:adb10393c35804230b14ac060708ed2e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d3b8aef23ece1643088cbe8bb91fda9"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a0d3b8aef23ece1643088cbe8bb91fda9">PhysicsUpdate</a> (float DeltaTime, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> * &gt; &amp;Bodies, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;LinearLimits, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d76/classFAnimPhysAngularLimit.html">FAnimPhysAngularLimit</a> &gt; &amp;AngularLimits, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysSpring &gt; &amp;Springs, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;GravityDirection, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;ExternalForce, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;ExternalLinearAcc, int32 NumPreIterations=8, int32 NumPostIterations=2)</td></tr>
+<tr class="memdesc:a0d3b8aef23ece1643088cbe8bb91fda9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs a physics update on the provided state objects  <a href="../../d7/d97/classFAnimPhys.html#a0d3b8aef23ece1643088cbe8bb91fda9">更多...</a><br /></td></tr>
+<tr class="separator:a0d3b8aef23ece1643088cbe8bb91fda9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b870a73c034cfe50fde5ec33e987003"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d97/classFAnimPhys.html#a5b870a73c034cfe50fde5ec33e987003">ScaleRigidBodyMass</a> (<a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *InOutRigidBody, float Scale)</td></tr>
+<tr class="memdesc:a5b870a73c034cfe50fde5ec33e987003"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scale the mass and inertia properties of a rigid body  <a href="../../d7/d97/classFAnimPhys.html#a5b870a73c034cfe50fde5ec33e987003">更多...</a><br /></td></tr>
+<tr class="separator:a5b870a73c034cfe50fde5ec33e987003"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Lightweight rigid body motion solver (no collision) used for cosmetic secondary motion in an animation graph without invoking something heavier like using PhysX to simulate constraints which could be cost prohibitive </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a9145f742094be7cf9c56fdd622346be9" name="a9145f742094be7cf9c56fdd622346be9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9145f742094be7cf9c56fdd622346be9">&#9670;&#160;</a></span>ApplyImpulse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimPhys::ApplyImpulse </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>InOutRigidBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>InWorldOrientedImpactPoint</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>InImpulse</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Apply an impulse to a body </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InOutRigidBody</td><td>Body to apply the impulse to </td></tr>
+    <tr><td class="paramname">InWorldOrientedImpactPoint</td><td>Location of the impulse </td></tr>
+    <tr><td class="paramname">InImpulse</td><td>Impulse to apply </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aee4944461b245a3713310539fc06a09a" name="aee4944461b245a3713310539fc06a09a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee4944461b245a3713310539fc06a09a">&#9670;&#160;</a></span>CalculateCenterOfMass() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d9/d59/structFVector.html">FVector</a> FAnimPhys::CalculateCenterOfMass </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysShape &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InShapes</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculates the centre of mass of a collection of shapes </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InShapes</td><td>Collection of shapes to use </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a77638201f2d8e6e7d519564602d861dc" name="a77638201f2d8e6e7d519564602d861dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77638201f2d8e6e7d519564602d861dc">&#9670;&#160;</a></span>CalculateCenterOfMass() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d9/d59/structFVector.html">FVector</a> FAnimPhys::CalculateCenterOfMass </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InVertices</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/df3/structFIntVector.html">FIntVector</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InTriangles</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculates the center of mass of a shape </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InVertices</td><td>Verts in the shape </td></tr>
+    <tr><td class="paramname">InTriangles</td><td>Triangles represented in InVertices </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a41e4672a2b1164dd16d9d92e54cd022e" name="a41e4672a2b1164dd16d9d92e54cd022e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41e4672a2b1164dd16d9d92e54cd022e">&#9670;&#160;</a></span>CalculateInertia() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a> FAnimPhys::CalculateInertia </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysShape &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InShapes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>InCenterOfMass</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculate the inertia tensor of a collection of shapes </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InShapes</td><td>Shapes to use </td></tr>
+    <tr><td class="paramname">InCenterOfMass</td><td>Center of mass of the collection </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a882970457b2170c922727735a72d82d9" name="a882970457b2170c922727735a72d82d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a882970457b2170c922727735a72d82d9">&#9670;&#160;</a></span>CalculateInertia() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a> FAnimPhys::CalculateInertia </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InVertices</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/df3/structFIntVector.html">FIntVector</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InTriangles</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>InCenterOfMass</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculate the inertia tensor of a shape </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InVertices</td><td>Verts in the shape </td></tr>
+    <tr><td class="paramname">InTriangles</td><td>Triangles represented in InVertices </td></tr>
+    <tr><td class="paramname">InCenterOfMass</td><td>Center of mass of the shape </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7ee6838b48c2f513aab458617a9dfbaa" name="a7ee6838b48c2f513aab458617a9dfbaa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ee6838b48c2f513aab458617a9dfbaa">&#9670;&#160;</a></span>CalculateVolume() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static float FAnimPhys::CalculateVolume </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysShape &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InShapes</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculates the volume of a collection of shapes </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InShapes</td><td>Collection of shapes to use </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a26a9170c5a3b2dadfd59eeba5d0a5e7f" name="a26a9170c5a3b2dadfd59eeba5d0a5e7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26a9170c5a3b2dadfd59eeba5d0a5e7f">&#9670;&#160;</a></span>CalculateVolume() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static float FAnimPhys::CalculateVolume </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InVertices</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/df3/structFIntVector.html">FIntVector</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>InTriangles</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculates the volume of a shape </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InVertices</td><td>Verts in the shape </td></tr>
+    <tr><td class="paramname">InTriangles</td><td>Triangles represented in InVertices </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a85416c81955e415f368923b7ee7a0fe8" name="a85416c81955e415f368923b7ee7a0fe8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85416c81955e415f368923b7ee7a0fe8">&#9670;&#160;</a></span>ConstrainAlongDirection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimPhys::ConstrainAlongDirection </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DeltaTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;&#160;</td>
+          <td class="paramname"><em>LimitContainer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>FirstBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>FirstPosition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>SecondBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>SecondPosition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>AxisToConstrain</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a>&#160;</td>
+          <td class="paramname"><em>Limits</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>MinimumForce</em> = <code>-MAX_flt</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>MaximumForce</em> = <code>MAX_flt</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constrain bodies along a provided axis </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">LimitContainer</td><td>Container to add limits to </td></tr>
+    <tr><td class="paramname">FirstBody</td><td>First body in constraint (or nullptr for world) </td></tr>
+    <tr><td class="paramname">FirstPosition</td><td>Local position on first body to apply constraint </td></tr>
+    <tr><td class="paramname">SecondBody</td><td>Second body in constraint </td></tr>
+    <tr><td class="paramname">SecondPosition</td><td>Local position on second body to apply constraint </td></tr>
+    <tr><td class="paramname">AxisToConstrain</td><td>Axis to constrain between bodies </td></tr>
+    <tr><td class="paramname">Limits</td><td>Limit on the provided axis so that Limits.X(min) &lt; Final Position &lt; Limits.Y(max) </td></tr>
+    <tr><td class="paramname">MinimumForce</td><td>Minimum force that can be applied to satisfy the maximum limit (default -MAX_flt) </td></tr>
+    <tr><td class="paramname">MaximumForce</td><td>Maximum force that can be applied to satisfy the minimum limit (default MAX_flt) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a19495706c5e48e9789afa853e0fe765b" name="a19495706c5e48e9789afa853e0fe765b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19495706c5e48e9789afa853e0fe765b">&#9670;&#160;</a></span>ConstrainAngularRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimPhys::ConstrainAngularRange </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DeltaTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d76/classFAnimPhysAngularLimit.html">FAnimPhysAngularLimit</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>LimitContainer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>FirstBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>SecondBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FQuat &amp;&#160;</td>
+          <td class="paramname"><em>JointFrame</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AnimPhysTwistAxis&#160;</td>
+          <td class="paramname"><em>TwistAxis</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>JointLimitMin</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>JointLimitMax</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>InJointBias</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constraint two bodies together with angular limits, limiting the relative rotation between them. </p>
+<p >Note that this allows TWO axes to rotate, the twist axis will always be locked </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">LimitContainer</td><td>Container to add limits to </td></tr>
+    <tr><td class="paramname">FirstBody</td><td>First body in the constraint (or nullptr for world) </td></tr>
+    <tr><td class="paramname">SecondBody</td><td>Second body in constraint </td></tr>
+    <tr><td class="paramname">JointFrame</td><td>Frame/Rotation of the joint </td></tr>
+    <tr><td class="paramname">TwistAxis</td><td>The axis to regard as the twist axis </td></tr>
+    <tr><td class="paramname">JointLimitMin</td><td>Minimum limits along each axis (twist axis ignored) </td></tr>
+    <tr><td class="paramname">JointLimitMax</td><td>Maximum limits along each axis (twist axis ignored) </td></tr>
+    <tr><td class="paramname">InJointBias</td><td>Bias towards second body's forces (1.0f = 100%) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0ada3b56d9bffe3786c109dbe265b5f8" name="a0ada3b56d9bffe3786c109dbe265b5f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ada3b56d9bffe3786c109dbe265b5f8">&#9670;&#160;</a></span>ConstrainConeAngle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimPhys::ConstrainConeAngle </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DeltaTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d76/classFAnimPhysAngularLimit.html">FAnimPhysAngularLimit</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>LimitContainer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>FirstBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>Normal0</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>SecondBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>Normal1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>LimitAngle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>InJointBias</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constraints the rotation between two bodies into a cone </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">LimitContainer</td><td>Container to add limits to </td></tr>
+    <tr><td class="paramname">FirstBody</td><td>First body in the constraint (or nullptr for world) </td></tr>
+    <tr><td class="paramname">Normal0</td><td>Normal for the first side of the constraint </td></tr>
+    <tr><td class="paramname">SecondBody</td><td>Second body in the constraint </td></tr>
+    <tr><td class="paramname">Normal1</td><td>Normal for the second side of the constraint </td></tr>
+    <tr><td class="paramname">LimitAngle</td><td>Angle to limit the cone to </td></tr>
+    <tr><td class="paramname">InJointBias</td><td>Bias towards second body's forces (1.0f = 100%) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4d53a4f06e76e039f3b7564f3f02b8a2" name="a4d53a4f06e76e039f3b7564f3f02b8a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d53a4f06e76e039f3b7564f3f02b8a2">&#9670;&#160;</a></span>ConstrainPlanar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimPhys::ConstrainPlanar </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DeltaTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;&#160;</td>
+          <td class="paramname"><em>LimitContainer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>Body</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/da4/structFTransform.html">FTransform</a> &amp;&#160;</td>
+          <td class="paramname"><em>PlaneTransform</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constrains the position of a body to one side of a plane placed at PlaneTransform (plane normal is Z axis) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">LimitContainer</td><td>Container to add limits to </td></tr>
+    <tr><td class="paramname">Body</td><td>The body to constrain to the plane </td></tr>
+    <tr><td class="paramname">PlaneTransform</td><td>Transform of the plane, with the normal facing along the Z axis of the orientation </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6a1b26ca964aed81793d02cbc685ada0" name="a6a1b26ca964aed81793d02cbc685ada0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a1b26ca964aed81793d02cbc685ada0">&#9670;&#160;</a></span>ConstrainPositionNailed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimPhys::ConstrainPositionNailed </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DeltaTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;&#160;</td>
+          <td class="paramname"><em>LimitContainer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>FirstBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>FirstPosition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>SecondBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>SecondPosition</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constrain bodies together as if fixed or nailed (linear only, bodies can still rotate) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">LimitContainer</td><td>Container to add limits to </td></tr>
+    <tr><td class="paramname">FirstBody</td><td>First body in constraint (or nullptr for world) </td></tr>
+    <tr><td class="paramname">FirstPosition</td><td>Local position on first body to apply constraint </td></tr>
+    <tr><td class="paramname">SecondBody</td><td>Second body in constraint </td></tr>
+    <tr><td class="paramname">SecondPosition</td><td>Local position on second body to apply constraint </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9956b8ba1d32c9c800705971eb736b30" name="a9956b8ba1d32c9c800705971eb736b30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9956b8ba1d32c9c800705971eb736b30">&#9670;&#160;</a></span>ConstrainPositionPrismatic()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimPhys::ConstrainPositionPrismatic </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DeltaTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;&#160;</td>
+          <td class="paramname"><em>LimitContainer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>FirstBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>FirstPosition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>SecondBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>SecondPosition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FQuat &amp;&#160;</td>
+          <td class="paramname"><em>PrismRotation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>LimitsMin</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>LimitsMax</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constrain bodies together with linear limits forming a box or prism around the constraint </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">LimitContainer</td><td>Container to add limits to </td></tr>
+    <tr><td class="paramname">FirstBody</td><td>First body in the constraint (or nullptr for world) </td></tr>
+    <tr><td class="paramname">FirstPosition</td><td>Local position on first body to apply constraint </td></tr>
+    <tr><td class="paramname">SecondBody</td><td>Second body in the constraint </td></tr>
+    <tr><td class="paramname">SecondPosition</td><td>Local position on the second body to apply constraint </td></tr>
+    <tr><td class="paramname">PrismRotation</td><td>Rotation to apply to the prism axes, only necessary when constraining to world, otherwise the rotation of the first body is used </td></tr>
+    <tr><td class="paramname">LimitsMin</td><td>Minimum limits along axes </td></tr>
+    <tr><td class="paramname">LimitsMax</td><td>Maximum limits along axes </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0d3b8aef23ece1643088cbe8bb91fda9" name="a0d3b8aef23ece1643088cbe8bb91fda9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d3b8aef23ece1643088cbe8bb91fda9">&#9670;&#160;</a></span>PhysicsUpdate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimPhys::PhysicsUpdate </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>DeltaTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Bodies</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysLinearLimit &gt; &amp;&#160;</td>
+          <td class="paramname"><em>LinearLimits</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d9/d76/classFAnimPhysAngularLimit.html">FAnimPhysAngularLimit</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>AngularLimits</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FAnimPhysSpring &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Springs</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>GravityDirection</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>ExternalForce</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>ExternalLinearAcc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>NumPreIterations</em> = <code>8</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>NumPostIterations</em> = <code>2</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Performs a physics update on the provided state objects </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">DeltaTime</td><td>Time for the frame / update </td></tr>
+    <tr><td class="paramname">Bodies</td><td>Bodies to integrate </td></tr>
+    <tr><td class="paramname">LinearLimits</td><td>Linear limits to apply to the bodies </td></tr>
+    <tr><td class="paramname">AngularLimits</td><td>Angular limits to apply to the bodies </td></tr>
+    <tr><td class="paramname">Springs</td><td>Linear/Angular springs to apply to the bodies prior to solving </td></tr>
+    <tr><td class="paramname">NumPreIterations</td><td>Number of times to iterate the limits before performing the integration </td></tr>
+    <tr><td class="paramname">NumPostIterations</td><td>Number of times to iterae the limits after performing the integration </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5b870a73c034cfe50fde5ec33e987003" name="a5b870a73c034cfe50fde5ec33e987003"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b870a73c034cfe50fde5ec33e987003">&#9670;&#160;</a></span>ScaleRigidBodyMass()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FAnimPhys::ScaleRigidBodyMass </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/dca/classFAnimPhysRigidBody.html">FAnimPhysRigidBody</a> *&#160;</td>
+          <td class="paramname"><em>InOutRigidBody</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>Scale</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Scale the mass and inertia properties of a rigid body </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InOutRigidBody</td><td>Body to modify </td></tr>
+    <tr><td class="paramname">Scale</td><td>Scale to use </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>AnimPhysicsSolver.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

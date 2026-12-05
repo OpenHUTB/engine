@@ -1,0 +1,480 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IHotReloadInterface类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d3/db1/classIHotReloadInterface-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IHotReloadInterface类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>HotReload module interface  
+ <a href="../../df/d92/classIHotReloadInterface.html#details">更多...</a></p>
+
+<p><code>#include &lt;HotReloadInterface.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 IHotReloadInterface 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../df/d92/classIHotReloadInterface.png" usemap="#IHotReloadInterface_map" alt=""/>
+  <map id="IHotReloadInterface_map" name="IHotReloadInterface_map">
+<area href="../../d6/d6e/classIModuleInterface.html" title="Interface class that all module implementations should derive from." alt="IModuleInterface" shape="rect" coords="0,0,123,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a85b371c5aa65157e087e6bd9b5818389"><td class="memItemLeft" align="right" valign="top"><a id="a85b371c5aa65157e087e6bd9b5818389" name="a85b371c5aa65157e087e6bd9b5818389"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddHotReloadFunctionRemap</b> (FNativeFuncPtr NewFunctionPointer, FNativeFuncPtr OldFunctionPointer)=0</td></tr>
+<tr class="memdesc:a85b371c5aa65157e087e6bd9b5818389"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a function to re-map after hot-reload. <br /></td></tr>
+<tr class="separator:a85b371c5aa65157e087e6bd9b5818389"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88d720b9bb80452051f3c91590d3d5d1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d92/classIHotReloadInterface.html#a88d720b9bb80452051f3c91590d3d5d1">DECLARE_MULTICAST_DELEGATE_OneParam</a> (FHotReloadEvent, bool)</td></tr>
+<tr class="memdesc:a88d720b9bb80452051f3c91590d3d5d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a Hot Reload event has completed.  <a href="../../df/d92/classIHotReloadInterface.html#a88d720b9bb80452051f3c91590d3d5d1">更多...</a><br /></td></tr>
+<tr class="separator:a88d720b9bb80452051f3c91590d3d5d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea89e9f0ae46814d56a5e9fd03d94183"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d92/classIHotReloadInterface.html#aea89e9f0ae46814d56a5e9fd03d94183">DECLARE_MULTICAST_DELEGATE_OneParam</a> (FModuleCompilerStartedEvent, bool)</td></tr>
+<tr class="memdesc:aea89e9f0ae46814d56a5e9fd03d94183"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an event delegate that is executed when compilation of a module has started.  <a href="../../df/d92/classIHotReloadInterface.html#aea89e9f0ae46814d56a5e9fd03d94183">更多...</a><br /></td></tr>
+<tr class="separator:aea89e9f0ae46814d56a5e9fd03d94183"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae80acc16262c3c2f6ef8173d07eb3a31"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d92/classIHotReloadInterface.html#ae80acc16262c3c2f6ef8173d07eb3a31">DECLARE_MULTICAST_DELEGATE_ThreeParams</a> (FModuleCompilerFinishedEvent, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;, <a class="el" href="../../dc/d23/namespaceECompilationResult.html#adbb42747275c93707b6fe04be1e9592c">ECompilationResult::Type</a>, bool)</td></tr>
+<tr class="memdesc:ae80acc16262c3c2f6ef8173d07eb3a31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an event delegate that is executed when compilation of a module has finished.  <a href="../../df/d92/classIHotReloadInterface.html#ae80acc16262c3c2f6ef8173d07eb3a31">更多...</a><br /></td></tr>
+<tr class="separator:ae80acc16262c3c2f6ef8173d07eb3a31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa87966c0b5aef4ba99252df59ead9256"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../dc/d23/namespaceECompilationResult.html#adbb42747275c93707b6fe04be1e9592c">ECompilationResult::Type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d92/classIHotReloadInterface.html#aa87966c0b5aef4ba99252df59ead9256">DoHotReloadFromEditor</a> (EHotReloadFlags Flags)=0</td></tr>
+<tr class="memdesc:aa87966c0b5aef4ba99252df59ead9256"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs hot reload from the editor of all currently loaded game modules.  <a href="../../df/d92/classIHotReloadInterface.html#aa87966c0b5aef4ba99252df59ead9256">更多...</a><br /></td></tr>
+<tr class="separator:aa87966c0b5aef4ba99252df59ead9256"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3865ac3f49ab1f014e2bdedd7687a039"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d92/classIHotReloadInterface.html#a3865ac3f49ab1f014e2bdedd7687a039">GetModuleCompileMethod</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> InModuleName)=0</td></tr>
+<tr class="memdesc:a3865ac3f49ab1f014e2bdedd7687a039"><td class="mdescLeft">&#160;</td><td class="mdescRight">Queries the compilation method for a given module.  <a href="../../df/d92/classIHotReloadInterface.html#a3865ac3f49ab1f014e2bdedd7687a039">更多...</a><br /></td></tr>
+<tr class="separator:a3865ac3f49ab1f014e2bdedd7687a039"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac4614f08e99bdf21809c2fa29aa81054"><td class="memItemLeft" align="right" valign="top"><a id="ac4614f08e99bdf21809c2fa29aa81054" name="ac4614f08e99bdf21809c2fa29aa81054"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsAnyGameModuleLoaded</b> ()=0</td></tr>
+<tr class="memdesc:ac4614f08e99bdf21809c2fa29aa81054"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if there's any game modules currently loaded <br /></td></tr>
+<tr class="separator:ac4614f08e99bdf21809c2fa29aa81054"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a743b44e000de011cf362a24807b3904a"><td class="memItemLeft" align="right" valign="top"><a id="a743b44e000de011cf362a24807b3904a" name="a743b44e000de011cf362a24807b3904a"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsCurrentlyCompiling</b> () const =0</td></tr>
+<tr class="memdesc:a743b44e000de011cf362a24807b3904a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether modules are currently being compiled <br /></td></tr>
+<tr class="separator:a743b44e000de011cf362a24807b3904a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf721254f4a9fe840d83fed7c5aa2f64"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../dc/d23/namespaceECompilationResult.html#adbb42747275c93707b6fe04be1e9592c">ECompilationResult::Type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d92/classIHotReloadInterface.html#abf721254f4a9fe840d83fed7c5aa2f64">RebindPackages</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> * &gt; &amp;Packages, EHotReloadFlags Flags, FOutputDevice &amp;Ar)=0</td></tr>
+<tr class="memdesc:abf721254f4a9fe840d83fed7c5aa2f64"><td class="mdescLeft">&#160;</td><td class="mdescRight">HotReload: Reloads the DLLs for given packages.  <a href="../../df/d92/classIHotReloadInterface.html#abf721254f4a9fe840d83fed7c5aa2f64">更多...</a><br /></td></tr>
+<tr class="separator:abf721254f4a9fe840d83fed7c5aa2f64"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab778c1fd37c01b332a086a1545d01fea"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d92/classIHotReloadInterface.html#ab778c1fd37c01b332a086a1545d01fea">RecompileModule</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InModuleName, FOutputDevice &amp;Ar, ERecompileModuleFlags Flags)=0</td></tr>
+<tr class="memdesc:ab778c1fd37c01b332a086a1545d01fea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recompiles a single module  <a href="../../df/d92/classIHotReloadInterface.html#ab778c1fd37c01b332a086a1545d01fea">更多...</a><br /></td></tr>
+<tr class="separator:ab778c1fd37c01b332a086a1545d01fea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33954259d6638892928a6125d8c3b437"><td class="memItemLeft" align="right" valign="top"><a id="a33954259d6638892928a6125d8c3b437" name="a33954259d6638892928a6125d8c3b437"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RequestStopCompilation</b> ()=0</td></tr>
+<tr class="memdesc:a33954259d6638892928a6125d8c3b437"><td class="mdescLeft">&#160;</td><td class="mdescRight">Request that current compile be stopped <br /></td></tr>
+<tr class="separator:a33954259d6638892928a6125d8c3b437"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b9601750db0e061da9fb7d4ee3d2e2f"><td class="memItemLeft" align="right" valign="top"><a id="a1b9601750db0e061da9fb7d4ee3d2e2f" name="a1b9601750db0e061da9fb7d4ee3d2e2f"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SaveConfig</b> ()=0</td></tr>
+<tr class="memdesc:a1b9601750db0e061da9fb7d4ee3d2e2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Save the current state to disk before quitting. <br /></td></tr>
+<tr class="separator:a1b9601750db0e061da9fb7d4ee3d2e2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classIModuleInterface"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classIModuleInterface')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d6/d6e/classIModuleInterface.html">IModuleInterface</a></td></tr>
+<tr class="memitem:a3b08b7c1e9258a5cc248f6e6e2fd7ff0 inherit pub_methods_classIModuleInterface"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d6e/classIModuleInterface.html#a3b08b7c1e9258a5cc248f6e6e2fd7ff0">IsGameModule</a> () const</td></tr>
+<tr class="memdesc:a3b08b7c1e9258a5cc248f6e6e2fd7ff0 inherit pub_methods_classIModuleInterface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this module hosts gameplay code  <a href="../../d6/d6e/classIModuleInterface.html#a3b08b7c1e9258a5cc248f6e6e2fd7ff0">更多...</a><br /></td></tr>
+<tr class="separator:a3b08b7c1e9258a5cc248f6e6e2fd7ff0 inherit pub_methods_classIModuleInterface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe2ad18462a5f680b2b51380e5442c29 inherit pub_methods_classIModuleInterface"><td class="memItemLeft" align="right" valign="top"><a id="afe2ad18462a5f680b2b51380e5442c29" name="afe2ad18462a5f680b2b51380e5442c29"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>PostLoadCallback</b> ()</td></tr>
+<tr class="memdesc:afe2ad18462a5f680b2b51380e5442c29 inherit pub_methods_classIModuleInterface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called after the module has been reloaded <br /></td></tr>
+<tr class="separator:afe2ad18462a5f680b2b51380e5442c29 inherit pub_methods_classIModuleInterface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a70e1a65ba202cfb342efa590863546fc inherit pub_methods_classIModuleInterface"><td class="memItemLeft" align="right" valign="top"><a id="a70e1a65ba202cfb342efa590863546fc" name="a70e1a65ba202cfb342efa590863546fc"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>PreUnloadCallback</b> ()</td></tr>
+<tr class="memdesc:a70e1a65ba202cfb342efa590863546fc inherit pub_methods_classIModuleInterface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called before the module has been unloaded <br /></td></tr>
+<tr class="separator:a70e1a65ba202cfb342efa590863546fc inherit pub_methods_classIModuleInterface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a2dfce3e19f9fcc11677fc3e6d20b2f inherit pub_methods_classIModuleInterface"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d6e/classIModuleInterface.html#a0a2dfce3e19f9fcc11677fc3e6d20b2f">ShutdownModule</a> ()</td></tr>
+<tr class="memdesc:a0a2dfce3e19f9fcc11677fc3e6d20b2f inherit pub_methods_classIModuleInterface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called before the module is unloaded, right before the module object is destroyed.  <a href="../../d6/d6e/classIModuleInterface.html#a0a2dfce3e19f9fcc11677fc3e6d20b2f">更多...</a><br /></td></tr>
+<tr class="separator:a0a2dfce3e19f9fcc11677fc3e6d20b2f inherit pub_methods_classIModuleInterface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf14088dc9b0cf5740a5b1068d340ca0 inherit pub_methods_classIModuleInterface"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d6e/classIModuleInterface.html#abf14088dc9b0cf5740a5b1068d340ca0">StartupModule</a> ()</td></tr>
+<tr class="memdesc:abf14088dc9b0cf5740a5b1068d340ca0 inherit pub_methods_classIModuleInterface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called right after the module DLL has been loaded and the module object has been created Load dependent modules here, and they will be guaranteed to be available during ShutdownModule.  <a href="../../d6/d6e/classIModuleInterface.html#abf14088dc9b0cf5740a5b1068d340ca0">更多...</a><br /></td></tr>
+<tr class="separator:abf14088dc9b0cf5740a5b1068d340ca0 inherit pub_methods_classIModuleInterface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abcf5771e4e881735bff42660845378a9 inherit pub_methods_classIModuleInterface"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d6e/classIModuleInterface.html#abcf5771e4e881735bff42660845378a9">SupportsAutomaticShutdown</a> ()</td></tr>
+<tr class="memdesc:abcf5771e4e881735bff42660845378a9 inherit pub_methods_classIModuleInterface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this to set whether your module would like cleanup on application shutdown  <a href="../../d6/d6e/classIModuleInterface.html#abcf5771e4e881735bff42660845378a9">更多...</a><br /></td></tr>
+<tr class="separator:abcf5771e4e881735bff42660845378a9 inherit pub_methods_classIModuleInterface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9003de114f584ce6fe726957f18218e2 inherit pub_methods_classIModuleInterface"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d6e/classIModuleInterface.html#a9003de114f584ce6fe726957f18218e2">SupportsDynamicReloading</a> ()</td></tr>
+<tr class="memdesc:a9003de114f584ce6fe726957f18218e2 inherit pub_methods_classIModuleInterface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this to set whether your module is allowed to be unloaded on the fly  <a href="../../d6/d6e/classIModuleInterface.html#a9003de114f584ce6fe726957f18218e2">更多...</a><br /></td></tr>
+<tr class="separator:a9003de114f584ce6fe726957f18218e2 inherit pub_methods_classIModuleInterface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:affa0568bc15cf245619cf9428655d825 inherit pub_methods_classIModuleInterface"><td class="memItemLeft" align="right" valign="top"><a id="affa0568bc15cf245619cf9428655d825" name="affa0568bc15cf245619cf9428655d825"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IModuleInterface</b> ()</td></tr>
+<tr class="memdesc:affa0568bc15cf245619cf9428655d825 inherit pub_methods_classIModuleInterface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Note: Even though this is an interface class we need a virtual destructor here because modules are deleted via a pointer to this interface <br  />
+ <br /></td></tr>
+<tr class="separator:affa0568bc15cf245619cf9428655d825 inherit pub_methods_classIModuleInterface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a194d35f576bc33e79b2c7e5445a9eff1"><td class="memItemLeft" align="right" valign="top"><a id="a194d35f576bc33e79b2c7e5445a9eff1" name="a194d35f576bc33e79b2c7e5445a9eff1"></a>
+static <a class="el" href="../../df/d92/classIHotReloadInterface.html">IHotReloadInterface</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetPtr</b> ()</td></tr>
+<tr class="memdesc:a194d35f576bc33e79b2c7e5445a9eff1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tries to gets a pointer to the active HotReload implementation. <br /></td></tr>
+<tr class="separator:a194d35f576bc33e79b2c7e5445a9eff1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >HotReload module interface </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a88d720b9bb80452051f3c91590d3d5d1" name="a88d720b9bb80452051f3c91590d3d5d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88d720b9bb80452051f3c91590d3d5d1">&#9670;&#160;</a></span>DECLARE_MULTICAST_DELEGATE_OneParam() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">IHotReloadInterface::DECLARE_MULTICAST_DELEGATE_OneParam </td>
+          <td>(</td>
+          <td class="paramtype">FHotReloadEvent&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Called when a Hot Reload event has completed. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bWasTriggeredAutomatically</td><td>True if the hot reload was invoked automatically by the hot reload system after detecting a changed DLL </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aea89e9f0ae46814d56a5e9fd03d94183" name="aea89e9f0ae46814d56a5e9fd03d94183"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea89e9f0ae46814d56a5e9fd03d94183">&#9670;&#160;</a></span>DECLARE_MULTICAST_DELEGATE_OneParam() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">IHotReloadInterface::DECLARE_MULTICAST_DELEGATE_OneParam </td>
+          <td>(</td>
+          <td class="paramtype">FModuleCompilerStartedEvent&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets an event delegate that is executed when compilation of a module has started. </p>
+<dl class="section return"><dt>返回</dt><dd>The event delegate. </dd></dl>
+
+</div>
+</div>
+<a id="ae80acc16262c3c2f6ef8173d07eb3a31" name="ae80acc16262c3c2f6ef8173d07eb3a31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae80acc16262c3c2f6ef8173d07eb3a31">&#9670;&#160;</a></span>DECLARE_MULTICAST_DELEGATE_ThreeParams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">IHotReloadInterface::DECLARE_MULTICAST_DELEGATE_ThreeParams </td>
+          <td>(</td>
+          <td class="paramtype">FModuleCompilerFinishedEvent&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dc/d23/namespaceECompilationResult.html#adbb42747275c93707b6fe04be1e9592c">ECompilationResult::Type</a>&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets an event delegate that is executed when compilation of a module has finished. </p>
+<p >The first parameter is the result of the compilation operation. The second parameter determines whether the log should be shown.</p>
+<dl class="section return"><dt>返回</dt><dd>The event delegate. </dd></dl>
+
+</div>
+</div>
+<a id="aa87966c0b5aef4ba99252df59ead9256" name="aa87966c0b5aef4ba99252df59ead9256"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa87966c0b5aef4ba99252df59ead9256">&#9670;&#160;</a></span>DoHotReloadFromEditor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../dc/d23/namespaceECompilationResult.html#adbb42747275c93707b6fe04be1e9592c">ECompilationResult::Type</a> IHotReloadInterface::DoHotReloadFromEditor </td>
+          <td>(</td>
+          <td class="paramtype">EHotReloadFlags&#160;</td>
+          <td class="paramname"><em>Flags</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Performs hot reload from the editor of all currently loaded game modules. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Flags</td><td>Flags which to control the hot reload.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>If Flags &amp; EHotReloadFlags::WaitForCompletion was set, this will return the result of the compilation, otherwise will return <a class="el" href="../../dc/d23/namespaceECompilationResult.html#adbb42747275c93707b6fe04be1e9592ca59949ad747913c7e9dc1b24bbe926030" title="Unknown error">ECompilationResult::Unknown</a> </dd></dl>
+
+</div>
+</div>
+<a id="a3865ac3f49ab1f014e2bdedd7687a039" name="a3865ac3f49ab1f014e2bdedd7687a039"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3865ac3f49ab1f014e2bdedd7687a039">&#9670;&#160;</a></span>GetModuleCompileMethod()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> IHotReloadInterface::GetModuleCompileMethod </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InModuleName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Queries the compilation method for a given module. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InModuleName</td><td>Module to query the name of </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A string describing the method used to compile the module. </dd></dl>
+
+</div>
+</div>
+<a id="abf721254f4a9fe840d83fed7c5aa2f64" name="abf721254f4a9fe840d83fed7c5aa2f64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf721254f4a9fe840d83fed7c5aa2f64">&#9670;&#160;</a></span>RebindPackages()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../dc/d23/namespaceECompilationResult.html#adbb42747275c93707b6fe04be1e9592c">ECompilationResult::Type</a> IHotReloadInterface::RebindPackages </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../da/d4a/classUPackage.html">UPackage</a> * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Packages</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EHotReloadFlags&#160;</td>
+          <td class="paramname"><em>Flags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FOutputDevice &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>HotReload: Reloads the DLLs for given packages. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Package</td><td>Packages to reload. </td></tr>
+    <tr><td class="paramname">Flags</td><td>Flags which control the hot reload. </td></tr>
+    <tr><td class="paramname">Ar</td><td>Output device for logging compilation status</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>If bWaitForCompletion was set to true, this will return the result of the compilation, otherwise will return <a class="el" href="../../dc/d23/namespaceECompilationResult.html#adbb42747275c93707b6fe04be1e9592ca59949ad747913c7e9dc1b24bbe926030" title="Unknown error">ECompilationResult::Unknown</a> </dd></dl>
+
+</div>
+</div>
+<a id="ab778c1fd37c01b332a086a1545d01fea" name="ab778c1fd37c01b332a086a1545d01fea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab778c1fd37c01b332a086a1545d01fea">&#9670;&#160;</a></span>RecompileModule()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IHotReloadInterface::RecompileModule </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InModuleName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FOutputDevice &amp;&#160;</td>
+          <td class="paramname"><em>Ar</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ERecompileModuleFlags&#160;</td>
+          <td class="paramname"><em>Flags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Recompiles a single module </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InModuleName</td><td>Name of the module to compile </td></tr>
+    <tr><td class="paramname">Ar</td><td>Output device (logging) </td></tr>
+    <tr><td class="paramname">Flags</td><td>Recompilation flags </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>HotReloadInterface.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

@@ -1,0 +1,426 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: UE::MovieScene::TSetCompositePropertyValuesImpl&lt; TIntegerSequence&lt; int, Indices... &gt;, PropertyType, ProjectionType, CompositeTypes... &gt; 模板结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="../../da/d75/namespaceUE.html">UE</a></li><li class="navelem"><b>MovieScene</b></li><li class="navelem"><a class="el" href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html">TSetCompositePropertyValuesImpl&lt; TIntegerSequence&lt; int, Indices... &gt;, PropertyType, ProjectionType, CompositeTypes... &gt;</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../da/de3/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi99276520b7ac82a253a32d37c36db236.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">UE::MovieScene::TSetCompositePropertyValuesImpl&lt; TIntegerSequence&lt; int, Indices... &gt;, PropertyType, ProjectionType, CompositeTypes... &gt; 模板结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Task implementation that combines a specific set of input components (templated as CompositeTypes) through a projection, and applies the result to an object property Three types of property are supported: Custom native accessor functions, fast pointer offset, or <a class="el" href="../../de/d6c/classFTrackInstancePropertyBindings.html" title="Manages bindings to keyed properties for a track instance.">FTrackInstancePropertyBindings</a>.  
+ <a href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html#details">更多...</a></p>
+
+<p><code>#include &lt;MovieScenePropertySystemTypes.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a6c13d887e239e0cbb6ceb768e6be37d7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html#a6c13d887e239e0cbb6ceb768e6be37d7">ForEachAllocation</a> (const <a class="el" href="../../da/dfd/structUE_1_1MovieScene_1_1FEntityAllocation.html">FEntityAllocation</a> *Allocation, TRead&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt; BoundObjectComponents, FThreeWayAccessor PropertyBindingComponents, TRead&lt; CompositeTypes &gt;... VariadicComponents)</td></tr>
+<tr class="memdesc:a6c13d887e239e0cbb6ceb768e6be37d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Task callback that applies properties for a whole allocation of entities with either an FCustomPropertyIndex, uint16 or <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr&lt;FTrackInstancePropertyBindings&gt;</a> property component Must be invoked with a task builder with the specified parameters:  <a href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html#a6c13d887e239e0cbb6ceb768e6be37d7">更多...</a><br /></td></tr>
+<tr class="separator:a6c13d887e239e0cbb6ceb768e6be37d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a392c711f0ffdfb0b52a9c043b9e6f024"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html#a392c711f0ffdfb0b52a9c043b9e6f024">ForEachAllocation</a> (const <a class="el" href="../../da/dfd/structUE_1_1MovieScene_1_1FEntityAllocation.html">FEntityAllocation</a> *Allocation, TRead&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt; BoundObjectComponents, FTwoWayAccessor PropertyBindingComponents, TRead&lt; CompositeTypes &gt;... VariadicComponents)</td></tr>
+<tr class="memdesc:a392c711f0ffdfb0b52a9c043b9e6f024"><td class="mdescLeft">&#160;</td><td class="mdescRight">Task callback that applies properties for a whole allocation of entities with either a uint16 or <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr&lt;FTrackInstancePropertyBindings&gt;</a> property component Must be invoked with a task builder with the specified parameters:  <a href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html#a392c711f0ffdfb0b52a9c043b9e6f024">更多...</a><br /></td></tr>
+<tr class="separator:a392c711f0ffdfb0b52a9c043b9e6f024"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ff2edef7309a86a9d87f927e024f1b3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html#a7ff2edef7309a86a9d87f927e024f1b3">ForEachEntity</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *InObject, FCustomPropertyIndex CustomPropertyIndex, typename <a class="el" href="../../d5/dc6/structTCallTraits.html">TCallTraits</a>&lt; CompositeTypes &gt;::ParamType... CompositeResults)</td></tr>
+<tr class="memdesc:a7ff2edef7309a86a9d87f927e024f1b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Task callback that applies a value to an object property via a custom native setter function Must be invoked with a task builder with the specified parameters:  <a href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html#a7ff2edef7309a86a9d87f927e024f1b3">更多...</a><br /></td></tr>
+<tr class="separator:a7ff2edef7309a86a9d87f927e024f1b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa3a0fdc7aad034cd33cdd5a2a0f5ee39"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html#aa3a0fdc7aad034cd33cdd5a2a0f5ee39">ForEachEntity</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *InObject, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../de/d6c/classFTrackInstancePropertyBindings.html">FTrackInstancePropertyBindings</a> &gt; PropertyBindings, typename <a class="el" href="../../d5/dc6/structTCallTraits.html">TCallTraits</a>&lt; CompositeTypes &gt;::ParamType... CompositeResults)</td></tr>
+<tr class="memdesc:aa3a0fdc7aad034cd33cdd5a2a0f5ee39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Task callback that applies a value to an object property via a slow (legacy) track instance binding Must be invoked with a task builder with the specified parameters:  <a href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html#aa3a0fdc7aad034cd33cdd5a2a0f5ee39">更多...</a><br /></td></tr>
+<tr class="separator:aa3a0fdc7aad034cd33cdd5a2a0f5ee39"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23c60b1937a17c2bada9cb3f02b1ad01"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html#a23c60b1937a17c2bada9cb3f02b1ad01">ForEachEntity</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *InObject, uint16 PropertyOffset, typename <a class="el" href="../../d5/dc6/structTCallTraits.html">TCallTraits</a>&lt; CompositeTypes &gt;::ParamType... CompositeResults)</td></tr>
+<tr class="memdesc:a23c60b1937a17c2bada9cb3f02b1ad01"><td class="mdescLeft">&#160;</td><td class="mdescRight">Task callback that applies a value to an object property via a fast pointer offset Must be invoked with a task builder with the specified parameters:  <a href="../../d3/d1a/structUE_1_1MovieScene_1_1TSetCompositePropertyValuesImpl_3_01TIntegerSequence_3_01int_00_01Indi73826a5c086c7d6ec05c1d44cbfa02e0.html#a23c60b1937a17c2bada9cb3f02b1ad01">更多...</a><br /></td></tr>
+<tr class="separator:a23c60b1937a17c2bada9cb3f02b1ad01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5a9317b148f7ee0a83137e34199b8ff5"><td class="memItemLeft" align="right" valign="top"><a id="a5a9317b148f7ee0a83137e34199b8ff5" name="a5a9317b148f7ee0a83137e34199b8ff5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>PreTask</b> ()</td></tr>
+<tr class="memdesc:a5a9317b148f7ee0a83137e34199b8ff5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run before this task executes any logic over entities and components <br /></td></tr>
+<tr class="separator:a5a9317b148f7ee0a83137e34199b8ff5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename PropertyType, typename ProjectionType, typename... CompositeTypes, int... Indices&gt;<br />
+struct UE::MovieScene::TSetCompositePropertyValuesImpl&lt; TIntegerSequence&lt; int, Indices... &gt;, PropertyType, ProjectionType, CompositeTypes... &gt;</div><p >Task implementation that combines a specific set of input components (templated as CompositeTypes) through a projection, and applies the result to an object property Three types of property are supported: Custom native accessor functions, fast pointer offset, or <a class="el" href="../../de/d6c/classFTrackInstancePropertyBindings.html" title="Manages bindings to keyed properties for a track instance.">FTrackInstancePropertyBindings</a>. </p>
+<p >Can be invoked in one of 2 ways: either with a specific property type and input components through a per-entity iteration: </p><pre class="fragment">TComponentTypeID&lt;FCustomPropertyIndex&gt; CustomProperty = ...;
+TComponentTypeID&lt;UObject*&gt; BoundObject = ...;
+
+FEntityTaskBuilder()
+.Read( BoundObject )
+.Read( CustomProperty )
+.Read( TComponentTypeID&lt;float&gt;(...) )
+.Read( TComponentTypeID&lt;float&gt;(...) )
+.Read( TComponentTypeID&lt;float&gt;(...) )
+.Dispatch_PerEntity&lt;TSetCompositePropertyValues&lt;FVector, float, float, float&gt;&gt;( ..., &amp;UKismetMathLibrary::MakeVector );
+</pre><p> Or via a combinatorial task that iterates all entities with any one of the property components: </p><pre class="fragment">TComponentTypeID&lt;uint16&gt; FastPropertyOffset = ...;
+TComponentTypeID&lt;TSharedPtr&lt;FTrackInstancePropertyBindings&gt;&gt; SlowProperty = ...;
+
+FEntityTaskBuilder()
+.Read(      BoundObject )
+.ReadOneOf( CustomProperty, FastPropertyOffset, SlowProperty )
+.Read(      TComponentTypeID&lt;float&gt;(...) )
+.Read(      TComponentTypeID&lt;float&gt;(...) )
+.Read(      TComponentTypeID&lt;float&gt;(...) )
+.Dispatch_Perllocation&lt;TSetCompositePropertyValues&lt;FVector, float, float, float&gt;&gt;( ..., &amp;UKismetMathLibrary::MakeVector );
+</pre> </div><h2 class="groupheader">成员函数说明</h2>
+<a id="a6c13d887e239e0cbb6ceb768e6be37d7" name="a6c13d887e239e0cbb6ceb768e6be37d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c13d887e239e0cbb6ceb768e6be37d7">&#9670;&#160;</a></span>ForEachAllocation() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename PropertyType , typename ProjectionType , typename... CompositeTypes, int... Indices&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UE::MovieScene::TSetCompositePropertyValuesImpl&lt; TIntegerSequence&lt; int, Indices... &gt;, PropertyType, ProjectionType, CompositeTypes... &gt;::ForEachAllocation </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../da/dfd/structUE_1_1MovieScene_1_1FEntityAllocation.html">FEntityAllocation</a> *&#160;</td>
+          <td class="paramname"><em>Allocation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TRead&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt;&#160;</td>
+          <td class="paramname"><em>BoundObjectComponents</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FThreeWayAccessor&#160;</td>
+          <td class="paramname"><em>PropertyBindingComponents</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TRead&lt; CompositeTypes &gt;...&#160;</td>
+          <td class="paramname"><em>VariadicComponents</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Task callback that applies properties for a whole allocation of entities with either an FCustomPropertyIndex, uint16 or <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr&lt;FTrackInstancePropertyBindings&gt;</a> property component Must be invoked with a task builder with the specified parameters: </p>
+<pre class="fragment">FEntityTaskBuilder()
+.Read(      TComponentTypeID&lt;UObject*&gt;(...) )
+.ReadOneOf( TComponentTypeID&lt;FCustomPropertyIndex&gt;(...), TComponentTypeID&lt;uint16&gt;(...), TComponentTypeID&lt;TSharedPtr&lt;FTrackInstancePropertyBindings&gt;&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[0  ]&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[...]&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[N-1]&gt;(...) )
+.Dispatch_PerAllocation&lt;TSetCompositePropertyValues&lt;PropertyType, CompositeTypes...&gt;&gt;(...);
+</pre> 
+</div>
+</div>
+<a id="a392c711f0ffdfb0b52a9c043b9e6f024" name="a392c711f0ffdfb0b52a9c043b9e6f024"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a392c711f0ffdfb0b52a9c043b9e6f024">&#9670;&#160;</a></span>ForEachAllocation() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename PropertyType , typename ProjectionType , typename... CompositeTypes, int... Indices&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UE::MovieScene::TSetCompositePropertyValuesImpl&lt; TIntegerSequence&lt; int, Indices... &gt;, PropertyType, ProjectionType, CompositeTypes... &gt;::ForEachAllocation </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../da/dfd/structUE_1_1MovieScene_1_1FEntityAllocation.html">FEntityAllocation</a> *&#160;</td>
+          <td class="paramname"><em>Allocation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TRead&lt; <a class="el" href="../../df/def/classUObject.html">UObject</a> * &gt;&#160;</td>
+          <td class="paramname"><em>BoundObjectComponents</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FTwoWayAccessor&#160;</td>
+          <td class="paramname"><em>PropertyBindingComponents</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TRead&lt; CompositeTypes &gt;...&#160;</td>
+          <td class="paramname"><em>VariadicComponents</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Task callback that applies properties for a whole allocation of entities with either a uint16 or <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr&lt;FTrackInstancePropertyBindings&gt;</a> property component Must be invoked with a task builder with the specified parameters: </p>
+<pre class="fragment">FEntityTaskBuilder()
+.Read(      TComponentTypeID&lt;UObject*&gt;(...) )
+.ReadOneOf( TComponentTypeID&lt;uint16&gt;(...), TComponentTypeID&lt;TSharedPtr&lt;FTrackInstancePropertyBindings&gt;&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[0  ]&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[...]&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[N-1]&gt;(...) )
+.Dispatch_PerAllocation&lt;TSetCompositePropertyValues&lt;PropertyType, CompositeTypes...&gt;&gt;(...);
+</pre> 
+</div>
+</div>
+<a id="a7ff2edef7309a86a9d87f927e024f1b3" name="a7ff2edef7309a86a9d87f927e024f1b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ff2edef7309a86a9d87f927e024f1b3">&#9670;&#160;</a></span>ForEachEntity() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename PropertyType , typename ProjectionType , typename... CompositeTypes, int... Indices&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UE::MovieScene::TSetCompositePropertyValuesImpl&lt; TIntegerSequence&lt; int, Indices... &gt;, PropertyType, ProjectionType, CompositeTypes... &gt;::ForEachEntity </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>InObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FCustomPropertyIndex&#160;</td>
+          <td class="paramname"><em>CustomPropertyIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">typename <a class="el" href="../../d5/dc6/structTCallTraits.html">TCallTraits</a>&lt; CompositeTypes &gt;::ParamType...&#160;</td>
+          <td class="paramname"><em>CompositeResults</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Task callback that applies a value to an object property via a custom native setter function Must be invoked with a task builder with the specified parameters: </p>
+<pre class="fragment">FEntityTaskBuilder()
+.Read( TComponentTypeID&lt;UObject*&gt;(...) )
+.Read( TComponentTypeID&lt;FCustomPropertyIndex&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[0  ]&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[...]&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[N-1]&gt;(...) )
+.Dispatch_PerEntity&lt;TSetCompositePropertyValues&lt;PropertyType, CompositeTypes...&gt;&gt;(..., Projection);
+</pre> 
+</div>
+</div>
+<a id="aa3a0fdc7aad034cd33cdd5a2a0f5ee39" name="aa3a0fdc7aad034cd33cdd5a2a0f5ee39"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa3a0fdc7aad034cd33cdd5a2a0f5ee39">&#9670;&#160;</a></span>ForEachEntity() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename PropertyType , typename ProjectionType , typename... CompositeTypes, int... Indices&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UE::MovieScene::TSetCompositePropertyValuesImpl&lt; TIntegerSequence&lt; int, Indices... &gt;, PropertyType, ProjectionType, CompositeTypes... &gt;::ForEachEntity </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>InObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../de/d6c/classFTrackInstancePropertyBindings.html">FTrackInstancePropertyBindings</a> &gt;&#160;</td>
+          <td class="paramname"><em>PropertyBindings</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">typename <a class="el" href="../../d5/dc6/structTCallTraits.html">TCallTraits</a>&lt; CompositeTypes &gt;::ParamType...&#160;</td>
+          <td class="paramname"><em>CompositeResults</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Task callback that applies a value to an object property via a slow (legacy) track instance binding Must be invoked with a task builder with the specified parameters: </p>
+<pre class="fragment">FEntityTaskBuilder()
+.Read( TComponentTypeID&lt;UObject*&gt;(...) )
+.Read( TComponentTypeID&lt;TSharedPtr&lt;FTrackInstancePropertyBindings&gt;&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[0  ]&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[...]&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[N-1]&gt;(...) )
+.Dispatch_PerEntity&lt;TSetCompositePropertyValues&lt;PropertyType, CompositeTypes...&gt;&gt;(...);
+</pre> 
+</div>
+</div>
+<a id="a23c60b1937a17c2bada9cb3f02b1ad01" name="a23c60b1937a17c2bada9cb3f02b1ad01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23c60b1937a17c2bada9cb3f02b1ad01">&#9670;&#160;</a></span>ForEachEntity() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename PropertyType , typename ProjectionType , typename... CompositeTypes, int... Indices&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UE::MovieScene::TSetCompositePropertyValuesImpl&lt; TIntegerSequence&lt; int, Indices... &gt;, PropertyType, ProjectionType, CompositeTypes... &gt;::ForEachEntity </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>InObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16&#160;</td>
+          <td class="paramname"><em>PropertyOffset</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">typename <a class="el" href="../../d5/dc6/structTCallTraits.html">TCallTraits</a>&lt; CompositeTypes &gt;::ParamType...&#160;</td>
+          <td class="paramname"><em>CompositeResults</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Task callback that applies a value to an object property via a fast pointer offset Must be invoked with a task builder with the specified parameters: </p>
+<pre class="fragment">FEntityTaskBuilder()
+.Read( TComponentTypeID&lt;UObject*&gt;(...) )
+.Read( TComponentTypeID&lt;uint16&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[0  ]&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[...]&gt;(...) )
+.Read( TComponentTypeID&lt;CompositeType[N-1]&gt;(...) )
+.Dispatch_PerEntity&lt;TSetCompositePropertyValues&lt;PropertyType, CompositeTypes...&gt;&gt;(...);
+</pre> 
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>MovieScenePropertySystemTypes.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

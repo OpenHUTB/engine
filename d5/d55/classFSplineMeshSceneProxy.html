@@ -1,0 +1,620 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FSplineMeshSceneProxy类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../d5/d7a/classFSplineMeshSceneProxy-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FSplineMeshSceneProxy类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Scene proxy for SplineMesh instance  
+ <a href="../../d5/d55/classFSplineMeshSceneProxy.html#details">更多...</a></p>
+
+<p><code>#include &lt;SplineMeshSceneProxy.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FSplineMeshSceneProxy 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d5/d55/classFSplineMeshSceneProxy.png" usemap="#FSplineMeshSceneProxy_map" alt=""/>
+  <map id="FSplineMeshSceneProxy_map" name="FSplineMeshSceneProxy_map">
+<area href="../../df/d69/classFStaticMeshSceneProxy.html" title="A static mesh component scene proxy." alt="FStaticMeshSceneProxy" shape="rect" coords="0,56,155,80"/>
+<area href="../../d4/de9/classFPrimitiveSceneProxy.html" title="Encapsulates the data which is mirrored to render a UPrimitiveComponent parallel to the game thread." alt="FPrimitiveSceneProxy" shape="rect" coords="0,0,155,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:acadf553afce44b76366e13ab81196fc1"><td class="memItemLeft" align="right" valign="top"><a id="acadf553afce44b76366e13ab81196fc1" name="acadf553afce44b76366e13ab81196fc1"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetMeshElement</b> (int32 LODIndex, int32 BatchIndex, int32 ElementIndex, uint8 InDepthPriorityGroup, bool bUseSelectionOutline, bool bAllowPreCulledIndices, <a class="el" href="../../d4/d3d/structFMeshBatch.html">FMeshBatch</a> &amp;OutMeshBatch) const override</td></tr>
+<tr class="memdesc:acadf553afce44b76366e13ab81196fc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets up a <a class="el" href="../../d4/d3d/structFMeshBatch.html" title="A batch of mesh elements, all with the same material and vertex buffer">FMeshBatch</a> for a specific LOD and element. <br /></td></tr>
+<tr class="separator:acadf553afce44b76366e13ab81196fc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd1545e4417a9cc3c4cea107014c4319"><td class="memItemLeft" align="right" valign="top"><a id="abd1545e4417a9cc3c4cea107014c4319" name="abd1545e4417a9cc3c4cea107014c4319"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetShadowMeshElement</b> (int32 LODIndex, int32 BatchIndex, uint8 InDepthPriorityGroup, <a class="el" href="../../d4/d3d/structFMeshBatch.html">FMeshBatch</a> &amp;OutMeshBatch, bool bDitheredLODTransition) const override</td></tr>
+<tr class="memdesc:abd1545e4417a9cc3c4cea107014c4319"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets up a shadow <a class="el" href="../../d4/d3d/structFMeshBatch.html" title="A batch of mesh elements, all with the same material and vertex buffer">FMeshBatch</a> for a specific LOD. <br /></td></tr>
+<tr class="separator:abd1545e4417a9cc3c4cea107014c4319"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16dae5dc71ccd771ada9357d9d855d1d"><td class="memItemLeft" align="right" valign="top"><a id="a16dae5dc71ccd771ada9357d9d855d1d" name="a16dae5dc71ccd771ada9357d9d855d1d"></a>
+SIZE_T&#160;</td><td class="memItemRight" valign="bottom"><b>GetTypeHash</b> () const override</td></tr>
+<tr class="memdesc:a16dae5dc71ccd771ada9357d9d855d1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a type (or subtype) specific hash for sorting purposes <br /></td></tr>
+<tr class="separator:a16dae5dc71ccd771ada9357d9d855d1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a935b193c3639eb9447f057a9d10a4608"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../dd/d6e/structFPrimitiveViewRelevance.html">FPrimitiveViewRelevance</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d55/classFSplineMeshSceneProxy.html#a935b193c3639eb9447f057a9d10a4608">GetViewRelevance</a> (const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *View) const override</td></tr>
+<tr class="memdesc:a935b193c3639eb9447f057a9d10a4608"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the relevance of this primitive's elements to the given view.  <a href="../../d5/d55/classFSplineMeshSceneProxy.html#a935b193c3639eb9447f057a9d10a4608">更多...</a><br /></td></tr>
+<tr class="separator:a935b193c3639eb9447f057a9d10a4608"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a364a8bbfc3cdd6828d023b7b132447c7"><td class="memItemLeft" align="right" valign="top"><a id="a364a8bbfc3cdd6828d023b7b132447c7" name="a364a8bbfc3cdd6828d023b7b132447c7"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetWireframeMeshElement</b> (int32 LODIndex, int32 BatchIndex, const <a class="el" href="../../d5/d6d/classFMaterialRenderProxy.html">FMaterialRenderProxy</a> *WireframeRenderProxy, uint8 InDepthPriorityGroup, bool bAllowPreCulledIndices, <a class="el" href="../../d4/d3d/structFMeshBatch.html">FMeshBatch</a> &amp;OutMeshBatch) const override</td></tr>
+<tr class="memdesc:a364a8bbfc3cdd6828d023b7b132447c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets up a wireframe <a class="el" href="../../d4/d3d/structFMeshBatch.html" title="A batch of mesh elements, all with the same material and vertex buffer">FMeshBatch</a> for a specific LOD. <br /></td></tr>
+<tr class="separator:a364a8bbfc3cdd6828d023b7b132447c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classFStaticMeshSceneProxy"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classFStaticMeshSceneProxy')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html">FStaticMeshSceneProxy</a></td></tr>
+<tr class="memitem:a6b243771acd02d33f2e441df5feaf883 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#a6b243771acd02d33f2e441df5feaf883">CanBeOccluded</a> () const override</td></tr>
+<tr class="separator:a6b243771acd02d33f2e441df5feaf883 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81e0cd13bee5efdd277dd47eecba7766 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a81e0cd13bee5efdd277dd47eecba7766" name="a81e0cd13bee5efdd277dd47eecba7766"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>CollectOccluderElements</b> (class <a class="el" href="../../db/deb/classFOccluderElementsCollector.html">FOccluderElementsCollector</a> &amp;Collector) const override</td></tr>
+<tr class="memdesc:a81e0cd13bee5efdd277dd47eecba7766 inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Collects occluder geometry for software occlusion culling <br /></td></tr>
+<tr class="separator:a81e0cd13bee5efdd277dd47eecba7766 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a44c5829f159e0d9ae63c8cd18b7f53 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#a7a44c5829f159e0d9ae63c8cd18b7f53">CreateRenderThreadResources</a> () override</td></tr>
+<tr class="memdesc:a7a44c5829f159e0d9ae63c8cd18b7f53 inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the rendering thread adds the proxy to the scene.  <a href="../../df/d69/classFStaticMeshSceneProxy.html#a7a44c5829f159e0d9ae63c8cd18b7f53">更多...</a><br /></td></tr>
+<tr class="separator:a7a44c5829f159e0d9ae63c8cd18b7f53 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37bd156d49e7442a733ff50143ef271b inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#a37bd156d49e7442a733ff50143ef271b">DestroyRenderThreadResources</a> () override</td></tr>
+<tr class="memdesc:a37bd156d49e7442a733ff50143ef271b inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the rendering thread removes the proxy from the scene.  <a href="../../df/d69/classFStaticMeshSceneProxy.html#a37bd156d49e7442a733ff50143ef271b">更多...</a><br /></td></tr>
+<tr class="separator:a37bd156d49e7442a733ff50143ef271b inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd4d96e86d79c18dc7f47fc9602d1263 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#abd4d96e86d79c18dc7f47fc9602d1263">DrawStaticElements</a> (<a class="el" href="../../db/de9/classFStaticPrimitiveDrawInterface.html">FStaticPrimitiveDrawInterface</a> *PDI) override</td></tr>
+<tr class="memdesc:abd4d96e86d79c18dc7f47fc9602d1263 inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draws the primitive's static elements.  <a href="../../df/d69/classFStaticMeshSceneProxy.html#abd4d96e86d79c18dc7f47fc9602d1263">更多...</a><br /></td></tr>
+<tr class="separator:abd4d96e86d79c18dc7f47fc9602d1263 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad001bc081737e4b61720814e1659a8bf inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="ad001bc081737e4b61720814e1659a8bf" name="ad001bc081737e4b61720814e1659a8bf"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FStaticMeshSceneProxy</b> (<a class="el" href="../../d3/d78/classUStaticMeshComponent.html">UStaticMeshComponent</a> *Component, bool bForceLODsShareStaticLighting)</td></tr>
+<tr class="memdesc:ad001bc081737e4b61720814e1659a8bf inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialization constructor. <br /></td></tr>
+<tr class="separator:ad001bc081737e4b61720814e1659a8bf inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab0e87bc996836acf0df944e986285ca1 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="ab0e87bc996836acf0df944e986285ca1" name="ab0e87bc996836acf0df944e986285ca1"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetCollisionMeshElement</b> (int32 LODIndex, int32 BatchIndex, int32 ElementIndex, uint8 InDepthPriorityGroup, const <a class="el" href="../../d5/d6d/classFMaterialRenderProxy.html">FMaterialRenderProxy</a> *RenderProxy, <a class="el" href="../../d4/d3d/structFMeshBatch.html">FMeshBatch</a> &amp;OutMeshBatch) const</td></tr>
+<tr class="memdesc:ab0e87bc996836acf0df944e986285ca1 inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets up a collision <a class="el" href="../../d4/d3d/structFMeshBatch.html" title="A batch of mesh elements, all with the same material and vertex buffer">FMeshBatch</a> for a specific LOD and element. <br /></td></tr>
+<tr class="separator:ab0e87bc996836acf0df944e986285ca1 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a059cfa44fc172df81a3afbee546ca5a8 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#a059cfa44fc172df81a3afbee546ca5a8">GetDynamicMeshElements</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> * &gt; &amp;Views, const <a class="el" href="../../d5/d09/classFSceneViewFamily.html">FSceneViewFamily</a> &amp;ViewFamily, uint32 VisibilityMap, <a class="el" href="../../d4/d24/classFMeshElementCollector.html">FMeshElementCollector</a> &amp;Collector) const override</td></tr>
+<tr class="memdesc:a059cfa44fc172df81a3afbee546ca5a8 inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gathers the primitive's dynamic mesh elements.  <a href="../../df/d69/classFStaticMeshSceneProxy.html#a059cfa44fc172df81a3afbee546ca5a8">更多...</a><br /></td></tr>
+<tr class="separator:a059cfa44fc172df81a3afbee546ca5a8 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac964dbb0310daf6c0fa32b1cd3eeaf2f inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#ac964dbb0310daf6c0fa32b1cd3eeaf2f">GetLightRelevance</a> (const <a class="el" href="../../d3/ded/classFLightSceneProxy.html">FLightSceneProxy</a> *LightSceneProxy, bool &amp;bDynamic, bool &amp;bRelevant, bool &amp;bLightMapped, bool &amp;bShadowMapped) const override</td></tr>
+<tr class="memdesc:ac964dbb0310daf6c0fa32b1cd3eeaf2f inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the relevance of this primitive's elements to the given light.  <a href="../../df/d69/classFStaticMeshSceneProxy.html#ac964dbb0310daf6c0fa32b1cd3eeaf2f">更多...</a><br /></td></tr>
+<tr class="separator:ac964dbb0310daf6c0fa32b1cd3eeaf2f inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39d99292d75b212d39e9d343d2a26f19 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a39d99292d75b212d39e9d343d2a26f19" name="a39d99292d75b212d39e9d343d2a26f19"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetLOD</b> (const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *View) const override</td></tr>
+<tr class="memdesc:a39d99292d75b212d39e9d343d2a26f19 inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the LOD that the primitive will render at for this view. <br /></td></tr>
+<tr class="separator:a39d99292d75b212d39e9d343d2a26f19 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74816cffe244345e8f42bdbc1c9653de inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a74816cffe244345e8f42bdbc1c9653de" name="a74816cffe244345e8f42bdbc1c9653de"></a>
+<a class="el" href="../../d1/d95/structFLODMask.html">FLODMask</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetLODMask</b> (const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *View) const</td></tr>
+<tr class="memdesc:a74816cffe244345e8f42bdbc1c9653de inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the LOD mask for a view, this is like the ordinary LOD but can return two values for dither fading <br /></td></tr>
+<tr class="separator:a74816cffe244345e8f42bdbc1c9653de inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a12140d699025bfd87284c1bd2aba050a inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a12140d699025bfd87284c1bd2aba050a" name="a12140d699025bfd87284c1bd2aba050a"></a>
+virtual uint32&#160;</td><td class="memItemRight" valign="bottom"><b>GetMemoryFootprint</b> (void) const override</td></tr>
+<tr class="memdesc:a12140d699025bfd87284c1bd2aba050a inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every derived class should override these functions <br /></td></tr>
+<tr class="separator:a12140d699025bfd87284c1bd2aba050a inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af3acbe960896c34c234b96f2aca49f27 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="af3acbe960896c34c234b96f2aca49f27" name="af3acbe960896c34c234b96f2aca49f27"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>GetMeshDescription</b> (int32 LODIndex, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d4/d3d/structFMeshBatch.html">FMeshBatch</a> &gt; &amp;OutMeshElements) const override</td></tr>
+<tr class="memdesc:af3acbe960896c34c234b96f2aca49f27 inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gathers a description of the mesh elements to be rendered for the given LOD index, without consideration for views. <br /></td></tr>
+<tr class="separator:af3acbe960896c34c234b96f2aca49f27 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38aa25b9a90893fdef75f46e8b490b5c inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a38aa25b9a90893fdef75f46e8b490b5c" name="a38aa25b9a90893fdef75f46e8b490b5c"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetMeshElement</b> (int32 LODIndex, int32 BatchIndex, int32 ElementIndex, uint8 InDepthPriorityGroup, bool bUseSelectionOutline, bool bAllowPreCulledIndices, <a class="el" href="../../d4/d3d/structFMeshBatch.html">FMeshBatch</a> &amp;OutMeshBatch) const</td></tr>
+<tr class="memdesc:a38aa25b9a90893fdef75f46e8b490b5c inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets up a <a class="el" href="../../d4/d3d/structFMeshBatch.html" title="A batch of mesh elements, all with the same material and vertex buffer">FMeshBatch</a> for a specific LOD and element. <br /></td></tr>
+<tr class="separator:a38aa25b9a90893fdef75f46e8b490b5c inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af22ac65a6be45db5ece7a7310b1bacd9 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="af22ac65a6be45db5ece7a7310b1bacd9" name="af22ac65a6be45db5ece7a7310b1bacd9"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetNumMeshBatches</b> () const</td></tr>
+<tr class="memdesc:af22ac65a6be45db5ece7a7310b1bacd9 inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the number of mesh batches required to represent the proxy, aside from section needs. <br /></td></tr>
+<tr class="separator:af22ac65a6be45db5ece7a7310b1bacd9 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8301217517f5b527c17de52e00ed6859 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#a8301217517f5b527c17de52e00ed6859">GetScreenSize</a> (int32 LODIndex) const</td></tr>
+<tr class="memdesc:a8301217517f5b527c17de52e00ed6859 inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the display factor for the given LOD level  <a href="../../df/d69/classFStaticMeshSceneProxy.html#a8301217517f5b527c17de52e00ed6859">更多...</a><br /></td></tr>
+<tr class="separator:a8301217517f5b527c17de52e00ed6859 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64e25b3d9c5d9989586aff0bfae6e6d8 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a64e25b3d9c5d9989586aff0bfae6e6d8" name="a64e25b3d9c5d9989586aff0bfae6e6d8"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetShadowMeshElement</b> (int32 LODIndex, int32 BatchIndex, uint8 InDepthPriorityGroup, <a class="el" href="../../d4/d3d/structFMeshBatch.html">FMeshBatch</a> &amp;OutMeshBatch, bool bDitheredLODTransition) const</td></tr>
+<tr class="memdesc:a64e25b3d9c5d9989586aff0bfae6e6d8 inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets up a shadow <a class="el" href="../../d4/d3d/structFMeshBatch.html" title="A batch of mesh elements, all with the same material and vertex buffer">FMeshBatch</a> for a specific LOD. <br /></td></tr>
+<tr class="separator:a64e25b3d9c5d9989586aff0bfae6e6d8 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad293ff75d25376f986722c4ec2b2d32b inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="ad293ff75d25376f986722c4ec2b2d32b" name="ad293ff75d25376f986722c4ec2b2d32b"></a>
+SIZE_T&#160;</td><td class="memItemRight" valign="bottom"><b>GetTypeHash</b> () const override</td></tr>
+<tr class="memdesc:ad293ff75d25376f986722c4ec2b2d32b inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a type (or subtype) specific hash for sorting purposes <br /></td></tr>
+<tr class="separator:ad293ff75d25376f986722c4ec2b2d32b inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af45c38f85a9d99edb19de379fa1d382d inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../dd/d6e/structFPrimitiveViewRelevance.html">FPrimitiveViewRelevance</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#af45c38f85a9d99edb19de379fa1d382d">GetViewRelevance</a> (const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *View) const override</td></tr>
+<tr class="memdesc:af45c38f85a9d99edb19de379fa1d382d inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the relevance of this primitive's elements to the given view.  <a href="../../df/d69/classFStaticMeshSceneProxy.html#af45c38f85a9d99edb19de379fa1d382d">更多...</a><br /></td></tr>
+<tr class="separator:af45c38f85a9d99edb19de379fa1d382d inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9774a33b9ef1864d97cd2863c25809c5 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a9774a33b9ef1864d97cd2863c25809c5" name="a9774a33b9ef1864d97cd2863c25809c5"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetWireframeMeshElement</b> (int32 LODIndex, int32 BatchIndex, const <a class="el" href="../../d5/d6d/classFMaterialRenderProxy.html">FMaterialRenderProxy</a> *WireframeRenderProxy, uint8 InDepthPriorityGroup, bool bAllowPreCulledIndices, <a class="el" href="../../d4/d3d/structFMeshBatch.html">FMeshBatch</a> &amp;OutMeshBatch) const</td></tr>
+<tr class="memdesc:a9774a33b9ef1864d97cd2863c25809c5 inherit pub_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets up a wireframe <a class="el" href="../../d4/d3d/structFMeshBatch.html" title="A batch of mesh elements, all with the same material and vertex buffer">FMeshBatch</a> for a specific LOD. <br /></td></tr>
+<tr class="separator:a9774a33b9ef1864d97cd2863c25809c5 inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad2db301f915d67e9961fa940f1c2bcbd inherit pub_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#ad2db301f915d67e9961fa940f1c2bcbd">IsUsingDistanceCullFade</a> () const override</td></tr>
+<tr class="separator:ad2db301f915d67e9961fa940f1c2bcbd inherit pub_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classFPrimitiveSceneProxy"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classFPrimitiveSceneProxy')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html">FPrimitiveSceneProxy</a></td></tr>
+<tr class="memitem:a127349448227acba7e753e48a74accdf inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a127349448227acba7e753e48a74accdf">AcceptOcclusionResults</a> (const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *View, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; bool &gt; *Results, int32 ResultsStart, int32 NumResults)</td></tr>
+<tr class="memdesc:a127349448227acba7e753e48a74accdf inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives the primitive the results of sub-occlusion-queries  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a127349448227acba7e753e48a74accdf">更多...</a><br /></td></tr>
+<tr class="separator:a127349448227acba7e753e48a74accdf inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4a8e277d1e51fdb4f579fbaf2023055 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#af4a8e277d1e51fdb4f579fbaf2023055">ApplyLateUpdateTransform</a> (const <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a> &amp;LateUpdateTransform)</td></tr>
+<tr class="memdesc:af4a8e277d1e51fdb4f579fbaf2023055 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies a "late in the frame" adjustment to the proxy's existing transform  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#af4a8e277d1e51fdb4f579fbaf2023055">更多...</a><br /></td></tr>
+<tr class="separator:af4a8e277d1e51fdb4f579fbaf2023055 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75904e53443b93a3cb9586b58f32bc68 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a75904e53443b93a3cb9586b58f32bc68">ApplyWorldOffset</a> (<a class="el" href="../../d9/d59/structFVector.html">FVector</a> InOffset)</td></tr>
+<tr class="memdesc:a75904e53443b93a3cb9586b58f32bc68 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shifts primitive position and all relevant data by an arbitrary delta.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a75904e53443b93a3cb9586b58f32bc68">更多...</a><br /></td></tr>
+<tr class="separator:a75904e53443b93a3cb9586b58f32bc68 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a189135c892230fb9e23a511690e80754 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a189135c892230fb9e23a511690e80754">CanBeOccluded</a> () const</td></tr>
+<tr class="separator:a189135c892230fb9e23a511690e80754 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81faf59af62af10f6bfbe263a6aee15c inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a81faf59af62af10f6bfbe263a6aee15c" name="a81faf59af62af10f6bfbe263a6aee15c"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>CollectOccluderElements</b> (class <a class="el" href="../../db/deb/classFOccluderElementsCollector.html">FOccluderElementsCollector</a> &amp;Collector) const</td></tr>
+<tr class="memdesc:a81faf59af62af10f6bfbe263a6aee15c inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Collects occluder geometry for software occlusion culling <br /></td></tr>
+<tr class="separator:a81faf59af62af10f6bfbe263a6aee15c inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8c568cb209d7c6f2a75d8fafa4c6cb1b inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API <a class="el" href="../../df/dfa/classHHitProxy.html">HHitProxy</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a8c568cb209d7c6f2a75d8fafa4c6cb1b">CreateHitProxies</a> (<a class="el" href="../../d9/d6d/classUPrimitiveComponent.html">UPrimitiveComponent</a> *Component, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../da/da2/classTRefCountPtr.html">TRefCountPtr</a>&lt; <a class="el" href="../../df/dfa/classHHitProxy.html">HHitProxy</a> &gt; &gt; &amp;OutHitProxies)</td></tr>
+<tr class="memdesc:a8c568cb209d7c6f2a75d8fafa4c6cb1b inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates the hit proxies are used when DrawDynamicElements is called.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a8c568cb209d7c6f2a75d8fafa4c6cb1b">更多...</a><br /></td></tr>
+<tr class="separator:a8c568cb209d7c6f2a75d8fafa4c6cb1b inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acee540a2cdc764016daa2c26626f9fe7 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#acee540a2cdc764016daa2c26626f9fe7">CreateRenderThreadResources</a> ()</td></tr>
+<tr class="memdesc:acee540a2cdc764016daa2c26626f9fe7 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the rendering thread adds the proxy to the scene.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#acee540a2cdc764016daa2c26626f9fe7">更多...</a><br /></td></tr>
+<tr class="separator:acee540a2cdc764016daa2c26626f9fe7 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab317767883461449ced15bc6cd534f48 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#ab317767883461449ced15bc6cd534f48">DestroyRenderThreadResources</a> ()</td></tr>
+<tr class="memdesc:ab317767883461449ced15bc6cd534f48 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the rendering thread removes the proxy from the scene.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#ab317767883461449ced15bc6cd534f48">更多...</a><br /></td></tr>
+<tr class="separator:ab317767883461449ced15bc6cd534f48 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a34fb3e121af23563afdaf98945b88ce9 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a34fb3e121af23563afdaf98945b88ce9">DrawStaticElements</a> (<a class="el" href="../../db/de9/classFStaticPrimitiveDrawInterface.html">FStaticPrimitiveDrawInterface</a> *PDI)</td></tr>
+<tr class="memdesc:a34fb3e121af23563afdaf98945b88ce9 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draws the primitive's static elements.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a34fb3e121af23563afdaf98945b88ce9">更多...</a><br /></td></tr>
+<tr class="separator:a34fb3e121af23563afdaf98945b88ce9 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f26dcb1c4cc87e529ed4ce8d6c4e330 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a6f26dcb1c4cc87e529ed4ce8d6c4e330" name="a6f26dcb1c4cc87e529ed4ce8d6c4e330"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>DrawsVelocity</b> () const</td></tr>
+<tr class="memdesc:a6f26dcb1c4cc87e529ed4ce8d6c4e330 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether draws velocity in base pass. <br /></td></tr>
+<tr class="separator:a6f26dcb1c4cc87e529ed4ce8d6c4e330 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8892487e28cb07b794bd1250c089f125 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a8892487e28cb07b794bd1250c089f125" name="a8892487e28cb07b794bd1250c089f125"></a>
+ENGINE_API&#160;</td><td class="memItemRight" valign="bottom"><b>FPrimitiveSceneProxy</b> (const <a class="el" href="../../d9/d6d/classUPrimitiveComponent.html">UPrimitiveComponent</a> *InComponent, <a class="el" href="../../d0/d53/classFName.html">FName</a> ResourceName=NAME_None)</td></tr>
+<tr class="memdesc:a8892487e28cb07b794bd1250c089f125 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialization constructor. <br /></td></tr>
+<tr class="separator:a8892487e28cb07b794bd1250c089f125 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9bc448cf4277716b5b19fa0fa7c8c288 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a9bc448cf4277716b5b19fa0fa7c8c288" name="a9bc448cf4277716b5b19fa0fa7c8c288"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>GatherSimpleLights</b> (const <a class="el" href="../../d5/d09/classFSceneViewFamily.html">FSceneViewFamily</a> &amp;ViewFamily, <a class="el" href="../../db/d44/classFSimpleLightArray.html">FSimpleLightArray</a> &amp;OutParticleLights) const</td></tr>
+<tr class="memdesc:a9bc448cf4277716b5b19fa0fa7c8c288 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback from the renderer to gather simple lights that this proxy wants renderered. <br /></td></tr>
+<tr class="separator:a9bc448cf4277716b5b19fa0fa7c8c288 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8ff5188968bd857c2582538626cbae11 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d6/d1d/structFBoxSphereBounds.html">FBoxSphereBounds</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a8ff5188968bd857c2582538626cbae11">GetCustomOcclusionBounds</a> () const</td></tr>
+<tr class="memdesc:a8ff5188968bd857c2582538626cbae11 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the custom occlusion bounds for this scene proxy.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a8ff5188968bd857c2582538626cbae11">更多...</a><br /></td></tr>
+<tr class="separator:a8ff5188968bd857c2582538626cbae11 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2715ec0b0164302670044db7e57c9e1c inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">ENGINE_API const <a class="el" href="../../df/d46/structFCustomPrimitiveData.html">FCustomPrimitiveData</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a2715ec0b0164302670044db7e57c9e1c">GetCustomPrimitiveData</a> () const</td></tr>
+<tr class="memdesc:a2715ec0b0164302670044db7e57c9e1c inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the custom primitive data for this scene proxy.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a2715ec0b0164302670044db7e57c9e1c">更多...</a><br /></td></tr>
+<tr class="separator:a2715ec0b0164302670044db7e57c9e1c inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb49d4a8effc28df7810739ef842e427 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#afb49d4a8effc28df7810739ef842e427">GetDepthPriorityGroup</a> (const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *View) const</td></tr>
+<tr class="memdesc:afb49d4a8effc28df7810739ef842e427 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the DPG to render the primitive in for the given view.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#afb49d4a8effc28df7810739ef842e427">更多...</a><br /></td></tr>
+<tr class="separator:afb49d4a8effc28df7810739ef842e427 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a80d761e92a9c76e540e6801c6d551fd4 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a80d761e92a9c76e540e6801c6d551fd4">GetDynamicMeshElements</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> * &gt; &amp;Views, const <a class="el" href="../../d5/d09/classFSceneViewFamily.html">FSceneViewFamily</a> &amp;ViewFamily, uint32 VisibilityMap, class <a class="el" href="../../d4/d24/classFMeshElementCollector.html">FMeshElementCollector</a> &amp;Collector) const</td></tr>
+<tr class="memdesc:a80d761e92a9c76e540e6801c6d551fd4 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gathers the primitive's dynamic mesh elements.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a80d761e92a9c76e540e6801c6d551fd4">更多...</a><br /></td></tr>
+<tr class="separator:a80d761e92a9c76e540e6801c6d551fd4 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9308692f5c7887b93d33f14d2bacf0fa inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a9308692f5c7887b93d33f14d2bacf0fa">GetLightMapResolution</a> () const</td></tr>
+<tr class="memdesc:a9308692f5c7887b93d33f14d2bacf0fa inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the lightmap resolution for this primitive.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a9308692f5c7887b93d33f14d2bacf0fa">更多...</a><br /></td></tr>
+<tr class="separator:a9308692f5c7887b93d33f14d2bacf0fa inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac05d5f9cb407eb8ee062ce3427dbbdec inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#ac05d5f9cb407eb8ee062ce3427dbbdec">GetLightRelevance</a> (const <a class="el" href="../../d3/ded/classFLightSceneProxy.html">FLightSceneProxy</a> *LightSceneProxy, bool &amp;bDynamic, bool &amp;bRelevant, bool &amp;bLightMapped, bool &amp;bShadowMapped) const</td></tr>
+<tr class="memdesc:ac05d5f9cb407eb8ee062ce3427dbbdec inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the relevance of this primitive's elements to the given light.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#ac05d5f9cb407eb8ee062ce3427dbbdec">更多...</a><br /></td></tr>
+<tr class="separator:ac05d5f9cb407eb8ee062ce3427dbbdec inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8606f742d44745406dfcd5f909e32c5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="aa8606f742d44745406dfcd5f909e32c5" name="aa8606f742d44745406dfcd5f909e32c5"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetLOD</b> (const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *View) const</td></tr>
+<tr class="memdesc:aa8606f742d44745406dfcd5f909e32c5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the LOD that the primitive will render at for this view. <br /></td></tr>
+<tr class="separator:aa8606f742d44745406dfcd5f909e32c5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9cfc7569880ccd0dc28d3dcbdce11209 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a9cfc7569880ccd0dc28d3dcbdce11209" name="a9cfc7569880ccd0dc28d3dcbdce11209"></a>
+virtual uint32&#160;</td><td class="memItemRight" valign="bottom"><b>GetMemoryFootprint</b> (void) const =0</td></tr>
+<tr class="memdesc:a9cfc7569880ccd0dc28d3dcbdce11209 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every derived class should override these functions <br /></td></tr>
+<tr class="separator:a9cfc7569880ccd0dc28d3dcbdce11209 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae2893ee68be35f83f4fecbd032fac64a inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="ae2893ee68be35f83f4fecbd032fac64a" name="ae2893ee68be35f83f4fecbd032fac64a"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>GetMeshDescription</b> (int32 LODIndex, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d4/d3d/structFMeshBatch.html">FMeshBatch</a> &gt; &amp;OutMeshElements) const</td></tr>
+<tr class="memdesc:ae2893ee68be35f83f4fecbd032fac64a inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gathers a description of the mesh elements to be rendered for the given LOD index, without consideration for views. <br /></td></tr>
+<tr class="separator:ae2893ee68be35f83f4fecbd032fac64a inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a807d9c69deac0f2fccf7c37057e8d85f inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d6/d1d/structFBoxSphereBounds.html">FBoxSphereBounds</a> &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a807d9c69deac0f2fccf7c37057e8d85f">GetOcclusionQueries</a> (const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *View) const</td></tr>
+<tr class="memdesc:a807d9c69deac0f2fccf7c37057e8d85f inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the boxes for sub occlusion queries  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a807d9c69deac0f2fccf7c37057e8d85f">更多...</a><br /></td></tr>
+<tr class="separator:a807d9c69deac0f2fccf7c37057e8d85f inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe6c323a1ca497f847609bf675f244ee inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="afe6c323a1ca497f847609bf675f244ee" name="afe6c323a1ca497f847609bf675f244ee"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>GetShadowShapes</b> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../da/d80/structFCapsuleShape.html">FCapsuleShape</a> &gt; &amp;CapsuleShapes) const</td></tr>
+<tr class="memdesc:afe6c323a1ca497f847609bf675f244ee inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gathers shadow shapes from this proxy. <br /></td></tr>
+<tr class="separator:afe6c323a1ca497f847609bf675f244ee inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b4a028b6ca91c63405e44edb7530344 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a1b4a028b6ca91c63405e44edb7530344">GetStaticDepthPriorityGroup</a> () const</td></tr>
+<tr class="memdesc:a1b4a028b6ca91c63405e44edb7530344 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the DPG to render the primitive in regardless of view.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a1b4a028b6ca91c63405e44edb7530344">更多...</a><br /></td></tr>
+<tr class="separator:a1b4a028b6ca91c63405e44edb7530344 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d16feb702d15e752d7b9d8214927ffe inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a9d16feb702d15e752d7b9d8214927ffe" name="a9d16feb702d15e752d7b9d8214927ffe"></a>
+virtual ENGINE_API SIZE_T&#160;</td><td class="memItemRight" valign="bottom"><b>GetTypeHash</b> () const =0</td></tr>
+<tr class="memdesc:a9d16feb702d15e752d7b9d8214927ffe inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a type (or subtype) specific hash for sorting purposes <br /></td></tr>
+<tr class="separator:a9d16feb702d15e752d7b9d8214927ffe inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa64011e29ee016eeb9eb8d1a5ca94b9 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API <a class="el" href="../../dd/d6e/structFPrimitiveViewRelevance.html">FPrimitiveViewRelevance</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#aaa64011e29ee016eeb9eb8d1a5ca94b9">GetViewRelevance</a> (const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *View) const</td></tr>
+<tr class="memdesc:aaa64011e29ee016eeb9eb8d1a5ca94b9 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the relevance of this primitive's elements to the given view.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#aaa64011e29ee016eeb9eb8d1a5ca94b9">更多...</a><br /></td></tr>
+<tr class="separator:aaa64011e29ee016eeb9eb8d1a5ca94b9 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8c6cd9e064337e6ada469b416d2e8a6 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#ad8c6cd9e064337e6ada469b416d2e8a6">HasCustomOcclusionBounds</a> () const</td></tr>
+<tr class="memdesc:ad8c6cd9e064337e6ada469b416d2e8a6 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether the proxy utilizes custom occlusion bounds or not  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#ad8c6cd9e064337e6ada469b416d2e8a6">更多...</a><br /></td></tr>
+<tr class="separator:ad8c6cd9e064337e6ada469b416d2e8a6 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ae64ac0b405a86d365aa560d77308cb inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a6ae64ac0b405a86d365aa560d77308cb">HasSubprimitiveOcclusionQueries</a> () const</td></tr>
+<tr class="separator:a6ae64ac0b405a86d365aa560d77308cb inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee5919ef03311f384af089dc72143b2c inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#aee5919ef03311f384af089dc72143b2c">IsDetailMesh</a> () const</td></tr>
+<tr class="memdesc:aee5919ef03311f384af089dc72143b2c inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether this proxy should be considered a "detail mesh".  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#aee5919ef03311f384af089dc72143b2c">更多...</a><br /></td></tr>
+<tr class="separator:aee5919ef03311f384af089dc72143b2c inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87103610ef4ed1ab267bea7b0a243ebc inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a87103610ef4ed1ab267bea7b0a243ebc" name="a87103610ef4ed1ab267bea7b0a243ebc"></a>
+virtual ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsDrawnInGame</b> () const</td></tr>
+<tr class="memdesc:a87103610ef4ed1ab267bea7b0a243ebc inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tell us if this proxy is drawn in game. <br /></td></tr>
+<tr class="separator:a87103610ef4ed1ab267bea7b0a243ebc inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a727d1621ecdc96c6021daf388574807c inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a727d1621ecdc96c6021daf388574807c">IsShadowCast</a> (const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *View) const</td></tr>
+<tr class="separator:a727d1621ecdc96c6021daf388574807c inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a187c8563fa7d7680c461ba1d7d6c8ac2 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a187c8563fa7d7680c461ba1d7d6c8ac2">IsShown</a> (const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *View) const</td></tr>
+<tr class="separator:a187c8563fa7d7680c461ba1d7d6c8ac2 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8f22aaa0975e7622e0a9ed7d67a37baa inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a8f22aaa0975e7622e0a9ed7d67a37baa">IsUsingDistanceCullFade</a> () const</td></tr>
+<tr class="separator:a8f22aaa0975e7622e0a9ed7d67a37baa inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97ae71532e90f8293da86ac1daac48cd inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a97ae71532e90f8293da86ac1daac48cd">OnDetachLight</a> (const FLightSceneInfo *Light)</td></tr>
+<tr class="memdesc:a97ae71532e90f8293da86ac1daac48cd inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the rendering thread to notify the proxy when a light is no longer associated with the proxy, so that it can clean up any cached resources.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a97ae71532e90f8293da86ac1daac48cd">更多...</a><br /></td></tr>
+<tr class="separator:a97ae71532e90f8293da86ac1daac48cd inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4c56734f60477eb6100e10744c4bed1 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#ad4c56734f60477eb6100e10744c4bed1">OnLevelAddedToWorld</a> ()</td></tr>
+<tr class="memdesc:ad4c56734f60477eb6100e10744c4bed1 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to notify the proxy that the level has been fully added to the world and the primitive will now be rendered.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#ad4c56734f60477eb6100e10744c4bed1">更多...</a><br /></td></tr>
+<tr class="separator:ad4c56734f60477eb6100e10744c4bed1 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe38e8da091389e353ab0ca78f5e1427 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#afe38e8da091389e353ab0ca78f5e1427">OnTransformChanged</a> ()</td></tr>
+<tr class="memdesc:afe38e8da091389e353ab0ca78f5e1427 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to notify the proxy when its transform has been updated.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#afe38e8da091389e353ab0ca78f5e1427">更多...</a><br /></td></tr>
+<tr class="separator:afe38e8da091389e353ab0ca78f5e1427 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e4e13b53354891d853f3aa1f1fe817c inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a0e4e13b53354891d853f3aa1f1fe817c" name="a0e4e13b53354891d853f3aa1f1fe817c"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>RenderBounds</b> (<a class="el" href="../../dc/d38/classFPrimitiveDrawInterface.html">FPrimitiveDrawInterface</a> *PDI, const <a class="el" href="../../dd/dcc/structFEngineShowFlags.html">FEngineShowFlags</a> &amp;EngineShowFlags, const <a class="el" href="../../d6/d1d/structFBoxSphereBounds.html">FBoxSphereBounds</a> &amp;Bounds, bool bRenderInEditor) const</td></tr>
+<tr class="memdesc:a0e4e13b53354891d853f3aa1f1fe817c inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper for components that want to render bounds. <br /></td></tr>
+<tr class="separator:a0e4e13b53354891d853f3aa1f1fe817c inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade338ed744f0384806eb50e4671a0738 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#ade338ed744f0384806eb50e4671a0738">SetCollisionEnabled_GameThread</a> (const bool bNewEnabled)</td></tr>
+<tr class="memdesc:ade338ed744f0384806eb50e4671a0738 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the collision flag on the scene proxy to enable/disable collision drawing  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#ade338ed744f0384806eb50e4671a0738">更多...</a><br /></td></tr>
+<tr class="separator:ade338ed744f0384806eb50e4671a0738 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7271d26996390a932a74ede402334cc4 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a7271d26996390a932a74ede402334cc4">SetCollisionEnabled_RenderThread</a> (const bool bNewEnabled)</td></tr>
+<tr class="memdesc:a7271d26996390a932a74ede402334cc4 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the collision flag on the scene proxy to enable/disable collision drawing (RENDER THREAD)  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a7271d26996390a932a74ede402334cc4">更多...</a><br /></td></tr>
+<tr class="separator:a7271d26996390a932a74ede402334cc4 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31cdd2feb71c46c2d55814d70613eb63 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a31cdd2feb71c46c2d55814d70613eb63">SetCustomDepthEnabled_GameThread</a> (const bool bInRenderCustomDepth)</td></tr>
+<tr class="memdesc:a31cdd2feb71c46c2d55814d70613eb63 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the custom depth enabled flag  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a31cdd2feb71c46c2d55814d70613eb63">更多...</a><br /></td></tr>
+<tr class="separator:a31cdd2feb71c46c2d55814d70613eb63 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa2d47722bc4ad8fa3865ac661e373f81 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#aa2d47722bc4ad8fa3865ac661e373f81">SetCustomDepthEnabled_RenderThread</a> (const bool bInRenderCustomDepth)</td></tr>
+<tr class="memdesc:aa2d47722bc4ad8fa3865ac661e373f81 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the custom depth enabled flag (RENDER THREAD)  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#aa2d47722bc4ad8fa3865ac661e373f81">更多...</a><br /></td></tr>
+<tr class="separator:aa2d47722bc4ad8fa3865ac661e373f81 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aed217e65c6bd3ce58bbcedf6bbc51171 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#aed217e65c6bd3ce58bbcedf6bbc51171">SetCustomDepthStencilValue_GameThread</a> (const int32 InCustomDepthStencilValue)</td></tr>
+<tr class="memdesc:aed217e65c6bd3ce58bbcedf6bbc51171 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the custom depth stencil value  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#aed217e65c6bd3ce58bbcedf6bbc51171">更多...</a><br /></td></tr>
+<tr class="separator:aed217e65c6bd3ce58bbcedf6bbc51171 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aff62a3b659d0f8a736ede086b678a502 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#aff62a3b659d0f8a736ede086b678a502">SetCustomDepthStencilValue_RenderThread</a> (const int32 InCustomDepthStencilValue)</td></tr>
+<tr class="memdesc:aff62a3b659d0f8a736ede086b678a502 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the custom depth stencil value (RENDER THREAD)  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#aff62a3b659d0f8a736ede086b678a502">更多...</a><br /></td></tr>
+<tr class="separator:aff62a3b659d0f8a736ede086b678a502 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a399ea25e14c689dbd9283f42d7a2faf5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">virtual ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a399ea25e14c689dbd9283f42d7a2faf5">SetDebugMassData</a> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FDebugMassData &gt; &amp;InDebugMassData)</td></tr>
+<tr class="memdesc:a399ea25e14c689dbd9283f42d7a2faf5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the primitive proxy's mass space to component space.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a399ea25e14c689dbd9283f42d7a2faf5">更多...</a><br /></td></tr>
+<tr class="separator:a399ea25e14c689dbd9283f42d7a2faf5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a913f0a01666d11c781af454bdb127cf5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a913f0a01666d11c781af454bdb127cf5" name="a913f0a01666d11c781af454bdb127cf5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetHiddenEdViews_GameThread</b> (uint64 InHiddenEditorViews)</td></tr>
+<tr class="memdesc:a913f0a01666d11c781af454bdb127cf5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the hidden editor view visibility map on the game thread which just enqueues a command on the render thread <br /></td></tr>
+<tr class="separator:a913f0a01666d11c781af454bdb127cf5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89b69ec5ce7837d09a219709ce93ab50 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a89b69ec5ce7837d09a219709ce93ab50">SetHovered_GameThread</a> (const bool bInHovered)</td></tr>
+<tr class="memdesc:a89b69ec5ce7837d09a219709ce93ab50 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates hover state for the primitive proxy.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a89b69ec5ce7837d09a219709ce93ab50">更多...</a><br /></td></tr>
+<tr class="separator:a89b69ec5ce7837d09a219709ce93ab50 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1ce9f1f59c6106138ae4cb392040fe5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="ab1ce9f1f59c6106138ae4cb392040fe5" name="ab1ce9f1f59c6106138ae4cb392040fe5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetLightingChannels_GameThread</b> (<a class="el" href="../../d0/d04/structFLightingChannels.html">FLightingChannels</a> LightingChannels)</td></tr>
+<tr class="memdesc:ab1ce9f1f59c6106138ae4cb392040fe5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the lighting channels for the primitive proxy. <br /></td></tr>
+<tr class="separator:ab1ce9f1f59c6106138ae4cb392040fe5 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d1f944c3d48c97b82a240f32c9559e4 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a0d1f944c3d48c97b82a240f32c9559e4">SetSelection_GameThread</a> (const bool bInParentSelected, const bool bInIndividuallySelected=false)</td></tr>
+<tr class="memdesc:a0d1f944c3d48c97b82a240f32c9559e4 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates selection for the primitive proxy.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a0d1f944c3d48c97b82a240f32c9559e4">更多...</a><br /></td></tr>
+<tr class="separator:a0d1f944c3d48c97b82a240f32c9559e4 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa7caa26a1975db16aeefe8c9cd8c2dac inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="aa7caa26a1975db16aeefe8c9cd8c2dac" name="aa7caa26a1975db16aeefe8c9cd8c2dac"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateUniformBuffer</b> ()</td></tr>
+<tr class="memdesc:aa7caa26a1975db16aeefe8c9cd8c2dac inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the primitive proxy's uniform buffer. <br /></td></tr>
+<tr class="separator:aa7caa26a1975db16aeefe8c9cd8c2dac inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaca1df72a721fa35c05073a4f233513e inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="aaca1df72a721fa35c05073a4f233513e" name="aaca1df72a721fa35c05073a4f233513e"></a>
+ENGINE_API bool&#160;</td><td class="memItemRight" valign="bottom"><b>VerifyUsedMaterial</b> (const class <a class="el" href="../../d5/d6d/classFMaterialRenderProxy.html">FMaterialRenderProxy</a> *MaterialRenderProxy) const</td></tr>
+<tr class="memdesc:aaca1df72a721fa35c05073a4f233513e inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifies that a material used for rendering was present in the component's GetUsedMaterials list. <br /></td></tr>
+<tr class="separator:aaca1df72a721fa35c05073a4f233513e inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab40050a3e7c68d28af6869a73a76e219 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="ab40050a3e7c68d28af6869a73a76e219" name="ab40050a3e7c68d28af6869a73a76e219"></a>
+virtual ENGINE_API&#160;</td><td class="memItemRight" valign="bottom"><b>~FPrimitiveSceneProxy</b> ()</td></tr>
+<tr class="memdesc:ab40050a3e7c68d28af6869a73a76e219 inherit pub_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:ab40050a3e7c68d28af6869a73a76e219 inherit pub_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:a9592a59283a3adb1f4325021a3f9279b"><td class="memItemLeft" align="right" valign="top"><a id="a9592a59283a3adb1f4325021a3f9279b" name="a9592a59283a3adb1f4325021a3f9279b"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>bSmoothInterpRollScale</b></td></tr>
+<tr class="memdesc:a9592a59283a3adb1f4325021a3f9279b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Smoothly (cubic) interpolate the Roll and Scale params over spline. <br /></td></tr>
+<tr class="separator:a9592a59283a3adb1f4325021a3f9279b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2bae58882cbd423bf48b6f3f673154a9"><td class="memItemLeft" align="right" valign="top"><a id="a2bae58882cbd423bf48b6f3f673154a9" name="a2bae58882cbd423bf48b6f3f673154a9"></a>
+ESplineMeshAxis::Type&#160;</td><td class="memItemRight" valign="bottom"><b>ForwardAxis</b></td></tr>
+<tr class="memdesc:a2bae58882cbd423bf48b6f3f673154a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Chooses the forward axis for the spline mesh orientation <br /></td></tr>
+<tr class="separator:a2bae58882cbd423bf48b6f3f673154a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a501b799b99f06ad51632a0987026ef5b"><td class="memItemLeft" align="right" valign="top"><a id="a501b799b99f06ad51632a0987026ef5b" name="a501b799b99f06ad51632a0987026ef5b"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>SplineMeshMinZ</b></td></tr>
+<tr class="memdesc:a501b799b99f06ad51632a0987026ef5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Minimum Z value of the entire mesh <br /></td></tr>
+<tr class="separator:a501b799b99f06ad51632a0987026ef5b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29d1122ced9c41da8f524af4990b46da"><td class="memItemLeft" align="right" valign="top"><a id="a29d1122ced9c41da8f524af4990b46da" name="a29d1122ced9c41da8f524af4990b46da"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>SplineMeshScaleZ</b></td></tr>
+<tr class="memdesc:a29d1122ced9c41da8f524af4990b46da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Range of Z values over entire mesh <br /></td></tr>
+<tr class="separator:a29d1122ced9c41da8f524af4990b46da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab462ba1734405024baa1d3ac5f9c43f3"><td class="memItemLeft" align="right" valign="top"><a id="ab462ba1734405024baa1d3ac5f9c43f3" name="ab462ba1734405024baa1d3ac5f9c43f3"></a>
+<a class="el" href="../../d5/def/structFSplineMeshParams.html">FSplineMeshParams</a>&#160;</td><td class="memItemRight" valign="bottom"><b>SplineParams</b></td></tr>
+<tr class="memdesc:ab462ba1734405024baa1d3ac5f9c43f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parameters that define the spline, used to deform mesh <br /></td></tr>
+<tr class="separator:ab462ba1734405024baa1d3ac5f9c43f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e95572f89e0d0512671c454ae1c99b3"><td class="memItemLeft" align="right" valign="top"><a id="a0e95572f89e0d0512671c454ae1c99b3" name="a0e95572f89e0d0512671c454ae1c99b3"></a>
+<a class="el" href="../../d9/d59/structFVector.html">FVector</a>&#160;</td><td class="memItemRight" valign="bottom"><b>SplineUpDir</b></td></tr>
+<tr class="memdesc:a0e95572f89e0d0512671c454ae1c99b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Axis (in component space) that is used to determine X axis for co-ordinates along spline <br /></td></tr>
+<tr class="separator:a0e95572f89e0d0512671c454ae1c99b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+额外继承的成员函数</h2></td></tr>
+<tr class="inherit_header pub_types_classFPrimitiveSceneProxy"><td colspan="2" onclick="javascript:toggleInherit('pub_types_classFPrimitiveSceneProxy')"><img src="../../closed.png" alt="-"/>&#160;Public 类型 继承自 <a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html">FPrimitiveSceneProxy</a></td></tr>
+<tr class="memitem:a2a006a169dd7fda5c1993eb30b811273 inherit pub_types_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">typedef <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; class <a class="el" href="../../d7/d89/classFLightCacheInterface.html">FLightCacheInterface</a> *, <a class="el" href="../../dc/d4f/classTInlineAllocator.html">TInlineAllocator</a>&lt; 8 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a2a006a169dd7fda5c1993eb30b811273">FLCIArray</a></td></tr>
+<tr class="memdesc:a2a006a169dd7fda5c1993eb30b811273 inherit pub_types_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the list of LCIs.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a2a006a169dd7fda5c1993eb30b811273">更多...</a><br /></td></tr>
+<tr class="separator:a2a006a169dd7fda5c1993eb30b811273 inherit pub_types_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_static_methods_classFPrimitiveSceneProxy"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classFPrimitiveSceneProxy')"><img src="../../closed.png" alt="-"/>&#160;静态 Public 成员函数 继承自 <a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html">FPrimitiveSceneProxy</a></td></tr>
+<tr class="memitem:a9c73734f8a6c32aafda306dcb62aee0c inherit pub_static_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">static ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a9c73734f8a6c32aafda306dcb62aee0c">DrawArc</a> (<a class="el" href="../../dc/d38/classFPrimitiveDrawInterface.html">FPrimitiveDrawInterface</a> *PDI, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;Start, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;End, const float Height, const uint32 Segments, const <a class="el" href="../../d5/dd9/structFLinearColor.html">FLinearColor</a> &amp;Color, uint8 DepthPriorityGroup, const float Thickness=0.0f, const bool bScreenSpace=false)</td></tr>
+<tr class="memdesc:a9c73734f8a6c32aafda306dcb62aee0c inherit pub_static_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drawing helper.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a9c73734f8a6c32aafda306dcb62aee0c">更多...</a><br /></td></tr>
+<tr class="separator:a9c73734f8a6c32aafda306dcb62aee0c inherit pub_static_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_methods_classFStaticMeshSceneProxy"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classFStaticMeshSceneProxy')"><img src="../../closed.png" alt="-"/>&#160;Protected 成员函数 继承自 <a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html">FStaticMeshSceneProxy</a></td></tr>
+<tr class="memitem:a2507f7d0956fdf70fa768c795fc0a3c6 inherit pro_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a2507f7d0956fdf70fa768c795fc0a3c6" name="a2507f7d0956fdf70fa768c795fc0a3c6"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>GetCurrentFirstLODIdx_Internal</b> () const</td></tr>
+<tr class="memdesc:a2507f7d0956fdf70fa768c795fc0a3c6 inherit pro_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Only call on render thread timeline <br /></td></tr>
+<tr class="separator:a2507f7d0956fdf70fa768c795fc0a3c6 inherit pro_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a389f2ea56ccca73acc7b0a66154f8e inherit pro_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a8a389f2ea56ccca73acc7b0a66154f8e" name="a8a389f2ea56ccca73acc7b0a66154f8e"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsReversedCullingNeeded</b> (bool bUseReversedIndices) const</td></tr>
+<tr class="memdesc:a8a389f2ea56ccca73acc7b0a66154f8e inherit pro_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether this mesh needs reverse culling when using reversed indices. <br /></td></tr>
+<tr class="separator:a8a389f2ea56ccca73acc7b0a66154f8e inherit pro_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0f7ea54f1274b68e4ad4d4457baa17a6 inherit pro_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top">uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#a0f7ea54f1274b68e4ad4d4457baa17a6">SetMeshElementGeometrySource</a> (int32 LODIndex, int32 ElementIndex, bool bWireframe, bool bRequiresAdjacencyInformation, bool bUseInversedIndices, bool bAllowPreCulledIndices, const <a class="el" href="../../da/d03/classFVertexFactory.html">FVertexFactory</a> *VertexFactory, <a class="el" href="../../d4/d3d/structFMeshBatch.html">FMeshBatch</a> &amp;OutMeshElement) const</td></tr>
+<tr class="memdesc:a0f7ea54f1274b68e4ad4d4457baa17a6 inherit pro_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configures mesh batch vertex / index state.  <a href="../../df/d69/classFStaticMeshSceneProxy.html#a0f7ea54f1274b68e4ad4d4457baa17a6">更多...</a><br /></td></tr>
+<tr class="separator:a0f7ea54f1274b68e4ad4d4457baa17a6 inherit pro_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2326bb5a9817e5d1a27046bd4c48c8e8 inherit pro_methods_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a2326bb5a9817e5d1a27046bd4c48c8e8" name="a2326bb5a9817e5d1a27046bd4c48c8e8"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetMeshElementScreenSize</b> (int32 LODIndex, bool bDitheredLODTransition, <a class="el" href="../../d4/d3d/structFMeshBatch.html">FMeshBatch</a> &amp;OutMeshBatch) const</td></tr>
+<tr class="memdesc:a2326bb5a9817e5d1a27046bd4c48c8e8 inherit pro_methods_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the screen size on a mesh element. <br /></td></tr>
+<tr class="separator:a2326bb5a9817e5d1a27046bd4c48c8e8 inherit pro_methods_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_methods_classFPrimitiveSceneProxy"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classFPrimitiveSceneProxy')"><img src="../../closed.png" alt="-"/>&#160;Protected 成员函数 继承自 <a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html">FPrimitiveSceneProxy</a></td></tr>
+<tr class="memitem:a438b6b22e2c4c7ba7cf94ee3a8e74b16 inherit pro_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a438b6b22e2c4c7ba7cf94ee3a8e74b16" name="a438b6b22e2c4c7ba7cf94ee3a8e74b16"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>DrawInVirtualTextureOnly</b> (bool bEditor) const</td></tr>
+<tr class="memdesc:a438b6b22e2c4c7ba7cf94ee3a8e74b16 inherit pro_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if primitive should be hidden because it is drawn only to the runtime virtual texture. <br /></td></tr>
+<tr class="separator:a438b6b22e2c4c7ba7cf94ee3a8e74b16 inherit pro_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee97c2953196b415218ef4d46cf9b5cd inherit pro_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#aee97c2953196b415218ef4d46cf9b5cd">OverrideOwnerName</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> InOwnerName)</td></tr>
+<tr class="memdesc:aee97c2953196b415218ef4d46cf9b5cd inherit pro_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allow subclasses to override the primitive name.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#aee97c2953196b415218ef4d46cf9b5cd">更多...</a><br /></td></tr>
+<tr class="separator:aee97c2953196b415218ef4d46cf9b5cd inherit pro_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a07a267c1fcf9271ef118d27ed29dfb inherit pro_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a7a07a267c1fcf9271ef118d27ed29dfb">SetHovered_RenderThread</a> (const bool bInHovered)</td></tr>
+<tr class="memdesc:a7a07a267c1fcf9271ef118d27ed29dfb inherit pro_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates hover state for the primitive proxy.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a7a07a267c1fcf9271ef118d27ed29dfb">更多...</a><br /></td></tr>
+<tr class="separator:a7a07a267c1fcf9271ef118d27ed29dfb inherit pro_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4272e6d91fbe05c5bb022a640f6b6fb6 inherit pro_methods_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a4272e6d91fbe05c5bb022a640f6b6fb6">SetSelection_RenderThread</a> (const bool bInParentSelected, const bool bInIndividuallySelected)</td></tr>
+<tr class="memdesc:a4272e6d91fbe05c5bb022a640f6b6fb6 inherit pro_methods_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates selection for the primitive proxy.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a4272e6d91fbe05c5bb022a640f6b6fb6">更多...</a><br /></td></tr>
+<tr class="separator:a4272e6d91fbe05c5bb022a640f6b6fb6 inherit pro_methods_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_attribs_classFStaticMeshSceneProxy"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classFStaticMeshSceneProxy')"><img src="../../closed.png" alt="-"/>&#160;Protected 属性 继承自 <a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html">FStaticMeshSceneProxy</a></td></tr>
+<tr class="memitem:aabead11c25eab4eafb9330212b9e8b75 inherit pro_attribs_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="aabead11c25eab4eafb9330212b9e8b75" name="aabead11c25eab4eafb9330212b9e8b75"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>bReverseCulling</b>: 1</td></tr>
+<tr class="memdesc:aabead11c25eab4eafb9330212b9e8b75 inherit pro_attribs_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">This primitive has culling reversed <br /></td></tr>
+<tr class="separator:aabead11c25eab4eafb9330212b9e8b75 inherit pro_attribs_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af6963bcd1db4b657047fe067f8f1b488 inherit pro_attribs_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#af6963bcd1db4b657047fe067f8f1b488">ClampedMinLOD</a></td></tr>
+<tr class="memdesc:af6963bcd1db4b657047fe067f8f1b488 inherit pro_attribs_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Minimum LOD index to use.  <a href="../../df/d69/classFStaticMeshSceneProxy.html#af6963bcd1db4b657047fe067f8f1b488">更多...</a><br /></td></tr>
+<tr class="separator:af6963bcd1db4b657047fe067f8f1b488 inherit pro_attribs_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a03143da184426c6c28226da6dbb9cf1c inherit pro_attribs_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a03143da184426c6c28226da6dbb9cf1c" name="a03143da184426c6c28226da6dbb9cf1c"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>ForcedLodModel</b></td></tr>
+<tr class="memdesc:a03143da184426c6c28226da6dbb9cf1c inherit pro_attribs_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">The forcedLOD set in the static mesh editor, copied from the mesh component <br /></td></tr>
+<tr class="separator:a03143da184426c6c28226da6dbb9cf1c inherit pro_attribs_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a57cf8932a094b0f16d6518faebae31f2 inherit pro_attribs_classFStaticMeshSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a57cf8932a094b0f16d6518faebae31f2" name="a57cf8932a094b0f16d6518faebae31f2"></a>
+FMaterialRelevance&#160;</td><td class="memItemRight" valign="bottom"><b>MaterialRelevance</b></td></tr>
+<tr class="memdesc:a57cf8932a094b0f16d6518faebae31f2 inherit pro_attribs_classFStaticMeshSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">The view relevance for all the static mesh's materials. <br /></td></tr>
+<tr class="separator:a57cf8932a094b0f16d6518faebae31f2 inherit pro_attribs_classFStaticMeshSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_attribs_classFPrimitiveSceneProxy"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classFPrimitiveSceneProxy')"><img src="../../closed.png" alt="-"/>&#160;Protected 属性 继承自 <a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html">FPrimitiveSceneProxy</a></td></tr>
+<tr class="memitem:afd26b84432505ec08600d0ea3b03727a inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="afd26b84432505ec08600d0ea3b03727a" name="afd26b84432505ec08600d0ea3b03727a"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bAffectDynamicIndirectLighting</b>: 1</td></tr>
+<tr class="memdesc:afd26b84432505ec08600d0ea3b03727a inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if the primitive casts Reflective Shadow Map shadows (meaning it affects Light Propagation Volumes). <br /></td></tr>
+<tr class="separator:afd26b84432505ec08600d0ea3b03727a inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a631fed3925019c722c7fa0ec698c47fb inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a631fed3925019c722c7fa0ec698c47fb" name="a631fed3925019c722c7fa0ec698c47fb"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bAlwaysHasVelocity</b>: 1</td></tr>
+<tr class="memdesc:a631fed3925019c722c7fa0ec698c47fb inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the primitive should always be considered to have velocities, even if it hasn't moved. <br /></td></tr>
+<tr class="separator:a631fed3925019c722c7fa0ec698c47fb inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4994ebb905ed5f8c528d14f4ac3d56bd inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a4994ebb905ed5f8c528d14f4ac3d56bd">bCastCapsuleDirectShadow</a>: 1</td></tr>
+<tr class="memdesc:a4994ebb905ed5f8c528d14f4ac3d56bd inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the primitive should use capsules for direct shadowing, if present.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a4994ebb905ed5f8c528d14f4ac3d56bd">更多...</a><br /></td></tr>
+<tr class="separator:a4994ebb905ed5f8c528d14f4ac3d56bd inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74422f1d949985c6cfcbed9b76dc56f7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a74422f1d949985c6cfcbed9b76dc56f7">bCastCinematicShadow</a>: 1</td></tr>
+<tr class="memdesc:a74422f1d949985c6cfcbed9b76dc56f7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this component should create a per-object shadow that gives higher effective shadow resolution.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a74422f1d949985c6cfcbed9b76dc56f7">更多...</a><br /></td></tr>
+<tr class="separator:a74422f1d949985c6cfcbed9b76dc56f7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48fb4c51c53c31fee65e107b4e8fed66 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a48fb4c51c53c31fee65e107b4e8fed66" name="a48fb4c51c53c31fee65e107b4e8fed66"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bCastContactShadow</b>: 1</td></tr>
+<tr class="memdesc:a48fb4c51c53c31fee65e107b4e8fed66 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the object should cast a contact shadow <br /></td></tr>
+<tr class="separator:a48fb4c51c53c31fee65e107b4e8fed66 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a68626f651043e39184aa1c100dc57537 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a68626f651043e39184aa1c100dc57537" name="a68626f651043e39184aa1c100dc57537"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bCastDynamicShadow</b>: 1</td></tr>
+<tr class="memdesc:a68626f651043e39184aa1c100dc57537 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if the primitive casts dynamic shadows. <br /></td></tr>
+<tr class="separator:a68626f651043e39184aa1c100dc57537 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4414827bfcfbcb2c22acd65a3d83fbd4 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a4414827bfcfbcb2c22acd65a3d83fbd4" name="a4414827bfcfbcb2c22acd65a3d83fbd4"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bCastHiddenShadow</b>: 1</td></tr>
+<tr class="memdesc:a4414827bfcfbcb2c22acd65a3d83fbd4 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if the primitive casts shadows even when hidden. <br /></td></tr>
+<tr class="separator:a4414827bfcfbcb2c22acd65a3d83fbd4 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa468c460ffb3ba254918dd0d2338a83b inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#aa468c460ffb3ba254918dd0d2338a83b">bCastInsetShadow</a>: 1</td></tr>
+<tr class="memdesc:aa468c460ffb3ba254918dd0d2338a83b inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this component should create a per-object shadow that gives higher effective shadow resolution.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#aa468c460ffb3ba254918dd0d2338a83b">更多...</a><br /></td></tr>
+<tr class="separator:aa468c460ffb3ba254918dd0d2338a83b inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6634254686021700bab28fa8b8e5be0b inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a6634254686021700bab28fa8b8e5be0b" name="a6634254686021700bab28fa8b8e5be0b"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bCastsDynamicIndirectShadow</b>: 1</td></tr>
+<tr class="memdesc:a6634254686021700bab28fa8b8e5be0b inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the primitive should use an inset indirect shadow from capsules or mesh distance fields. <br /></td></tr>
+<tr class="separator:a6634254686021700bab28fa8b8e5be0b inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6e3ec4ae7a2a4794cfbda7ea8c86746b inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a6e3ec4ae7a2a4794cfbda7ea8c86746b" name="a6e3ec4ae7a2a4794cfbda7ea8c86746b"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bCastShadowAsTwoSided</b>: 1</td></tr>
+<tr class="memdesc:a6e3ec4ae7a2a4794cfbda7ea8c86746b inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this primitive should cast dynamic shadows as if it were a two sided material. <br /></td></tr>
+<tr class="separator:a6e3ec4ae7a2a4794cfbda7ea8c86746b inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa709a30a440bb717c5e68583e1155922 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="aa709a30a440bb717c5e68583e1155922" name="aa709a30a440bb717c5e68583e1155922"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bCastStaticShadow</b>: 1</td></tr>
+<tr class="memdesc:aa709a30a440bb717c5e68583e1155922 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if the primitive casts static shadows. <br /></td></tr>
+<tr class="separator:aa709a30a440bb717c5e68583e1155922 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3e91e1c4d4e7a712a233ab92dc5cd063 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a3e91e1c4d4e7a712a233ab92dc5cd063">bCastVolumetricTranslucentShadow</a>: 1</td></tr>
+<tr class="memdesc:a3e91e1c4d4e7a712a233ab92dc5cd063 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the object should cast a volumetric translucent shadow.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a3e91e1c4d4e7a712a233ab92dc5cd063">更多...</a><br /></td></tr>
+<tr class="separator:a3e91e1c4d4e7a712a233ab92dc5cd063 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5bfb768ad450dda5823889aaa053cfbf inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a5bfb768ad450dda5823889aaa053cfbf" name="a5bfb768ad450dda5823889aaa053cfbf"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bGoodCandidateForCachedShadowmap</b>: 1</td></tr>
+<tr class="memdesc:a5bfb768ad450dda5823889aaa053cfbf inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this proxy's mesh is unlikely to be constantly changing. <br /></td></tr>
+<tr class="separator:a5bfb768ad450dda5823889aaa053cfbf inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a50fef4303b3c3809e0f96006a4cb1d67 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a50fef4303b3c3809e0f96006a4cb1d67" name="a50fef4303b3c3809e0f96006a4cb1d67"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bHasValidSettingsForStaticLighting</b>: 1</td></tr>
+<tr class="memdesc:a50fef4303b3c3809e0f96006a4cb1d67 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if the primitive wants to use static lighting, but has invalid content settings to do so. <br /></td></tr>
+<tr class="separator:a50fef4303b3c3809e0f96006a4cb1d67 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ebeb79890ce62d96450e264f4e4f893 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a2ebeb79890ce62d96450e264f4e4f893">bLightAttachmentsAsGroup</a>: 1</td></tr>
+<tr class="memdesc:a2ebeb79890ce62d96450e264f4e4f893 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether to light this component and any attachments as a group.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a2ebeb79890ce62d96450e264f4e4f893">更多...</a><br /></td></tr>
+<tr class="separator:a2ebeb79890ce62d96450e264f4e4f893 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af41a7835348780c1fd34c1c65b54fb7a inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="af41a7835348780c1fd34c1c65b54fb7a" name="af41a7835348780c1fd34c1c65b54fb7a"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bNeedsLevelAddedToWorldNotification</b>: 1</td></tr>
+<tr class="memdesc:af41a7835348780c1fd34c1c65b54fb7a inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this primitive requires notification when its level is added to the world and made visible for the first time. <br /></td></tr>
+<tr class="separator:af41a7835348780c1fd34c1c65b54fb7a inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea55d59c18b9fcc439a577c3db915fd1 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="aea55d59c18b9fcc439a577c3db915fd1" name="aea55d59c18b9fcc439a577c3db915fd1"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bNeedsUnbuiltPreviewLighting</b>: 1</td></tr>
+<tr class="memdesc:aea55d59c18b9fcc439a577c3db915fd1 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the primitive should be statically lit but has unbuilt lighting, and a preview should be used. <br /></td></tr>
+<tr class="separator:aea55d59c18b9fcc439a577c3db915fd1 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a84248036f366d4ad6f17936063ad4545 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a84248036f366d4ad6f17936063ad4545">bSelfShadowOnly</a>: 1</td></tr>
+<tr class="memdesc:a84248036f366d4ad6f17936063ad4545 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">When enabled, the component will only cast a shadow on itself and not other components in the world.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a84248036f366d4ad6f17936063ad4545">更多...</a><br /></td></tr>
+<tr class="separator:a84248036f366d4ad6f17936063ad4545 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a810705305641390e167af8ef5ac7cab4 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a810705305641390e167af8ef5ac7cab4">bSingleSampleShadowFromStationaryLights</a>: 1</td></tr>
+<tr class="memdesc:a810705305641390e167af8ef5ac7cab4 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the whole component should be shadowed as one from stationary lights, which makes shadow receiving much cheaper.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a810705305641390e167af8ef5ac7cab4">更多...</a><br /></td></tr>
+<tr class="separator:a810705305641390e167af8ef5ac7cab4 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ae45c33131701ed3c8bc65e75da9432 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a2ae45c33131701ed3c8bc65e75da9432">bStaticElementsAlwaysUseProxyPrimitiveUniformBuffer</a>: 1</td></tr>
+<tr class="memdesc:a2ae45c33131701ed3c8bc65e75da9432 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this proxy always uses UniformBuffer and no other uniform buffers.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a2ae45c33131701ed3c8bc65e75da9432">更多...</a><br /></td></tr>
+<tr class="separator:a2ae45c33131701ed3c8bc65e75da9432 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a3cfbf6de7ddb56488ce0926047d5b7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a3a3cfbf6de7ddb56488ce0926047d5b7">bSupportsDistanceFieldRepresentation</a>: 1</td></tr>
+<tr class="memdesc:a3a3cfbf6de7ddb56488ce0926047d5b7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the primitive type supports a distance field representation.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a3a3cfbf6de7ddb56488ce0926047d5b7">更多...</a><br /></td></tr>
+<tr class="separator:a3a3cfbf6de7ddb56488ce0926047d5b7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93a0cfff949d743a811cbfa00ffd4339 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a93a0cfff949d743a811cbfa00ffd4339" name="a93a0cfff949d743a811cbfa00ffd4339"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bSupportsHeightfieldRepresentation</b>: 1</td></tr>
+<tr class="memdesc:a93a0cfff949d743a811cbfa00ffd4339 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the primitive implements GetHeightfieldRepresentation() <br /></td></tr>
+<tr class="separator:a93a0cfff949d743a811cbfa00ffd4339 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a183e089fab963e37018d6ce72fa5a8 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top">uint8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/de9/classFPrimitiveSceneProxy.html#a6a183e089fab963e37018d6ce72fa5a8">bVFRequiresPrimitiveUniformBuffer</a>: 1</td></tr>
+<tr class="memdesc:a6a183e089fab963e37018d6ce72fa5a8 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this proxy ever draws with vertex factories that require a primitive uniform buffer.  <a href="../../d4/de9/classFPrimitiveSceneProxy.html#a6a183e089fab963e37018d6ce72fa5a8">更多...</a><br /></td></tr>
+<tr class="separator:a6a183e089fab963e37018d6ce72fa5a8 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a00a4ab6a08277ad97f1583f974ad5bf9 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a00a4ab6a08277ad97f1583f974ad5bf9" name="a00a4ab6a08277ad97f1583f974ad5bf9"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bWantsSelectionOutline</b>: 1</td></tr>
+<tr class="memdesc:a00a4ab6a08277ad97f1583f974ad5bf9 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">true by default, if set to false will make given proxy never drawn with selection outline <br /></td></tr>
+<tr class="separator:a00a4ab6a08277ad97f1583f974ad5bf9 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aadfec6cc2869a160795dfe5528d96dd7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="aadfec6cc2869a160795dfe5528d96dd7" name="aadfec6cc2869a160795dfe5528d96dd7"></a>
+uint8&#160;</td><td class="memItemRight" valign="bottom"><b>bWillEverBeLit</b>: 1</td></tr>
+<tr class="memdesc:aadfec6cc2869a160795dfe5528d96dd7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Can be set to false to skip some work only needed on lit primitives. <br /></td></tr>
+<tr class="separator:aadfec6cc2869a160795dfe5528d96dd7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a061652e1c797dd9cc9c4210b123e28c7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a061652e1c797dd9cc9c4210b123e28c7" name="a061652e1c797dd9cc9c4210b123e28c7"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>DynamicIndirectShadowMinVisibility</b></td></tr>
+<tr class="memdesc:a061652e1c797dd9cc9c4210b123e28c7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Min visibility for capsule shadows. <br /></td></tr>
+<tr class="separator:a061652e1c797dd9cc9c4210b123e28c7 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab7202974af00b2a2cd0a34b09ea0cc65 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="ab7202974af00b2a2cd0a34b09ea0cc65" name="ab7202974af00b2a2cd0a34b09ea0cc65"></a>
+<a class="el" href="../../d2/d8c/classTEnumAsByte.html">TEnumAsByte</a>&lt; EIndirectLightingCacheQuality &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>IndirectLightingCacheQuality</b></td></tr>
+<tr class="memdesc:ab7202974af00b2a2cd0a34b09ea0cc65 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quality of interpolated indirect lighting for Movable components. <br /></td></tr>
+<tr class="separator:ab7202974af00b2a2cd0a34b09ea0cc65 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace3ca30f37bfa6e3898e81bdee1887d0 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="ace3ca30f37bfa6e3898e81bdee1887d0" name="ace3ca30f37bfa6e3898e81bdee1887d0"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>LpvBiasMultiplier</b></td></tr>
+<tr class="memdesc:ace3ca30f37bfa6e3898e81bdee1887d0 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">The bias applied to LPV injection <br /></td></tr>
+<tr class="separator:ace3ca30f37bfa6e3898e81bdee1887d0 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa2d357e78938fc5c78b473d176aa7229 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="aa2d357e78938fc5c78b473d176aa7229" name="aa2d357e78938fc5c78b473d176aa7229"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; ERuntimeVirtualTextureMaterialType &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>RuntimeVirtualTextureMaterialTypes</b></td></tr>
+<tr class="memdesc:aa2d357e78938fc5c78b473d176aa7229 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set of unique runtime virtual texture material types referenced by RuntimeVirtualTextures. <br /></td></tr>
+<tr class="separator:aa2d357e78938fc5c78b473d176aa7229 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46ff95dd0aa0ad7ce7e63b300d4411f9 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a46ff95dd0aa0ad7ce7e63b300d4411f9" name="a46ff95dd0aa0ad7ce7e63b300d4411f9"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d7/db7/classURuntimeVirtualTexture.html">URuntimeVirtualTexture</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>RuntimeVirtualTextures</b></td></tr>
+<tr class="memdesc:a46ff95dd0aa0ad7ce7e63b300d4411f9 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Array of runtime virtual textures that this proxy should render to. <br /></td></tr>
+<tr class="separator:a46ff95dd0aa0ad7ce7e63b300d4411f9 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa27b0d494d4785b11b08309697d50ed inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="afa27b0d494d4785b11b08309697d50ed" name="afa27b0d494d4785b11b08309697d50ed"></a>
+int8&#160;</td><td class="memItemRight" valign="bottom"><b>VirtualTextureCullMips</b></td></tr>
+<tr class="memdesc:afa27b0d494d4785b11b08309697d50ed inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of low mips to skip when rendering to runtime virtual texture. <br /></td></tr>
+<tr class="separator:afa27b0d494d4785b11b08309697d50ed inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a855ef5322529f97753e543da49689e4c inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a855ef5322529f97753e543da49689e4c" name="a855ef5322529f97753e543da49689e4c"></a>
+int8&#160;</td><td class="memItemRight" valign="bottom"><b>VirtualTextureLodBias</b></td></tr>
+<tr class="memdesc:a855ef5322529f97753e543da49689e4c inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Geometry Lod bias when rendering to runtime virtual texture. <br /></td></tr>
+<tr class="separator:a855ef5322529f97753e543da49689e4c inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a713e935d32eb9016ac9922d7da7b4ff1 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memItemLeft" align="right" valign="top"><a id="a713e935d32eb9016ac9922d7da7b4ff1" name="a713e935d32eb9016ac9922d7da7b4ff1"></a>
+int8&#160;</td><td class="memItemRight" valign="bottom"><b>VirtualTextureMinCoverage</b></td></tr>
+<tr class="memdesc:a713e935d32eb9016ac9922d7da7b4ff1 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="mdescLeft">&#160;</td><td class="mdescRight">Log2 of minimum estimated pixel coverage before culling from runtime virtual texture. <br /></td></tr>
+<tr class="separator:a713e935d32eb9016ac9922d7da7b4ff1 inherit pro_attribs_classFPrimitiveSceneProxy"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Scene proxy for SplineMesh instance </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a935b193c3639eb9447f057a9d10a4608" name="a935b193c3639eb9447f057a9d10a4608"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a935b193c3639eb9447f057a9d10a4608">&#9670;&#160;</a></span>GetViewRelevance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../dd/d6e/structFPrimitiveViewRelevance.html">FPrimitiveViewRelevance</a> FSplineMeshSceneProxy::GetViewRelevance </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d1/d4c/classFSceneView.html">FSceneView</a> *&#160;</td>
+          <td class="paramname"><em>View</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Determines the relevance of this primitive's elements to the given view. </p>
+<p >Called in the rendering thread. </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">View</td><td>- The view to determine relevance for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The relevance of the primitive's elements to the view. </dd></dl>
+
+<p>重载 <a class="el" href="../../df/d69/classFStaticMeshSceneProxy.html#af45c38f85a9d99edb19de379fa1d382d">FStaticMeshSceneProxy</a> .</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>SplineMeshSceneProxy.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

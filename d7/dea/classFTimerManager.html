@@ -1,0 +1,772 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FTimerManager类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="../../d6/d50/classFTimerManager-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FTimerManager类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Class to globally manage timers.  
+ <a href="../../d7/dea/classFTimerManager.html#details">更多...</a></p>
+
+<p><code>#include &lt;TimerManager.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FTimerManager 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d7/dea/classFTimerManager.png" usemap="#FTimerManager_map" alt=""/>
+  <map id="FTimerManager_map" name="FTimerManager_map">
+<area href="../../d6/d41/classFNoncopyable.html" title="utility template for a class that should not be copyable." alt="FNoncopyable" shape="rect" coords="0,0,102,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ab5d8142b7b8ac61cdc944e267afece90"><td class="memItemLeft" align="right" valign="top"><a id="ab5d8142b7b8ac61cdc944e267afece90" name="ab5d8142b7b8ac61cdc944e267afece90"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearAllTimersForObject</b> (void const *Object)</td></tr>
+<tr class="memdesc:ab5d8142b7b8ac61cdc944e267afece90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears all timers that are bound to functions on the given object. <br /></td></tr>
+<tr class="separator:ab5d8142b7b8ac61cdc944e267afece90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcfb74da5024fe37b40eb4f7f121b1a5"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#adcfb74da5024fe37b40eb4f7f121b1a5">ClearTimer</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> &amp;InHandle)</td></tr>
+<tr class="memdesc:adcfb74da5024fe37b40eb4f7f121b1a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears a previously set timer, identical to calling <a class="el" href="../../d7/dea/classFTimerManager.html#ac327a02211a216970f1f0774530695cf" title="Sets a timer to call the given native function at a set interval.">SetTimer()</a> with a &lt;= 0.f rate.  <a href="../../d7/dea/classFTimerManager.html#adcfb74da5024fe37b40eb4f7f121b1a5">更多...</a><br /></td></tr>
+<tr class="separator:adcfb74da5024fe37b40eb4f7f121b1a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a56d040758382767ca1607c3460259fec"><td class="memItemLeft" align="right" valign="top"><a id="a56d040758382767ca1607c3460259fec" name="a56d040758382767ca1607c3460259fec"></a>
+<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GenerateHandle</b> (int32 Index)</td></tr>
+<tr class="memdesc:a56d040758382767ca1607c3460259fec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generates a handle for a timer at a given index <br /></td></tr>
+<tr class="separator:a56d040758382767ca1607c3460259fec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a429cc570d83e8663acdd4bb7a720411d"><td class="memItemLeft" align="right" valign="top">FORCEINLINE float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#a429cc570d83e8663acdd4bb7a720411d">GetTimerElapsed</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> InHandle) const</td></tr>
+<tr class="memdesc:a429cc570d83e8663acdd4bb7a720411d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the current elapsed time for the specified timer.  <a href="../../d7/dea/classFTimerManager.html#a429cc570d83e8663acdd4bb7a720411d">更多...</a><br /></td></tr>
+<tr class="separator:a429cc570d83e8663acdd4bb7a720411d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aed48dabe3dd584c04ef3fea80e4c54fc"><td class="memItemLeft" align="right" valign="top">FORCEINLINE float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#aed48dabe3dd584c04ef3fea80e4c54fc">GetTimerRate</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> InHandle) const</td></tr>
+<tr class="memdesc:aed48dabe3dd584c04ef3fea80e4c54fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the current rate (time between activations) for the specified timer.  <a href="../../d7/dea/classFTimerManager.html#aed48dabe3dd584c04ef3fea80e4c54fc">更多...</a><br /></td></tr>
+<tr class="separator:aed48dabe3dd584c04ef3fea80e4c54fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8bb74bb70ebd857cdbc12319d351173f"><td class="memItemLeft" align="right" valign="top">FORCEINLINE float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#a8bb74bb70ebd857cdbc12319d351173f">GetTimerRemaining</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> InHandle) const</td></tr>
+<tr class="memdesc:a8bb74bb70ebd857cdbc12319d351173f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the time remaining before the specified timer is called  <a href="../../d7/dea/classFTimerManager.html#a8bb74bb70ebd857cdbc12319d351173f">更多...</a><br /></td></tr>
+<tr class="separator:a8bb74bb70ebd857cdbc12319d351173f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24530158c0288dd45ffd272f746a4c2e"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#a24530158c0288dd45ffd272f746a4c2e">IsTimerActive</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> InHandle) const</td></tr>
+<tr class="memdesc:a24530158c0288dd45ffd272f746a4c2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the specified timer exists and is not paused  <a href="../../d7/dea/classFTimerManager.html#a24530158c0288dd45ffd272f746a4c2e">更多...</a><br /></td></tr>
+<tr class="separator:a24530158c0288dd45ffd272f746a4c2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac92854ccfaa78a0c8750aee7e39a6bf7"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#ac92854ccfaa78a0c8750aee7e39a6bf7">IsTimerPaused</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> InHandle) const</td></tr>
+<tr class="memdesc:ac92854ccfaa78a0c8750aee7e39a6bf7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the specified timer exists and is paused  <a href="../../d7/dea/classFTimerManager.html#ac92854ccfaa78a0c8750aee7e39a6bf7">更多...</a><br /></td></tr>
+<tr class="separator:ac92854ccfaa78a0c8750aee7e39a6bf7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a03f067a07bcd59da742e8629952b1d34"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#a03f067a07bcd59da742e8629952b1d34">IsTimerPending</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> InHandle) const</td></tr>
+<tr class="memdesc:a03f067a07bcd59da742e8629952b1d34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the specified timer exists and is pending  <a href="../../d7/dea/classFTimerManager.html#a03f067a07bcd59da742e8629952b1d34">更多...</a><br /></td></tr>
+<tr class="separator:a03f067a07bcd59da742e8629952b1d34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a08a851264db652e6203f0a941540c0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#a8a08a851264db652e6203f0a941540c0">K2_FindDynamicTimerHandle</a> (FTimerDynamicDelegate InDynamicDelegate) const</td></tr>
+<tr class="memdesc:a8a08a851264db652e6203f0a941540c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds a handle to a timer bound to a particular dynamic delegate.  <a href="../../d7/dea/classFTimerManager.html#a8a08a851264db652e6203f0a941540c0">更多...</a><br /></td></tr>
+<tr class="separator:a8a08a851264db652e6203f0a941540c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af83efc06e3eac16ccf177b0dee19aaf3"><td class="memItemLeft" align="right" valign="top"><a id="af83efc06e3eac16ccf177b0dee19aaf3" name="af83efc06e3eac16ccf177b0dee19aaf3"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ListTimers</b> () const</td></tr>
+<tr class="memdesc:af83efc06e3eac16ccf177b0dee19aaf3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Debug command to output info on all timers currently set to the log. <br /></td></tr>
+<tr class="separator:af83efc06e3eac16ccf177b0dee19aaf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb5e326e76e32fdc6475815f1ccbf034"><td class="memItemLeft" align="right" valign="top"><a id="abb5e326e76e32fdc6475815f1ccbf034" name="abb5e326e76e32fdc6475815f1ccbf034"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>OnCrash</b> ()</td></tr>
+<tr class="memdesc:abb5e326e76e32fdc6475815f1ccbf034"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called from crash handler to provide more debug information. <br /></td></tr>
+<tr class="separator:abb5e326e76e32fdc6475815f1ccbf034"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8918cc886f9eeb0a7152e08bd26b0750"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#a8918cc886f9eeb0a7152e08bd26b0750">PauseTimer</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> InHandle)</td></tr>
+<tr class="memdesc:a8918cc886f9eeb0a7152e08bd26b0750"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pauses a previously set timer.  <a href="../../d7/dea/classFTimerManager.html#a8918cc886f9eeb0a7152e08bd26b0750">更多...</a><br /></td></tr>
+<tr class="separator:a8918cc886f9eeb0a7152e08bd26b0750"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39c8438aefdf90d60a517d8b8aca5b7b"><td class="memItemLeft" align="right" valign="top"><a id="a39c8438aefdf90d60a517d8b8aca5b7b" name="a39c8438aefdf90d60a517d8b8aca5b7b"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>SetTimer</b> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> &amp;InOutHandle, FTimerDelegate const &amp;InDelegate, float InRate, bool InbLoop, float InFirstDelay=-1.f)</td></tr>
+<tr class="memdesc:a39c8438aefdf90d60a517d8b8aca5b7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version that takes any generic delegate. <br /></td></tr>
+<tr class="separator:a39c8438aefdf90d60a517d8b8aca5b7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a282f83103a2b078c0054b36804d4152a"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#a282f83103a2b078c0054b36804d4152a">SetTimer</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> &amp;InOutHandle, FTimerDynamicDelegate const &amp;InDynDelegate, float InRate, bool InbLoop, float InFirstDelay=-1.f)</td></tr>
+<tr class="memdesc:a282f83103a2b078c0054b36804d4152a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version that takes a dynamic delegate (e.g.  <a href="../../d7/dea/classFTimerManager.html#a282f83103a2b078c0054b36804d4152a">更多...</a><br /></td></tr>
+<tr class="separator:a282f83103a2b078c0054b36804d4152a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a12d9ff228ebf29355b02ec95b74202e4"><td class="memItemLeft" align="right" valign="top"><a id="a12d9ff228ebf29355b02ec95b74202e4" name="a12d9ff228ebf29355b02ec95b74202e4"></a>
+FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>SetTimer</b> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> &amp;InOutHandle, <a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void(void)&gt; &amp;&amp;Callback, float InRate, bool InbLoop, float InFirstDelay=-1.f)</td></tr>
+<tr class="memdesc:a12d9ff228ebf29355b02ec95b74202e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version that takes a <a class="el" href="../../dd/dde/classTFunction.html" title="TFunction&lt;FuncType&gt;">TFunction</a> <br /></td></tr>
+<tr class="separator:a12d9ff228ebf29355b02ec95b74202e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac327a02211a216970f1f0774530695cf"><td class="memTemplParams" colspan="2">template&lt;class UserClass &gt; </td></tr>
+<tr class="memitem:ac327a02211a216970f1f0774530695cf"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#ac327a02211a216970f1f0774530695cf">SetTimer</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> &amp;InOutHandle, UserClass *InObj, typename FTimerDelegate::TUObjectMethodDelegate&lt; UserClass &gt;::FMethodPtr InTimerMethod, float InRate, bool InbLoop=false, float InFirstDelay=-1.f)</td></tr>
+<tr class="memdesc:ac327a02211a216970f1f0774530695cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a timer to call the given native function at a set interval.  <a href="../../d7/dea/classFTimerManager.html#ac327a02211a216970f1f0774530695cf">更多...</a><br /></td></tr>
+<tr class="separator:ac327a02211a216970f1f0774530695cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a755bae4cfaa75adb2b44ca108bc3b0f4"><td class="memItemLeft" align="right" valign="top"><a id="a755bae4cfaa75adb2b44ca108bc3b0f4" name="a755bae4cfaa75adb2b44ca108bc3b0f4"></a>
+FORCEINLINE <a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><b>SetTimerForNextTick</b> (FTimerDelegate const &amp;InDelegate)</td></tr>
+<tr class="memdesc:a755bae4cfaa75adb2b44ca108bc3b0f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version that takes any generic delegate. <br /></td></tr>
+<tr class="separator:a755bae4cfaa75adb2b44ca108bc3b0f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b93a8bc326b78a10b6ea7c130d5e95b"><td class="memItemLeft" align="right" valign="top">FORCEINLINE <a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#a1b93a8bc326b78a10b6ea7c130d5e95b">SetTimerForNextTick</a> (FTimerDynamicDelegate const &amp;InDynDelegate)</td></tr>
+<tr class="memdesc:a1b93a8bc326b78a10b6ea7c130d5e95b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version that takes a dynamic delegate (e.g.  <a href="../../d7/dea/classFTimerManager.html#a1b93a8bc326b78a10b6ea7c130d5e95b">更多...</a><br /></td></tr>
+<tr class="separator:a1b93a8bc326b78a10b6ea7c130d5e95b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad90c1811c22d8a51adce270db6a4be4d"><td class="memItemLeft" align="right" valign="top"><a id="ad90c1811c22d8a51adce270db6a4be4d" name="ad90c1811c22d8a51adce270db6a4be4d"></a>
+FORCEINLINE <a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td><td class="memItemRight" valign="bottom"><b>SetTimerForNextTick</b> (<a class="el" href="../../dd/dde/classTFunction.html">TFunction</a>&lt; void(void)&gt; &amp;&amp;Callback)</td></tr>
+<tr class="memdesc:ad90c1811c22d8a51adce270db6a4be4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version that takes a <a class="el" href="../../dd/dde/classTFunction.html" title="TFunction&lt;FuncType&gt;">TFunction</a> <br /></td></tr>
+<tr class="separator:ad90c1811c22d8a51adce270db6a4be4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85c790c6f4234ec355618ee754af43d1"><td class="memTemplParams" colspan="2">template&lt;class UserClass &gt; </td></tr>
+<tr class="memitem:a85c790c6f4234ec355618ee754af43d1"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE <a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#a85c790c6f4234ec355618ee754af43d1">SetTimerForNextTick</a> (UserClass *inObj, typename FTimerDelegate::TUObjectMethodDelegate&lt; UserClass &gt;::FMethodPtr inTimerMethod)</td></tr>
+<tr class="memdesc:a85c790c6f4234ec355618ee754af43d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a timer to call the given native function on the next tick.  <a href="../../d7/dea/classFTimerManager.html#a85c790c6f4234ec355618ee754af43d1">更多...</a><br /></td></tr>
+<tr class="separator:a85c790c6f4234ec355618ee754af43d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab0309ae9b59666dbf519ca5d47f9f957"><td class="memItemLeft" align="right" valign="top">FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#ab0309ae9b59666dbf519ca5d47f9f957">TimerExists</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> InHandle) const</td></tr>
+<tr class="memdesc:ab0309ae9b59666dbf519ca5d47f9f957"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the specified timer exists  <a href="../../d7/dea/classFTimerManager.html#ab0309ae9b59666dbf519ca5d47f9f957">更多...</a><br /></td></tr>
+<tr class="separator:ab0309ae9b59666dbf519ca5d47f9f957"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa032dc4f97c7374c5e37ddd38a31c38d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dea/classFTimerManager.html#aa032dc4f97c7374c5e37ddd38a31c38d">UnPauseTimer</a> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> InHandle)</td></tr>
+<tr class="memdesc:aa032dc4f97c7374c5e37ddd38a31c38d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unpauses a previously set timer  <a href="../../d7/dea/classFTimerManager.html#aa032dc4f97c7374c5e37ddd38a31c38d">更多...</a><br /></td></tr>
+<tr class="separator:aa032dc4f97c7374c5e37ddd38a31c38d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:af892d5f68ef8f27e8c836854bf376862"><td class="memItemLeft" align="right" valign="top"><a id="af892d5f68ef8f27e8c836854bf376862" name="af892d5f68ef8f27e8c836854bf376862"></a>
+FORCEINLINE FTimerData const *&#160;</td><td class="memItemRight" valign="bottom"><b>FindTimer</b> (<a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> const &amp;InHandle) const</td></tr>
+<tr class="memdesc:af892d5f68ef8f27e8c836854bf376862"><td class="mdescLeft">&#160;</td><td class="mdescRight">Will find a timer in the active, paused, or pending list. <br /></td></tr>
+<tr class="separator:af892d5f68ef8f27e8c836854bf376862"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Class to globally manage timers. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="adcfb74da5024fe37b40eb4f7f121b1a5" name="adcfb74da5024fe37b40eb4f7f121b1a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcfb74da5024fe37b40eb4f7f121b1a5">&#9670;&#160;</a></span>ClearTimer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTimerManager::ClearTimer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> &amp;&#160;</td>
+          <td class="paramname"><em>InHandle</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Clears a previously set timer, identical to calling <a class="el" href="../../d7/dea/classFTimerManager.html#ac327a02211a216970f1f0774530695cf" title="Sets a timer to call the given native function at a set interval.">SetTimer()</a> with a &lt;= 0.f rate. </p>
+<p >Invalidates the timer handle as it should no longer be used.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandle</td><td>The handle of the timer to clear. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a429cc570d83e8663acdd4bb7a720411d" name="a429cc570d83e8663acdd4bb7a720411d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a429cc570d83e8663acdd4bb7a720411d">&#9670;&#160;</a></span>GetTimerElapsed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE float FTimerManager::GetTimerElapsed </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td>
+          <td class="paramname"><em>InHandle</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the current elapsed time for the specified timer. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandle</td><td>The handle of the timer to check the elapsed time of. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The current time elapsed or -1.f if the timer does not exist. </dd></dl>
+
+</div>
+</div>
+<a id="aed48dabe3dd584c04ef3fea80e4c54fc" name="aed48dabe3dd584c04ef3fea80e4c54fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed48dabe3dd584c04ef3fea80e4c54fc">&#9670;&#160;</a></span>GetTimerRate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE float FTimerManager::GetTimerRate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td>
+          <td class="paramname"><em>InHandle</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the current rate (time between activations) for the specified timer. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandle</td><td>The handle of the timer to return the rate of. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The current rate or -1.f if timer does not exist. </dd></dl>
+
+</div>
+</div>
+<a id="a8bb74bb70ebd857cdbc12319d351173f" name="a8bb74bb70ebd857cdbc12319d351173f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8bb74bb70ebd857cdbc12319d351173f">&#9670;&#160;</a></span>GetTimerRemaining()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE float FTimerManager::GetTimerRemaining </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td>
+          <td class="paramname"><em>InHandle</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the time remaining before the specified timer is called </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandle</td><td>The handle of the timer to check the remaining time of. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The current time remaining, or -1.f if timer does not exist </dd></dl>
+
+</div>
+</div>
+<a id="a24530158c0288dd45ffd272f746a4c2e" name="a24530158c0288dd45ffd272f746a4c2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24530158c0288dd45ffd272f746a4c2e">&#9670;&#160;</a></span>IsTimerActive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool FTimerManager::IsTimerActive </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td>
+          <td class="paramname"><em>InHandle</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns true if the specified timer exists and is not paused </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandle</td><td>The handle of the timer to check for being active. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the timer exists and is active, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="ac92854ccfaa78a0c8750aee7e39a6bf7" name="ac92854ccfaa78a0c8750aee7e39a6bf7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac92854ccfaa78a0c8750aee7e39a6bf7">&#9670;&#160;</a></span>IsTimerPaused()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool FTimerManager::IsTimerPaused </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td>
+          <td class="paramname"><em>InHandle</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns true if the specified timer exists and is paused </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandle</td><td>The handle of the timer to check for being paused. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the timer exists and is paused, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a03f067a07bcd59da742e8629952b1d34" name="a03f067a07bcd59da742e8629952b1d34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03f067a07bcd59da742e8629952b1d34">&#9670;&#160;</a></span>IsTimerPending()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool FTimerManager::IsTimerPending </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td>
+          <td class="paramname"><em>InHandle</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns true if the specified timer exists and is pending </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandle</td><td>The handle of the timer to check for being pending. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the timer exists and is pending, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a8a08a851264db652e6203f0a941540c0" name="a8a08a851264db652e6203f0a941540c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a08a851264db652e6203f0a941540c0">&#9670;&#160;</a></span>K2_FindDynamicTimerHandle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> FTimerManager::K2_FindDynamicTimerHandle </td>
+          <td>(</td>
+          <td class="paramtype">FTimerDynamicDelegate&#160;</td>
+          <td class="paramname"><em>InDynamicDelegate</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Finds a handle to a timer bound to a particular dynamic delegate. </p>
+<p >This function is intended to be used only by the K2 system.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InDynamicDelegate</td><td>The dynamic delegate to search for.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>A handle to the found timer - !IsValid() if no such timer was found. </dd></dl>
+
+</div>
+</div>
+<a id="a8918cc886f9eeb0a7152e08bd26b0750" name="a8918cc886f9eeb0a7152e08bd26b0750"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8918cc886f9eeb0a7152e08bd26b0750">&#9670;&#160;</a></span>PauseTimer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FTimerManager::PauseTimer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td>
+          <td class="paramname"><em>InHandle</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pauses a previously set timer. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandle</td><td>The handle of the timer to pause. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a282f83103a2b078c0054b36804d4152a" name="a282f83103a2b078c0054b36804d4152a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a282f83103a2b078c0054b36804d4152a">&#9670;&#160;</a></span>SetTimer() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTimerManager::SetTimer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> &amp;&#160;</td>
+          <td class="paramname"><em>InOutHandle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FTimerDynamicDelegate const &amp;&#160;</td>
+          <td class="paramname"><em>InDynDelegate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>InRate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InbLoop</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>InFirstDelay</em> = <code>-1.f</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Version that takes a dynamic delegate (e.g. </p>
+<p >for UFunctions). </p>
+
+</div>
+</div>
+<a id="ac327a02211a216970f1f0774530695cf" name="ac327a02211a216970f1f0774530695cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac327a02211a216970f1f0774530695cf">&#9670;&#160;</a></span>SetTimer() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class UserClass &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void FTimerManager::SetTimer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> &amp;&#160;</td>
+          <td class="paramname"><em>InOutHandle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UserClass *&#160;</td>
+          <td class="paramname"><em>InObj</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">typename FTimerDelegate::TUObjectMethodDelegate&lt; UserClass &gt;::FMethodPtr&#160;</td>
+          <td class="paramname"><em>InTimerMethod</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>InRate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>InbLoop</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>InFirstDelay</em> = <code>-1.f</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets a timer to call the given native function at a set interval. </p>
+<p >If a timer is already set for this handle, it will replace the current timer.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InOutHandle</td><td>If the passed-in handle refers to an existing timer, it will be cleared before the new timer is added. A new handle to the new timer is returned in either case. </td></tr>
+    <tr><td class="paramname">InObj</td><td>Object to call the timer function on. </td></tr>
+    <tr><td class="paramname">InTimerMethod</td><td>Method to call when timer fires. </td></tr>
+    <tr><td class="paramname">InRate</td><td>The amount of time (in seconds) between set and firing. If &lt;= 0.f, clears existing timers. </td></tr>
+    <tr><td class="paramname">InbLoop</td><td>true to keep firing at Rate intervals, false to fire only once. </td></tr>
+    <tr><td class="paramname">InFirstDelay</td><td>The time (in seconds) for the first iteration of a looping timer. If &lt; 0.f InRate will be used. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1b93a8bc326b78a10b6ea7c130d5e95b" name="a1b93a8bc326b78a10b6ea7c130d5e95b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b93a8bc326b78a10b6ea7c130d5e95b">&#9670;&#160;</a></span>SetTimerForNextTick() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE <a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> FTimerManager::SetTimerForNextTick </td>
+          <td>(</td>
+          <td class="paramtype">FTimerDynamicDelegate const &amp;&#160;</td>
+          <td class="paramname"><em>InDynDelegate</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Version that takes a dynamic delegate (e.g. </p>
+<p >for UFunctions). </p>
+
+</div>
+</div>
+<a id="a85c790c6f4234ec355618ee754af43d1" name="a85c790c6f4234ec355618ee754af43d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85c790c6f4234ec355618ee754af43d1">&#9670;&#160;</a></span>SetTimerForNextTick() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class UserClass &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE <a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a> FTimerManager::SetTimerForNextTick </td>
+          <td>(</td>
+          <td class="paramtype">UserClass *&#160;</td>
+          <td class="paramname"><em>inObj</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">typename FTimerDelegate::TUObjectMethodDelegate&lt; UserClass &gt;::FMethodPtr&#160;</td>
+          <td class="paramname"><em>inTimerMethod</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets a timer to call the given native function on the next tick. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">inObj</td><td>Object to call the timer function on. </td></tr>
+    <tr><td class="paramname">inTimerMethod</td><td>Method to call when timer fires. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab0309ae9b59666dbf519ca5d47f9f957" name="ab0309ae9b59666dbf519ca5d47f9f957"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0309ae9b59666dbf519ca5d47f9f957">&#9670;&#160;</a></span>TimerExists()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE bool FTimerManager::TimerExists </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td>
+          <td class="paramname"><em>InHandle</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns true if the specified timer exists </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandle</td><td>The handle of the timer to check for existence. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the timer exists, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="aa032dc4f97c7374c5e37ddd38a31c38d" name="aa032dc4f97c7374c5e37ddd38a31c38d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa032dc4f97c7374c5e37ddd38a31c38d">&#9670;&#160;</a></span>UnPauseTimer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FTimerManager::UnPauseTimer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db7/structFTimerHandle.html">FTimerHandle</a>&#160;</td>
+          <td class="paramname"><em>InHandle</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Unpauses a previously set timer </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InHandle</td><td>The handle of the timer to unpause. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>TimerManager.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

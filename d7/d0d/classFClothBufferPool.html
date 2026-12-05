@@ -1,0 +1,237 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FClothBufferPool类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d1/d9a/classFClothBufferPool-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FClothBufferPool类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A pool for vertex buffers with consistent usage, bucketed for efficiency.  
+ <a href="../../d7/d0d/classFClothBufferPool.html#details">更多...</a></p>
+
+<p><code>#include &lt;GPUSkinVertexFactory.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FClothBufferPool 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d7/d0d/classFClothBufferPool.png" usemap="#FClothBufferPool_map" alt=""/>
+  <map id="FClothBufferPool_map" name="FClothBufferPool_map">
+<area href="../../d6/d68/classTRenderResourcePool.html" alt="TRenderResourcePool&lt; FVertexBufferAndSRV, FClothBufferPoolPolicy, FSharedPoolPolicyData::CreationArguments &gt;" shape="rect" coords="700,56,1390,80"/>
+<area href="../../dd/da2/classTResourcePool.html" title="A templated pool for resources that can only be freed at a &#39;safe&#39; point in the frame." alt="TResourcePool&lt; ResourceType, ResourcePoolPolicy, ResourceCreationArguments &gt;" shape="rect" coords="0,0,690,24"/>
+<area href="../../d3/dda/classFTickableObjectRenderThread.html" title="This class provides common registration for render thread tickable objects." alt="FTickableObjectRenderThread" shape="rect" coords="700,0,1390,24"/>
+<area href="../../d8/ddf/classFRenderResource.html" title="A rendering resource which is owned by the rendering thread." alt="FRenderResource" shape="rect" coords="1400,0,2090,24"/>
+<area href="../../d5/dd5/classTGlobalResource.html" alt="TGlobalResource&lt; FClothBufferPool &gt;" shape="rect" coords="700,168,1390,192"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:af6e2802835138c8f304efecf7c4fe302"><td class="memItemLeft" align="right" valign="top"><a id="af6e2802835138c8f304efecf7c4fe302" name="af6e2802835138c8f304efecf7c4fe302"></a>
+virtual TStatId&#160;</td><td class="memItemRight" valign="bottom"><b>GetStatId</b> () const override</td></tr>
+<tr class="memdesc:af6e2802835138c8f304efecf7c4fe302"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the stat id to use for this tickable <br /></td></tr>
+<tr class="separator:af6e2802835138c8f304efecf7c4fe302"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a852c0f5649c1453a68d08b1c87d3b260"><td class="memItemLeft" align="right" valign="top"><a id="a852c0f5649c1453a68d08b1c87d3b260" name="a852c0f5649c1453a68d08b1c87d3b260"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FClothBufferPool</b> ()</td></tr>
+<tr class="memdesc:a852c0f5649c1453a68d08b1c87d3b260"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor <br /></td></tr>
+<tr class="separator:a852c0f5649c1453a68d08b1c87d3b260"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classTRenderResourcePool"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classTRenderResourcePool')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d6/d68/classTRenderResourcePool.html">TRenderResourcePool&lt; FVertexBufferAndSRV, FClothBufferPoolPolicy, FSharedPoolPolicyData::CreationArguments &gt;</a></td></tr>
+<tr class="memitem:a988618f2cc824796596d00162b018494 inherit pub_methods_classTRenderResourcePool"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/da2/structFVertexBufferAndSRV.html">FVertexBufferAndSRV</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d68/classTRenderResourcePool.html#a988618f2cc824796596d00162b018494">CreatePooledResource</a> (<a class="el" href="../../d4/d3f/classFSharedPoolPolicyData.html#aa948048e446372bfaee2207699462380">FSharedPoolPolicyData::CreationArguments</a> Args)</td></tr>
+<tr class="memdesc:a988618f2cc824796596d00162b018494 inherit pub_methods_classTRenderResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a pooled resource.  <a href="../../d6/d68/classTRenderResourcePool.html#a988618f2cc824796596d00162b018494">更多...</a><br /></td></tr>
+<tr class="separator:a988618f2cc824796596d00162b018494 inherit pub_methods_classTRenderResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d4ba2af2b24b80c31d4f5a56fa19278 inherit pub_methods_classTRenderResourcePool"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d68/classTRenderResourcePool.html#a1d4ba2af2b24b80c31d4f5a56fa19278">ReleasePooledResource</a> (<a class="el" href="../../d1/da2/structFVertexBufferAndSRV.html">FVertexBufferAndSRV</a> Resource)</td></tr>
+<tr class="memdesc:a1d4ba2af2b24b80c31d4f5a56fa19278 inherit pub_methods_classTRenderResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release a resource back into the pool.  <a href="../../d6/d68/classTRenderResourcePool.html#a1d4ba2af2b24b80c31d4f5a56fa19278">更多...</a><br /></td></tr>
+<tr class="separator:a1d4ba2af2b24b80c31d4f5a56fa19278 inherit pub_methods_classTRenderResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abed7b4cee7e4f4610c76a130489cc180 inherit pub_methods_classTRenderResourcePool"><td class="memItemLeft" align="right" valign="top"><a id="abed7b4cee7e4f4610c76a130489cc180" name="abed7b4cee7e4f4610c76a130489cc180"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TRenderResourcePool</b> ()</td></tr>
+<tr class="memdesc:abed7b4cee7e4f4610c76a130489cc180 inherit pub_methods_classTRenderResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor <br /></td></tr>
+<tr class="separator:abed7b4cee7e4f4610c76a130489cc180 inherit pub_methods_classTRenderResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a86008e47839366cb68e70f3395af3130 inherit pub_methods_classTRenderResourcePool"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d68/classTRenderResourcePool.html#a86008e47839366cb68e70f3395af3130">TRenderResourcePool</a> (<a class="el" href="../../de/d4f/classFClothBufferPoolPolicy.html">FClothBufferPoolPolicy</a> InPolicy)</td></tr>
+<tr class="memdesc:a86008e47839366cb68e70f3395af3130 inherit pub_methods_classTRenderResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with policy argument  <a href="../../d6/d68/classTRenderResourcePool.html#a86008e47839366cb68e70f3395af3130">更多...</a><br /></td></tr>
+<tr class="separator:a86008e47839366cb68e70f3395af3130 inherit pub_methods_classTRenderResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9fc753915f691663f44242dcc38fda9 inherit pub_methods_classTRenderResourcePool"><td class="memItemLeft" align="right" valign="top"><a id="ad9fc753915f691663f44242dcc38fda9" name="ad9fc753915f691663f44242dcc38fda9"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~TRenderResourcePool</b> ()</td></tr>
+<tr class="memdesc:ad9fc753915f691663f44242dcc38fda9 inherit pub_methods_classTRenderResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor <br /></td></tr>
+<tr class="separator:ad9fc753915f691663f44242dcc38fda9 inherit pub_methods_classTRenderResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classTResourcePool"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classTResourcePool')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../dd/da2/classTResourcePool.html">TResourcePool&lt; ResourceType, ResourcePoolPolicy, ResourceCreationArguments &gt;</a></td></tr>
+<tr class="memitem:a2da819ed00f98453ec85a72fb8ffd8e2 inherit pub_methods_classTResourcePool"><td class="memItemLeft" align="right" valign="top">ResourceType&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/da2/classTResourcePool.html#a2da819ed00f98453ec85a72fb8ffd8e2">CreatePooledResource</a> (ResourceCreationArguments Args)</td></tr>
+<tr class="memdesc:a2da819ed00f98453ec85a72fb8ffd8e2 inherit pub_methods_classTResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a pooled resource.  <a href="../../dd/da2/classTResourcePool.html#a2da819ed00f98453ec85a72fb8ffd8e2">更多...</a><br /></td></tr>
+<tr class="separator:a2da819ed00f98453ec85a72fb8ffd8e2 inherit pub_methods_classTResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a958b316200d9243b18017f6d1cc60b9c inherit pub_methods_classTResourcePool"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/da2/classTResourcePool.html#a958b316200d9243b18017f6d1cc60b9c">DrainPool</a> (bool bForceDrainAll)</td></tr>
+<tr class="memdesc:a958b316200d9243b18017f6d1cc60b9c inherit pub_methods_classTResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drain the pool of freed resources that need to be culled or prepared for reuse.  <a href="../../dd/da2/classTResourcePool.html#a958b316200d9243b18017f6d1cc60b9c">更多...</a><br /></td></tr>
+<tr class="separator:a958b316200d9243b18017f6d1cc60b9c inherit pub_methods_classTResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a84f952b4f3a7121062a38d6a0e60efde inherit pub_methods_classTResourcePool"><td class="memItemLeft" align="right" valign="top">uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/da2/classTResourcePool.html#a84f952b4f3a7121062a38d6a0e60efde">PooledSizeForCreationArguments</a> (ResourceCreationArguments Args)</td></tr>
+<tr class="memdesc:a84f952b4f3a7121062a38d6a0e60efde inherit pub_methods_classTResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the size a pooled object will use when constructed from the pool.  <a href="../../dd/da2/classTResourcePool.html#a84f952b4f3a7121062a38d6a0e60efde">更多...</a><br /></td></tr>
+<tr class="separator:a84f952b4f3a7121062a38d6a0e60efde inherit pub_methods_classTResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f068b502b08cddb6efa57e9a471b53e inherit pub_methods_classTResourcePool"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/da2/classTResourcePool.html#a5f068b502b08cddb6efa57e9a471b53e">ReleasePooledResource</a> (const ResourceType &amp;Resource)</td></tr>
+<tr class="memdesc:a5f068b502b08cddb6efa57e9a471b53e inherit pub_methods_classTResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release a resource back into the pool.  <a href="../../dd/da2/classTResourcePool.html#a5f068b502b08cddb6efa57e9a471b53e">更多...</a><br /></td></tr>
+<tr class="separator:a5f068b502b08cddb6efa57e9a471b53e inherit pub_methods_classTResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa990fc32d0a4cb876cd9797007197d3f inherit pub_methods_classTResourcePool"><td class="memItemLeft" align="right" valign="top"><a id="aa990fc32d0a4cb876cd9797007197d3f" name="aa990fc32d0a4cb876cd9797007197d3f"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TResourcePool</b> ()</td></tr>
+<tr class="memdesc:aa990fc32d0a4cb876cd9797007197d3f inherit pub_methods_classTResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor <br /></td></tr>
+<tr class="separator:aa990fc32d0a4cb876cd9797007197d3f inherit pub_methods_classTResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d28cddb8b733ed2aeeedc8999df90a0 inherit pub_methods_classTResourcePool"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/da2/classTResourcePool.html#a3d28cddb8b733ed2aeeedc8999df90a0">TResourcePool</a> (ResourcePoolPolicy InPolicy)</td></tr>
+<tr class="memdesc:a3d28cddb8b733ed2aeeedc8999df90a0 inherit pub_methods_classTResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor with policy argument  <a href="../../dd/da2/classTResourcePool.html#a3d28cddb8b733ed2aeeedc8999df90a0">更多...</a><br /></td></tr>
+<tr class="separator:a3d28cddb8b733ed2aeeedc8999df90a0 inherit pub_methods_classTResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a170929e40130c7f2579053fd6f8dd3c8 inherit pub_methods_classTResourcePool"><td class="memItemLeft" align="right" valign="top"><a id="a170929e40130c7f2579053fd6f8dd3c8" name="a170929e40130c7f2579053fd6f8dd3c8"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~TResourcePool</b> ()</td></tr>
+<tr class="memdesc:a170929e40130c7f2579053fd6f8dd3c8 inherit pub_methods_classTResourcePool"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor <br /></td></tr>
+<tr class="separator:a170929e40130c7f2579053fd6f8dd3c8 inherit pub_methods_classTResourcePool"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classFTickableObjectRenderThread"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classFTickableObjectRenderThread')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d3/dda/classFTickableObjectRenderThread.html">FTickableObjectRenderThread</a></td></tr>
+<tr class="memitem:aab499e65741b6c29cfad92f7bb23258a inherit pub_methods_classFTickableObjectRenderThread"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dda/classFTickableObjectRenderThread.html#aab499e65741b6c29cfad92f7bb23258a">FTickableObjectRenderThread</a> (bool bRegisterImmediately=true, bool bInHighFrequency=false)</td></tr>
+<tr class="memdesc:aab499e65741b6c29cfad92f7bb23258a inherit pub_methods_classFTickableObjectRenderThread"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers this instance with the static array of tickable objects.  <a href="../../d3/dda/classFTickableObjectRenderThread.html#aab499e65741b6c29cfad92f7bb23258a">更多...</a><br /></td></tr>
+<tr class="separator:aab499e65741b6c29cfad92f7bb23258a inherit pub_methods_classFTickableObjectRenderThread"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b7b751b3f6c876e80b2f0c7f515cf85 inherit pub_methods_classFTickableObjectRenderThread"><td class="memItemLeft" align="right" valign="top"><a id="a8b7b751b3f6c876e80b2f0c7f515cf85" name="a8b7b751b3f6c876e80b2f0c7f515cf85"></a>
+virtual TStatId&#160;</td><td class="memItemRight" valign="bottom"><b>GetStatId</b> () const =0</td></tr>
+<tr class="memdesc:a8b7b751b3f6c876e80b2f0c7f515cf85 inherit pub_methods_classFTickableObjectRenderThread"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the stat id to use for this tickable <br /></td></tr>
+<tr class="separator:a8b7b751b3f6c876e80b2f0c7f515cf85 inherit pub_methods_classFTickableObjectRenderThread"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae68c0bb5a200dc97e7fb707febb3b560 inherit pub_methods_classFTickableObjectRenderThread"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dda/classFTickableObjectRenderThread.html#ae68c0bb5a200dc97e7fb707febb3b560">IsTickable</a> () const =0</td></tr>
+<tr class="memdesc:ae68c0bb5a200dc97e7fb707febb3b560 inherit pub_methods_classFTickableObjectRenderThread"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pure virtual that must be overloaded by the inheriting class.  <a href="../../d3/dda/classFTickableObjectRenderThread.html#ae68c0bb5a200dc97e7fb707febb3b560">更多...</a><br /></td></tr>
+<tr class="separator:ae68c0bb5a200dc97e7fb707febb3b560 inherit pub_methods_classFTickableObjectRenderThread"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab02dca67638c3f5974eccc5df2d83855 inherit pub_methods_classFTickableObjectRenderThread"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dda/classFTickableObjectRenderThread.html#ab02dca67638c3f5974eccc5df2d83855">NeedsRenderingResumedForRenderingThreadTick</a> () const</td></tr>
+<tr class="memdesc:ab02dca67638c3f5974eccc5df2d83855 inherit pub_methods_classFTickableObjectRenderThread"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to determine if a rendering thread tickable object must have rendering in a non-suspended state during it's Tick function.  <a href="../../d3/dda/classFTickableObjectRenderThread.html#ab02dca67638c3f5974eccc5df2d83855">更多...</a><br /></td></tr>
+<tr class="separator:ab02dca67638c3f5974eccc5df2d83855 inherit pub_methods_classFTickableObjectRenderThread"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae4d6e15bb3f6a361adb67a3d0338b27c inherit pub_methods_classFTickableObjectRenderThread"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dda/classFTickableObjectRenderThread.html#ae4d6e15bb3f6a361adb67a3d0338b27c">Register</a> (bool bIsRenderingThreadObject=false)</td></tr>
+<tr class="memdesc:ae4d6e15bb3f6a361adb67a3d0338b27c inherit pub_methods_classFTickableObjectRenderThread"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers the object for ticking.  <a href="../../d3/dda/classFTickableObjectRenderThread.html#ae4d6e15bb3f6a361adb67a3d0338b27c">更多...</a><br /></td></tr>
+<tr class="separator:ae4d6e15bb3f6a361adb67a3d0338b27c inherit pub_methods_classFTickableObjectRenderThread"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ee717ad9b1f4fb0d30b8b8c712f4162 inherit pub_methods_classFTickableObjectRenderThread"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dda/classFTickableObjectRenderThread.html#a0ee717ad9b1f4fb0d30b8b8c712f4162">Tick</a> (float DeltaTime)=0</td></tr>
+<tr class="memdesc:a0ee717ad9b1f4fb0d30b8b8c712f4162 inherit pub_methods_classFTickableObjectRenderThread"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pure virtual that must be overloaded by the inheriting class.  <a href="../../d3/dda/classFTickableObjectRenderThread.html#a0ee717ad9b1f4fb0d30b8b8c712f4162">更多...</a><br /></td></tr>
+<tr class="separator:a0ee717ad9b1f4fb0d30b8b8c712f4162 inherit pub_methods_classFTickableObjectRenderThread"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5549232e7ab89837bcc8a85debdeda30 inherit pub_methods_classFTickableObjectRenderThread"><td class="memItemLeft" align="right" valign="top"><a id="a5549232e7ab89837bcc8a85debdeda30" name="a5549232e7ab89837bcc8a85debdeda30"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FTickableObjectRenderThread</b> ()</td></tr>
+<tr class="memdesc:a5549232e7ab89837bcc8a85debdeda30 inherit pub_methods_classFTickableObjectRenderThread"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes this instance from the static array of tickable objects. <br /></td></tr>
+<tr class="separator:a5549232e7ab89837bcc8a85debdeda30 inherit pub_methods_classFTickableObjectRenderThread"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classFRenderResource"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classFRenderResource')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d8/ddf/classFRenderResource.html">FRenderResource</a></td></tr>
+<tr class="memitem:a2f8dd346195acd06727072ab37cb8d81 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a2f8dd346195acd06727072ab37cb8d81" name="a2f8dd346195acd06727072ab37cb8d81"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FRenderResource</b> ()</td></tr>
+<tr class="memdesc:a2f8dd346195acd06727072ab37cb8d81 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor. <br /></td></tr>
+<tr class="separator:a2f8dd346195acd06727072ab37cb8d81 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75dc6adce1c568b15eb46b8c7cf13ac5 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a75dc6adce1c568b15eb46b8c7cf13ac5" name="a75dc6adce1c568b15eb46b8c7cf13ac5"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FRenderResource</b> (<a class="el" href="../../da/d95/namespaceERHIFeatureLevel.html#a75c8c7d7a8fd491c611674d80a3304f6">ERHIFeatureLevel::Type</a> InFeatureLevel)</td></tr>
+<tr class="memdesc:a75dc6adce1c568b15eb46b8c7cf13ac5 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor when we know what feature level this resource should support <br /></td></tr>
+<tr class="separator:a75dc6adce1c568b15eb46b8c7cf13ac5 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a117dbe7196924b049e962f44d5c12cd0 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a117dbe7196924b049e962f44d5c12cd0">GetFriendlyName</a> () const</td></tr>
+<tr class="separator:a117dbe7196924b049e962f44d5c12cd0 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5577e9ab70e6e88deced467b51492585 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a5577e9ab70e6e88deced467b51492585">InitDynamicRHI</a> ()</td></tr>
+<tr class="memdesc:a5577e9ab70e6e88deced467b51492585 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the dynamic RHI resource and/or RHI render target used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a5577e9ab70e6e88deced467b51492585">更多...</a><br /></td></tr>
+<tr class="separator:a5577e9ab70e6e88deced467b51492585 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13c65cfc58ea3fc5c9252906d11f6d1c inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a13c65cfc58ea3fc5c9252906d11f6d1c">InitResource</a> ()</td></tr>
+<tr class="memdesc:a13c65cfc58ea3fc5c9252906d11f6d1c inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the resource.  <a href="../../d8/ddf/classFRenderResource.html#a13c65cfc58ea3fc5c9252906d11f6d1c">更多...</a><br /></td></tr>
+<tr class="separator:a13c65cfc58ea3fc5c9252906d11f6d1c inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75f14b7bba009cd28d78c47f38d50547 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a75f14b7bba009cd28d78c47f38d50547">InitRHI</a> ()</td></tr>
+<tr class="memdesc:a75f14b7bba009cd28d78c47f38d50547 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the RHI resources used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a75f14b7bba009cd28d78c47f38d50547">更多...</a><br /></td></tr>
+<tr class="separator:a75f14b7bba009cd28d78c47f38d50547 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a397ce9f5d93590dde2e2c929aaae2e22 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a397ce9f5d93590dde2e2c929aaae2e22">ReleaseDynamicRHI</a> ()</td></tr>
+<tr class="memdesc:a397ce9f5d93590dde2e2c929aaae2e22 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the dynamic RHI resource and/or RHI render target resources used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a397ce9f5d93590dde2e2c929aaae2e22">更多...</a><br /></td></tr>
+<tr class="separator:a397ce9f5d93590dde2e2c929aaae2e22 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d0ecea08e71628da16f8f6f2b69fa96 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a1d0ecea08e71628da16f8f6f2b69fa96">ReleaseResource</a> ()</td></tr>
+<tr class="memdesc:a1d0ecea08e71628da16f8f6f2b69fa96 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prepares the resource for deletion.  <a href="../../d8/ddf/classFRenderResource.html#a1d0ecea08e71628da16f8f6f2b69fa96">更多...</a><br /></td></tr>
+<tr class="separator:a1d0ecea08e71628da16f8f6f2b69fa96 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23e1456223078c8515f0f2c08353d9e4 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a23e1456223078c8515f0f2c08353d9e4">ReleaseRHI</a> ()</td></tr>
+<tr class="memdesc:a23e1456223078c8515f0f2c08353d9e4 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the RHI resources used by this resource.  <a href="../../d8/ddf/classFRenderResource.html#a23e1456223078c8515f0f2c08353d9e4">更多...</a><br /></td></tr>
+<tr class="separator:a23e1456223078c8515f0f2c08353d9e4 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2fc06a280f8e9cdd987fbf2108fcdfb9 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/ddf/classFRenderResource.html#a2fc06a280f8e9cdd987fbf2108fcdfb9">UpdateRHI</a> ()</td></tr>
+<tr class="memdesc:a2fc06a280f8e9cdd987fbf2108fcdfb9 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">If the resource's RHI resources have been initialized, then release and reinitialize it.  <a href="../../d8/ddf/classFRenderResource.html#a2fc06a280f8e9cdd987fbf2108fcdfb9">更多...</a><br /></td></tr>
+<tr class="separator:a2fc06a280f8e9cdd987fbf2108fcdfb9 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a554d7a3a59aa99c796477c8964880336 inherit pub_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a554d7a3a59aa99c796477c8964880336" name="a554d7a3a59aa99c796477c8964880336"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FRenderResource</b> ()</td></tr>
+<tr class="memdesc:a554d7a3a59aa99c796477c8964880336 inherit pub_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor used to catch unreleased resources. <br /></td></tr>
+<tr class="separator:a554d7a3a59aa99c796477c8964880336 inherit pub_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+额外继承的成员函数</h2></td></tr>
+<tr class="inherit_header pub_static_methods_classFRenderResource"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classFRenderResource')"><img src="../../closed.png" alt="-"/>&#160;静态 Public 成员函数 继承自 <a class="el" href="../../d8/ddf/classFRenderResource.html">FRenderResource</a></td></tr>
+<tr class="memitem:a5c47c5260b1a697b41e2a6ad438228d6 inherit pub_static_methods_classFRenderResource"><td class="memItemLeft" align="right" valign="top"><a id="a5c47c5260b1a697b41e2a6ad438228d6" name="a5c47c5260b1a697b41e2a6ad438228d6"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>InitPreRHIResources</b> ()</td></tr>
+<tr class="memdesc:a5c47c5260b1a697b41e2a6ad438228d6 inherit pub_static_methods_classFRenderResource"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize all resources initialized before the RHI was initialized <br /></td></tr>
+<tr class="separator:a5c47c5260b1a697b41e2a6ad438228d6 inherit pub_static_methods_classFRenderResource"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A pool for vertex buffers with consistent usage, bucketed for efficiency. </p>
+</div><hr/>该类的文档由以下文件生成:<ul>
+<li>GPUSkinVertexFactory.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

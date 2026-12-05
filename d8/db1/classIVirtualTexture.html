@@ -1,0 +1,321 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IVirtualTexture类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../da/d57/classIVirtualTexture-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IVirtualTexture类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>This is the interface that can produce tiles of virtual texture data This can be extended to represent different ways of generating VT, such as disk streaming, runtime compositing, or whatever It's provided to the renderer module  
+ <a href="../../d8/db1/classIVirtualTexture.html#details">更多...</a></p>
+
+<p><code>#include &lt;VirtualTexturing.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a2981db750b4117f767b105125e151972"><td class="memItemLeft" align="right" valign="top">virtual uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/db1/classIVirtualTexture.html#a2981db750b4117f767b105125e151972">GetLocalMipBias</a> (uint8 vLevel, uint32 vAddress) const</td></tr>
+<tr class="memdesc:a2981db750b4117f767b105125e151972"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a localized mip bias for the given local vAddress.  <a href="../../d8/db1/classIVirtualTexture.html#a2981db750b4117f767b105125e151972">更多...</a><br /></td></tr>
+<tr class="separator:a2981db750b4117f767b105125e151972"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae45013fccd830c3752d53232867c2bee"><td class="memItemLeft" align="right" valign="top">virtual IVirtualTextureFinalizer *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/db1/classIVirtualTexture.html#ae45013fccd830c3752d53232867c2bee">ProducePageData</a> (FRHICommandListImmediate &amp;RHICmdList, <a class="el" href="../../da/d95/namespaceERHIFeatureLevel.html#a75c8c7d7a8fd491c611674d80a3304f6">ERHIFeatureLevel::Type</a> FeatureLevel, EVTProducePageFlags Flags, const FVirtualTextureProducerHandle &amp;ProducerHandle, uint8 LayerMask, uint8 vLevel, uint64 vAddress, uint64 RequestHandle, const <a class="el" href="../../df/d6b/structFVTProduceTargetLayer.html">FVTProduceTargetLayer</a> *TargetLayers)=0</td></tr>
+<tr class="memdesc:ae45013fccd830c3752d53232867c2bee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upload page data to the cache, data must have been previously requested, and reported either 'Available' or 'Pending' The system will attempt to call RequestPageData/ProducePageData only once for a given vLevel/vAddress, with all the requested layers set in LayerMask, this is important for certain types of procedural producers that may generate multiple layers of VT data at the same time It's valid to produce 'Pending' page data, but in this case ProducePageData may block until data is ready Only called from render thread  <a href="../../d8/db1/classIVirtualTexture.html#ae45013fccd830c3752d53232867c2bee">更多...</a><br /></td></tr>
+<tr class="separator:ae45013fccd830c3752d53232867c2bee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad42800215a5c4eb15b2ce8138440475e"><td class="memItemLeft" align="right" valign="top">virtual FVTRequestPageResult&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/db1/classIVirtualTexture.html#ad42800215a5c4eb15b2ce8138440475e">RequestPageData</a> (const FVirtualTextureProducerHandle &amp;ProducerHandle, uint8 LayerMask, uint8 vLevel, uint64 vAddress, EVTRequestPagePriority Priority)=0</td></tr>
+<tr class="memdesc:ad42800215a5c4eb15b2ce8138440475e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes a request for the given page data.  <a href="../../d8/db1/classIVirtualTexture.html#ad42800215a5c4eb15b2ce8138440475e">更多...</a><br /></td></tr>
+<tr class="separator:ad42800215a5c4eb15b2ce8138440475e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >This is the interface that can produce tiles of virtual texture data This can be extended to represent different ways of generating VT, such as disk streaming, runtime compositing, or whatever It's provided to the renderer module </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a2981db750b4117f767b105125e151972" name="a2981db750b4117f767b105125e151972"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2981db750b4117f767b105125e151972">&#9670;&#160;</a></span>GetLocalMipBias()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32 IVirtualTexture::GetLocalMipBias </td>
+          <td>(</td>
+          <td class="paramtype">uint8&#160;</td>
+          <td class="paramname"><em>vLevel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>vAddress</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gives a localized mip bias for the given local vAddress. </p>
+<p >This is used to implement sparse VTs, the bias is number of mip levels to add to reach a resident page Must be thread-safe, may be called from any thread </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">vLevel</td><td>The mipmap level to check </td></tr>
+    <tr><td class="paramname">vAddress</td><td>Virtual address to check </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Mip bias to be added to vLevel to reach a resident page at the given address </dd></dl>
+
+</div>
+</div>
+<a id="ae45013fccd830c3752d53232867c2bee" name="ae45013fccd830c3752d53232867c2bee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae45013fccd830c3752d53232867c2bee">&#9670;&#160;</a></span>ProducePageData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual IVirtualTextureFinalizer * IVirtualTexture::ProducePageData </td>
+          <td>(</td>
+          <td class="paramtype">FRHICommandListImmediate &amp;&#160;</td>
+          <td class="paramname"><em>RHICmdList</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d95/namespaceERHIFeatureLevel.html#a75c8c7d7a8fd491c611674d80a3304f6">ERHIFeatureLevel::Type</a>&#160;</td>
+          <td class="paramname"><em>FeatureLevel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EVTProducePageFlags&#160;</td>
+          <td class="paramname"><em>Flags</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FVirtualTextureProducerHandle &amp;&#160;</td>
+          <td class="paramname"><em>ProducerHandle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8&#160;</td>
+          <td class="paramname"><em>LayerMask</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8&#160;</td>
+          <td class="paramname"><em>vLevel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64&#160;</td>
+          <td class="paramname"><em>vAddress</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64&#160;</td>
+          <td class="paramname"><em>RequestHandle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/d6b/structFVTProduceTargetLayer.html">FVTProduceTargetLayer</a> *&#160;</td>
+          <td class="paramname"><em>TargetLayers</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Upload page data to the cache, data must have been previously requested, and reported either 'Available' or 'Pending' The system will attempt to call RequestPageData/ProducePageData only once for a given vLevel/vAddress, with all the requested layers set in LayerMask, this is important for certain types of procedural producers that may generate multiple layers of VT data at the same time It's valid to produce 'Pending' page data, but in this case ProducePageData may block until data is ready Only called from render thread </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">RHICmdList</td><td>Used to write any commands required to generate the VT page data </td></tr>
+    <tr><td class="paramname">FeatureLevel</td><td>The current RHI feature level </td></tr>
+    <tr><td class="paramname">ProducerHandle</td><td>Handle to this producer </td></tr>
+    <tr><td class="paramname">LayerMask</td><td>Mask of requested layers; can be used to only produce data for these layers as an optimization, or ignored if all layers are logically produced together </td></tr>
+    <tr><td class="paramname">vLevel</td><td>The mipmap level of the data </td></tr>
+    <tr><td class="paramname">vAddress</td><td>Bit-interleaved x,y page indexes </td></tr>
+    <tr><td class="paramname">RequestHandle</td><td>opaque handle returned from 'RequestPageData' </td></tr>
+    <tr><td class="paramname">TargetLayers</td><td>Array of '<a class="el" href="../../df/d6b/structFVTProduceTargetLayer.html" title="Describes a location to write a single layer of a VT tile">FVTProduceTargetLayer</a>' structs, gives location where each layer should write data </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>a 'IVirtualTextureFinalizer' which must be finalized to complete the operation </dd></dl>
+
+</div>
+</div>
+<a id="ad42800215a5c4eb15b2ce8138440475e" name="ad42800215a5c4eb15b2ce8138440475e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad42800215a5c4eb15b2ce8138440475e">&#9670;&#160;</a></span>RequestPageData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FVTRequestPageResult IVirtualTexture::RequestPageData </td>
+          <td>(</td>
+          <td class="paramtype">const FVirtualTextureProducerHandle &amp;&#160;</td>
+          <td class="paramname"><em>ProducerHandle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8&#160;</td>
+          <td class="paramname"><em>LayerMask</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8&#160;</td>
+          <td class="paramname"><em>vLevel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64&#160;</td>
+          <td class="paramname"><em>vAddress</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EVTRequestPagePriority&#160;</td>
+          <td class="paramname"><em>Priority</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Makes a request for the given page data. </p>
+<p >For data sources that can generate data immediately, it's reasonable for this method to do nothing, and simply return 'Available' Only called from render thread </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ProducerHandle</td><td>Handle to this producer, can be used as a UID for this producer for any internal caching mechanisms </td></tr>
+    <tr><td class="paramname">LayerMask</td><td>Mask of requested layers </td></tr>
+    <tr><td class="paramname">vLevel</td><td>The mipmap level of the data </td></tr>
+    <tr><td class="paramname">vAddress</td><td>Bit-interleaved x,y page indexes </td></tr>
+    <tr><td class="paramname">Priority</td><td>Priority of the request, used to drive async IO/task priority needed to generate data for request </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>FVTRequestPageResult describing the availability of the request </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>VirtualTexturing.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

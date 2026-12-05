@@ -1,0 +1,343 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IAuthorizeMessageRecipients类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../de/d7a/classIAuthorizeMessageRecipients-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IAuthorizeMessageRecipients类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for classes that authorize message subscriptions.  
+ <a href="../../de/d65/classIAuthorizeMessageRecipients.html#details">更多...</a></p>
+
+<p><code>#include &lt;IAuthorizeMessageRecipients.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a5b1361bcb1b8bd84402186d8c4977087"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classIAuthorizeMessageRecipients.html#a5b1361bcb1b8bd84402186d8c4977087">AuthorizeInterceptor</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d0/d38/classIMessageInterceptor.html">IMessageInterceptor</a>, ESPMode::ThreadSafe &gt; &amp;Interceptor, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;MessageType)=0</td></tr>
+<tr class="memdesc:a5b1361bcb1b8bd84402186d8c4977087"><td class="mdescLeft">&#160;</td><td class="mdescRight">Authorizes a request to intercept messages of the specified type.  <a href="../../de/d65/classIAuthorizeMessageRecipients.html#a5b1361bcb1b8bd84402186d8c4977087">更多...</a><br /></td></tr>
+<tr class="separator:a5b1361bcb1b8bd84402186d8c4977087"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6721f6a91c029e5a9699cae5b083bbaa"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classIAuthorizeMessageRecipients.html#a6721f6a91c029e5a9699cae5b083bbaa">AuthorizeRegistration</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;Recipient, const <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &amp;Address)=0</td></tr>
+<tr class="memdesc:a6721f6a91c029e5a9699cae5b083bbaa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Authorizes a request to register the specified recipient.  <a href="../../de/d65/classIAuthorizeMessageRecipients.html#a6721f6a91c029e5a9699cae5b083bbaa">更多...</a><br /></td></tr>
+<tr class="separator:a6721f6a91c029e5a9699cae5b083bbaa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a862ec176e6a830068e75f230ba8b68b4"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classIAuthorizeMessageRecipients.html#a862ec176e6a830068e75f230ba8b68b4">AuthorizeSubscription</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;Subscriber, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;TopicPattern)=0</td></tr>
+<tr class="memdesc:a862ec176e6a830068e75f230ba8b68b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Authorizes a request to add a subscription for the specified topic pattern.  <a href="../../de/d65/classIAuthorizeMessageRecipients.html#a862ec176e6a830068e75f230ba8b68b4">更多...</a><br /></td></tr>
+<tr class="separator:a862ec176e6a830068e75f230ba8b68b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6cdf3fcf3b9147c16897b19804253964"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classIAuthorizeMessageRecipients.html#a6cdf3fcf3b9147c16897b19804253964">AuthorizeUnregistration</a> (const <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &amp;Address)=0</td></tr>
+<tr class="memdesc:a6cdf3fcf3b9147c16897b19804253964"><td class="mdescLeft">&#160;</td><td class="mdescRight">Authorizes a request to unregister the specified recipient.  <a href="../../de/d65/classIAuthorizeMessageRecipients.html#a6cdf3fcf3b9147c16897b19804253964">更多...</a><br /></td></tr>
+<tr class="separator:a6cdf3fcf3b9147c16897b19804253964"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1a8b85ec02a0d4f8c01fb415ec98478"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classIAuthorizeMessageRecipients.html#ad1a8b85ec02a0d4f8c01fb415ec98478">AuthorizeUnsubscription</a> (const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;Subscriber, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;TopicPattern)=0</td></tr>
+<tr class="memdesc:ad1a8b85ec02a0d4f8c01fb415ec98478"><td class="mdescLeft">&#160;</td><td class="mdescRight">Authorizes a request to remove a subscription for the specified topic pattern.  <a href="../../de/d65/classIAuthorizeMessageRecipients.html#ad1a8b85ec02a0d4f8c01fb415ec98478">更多...</a><br /></td></tr>
+<tr class="separator:ad1a8b85ec02a0d4f8c01fb415ec98478"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad28c574fc4769876a30e6f55282b372e"><td class="memItemLeft" align="right" valign="top"><a id="ad28c574fc4769876a30e6f55282b372e" name="ad28c574fc4769876a30e6f55282b372e"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IAuthorizeMessageRecipients</b> ()</td></tr>
+<tr class="memdesc:ad28c574fc4769876a30e6f55282b372e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:ad28c574fc4769876a30e6f55282b372e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for classes that authorize message subscriptions. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a5b1361bcb1b8bd84402186d8c4977087" name="a5b1361bcb1b8bd84402186d8c4977087"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b1361bcb1b8bd84402186d8c4977087">&#9670;&#160;</a></span>AuthorizeInterceptor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IAuthorizeMessageRecipients::AuthorizeInterceptor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d0/d38/classIMessageInterceptor.html">IMessageInterceptor</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Interceptor</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>MessageType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Authorizes a request to intercept messages of the specified type. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Interceptor</td><td>The message interceptor to authorize. </td></tr>
+    <tr><td class="paramname">MessageType</td><td>The type of messages to intercept. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the request was authorized, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a6721f6a91c029e5a9699cae5b083bbaa" name="a6721f6a91c029e5a9699cae5b083bbaa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6721f6a91c029e5a9699cae5b083bbaa">&#9670;&#160;</a></span>AuthorizeRegistration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IAuthorizeMessageRecipients::AuthorizeRegistration </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Recipient</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &amp;&#160;</td>
+          <td class="paramname"><em>Address</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Authorizes a request to register the specified recipient. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Recipient</td><td>The recipient to register. </td></tr>
+    <tr><td class="paramname">Address</td><td>The recipient's address. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the request was authorized, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a862ec176e6a830068e75f230ba8b68b4" name="a862ec176e6a830068e75f230ba8b68b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a862ec176e6a830068e75f230ba8b68b4">&#9670;&#160;</a></span>AuthorizeSubscription()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IAuthorizeMessageRecipients::AuthorizeSubscription </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Subscriber</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>TopicPattern</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Authorizes a request to add a subscription for the specified topic pattern. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Subscriber</td><td>The subscriber. </td></tr>
+    <tr><td class="paramname">TopicPattern</td><td>The message topic pattern to subscribe to. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the request is authorized, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a6cdf3fcf3b9147c16897b19804253964" name="a6cdf3fcf3b9147c16897b19804253964"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6cdf3fcf3b9147c16897b19804253964">&#9670;&#160;</a></span>AuthorizeUnregistration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IAuthorizeMessageRecipients::AuthorizeUnregistration </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d04/structFMessageAddress.html">FMessageAddress</a> &amp;&#160;</td>
+          <td class="paramname"><em>Address</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Authorizes a request to unregister the specified recipient. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Address</td><td>The address of the recipient to unregister. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the request was authorized, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="ad1a8b85ec02a0d4f8c01fb415ec98478" name="ad1a8b85ec02a0d4f8c01fb415ec98478"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1a8b85ec02a0d4f8c01fb415ec98478">&#9670;&#160;</a></span>AuthorizeUnsubscription()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IAuthorizeMessageRecipients::AuthorizeUnsubscription </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../de/d5f/classIMessageReceiver.html">IMessageReceiver</a>, ESPMode::ThreadSafe &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Subscriber</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>TopicPattern</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Authorizes a request to remove a subscription for the specified topic pattern. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Subscriber</td><td>The subscriber. </td></tr>
+    <tr><td class="paramname">TopicPattern</td><td>The message topic pattern to unsubscribe from. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the request is authorized, false otherwise. </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IAuthorizeMessageRecipients.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

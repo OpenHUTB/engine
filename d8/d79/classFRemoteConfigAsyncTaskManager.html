@@ -1,0 +1,132 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FRemoteConfigAsyncTaskManager类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../dd/d90/classFRemoteConfigAsyncTaskManager-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FRemoteConfigAsyncTaskManager类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Manages async IO tasks for remote config files  
+ <a href="../../d8/d79/classFRemoteConfigAsyncTaskManager.html#details">更多...</a></p>
+
+<p><code>#include &lt;RemoteConfigIni.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a3b98ab0d59da6384291865d2978039d2"><td class="memItemLeft" align="right" valign="top"><a id="a3b98ab0d59da6384291865d2978039d2" name="a3b98ab0d59da6384291865d2978039d2"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>AreAllTasksFinished</b> (bool bDoRemoval)</td></tr>
+<tr class="memdesc:a3b98ab0d59da6384291865d2978039d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the all tasks in the queue have completed (or, if the queue is empty). <br /></td></tr>
+<tr class="separator:a3b98ab0d59da6384291865d2978039d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40c13f38318354279ca980ef950a3baa"><td class="memItemLeft" align="right" valign="top"><a id="a40c13f38318354279ca980ef950a3baa" name="a40c13f38318354279ca980ef950a3baa"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetReadData</b> (const TCHAR *InFilename, <a class="el" href="../../d7/d1b/structFRemoteConfigAsyncIOInfo.html">FRemoteConfigAsyncIOInfo</a> &amp;OutIOInfo)</td></tr>
+<tr class="memdesc:a40c13f38318354279ca980ef950a3baa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Safely retrieve the read data from the completed async task. <br /></td></tr>
+<tr class="separator:a40c13f38318354279ca980ef950a3baa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89445da4cdde000886547a25f3d7c376"><td class="memItemLeft" align="right" valign="top"><a id="a89445da4cdde000886547a25f3d7c376" name="a89445da4cdde000886547a25f3d7c376"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsFinished</b> (const TCHAR *InFilename)</td></tr>
+<tr class="memdesc:a89445da4cdde000886547a25f3d7c376"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the task has completed <br /></td></tr>
+<tr class="separator:a89445da4cdde000886547a25f3d7c376"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a423d23da3488a05fb75fc6d50a08cd9d"><td class="memItemLeft" align="right" valign="top"><a id="a423d23da3488a05fb75fc6d50a08cd9d" name="a423d23da3488a05fb75fc6d50a08cd9d"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>StartTask</b> (const TCHAR *InFilename, const TCHAR *RemotePath, <a class="el" href="../../d7/d1b/structFRemoteConfigAsyncIOInfo.html">FRemoteConfigAsyncIOInfo</a> &amp;InIOInfo, <a class="el" href="../../df/dc0/classFString.html">FString</a> *InContents, bool bInIsRead)</td></tr>
+<tr class="memdesc:a423d23da3488a05fb75fc6d50a08cd9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add an async IO task to the queue and kick it off. <br /></td></tr>
+<tr class="separator:a423d23da3488a05fb75fc6d50a08cd9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ffa6e9feca7a0b236bf0a604af168ee"><td class="memItemLeft" align="right" valign="top"><a id="a3ffa6e9feca7a0b236bf0a604af168ee" name="a3ffa6e9feca7a0b236bf0a604af168ee"></a>
+CORE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>Tick</b> ()</td></tr>
+<tr class="memdesc:a3ffa6e9feca7a0b236bf0a604af168ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handles cached write tasks. <br /></td></tr>
+<tr class="separator:a3ffa6e9feca7a0b236bf0a604af168ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:afeb660a5a8b989ba1d8a6ed3d4f07b35"><td class="memItemLeft" align="right" valign="top"><a id="afeb660a5a8b989ba1d8a6ed3d4f07b35" name="afeb660a5a8b989ba1d8a6ed3d4f07b35"></a>
+static CORE_API <a class="el" href="../../d8/d79/classFRemoteConfigAsyncTaskManager.html">FRemoteConfigAsyncTaskManager</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>Get</b> ()</td></tr>
+<tr class="memdesc:afeb660a5a8b989ba1d8a6ed3d4f07b35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a reference to the global <a class="el" href="../../d8/d79/classFRemoteConfigAsyncTaskManager.html" title="Manages async IO tasks for remote config files">FRemoteConfigAsyncTaskManager</a> object. <br /></td></tr>
+<tr class="separator:afeb660a5a8b989ba1d8a6ed3d4f07b35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Manages async IO tasks for remote config files </p>
+</div><hr/>该类的文档由以下文件生成:<ul>
+<li>RemoteConfigIni.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

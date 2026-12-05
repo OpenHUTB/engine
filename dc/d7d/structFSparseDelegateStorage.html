@@ -1,0 +1,462 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FSparseDelegateStorage结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../d4/d38/structFSparseDelegateStorage-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FSparseDelegateStorage结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Sparse delegates can be used for infrequently bound dynamic delegates so that the object uses only 1 byte of storage instead of having the full overhead of the delegate invocation list.  
+ <a href="../../dc/d7d/structFSparseDelegateStorage.html#details">更多...</a></p>
+
+<p><code>#include &lt;SparseDelegate.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:ae4531a36fbc5d4a27bba73924c5d4d80"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7d/structFSparseDelegateStorage.html#ae4531a36fbc5d4a27bba73924c5d4d80">Add</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *DelegateOwner, const <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName, <a class="el" href="../../d1/d87/classTScriptDelegate.html">FScriptDelegate</a> Delegate)</td></tr>
+<tr class="memdesc:ae4531a36fbc5d4a27bba73924c5d4d80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Binds a sparse delegate to the owner.  <a href="../../dc/d7d/structFSparseDelegateStorage.html#ae4531a36fbc5d4a27bba73924c5d4d80">更多...</a><br /></td></tr>
+<tr class="separator:ae4531a36fbc5d4a27bba73924c5d4d80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afce0b4df12b2c7673159ab8ec84d660c"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7d/structFSparseDelegateStorage.html#afce0b4df12b2c7673159ab8ec84d660c">AddUnique</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *DelegateOwner, const <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName, <a class="el" href="../../d1/d87/classTScriptDelegate.html">FScriptDelegate</a> Delegate)</td></tr>
+<tr class="memdesc:afce0b4df12b2c7673159ab8ec84d660c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Binds a sparse delegate to the owner, verifying first that the delegate is not already bound.  <a href="../../dc/d7d/structFSparseDelegateStorage.html#afce0b4df12b2c7673159ab8ec84d660c">更多...</a><br /></td></tr>
+<tr class="separator:afce0b4df12b2c7673159ab8ec84d660c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8fc67babcd82ab746e61852492466eac"><td class="memItemLeft" align="right" valign="top"><a id="a8fc67babcd82ab746e61852492466eac" name="a8fc67babcd82ab746e61852492466eac"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>Clear</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *DelegateOwner, const <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName)</td></tr>
+<tr class="memdesc:a8fc67babcd82ab746e61852492466eac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear all of the named sparse delegate bindings from the owner. <br /></td></tr>
+<tr class="separator:a8fc67babcd82ab746e61852492466eac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a80a74d5add54c346cbe31a6a3075a10c"><td class="memItemLeft" align="right" valign="top"><a id="a80a74d5add54c346cbe31a6a3075a10c" name="a80a74d5add54c346cbe31a6a3075a10c"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>Contains</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *DelegateOwner, const <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName, const <a class="el" href="../../d1/d87/classTScriptDelegate.html">FScriptDelegate</a> &amp;Delegate)</td></tr>
+<tr class="memdesc:a80a74d5add54c346cbe31a6a3075a10c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether a sparse delegate is bound to the owner. <br /></td></tr>
+<tr class="separator:a80a74d5add54c346cbe31a6a3075a10c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a91142d419a6830080d6216a7f8de4fa2"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../dc/d3a/classTMulticastScriptDelegate.html">FMulticastScriptDelegate</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7d/structFSparseDelegateStorage.html#a91142d419a6830080d6216a7f8de4fa2">GetMulticastDelegate</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *DelegateOwner, const <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName)</td></tr>
+<tr class="memdesc:a91142d419a6830080d6216a7f8de4fa2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acquires the actual Multicast Delegate from the annotation if any delegates are bound to it.  <a href="../../dc/d7d/structFSparseDelegateStorage.html#a91142d419a6830080d6216a7f8de4fa2">更多...</a><br /></td></tr>
+<tr class="separator:a91142d419a6830080d6216a7f8de4fa2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aedbe2057a5c813204ff436baa39c3c1c"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../dc/d3a/classTMulticastScriptDelegate.html">FMulticastScriptDelegate</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7d/structFSparseDelegateStorage.html#aedbe2057a5c813204ff436baa39c3c1c">GetSharedMulticastDelegate</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *DelegateOwner, const <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName)</td></tr>
+<tr class="memdesc:aedbe2057a5c813204ff436baa39c3c1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acquires the actual Multicast Delegate from the annotation if any delegates are bound to it as a shared pointer.  <a href="../../dc/d7d/structFSparseDelegateStorage.html#aedbe2057a5c813204ff436baa39c3c1c">更多...</a><br /></td></tr>
+<tr class="separator:aedbe2057a5c813204ff436baa39c3c1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a78d29d576e11e2690ea46a381d7f2d97"><td class="memItemLeft" align="right" valign="top"><a id="a78d29d576e11e2690ea46a381d7f2d97" name="a78d29d576e11e2690ea46a381d7f2d97"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>RegisterDelegateOffset</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *OwningObject, <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName, size_t OffsetToOwner)</td></tr>
+<tr class="memdesc:a78d29d576e11e2690ea46a381d7f2d97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers the sparse delegate so that the offset can be determined. <br /></td></tr>
+<tr class="separator:a78d29d576e11e2690ea46a381d7f2d97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d64e14c91e350b7acf5eca3e8ac1093"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7d/structFSparseDelegateStorage.html#a3d64e14c91e350b7acf5eca3e8ac1093">Remove</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *DelegateOwner, const <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName, const <a class="el" href="../../d1/d87/classTScriptDelegate.html">FScriptDelegate</a> &amp;Delegate)</td></tr>
+<tr class="memdesc:a3d64e14c91e350b7acf5eca3e8ac1093"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a delegate binding from the owner's sparse delegate storage.  <a href="../../dc/d7d/structFSparseDelegateStorage.html#a3d64e14c91e350b7acf5eca3e8ac1093">更多...</a><br /></td></tr>
+<tr class="separator:a3d64e14c91e350b7acf5eca3e8ac1093"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1fce42adf3ea692eaee5800686498764"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7d/structFSparseDelegateStorage.html#a1fce42adf3ea692eaee5800686498764">RemoveAll</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *DelegateOwner, const <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName, const <a class="el" href="../../df/def/classUObject.html">UObject</a> *UserObject)</td></tr>
+<tr class="memdesc:a1fce42adf3ea692eaee5800686498764"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all sparse delegate binding from the owner for a given object.  <a href="../../dc/d7d/structFSparseDelegateStorage.html#a1fce42adf3ea692eaee5800686498764">更多...</a><br /></td></tr>
+<tr class="separator:a1fce42adf3ea692eaee5800686498764"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a86fce10ffad0add0d88eb72c52369fd4"><td class="memItemLeft" align="right" valign="top"><a id="a86fce10ffad0add0d88eb72c52369fd4" name="a86fce10ffad0add0d88eb72c52369fd4"></a>
+static <a class="el" href="../../de/d32/structFSparseDelegate.html">FSparseDelegate</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>ResolveSparseDelegate</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *OwningObject, <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName)</td></tr>
+<tr class="memdesc:a86fce10ffad0add0d88eb72c52369fd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Using the registry of sparse delegates recover the <a class="el" href="../../de/d32/structFSparseDelegate.html" title="Base implementation for all sparse delegate types">FSparseDelegate</a> address from the <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> and name. <br /></td></tr>
+<tr class="separator:a86fce10ffad0add0d88eb72c52369fd4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab4b0b5007ac6676492cf1967be47450f"><td class="memItemLeft" align="right" valign="top"><a id="ab4b0b5007ac6676492cf1967be47450f" name="ab4b0b5007ac6676492cf1967be47450f"></a>
+static <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>ResolveSparseOwner</b> (const <a class="el" href="../../de/d32/structFSparseDelegate.html">FSparseDelegate</a> &amp;SparseDelegate, const <a class="el" href="../../d0/d53/classFName.html">FName</a> OwningClassName, const <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName)</td></tr>
+<tr class="memdesc:ab4b0b5007ac6676492cf1967be47450f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Using the registry of sparse delegates recover the <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> owner from the <a class="el" href="../../de/d32/structFSparseDelegate.html" title="Base implementation for all sparse delegate types">FSparseDelegate</a> address owning class and delegate names. <br /></td></tr>
+<tr class="separator:ab4b0b5007ac6676492cf1967be47450f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9923f0d14d4939c30e2f272c1f2785f7"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7d/structFSparseDelegateStorage.html#a9923f0d14d4939c30e2f272c1f2785f7">SetMulticastDelegate</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *DelegateOwner, const <a class="el" href="../../d0/d53/classFName.html">FName</a> DelegateName, <a class="el" href="../../dc/d3a/classTMulticastScriptDelegate.html">FMulticastScriptDelegate</a> Delegate)</td></tr>
+<tr class="memdesc:a9923f0d14d4939c30e2f272c1f2785f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Directly sets the Multicast Delegate for this object/delegatename pair.  <a href="../../dc/d7d/structFSparseDelegateStorage.html#a9923f0d14d4939c30e2f272c1f2785f7">更多...</a><br /></td></tr>
+<tr class="separator:a9923f0d14d4939c30e2f272c1f2785f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a90a3911b306f4fd9406e4e558be8077f"><td class="memItemLeft" align="right" valign="top"><a id="a90a3911b306f4fd9406e4e558be8077f" name="a90a3911b306f4fd9406e4e558be8077f"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>SparseDelegateReport</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a> &gt; &amp;, <a class="el" href="../../dc/db2/classUWorld.html">UWorld</a> *, FOutputDevice &amp;)</td></tr>
+<tr class="memdesc:a90a3911b306f4fd9406e4e558be8077f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Outputs a report about which delegates are bound. <br /></td></tr>
+<tr class="separator:a90a3911b306f4fd9406e4e558be8077f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:ac2152e924cc306d27e5c2c068a3c2e9c"><td class="memItemLeft" align="right" valign="top"><a id="ac2152e924cc306d27e5c2c068a3c2e9c" name="ac2152e924cc306d27e5c2c068a3c2e9c"></a>
+struct&#160;</td><td class="memItemRight" valign="bottom"><b>FObjectListener</b></td></tr>
+<tr class="memdesc:ac2152e924cc306d27e5c2c068a3c2e9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allow the object listener to use the critical section and remove objects from the map <br /></td></tr>
+<tr class="separator:ac2152e924cc306d27e5c2c068a3c2e9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Sparse delegates can be used for infrequently bound dynamic delegates so that the object uses only 1 byte of storage instead of having the full overhead of the delegate invocation list. </p>
+<p >The cost to invoke, add, remove, etc. from the delegate is higher than using the delegate directly and thus the memory savings benefit should be traded off against the frequency with which you would expect the delegate to be bound. Helper class for handling sparse delegate bindings </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ae4531a36fbc5d4a27bba73924c5d4d80" name="ae4531a36fbc5d4a27bba73924c5d4d80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4531a36fbc5d4a27bba73924c5d4d80">&#9670;&#160;</a></span>Add()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FSparseDelegateStorage::Add </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>DelegateOwner</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>DelegateName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d87/classTScriptDelegate.html">FScriptDelegate</a>&#160;</td>
+          <td class="paramname"><em>Delegate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Binds a sparse delegate to the owner. </p>
+<p >Returns if the delegate was successfully bound. </p>
+
+</div>
+</div>
+<a id="afce0b4df12b2c7673159ab8ec84d660c" name="afce0b4df12b2c7673159ab8ec84d660c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afce0b4df12b2c7673159ab8ec84d660c">&#9670;&#160;</a></span>AddUnique()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FSparseDelegateStorage::AddUnique </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>DelegateOwner</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>DelegateName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d87/classTScriptDelegate.html">FScriptDelegate</a>&#160;</td>
+          <td class="paramname"><em>Delegate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Binds a sparse delegate to the owner, verifying first that the delegate is not already bound. </p>
+<p >Returns if the delegate was successfully bound. </p>
+
+</div>
+</div>
+<a id="a91142d419a6830080d6216a7f8de4fa2" name="a91142d419a6830080d6216a7f8de4fa2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91142d419a6830080d6216a7f8de4fa2">&#9670;&#160;</a></span>GetMulticastDelegate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../dc/d3a/classTMulticastScriptDelegate.html">FMulticastScriptDelegate</a> * FSparseDelegateStorage::GetMulticastDelegate </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>DelegateOwner</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>DelegateName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Acquires the actual Multicast Delegate from the annotation if any delegates are bound to it. </p>
+<p >Will be null if no entry exists in the annotation for this object/delegatename. </p>
+
+</div>
+</div>
+<a id="aedbe2057a5c813204ff436baa39c3c1c" name="aedbe2057a5c813204ff436baa39c3c1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aedbe2057a5c813204ff436baa39c3c1c">&#9670;&#160;</a></span>GetSharedMulticastDelegate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../dc/d3a/classTMulticastScriptDelegate.html">FMulticastScriptDelegate</a> &gt; FSparseDelegateStorage::GetSharedMulticastDelegate </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>DelegateOwner</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>DelegateName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Acquires the actual Multicast Delegate from the annotation if any delegates are bound to it as a shared pointer. </p>
+<p >Will be null if no entry exists in the annotation for this object/delegatename. </p>
+
+</div>
+</div>
+<a id="a3d64e14c91e350b7acf5eca3e8ac1093" name="a3d64e14c91e350b7acf5eca3e8ac1093"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d64e14c91e350b7acf5eca3e8ac1093">&#9670;&#160;</a></span>Remove()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FSparseDelegateStorage::Remove </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>DelegateOwner</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>DelegateName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d1/d87/classTScriptDelegate.html">FScriptDelegate</a> &amp;&#160;</td>
+          <td class="paramname"><em>Delegate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes a delegate binding from the owner's sparse delegate storage. </p>
+<p >Returns true if there are still bindings to the delegate. </p>
+
+</div>
+</div>
+<a id="a1fce42adf3ea692eaee5800686498764" name="a1fce42adf3ea692eaee5800686498764"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fce42adf3ea692eaee5800686498764">&#9670;&#160;</a></span>RemoveAll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool FSparseDelegateStorage::RemoveAll </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>DelegateOwner</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>DelegateName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>UserObject</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes all sparse delegate binding from the owner for a given object. </p>
+<p >Returns true if there are still bindings to the delegate. </p>
+
+</div>
+</div>
+<a id="a9923f0d14d4939c30e2f272c1f2785f7" name="a9923f0d14d4939c30e2f272c1f2785f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9923f0d14d4939c30e2f272c1f2785f7">&#9670;&#160;</a></span>SetMulticastDelegate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void FSparseDelegateStorage::SetMulticastDelegate </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>DelegateOwner</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>DelegateName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dc/d3a/classTMulticastScriptDelegate.html">FMulticastScriptDelegate</a>&#160;</td>
+          <td class="paramname"><em>Delegate</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Directly sets the Multicast Delegate for this object/delegatename pair. </p>
+<p >If the delegate is unbound it will be assigned/inserted anyways. </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>SparseDelegate.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

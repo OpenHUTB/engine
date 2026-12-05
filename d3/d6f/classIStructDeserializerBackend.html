@@ -1,0 +1,334 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IStructDeserializerBackend类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d3/d99/classIStructDeserializerBackend-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IStructDeserializerBackend类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> serializer backends.  
+ <a href="../../d3/d6f/classIStructDeserializerBackend.html#details">更多...</a></p>
+
+<p><code>#include &lt;IStructDeserializerBackend.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 IStructDeserializerBackend 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d3/d6f/classIStructDeserializerBackend.png" usemap="#IStructDeserializerBackend_map" alt=""/>
+  <map id="IStructDeserializerBackend_map" name="IStructDeserializerBackend_map">
+<area href="../../d8/da2/classFCborStructDeserializerBackend.html" title="Implements a reader for UStruct deserialization using Cbor." alt="FCborStructDeserializerBackend" shape="rect" coords="0,56,198,80"/>
+<area href="../../dc/d4d/classFJsonStructDeserializerBackend.html" title="Implements a reader for UStruct deserialization using Json." alt="FJsonStructDeserializerBackend" shape="rect" coords="208,56,406,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a4c21c39e3706410bfbae16f670143338"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d6f/classIStructDeserializerBackend.html#a4c21c39e3706410bfbae16f670143338">GetCurrentPropertyName</a> () const =0</td></tr>
+<tr class="memdesc:a4c21c39e3706410bfbae16f670143338"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the identifier of the current field.  <a href="../../d3/d6f/classIStructDeserializerBackend.html#a4c21c39e3706410bfbae16f670143338">更多...</a><br /></td></tr>
+<tr class="separator:a4c21c39e3706410bfbae16f670143338"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae93a66a3ea7c085b0db21bf06dc1b0e7"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d6f/classIStructDeserializerBackend.html#ae93a66a3ea7c085b0db21bf06dc1b0e7">GetDebugString</a> () const =0</td></tr>
+<tr class="memdesc:ae93a66a3ea7c085b0db21bf06dc1b0e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a debug string for the reader's current state.  <a href="../../d3/d6f/classIStructDeserializerBackend.html#ae93a66a3ea7c085b0db21bf06dc1b0e7">更多...</a><br /></td></tr>
+<tr class="separator:ae93a66a3ea7c085b0db21bf06dc1b0e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af895dc89d150dfd272bed28a08b9642e"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d6f/classIStructDeserializerBackend.html#af895dc89d150dfd272bed28a08b9642e">GetLastErrorMessage</a> () const =0</td></tr>
+<tr class="memdesc:af895dc89d150dfd272bed28a08b9642e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the last error message.  <a href="../../d3/d6f/classIStructDeserializerBackend.html#af895dc89d150dfd272bed28a08b9642e">更多...</a><br /></td></tr>
+<tr class="separator:af895dc89d150dfd272bed28a08b9642e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4f38d6871e95e01f0fbd875961e336c9"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d6f/classIStructDeserializerBackend.html#a4f38d6871e95e01f0fbd875961e336c9">GetNextToken</a> (EStructDeserializerBackendTokens &amp;OutToken)=0</td></tr>
+<tr class="memdesc:a4f38d6871e95e01f0fbd875961e336c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the next token from the stream.  <a href="../../d3/d6f/classIStructDeserializerBackend.html#a4f38d6871e95e01f0fbd875961e336c9">更多...</a><br /></td></tr>
+<tr class="separator:a4f38d6871e95e01f0fbd875961e336c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a406967ca2cc6025daa7f51fadeed9e9a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d6f/classIStructDeserializerBackend.html#a406967ca2cc6025daa7f51fadeed9e9a">ReadProperty</a> (FProperty *Property, FProperty *Outer, void *Data, int32 ArrayIndex)=0</td></tr>
+<tr class="memdesc:a406967ca2cc6025daa7f51fadeed9e9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the specified property from the stream.  <a href="../../d3/d6f/classIStructDeserializerBackend.html#a406967ca2cc6025daa7f51fadeed9e9a">更多...</a><br /></td></tr>
+<tr class="separator:a406967ca2cc6025daa7f51fadeed9e9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb97de28f577a38ef4705e7d6d6ab0e9"><td class="memItemLeft" align="right" valign="top"><a id="abb97de28f577a38ef4705e7d6d6ab0e9" name="abb97de28f577a38ef4705e7d6d6ab0e9"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SkipArray</b> ()=0</td></tr>
+<tr class="memdesc:abb97de28f577a38ef4705e7d6d6ab0e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Skips the array that is currently being read from the stream. <br /></td></tr>
+<tr class="separator:abb97de28f577a38ef4705e7d6d6ab0e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a08be21c29e11ed894b00174dc3f33ad9"><td class="memItemLeft" align="right" valign="top"><a id="a08be21c29e11ed894b00174dc3f33ad9" name="a08be21c29e11ed894b00174dc3f33ad9"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SkipStructure</b> ()=0</td></tr>
+<tr class="memdesc:a08be21c29e11ed894b00174dc3f33ad9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Skips the object that is currently being read from the stream. <br /></td></tr>
+<tr class="separator:a08be21c29e11ed894b00174dc3f33ad9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a029db558811e40a7e1084fdf39f3a7ff"><td class="memItemLeft" align="right" valign="top"><a id="a029db558811e40a7e1084fdf39f3a7ff" name="a029db558811e40a7e1084fdf39f3a7ff"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IStructDeserializerBackend</b> ()</td></tr>
+<tr class="memdesc:a029db558811e40a7e1084fdf39f3a7ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:a029db558811e40a7e1084fdf39f3a7ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> serializer backends. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a4c21c39e3706410bfbae16f670143338" name="a4c21c39e3706410bfbae16f670143338"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c21c39e3706410bfbae16f670143338">&#9670;&#160;</a></span>GetCurrentPropertyName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp; IStructDeserializerBackend::GetCurrentPropertyName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the identifier of the current field. </p>
+<dl class="section return"><dt>返回</dt><dd>The field's name. </dd></dl>
+
+<p>在 <a class="el" href="../../d8/da2/classFCborStructDeserializerBackend.html#a3a4a030bf83dc45babb1f138579a4378">FCborStructDeserializerBackend</a> , 以及 <a class="el" href="../../dc/d4d/classFJsonStructDeserializerBackend.html#aa42e1fb725c7fe4daabc608fd316a7d2">FJsonStructDeserializerBackend</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="ae93a66a3ea7c085b0db21bf06dc1b0e7" name="ae93a66a3ea7c085b0db21bf06dc1b0e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae93a66a3ea7c085b0db21bf06dc1b0e7">&#9670;&#160;</a></span>GetDebugString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> IStructDeserializerBackend::GetDebugString </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets a debug string for the reader's current state. </p>
+<p >The returned string contains debug information that is relevant to the reader's serialization format. For example, it could be a line and column number for text based formats, or a byte offset for binary serialization formats.</p>
+<dl class="section return"><dt>返回</dt><dd>The debug string. </dd></dl>
+
+<p>在 <a class="el" href="../../d8/da2/classFCborStructDeserializerBackend.html#a9919b73903f513eb3d6584097f8f0297">FCborStructDeserializerBackend</a> , 以及 <a class="el" href="../../dc/d4d/classFJsonStructDeserializerBackend.html#a8b93ef3615a3b745c7c582f3e4fbde42">FJsonStructDeserializerBackend</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="af895dc89d150dfd272bed28a08b9642e" name="af895dc89d150dfd272bed28a08b9642e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af895dc89d150dfd272bed28a08b9642e">&#9670;&#160;</a></span>GetLastErrorMessage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp; IStructDeserializerBackend::GetLastErrorMessage </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the last error message. </p>
+<dl class="section return"><dt>返回</dt><dd>Error message. </dd></dl>
+
+<p>在 <a class="el" href="../../d8/da2/classFCborStructDeserializerBackend.html#a443611d45d2c8914bd3c26b26aa7e273">FCborStructDeserializerBackend</a> , 以及 <a class="el" href="../../dc/d4d/classFJsonStructDeserializerBackend.html#aeebab07b024e36202d7063ded5bc5318">FJsonStructDeserializerBackend</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a4f38d6871e95e01f0fbd875961e336c9" name="a4f38d6871e95e01f0fbd875961e336c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f38d6871e95e01f0fbd875961e336c9">&#9670;&#160;</a></span>GetNextToken()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IStructDeserializerBackend::GetNextToken </td>
+          <td>(</td>
+          <td class="paramtype">EStructDeserializerBackendTokens &amp;&#160;</td>
+          <td class="paramname"><em>OutToken</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads the next token from the stream. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutToken</td><td>Will contain the read token, if any. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if a token was read, false otherwise. </dd></dl>
+
+<p>在 <a class="el" href="../../d8/da2/classFCborStructDeserializerBackend.html#a15d81d25afda2c27c76a63479934687e">FCborStructDeserializerBackend</a> , 以及 <a class="el" href="../../dc/d4d/classFJsonStructDeserializerBackend.html#a72b81cc471ddd32251a39c00dfda4721">FJsonStructDeserializerBackend</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a406967ca2cc6025daa7f51fadeed9e9a" name="a406967ca2cc6025daa7f51fadeed9e9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a406967ca2cc6025daa7f51fadeed9e9a">&#9670;&#160;</a></span>ReadProperty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IStructDeserializerBackend::ReadProperty </td>
+          <td>(</td>
+          <td class="paramtype">FProperty *&#160;</td>
+          <td class="paramname"><em>Property</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FProperty *&#160;</td>
+          <td class="paramname"><em>Outer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>Data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>ArrayIndex</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads the specified property from the stream. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Property</td><td>The property to read into. </td></tr>
+    <tr><td class="paramname">Outer</td><td>The outer property holding the property to read (in case of arrays). </td></tr>
+    <tr><td class="paramname">Data</td><td>The buffer that will hold the read data. </td></tr>
+    <tr><td class="paramname">ArrayIndex</td><td>An index into the property array (for static arrays). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true on success, false otherwise. </dd></dl>
+
+<p>在 <a class="el" href="../../d8/da2/classFCborStructDeserializerBackend.html#ada188fae0d65bc0eb254b479c8f2f777">FCborStructDeserializerBackend</a> , 以及 <a class="el" href="../../dc/d4d/classFJsonStructDeserializerBackend.html#a688a09c3c927ad4c33a962312a8b49f2">FJsonStructDeserializerBackend</a> 内被实现.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IStructDeserializerBackend.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

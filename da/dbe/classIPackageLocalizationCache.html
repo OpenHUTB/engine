@@ -1,0 +1,212 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IPackageLocalizationCache类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../da/d32/classIPackageLocalizationCache-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IPackageLocalizationCache类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for types that provide caching for package localization.  
+ <a href="../../da/dbe/classIPackageLocalizationCache.html#details">更多...</a></p>
+
+<p><code>#include &lt;IPackageLocalizationCache.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 IPackageLocalizationCache 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../da/dbe/classIPackageLocalizationCache.png" usemap="#IPackageLocalizationCache_map" alt=""/>
+  <map id="IPackageLocalizationCache_map" name="IPackageLocalizationCache_map">
+<area href="../../d9/d9e/classFPackageLocalizationCache.html" title="Common implementation for the package localization cache" alt="FPackageLocalizationCache" shape="rect" coords="0,56,212,80"/>
+<area href="../../d0/d9b/classFEnginePackageLocalizationCache.html" title="Implementation of a package localization cache that takes advantage of the asset registry." alt="FEnginePackageLocalizationCache" shape="rect" coords="0,112,212,136"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a18b7ee43f8b3ab40022504235ac9b349"><td class="memItemLeft" align="right" valign="top"><a id="a18b7ee43f8b3ab40022504235ac9b349" name="a18b7ee43f8b3ab40022504235ac9b349"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ConditionalUpdateCache</b> ()=0</td></tr>
+<tr class="memdesc:a18b7ee43f8b3ab40022504235ac9b349"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update this cache, but only if it is dirty. <br /></td></tr>
+<tr class="separator:a18b7ee43f8b3ab40022504235ac9b349"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36f8693235958ca533a2e5e34e968b2f"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/dbe/classIPackageLocalizationCache.html#a36f8693235958ca533a2e5e34e968b2f">FindLocalizedPackageName</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InSourcePackageName)=0</td></tr>
+<tr class="memdesc:a36f8693235958ca533a2e5e34e968b2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Try and find the localized package name for the given source package for the active culture.  <a href="../../da/dbe/classIPackageLocalizationCache.html#a36f8693235958ca533a2e5e34e968b2f">更多...</a><br /></td></tr>
+<tr class="separator:a36f8693235958ca533a2e5e34e968b2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a61acb6b9110f61b8324dad4dbcf381"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/dbe/classIPackageLocalizationCache.html#a7a61acb6b9110f61b8324dad4dbcf381">FindLocalizedPackageNameForCulture</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InSourcePackageName, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InCultureName)=0</td></tr>
+<tr class="memdesc:a7a61acb6b9110f61b8324dad4dbcf381"><td class="mdescLeft">&#160;</td><td class="mdescRight">Try and find the localized package name for the given source package for the given culture.  <a href="../../da/dbe/classIPackageLocalizationCache.html#a7a61acb6b9110f61b8324dad4dbcf381">更多...</a><br /></td></tr>
+<tr class="separator:a7a61acb6b9110f61b8324dad4dbcf381"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for types that provide caching for package localization. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a36f8693235958ca533a2e5e34e968b2f" name="a36f8693235958ca533a2e5e34e968b2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36f8693235958ca533a2e5e34e968b2f">&#9670;&#160;</a></span>FindLocalizedPackageName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/d53/classFName.html">FName</a> IPackageLocalizationCache::FindLocalizedPackageName </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InSourcePackageName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Try and find the localized package name for the given source package for the active culture. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InSourcePackageName</td><td>The name of the source package to find.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The localized package name, or NAME_None if there is no localized package. </dd></dl>
+
+<p>在 <a class="el" href="../../d9/d9e/classFPackageLocalizationCache.html#ac4cf72110fade04d063f101b8024b209">FPackageLocalizationCache</a> 内被实现.</p>
+
+</div>
+</div>
+<a id="a7a61acb6b9110f61b8324dad4dbcf381" name="a7a61acb6b9110f61b8324dad4dbcf381"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a61acb6b9110f61b8324dad4dbcf381">&#9670;&#160;</a></span>FindLocalizedPackageNameForCulture()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/d53/classFName.html">FName</a> IPackageLocalizationCache::FindLocalizedPackageNameForCulture </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InSourcePackageName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InCultureName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Try and find the localized package name for the given source package for the given culture. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InSourcePackageName</td><td>The name of the source package to find. </td></tr>
+    <tr><td class="paramname">InCultureName</td><td>The name of the culture to find the package for.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The localized package name, or NAME_None if there is no localized package. </dd></dl>
+
+<p>在 <a class="el" href="../../d9/d9e/classFPackageLocalizationCache.html#ad0ca4958b28565f3b9ae1f14cb73a4df">FPackageLocalizationCache</a> 内被实现.</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IPackageLocalizationCache.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

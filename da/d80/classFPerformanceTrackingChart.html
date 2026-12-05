@@ -1,0 +1,195 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FPerformanceTrackingChart类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../de/d90/classFPerformanceTrackingChart-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FPerformanceTrackingChart类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Chart for a single portion of gameplay (e.g., gameplay or in-game-shop or settings menu open) WARNING: If you add members here, you MUST also update AccumulateWith() as it accumulates each measure from another chart.  
+ <a href="../../da/d80/classFPerformanceTrackingChart.html#details">更多...</a></p>
+
+<p><code>#include &lt;ChartCreation.h&gt;</code></p>
+
+<p>继承自 IPerformanceDataConsumer .</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:a764ad4877f251e5ede217ad727474e23"><td class="memItemLeft" align="right" valign="top"><a id="a764ad4877f251e5ede217ad727474e23" name="a764ad4877f251e5ede217ad727474e23"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>AccumulatedChartTime</b></td></tr>
+<tr class="memdesc:a764ad4877f251e5ede217ad727474e23"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total accumulated raw (including idle) time spent with the chart registered <br /></td></tr>
+<tr class="separator:a764ad4877f251e5ede217ad727474e23"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1535aa05abef62f6fc02b17409e7dfbe"><td class="memItemLeft" align="right" valign="top"><a id="a1535aa05abef62f6fc02b17409e7dfbe" name="a1535aa05abef62f6fc02b17409e7dfbe"></a>
+<a class="el" href="../../d3/da3/structFDateTime.html">FDateTime</a>&#160;</td><td class="memItemRight" valign="bottom"><b>CaptureStartTime</b></td></tr>
+<tr class="memdesc:a1535aa05abef62f6fc02b17409e7dfbe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start time of the capture <br /></td></tr>
+<tr class="separator:a1535aa05abef62f6fc02b17409e7dfbe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad2899b9ae73e4122b55b6e895310401b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d80/classFPerformanceTrackingChart.html#ad2899b9ae73e4122b55b6e895310401b">FramesDisregarded</a></td></tr>
+<tr class="memdesc:ad2899b9ae73e4122b55b6e895310401b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of frames that were disregarded because the frame was too long.  <a href="../../da/d80/classFPerformanceTrackingChart.html#ad2899b9ae73e4122b55b6e895310401b">更多...</a><br /></td></tr>
+<tr class="separator:ad2899b9ae73e4122b55b6e895310401b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab4c55f0802c41ab4b4637c64f7b4efc8"><td class="memItemLeft" align="right" valign="top"><a id="ab4c55f0802c41ab4b4637c64f7b4efc8" name="ab4c55f0802c41ab4b4637c64f7b4efc8"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>MaxDrawCalls</b></td></tr>
+<tr class="memdesc:ab4c55f0802c41ab4b4637c64f7b4efc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total number of draw calls made <br /></td></tr>
+<tr class="separator:ab4c55f0802c41ab4b4637c64f7b4efc8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac83771b7e69936d863c7bc9cb5955e7f"><td class="memItemLeft" align="right" valign="top"><a id="ac83771b7e69936d863c7bc9cb5955e7f" name="ac83771b7e69936d863c7bc9cb5955e7f"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>MaxDrawnPrimitives</b></td></tr>
+<tr class="memdesc:ac83771b7e69936d863c7bc9cb5955e7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total number of primitives drawn <br /></td></tr>
+<tr class="separator:ac83771b7e69936d863c7bc9cb5955e7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfa4a528aa83700c415c145d710ef566"><td class="memItemLeft" align="right" valign="top"><a id="acfa4a528aa83700c415c145d710ef566" name="acfa4a528aa83700c415c145d710ef566"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>MaxPlayerTicks</b></td></tr>
+<tr class="memdesc:acfa4a528aa83700c415c145d710ef566"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total number of player ticks (note: it is up to the game to populate this field) <br /></td></tr>
+<tr class="separator:acfa4a528aa83700c415c145d710ef566"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac34ae474009f5d2306c60989cb1187ac"><td class="memItemLeft" align="right" valign="top"><a id="ac34ae474009f5d2306c60989cb1187ac" name="ac34ae474009f5d2306c60989cb1187ac"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>MaxVehicleTicks</b></td></tr>
+<tr class="memdesc:ac34ae474009f5d2306c60989cb1187ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total number of vehicle ticks <br /></td></tr>
+<tr class="separator:ac34ae474009f5d2306c60989cb1187ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d4c7e9440310ea624e95722316ce58d"><td class="memItemLeft" align="right" valign="top"><a id="a4d4c7e9440310ea624e95722316ce58d" name="a4d4c7e9440310ea624e95722316ce58d"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>NumFramesBound_GameThread</b></td></tr>
+<tr class="memdesc:a4d4c7e9440310ea624e95722316ce58d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of frames for each time of &lt;boundtype&gt; <br /></td></tr>
+<tr class="separator:a4d4c7e9440310ea624e95722316ce58d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0b8ce8b87a61d39d772605dc044d053"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d80/classFPerformanceTrackingChart.html#aa0b8ce8b87a61d39d772605dc044d053">TimeDisregarded</a></td></tr>
+<tr class="memdesc:aa0b8ce8b87a61d39d772605dc044d053"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total time (sec) that were disregarded because the frame was too long.  <a href="../../da/d80/classFPerformanceTrackingChart.html#aa0b8ce8b87a61d39d772605dc044d053">更多...</a><br /></td></tr>
+<tr class="separator:aa0b8ce8b87a61d39d772605dc044d053"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aceef5c54bbb9ed41e56ce53e7a9289b7"><td class="memItemLeft" align="right" valign="top"><a id="aceef5c54bbb9ed41e56ce53e7a9289b7" name="aceef5c54bbb9ed41e56ce53e7a9289b7"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>TotalFlushAsyncLoadingTime</b></td></tr>
+<tr class="memdesc:aceef5c54bbb9ed41e56ce53e7a9289b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total time spent flushing async loading (in seconds), and call count <br /></td></tr>
+<tr class="separator:aceef5c54bbb9ed41e56ce53e7a9289b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0cff6db27de0d7bdda93918c35063a8b"><td class="memItemLeft" align="right" valign="top"><a id="a0cff6db27de0d7bdda93918c35063a8b" name="a0cff6db27de0d7bdda93918c35063a8b"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>TotalFramesBoundTime_GameThread</b></td></tr>
+<tr class="memdesc:a0cff6db27de0d7bdda93918c35063a8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Time spent bound on each kind of thing (in seconds) <br /></td></tr>
+<tr class="separator:a0cff6db27de0d7bdda93918c35063a8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa393609eca2b5ada5469bcb80cefdd75"><td class="memItemLeft" align="right" valign="top"><a id="aa393609eca2b5ada5469bcb80cefdd75" name="aa393609eca2b5ada5469bcb80cefdd75"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>TotalFrameTime_GameThread</b></td></tr>
+<tr class="memdesc:aa393609eca2b5ada5469bcb80cefdd75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total time spent on each thread (in seconds) <br /></td></tr>
+<tr class="separator:aa393609eca2b5ada5469bcb80cefdd75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a483eaeb41d2048fb140356f9f817ddd2"><td class="memItemLeft" align="right" valign="top"><a id="a483eaeb41d2048fb140356f9f817ddd2" name="a483eaeb41d2048fb140356f9f817ddd2"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>TotalGameThreadBoundHitchCount</b></td></tr>
+<tr class="memdesc:a483eaeb41d2048fb140356f9f817ddd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total number of hitches bound by each kind of thing <br /></td></tr>
+<tr class="separator:a483eaeb41d2048fb140356f9f817ddd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae64aba2eba8c75cc32da94e61bb6d11d"><td class="memItemLeft" align="right" valign="top"><a id="ae64aba2eba8c75cc32da94e61bb6d11d" name="ae64aba2eba8c75cc32da94e61bb6d11d"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>TotalSyncLoadCount</b></td></tr>
+<tr class="memdesc:ae64aba2eba8c75cc32da94e61bb6d11d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total number of sync loads <br /></td></tr>
+<tr class="separator:ae64aba2eba8c75cc32da94e61bb6d11d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Chart for a single portion of gameplay (e.g., gameplay or in-game-shop or settings menu open) WARNING: If you add members here, you MUST also update AccumulateWith() as it accumulates each measure from another chart. </p>
+</div><h2 class="groupheader">类成员变量说明</h2>
+<a id="ad2899b9ae73e4122b55b6e895310401b" name="ad2899b9ae73e4122b55b6e895310401b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2899b9ae73e4122b55b6e895310401b">&#9670;&#160;</a></span>FramesDisregarded</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int FPerformanceTrackingChart::FramesDisregarded</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Number of frames that were disregarded because the frame was too long. </p>
+<p >This is probably a clock glitch or an app returning from background, suspend, etc, and can really skew the data. </p>
+
+</div>
+</div>
+<a id="aa0b8ce8b87a61d39d772605dc044d053" name="aa0b8ce8b87a61d39d772605dc044d053"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0b8ce8b87a61d39d772605dc044d053">&#9670;&#160;</a></span>TimeDisregarded</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double FPerformanceTrackingChart::TimeDisregarded</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Total time (sec) that were disregarded because the frame was too long. </p>
+<p >This is probably a clock glitch or an app returning from background, suspend, etc, and can really skew the data. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ChartCreation.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

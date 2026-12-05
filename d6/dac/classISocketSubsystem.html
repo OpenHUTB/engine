@@ -1,0 +1,1592 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: ISocketSubsystem类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="../../d1/d0c/classISocketSubsystem-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">ISocketSubsystem类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>This is the base interface to abstract platform specific sockets API differences.  
+ <a href="../../d6/dac/classISocketSubsystem.html#details">更多...</a></p>
+
+<p><code>#include &lt;SocketSubsystem.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a7a33950b1aa125691ebe22975212ca7f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a7a33950b1aa125691ebe22975212ca7f">AddHostNameToCache</a> (const ANSICHAR *HostName, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; class <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; Addr)</td></tr>
+<tr class="memdesc:a7a33950b1aa125691ebe22975212ca7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores the ip address with the matching host name  <a href="../../d6/dac/classISocketSubsystem.html#a7a33950b1aa125691ebe22975212ca7f">更多...</a><br /></td></tr>
+<tr class="separator:a7a33950b1aa125691ebe22975212ca7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a831247b69e43cae79e39b9cc6b06acae"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a831247b69e43cae79e39b9cc6b06acae">BindNextPort</a> (<a class="el" href="../../d1/dab/classFSocket.html">FSocket</a> *Socket, <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &amp;Addr, int32 PortCount, int32 PortIncrement)</td></tr>
+<tr class="memdesc:a831247b69e43cae79e39b9cc6b06acae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bind to next available port.  <a href="../../d6/dac/classISocketSubsystem.html#a831247b69e43cae79e39b9cc6b06acae">更多...</a><br /></td></tr>
+<tr class="separator:a831247b69e43cae79e39b9cc6b06acae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb5b96b6b4985628b032e965793b1add"><td class="memItemLeft" align="right" valign="top"><a id="aeb5b96b6b4985628b032e965793b1add" name="aeb5b96b6b4985628b032e965793b1add"></a>
+virtual <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CreateInternetAddr</b> ()=0</td></tr>
+<tr class="memdesc:aeb5b96b6b4985628b032e965793b1add"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a proper <a class="el" href="../../d1/d2a/classFInternetAddr.html" title="Represents an internet address.">FInternetAddr</a> representation <br /></td></tr>
+<tr class="separator:aeb5b96b6b4985628b032e965793b1add"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4335d29caf7699886fcf33f67545661a"><td class="memItemLeft" align="right" valign="top"><a id="a4335d29caf7699886fcf33f67545661a" name="a4335d29caf7699886fcf33f67545661a"></a>
+virtual <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CreateInternetAddr</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> ProtocolType)</td></tr>
+<tr class="memdesc:a4335d29caf7699886fcf33f67545661a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a <a class="el" href="../../d1/d2a/classFInternetAddr.html" title="Represents an internet address.">FInternetAddr</a> of the desired protocol <br /></td></tr>
+<tr class="separator:a4335d29caf7699886fcf33f67545661a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83e76ae8b75d97b82b2b92739960bd1e"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a83e76ae8b75d97b82b2b92739960bd1e">CreateInternetAddr</a> (uint32 Address, uint32 Port=0)</td></tr>
+<tr class="memdesc:a83e76ae8b75d97b82b2b92739960bd1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a proper <a class="el" href="../../d1/d2a/classFInternetAddr.html" title="Represents an internet address.">FInternetAddr</a> representation  <a href="../../d6/dac/classISocketSubsystem.html#a83e76ae8b75d97b82b2b92739960bd1e">更多...</a><br /></td></tr>
+<tr class="separator:a83e76ae8b75d97b82b2b92739960bd1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a002b2444dfb31b1c96a6f6b40e42960f"><td class="memItemLeft" align="right" valign="top">virtual TUniquePtr&lt; <a class="el" href="../../de/dfb/structFRecvMulti.html">FRecvMulti</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a002b2444dfb31b1c96a6f6b40e42960f">CreateRecvMulti</a> (int32 MaxNumPackets, int32 MaxPacketSize, ERecvMultiFlags Flags=ERecvMultiFlags::None)</td></tr>
+<tr class="memdesc:a002b2444dfb31b1c96a6f6b40e42960f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a platform specific <a class="el" href="../../de/dfb/structFRecvMulti.html" title="Stores the persistent state and packet buffers/data, for receiving packets with FSocket::RecvMulti.">FRecvMulti</a> representation  <a href="../../d6/dac/classISocketSubsystem.html#a002b2444dfb31b1c96a6f6b40e42960f">更多...</a><br /></td></tr>
+<tr class="separator:a002b2444dfb31b1c96a6f6b40e42960f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e700868db0fa07f11a3ac2bd9550d4e"><td class="memItemLeft" align="right" valign="top">virtual class <a class="el" href="../../dd/db2/classFResolveInfoCached.html">FResolveInfoCached</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a2e700868db0fa07f11a3ac2bd9550d4e">CreateResolveInfoCached</a> (<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; Addr) const</td></tr>
+<tr class="memdesc:a2e700868db0fa07f11a3ac2bd9550d4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a resolve info cached struct to hold the resolved address  <a href="../../d6/dac/classISocketSubsystem.html#a2e700868db0fa07f11a3ac2bd9550d4e">更多...</a><br /></td></tr>
+<tr class="separator:a2e700868db0fa07f11a3ac2bd9550d4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab84abf8b788fbc8b97ed0f66fba8981e"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/dab/classFSocket.html">FSocket</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#ab84abf8b788fbc8b97ed0f66fba8981e">CreateSocket</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;SocketType, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;SocketDescription, bool bForceUDP=false)</td></tr>
+<tr class="memdesc:ab84abf8b788fbc8b97ed0f66fba8981e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a socket  <a href="../../d6/dac/classISocketSubsystem.html#ab84abf8b788fbc8b97ed0f66fba8981e">更多...</a><br /></td></tr>
+<tr class="separator:ab84abf8b788fbc8b97ed0f66fba8981e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a4f92c9c46b15e9b31111280da3ca0d"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/dab/classFSocket.html">FSocket</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a1a4f92c9c46b15e9b31111280da3ca0d">CreateSocket</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;SocketType, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;SocketDescription, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;ProtocolName)=0</td></tr>
+<tr class="memdesc:a1a4f92c9c46b15e9b31111280da3ca0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a socket using the given protocol name.  <a href="../../d6/dac/classISocketSubsystem.html#a1a4f92c9c46b15e9b31111280da3ca0d">更多...</a><br /></td></tr>
+<tr class="separator:a1a4f92c9c46b15e9b31111280da3ca0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb0b6efe759b1484efe173a4f901be15"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d1/dab/classFSocket.html">FSocket</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#aeb0b6efe759b1484efe173a4f901be15">CreateSocket</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;SocketType, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;SocketDescription, ESocketProtocolFamily ProtocolType)</td></tr>
+<tr class="memdesc:aeb0b6efe759b1484efe173a4f901be15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a socket  <a href="../../d6/dac/classISocketSubsystem.html#aeb0b6efe759b1484efe173a4f901be15">更多...</a><br /></td></tr>
+<tr class="separator:aeb0b6efe759b1484efe173a4f901be15"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a937b1dd04ebcf77bb57a94592ace8c43"><td class="memItemLeft" align="right" valign="top">FUniqueSocket&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a937b1dd04ebcf77bb57a94592ace8c43">CreateUniqueSocket</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;SocketType, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;SocketDescription, bool bForceUDP=false)</td></tr>
+<tr class="memdesc:a937b1dd04ebcf77bb57a94592ace8c43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a socket wrapped in a unique pointer that will call DestroySocket automatically - do not call it explicitly! This SocketSubsystem must also outlive the sockets it creates.  <a href="../../d6/dac/classISocketSubsystem.html#a937b1dd04ebcf77bb57a94592ace8c43">更多...</a><br /></td></tr>
+<tr class="separator:a937b1dd04ebcf77bb57a94592ace8c43"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa40e5c29038f5965f9ca51ab11be6355"><td class="memItemLeft" align="right" valign="top">FUniqueSocket&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#aa40e5c29038f5965f9ca51ab11be6355">CreateUniqueSocket</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;SocketType, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;SocketDescription, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;ProtocolName)</td></tr>
+<tr class="memdesc:aa40e5c29038f5965f9ca51ab11be6355"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a socket using the given protocol name, wrapped in a unique pointer that will call DestroySocket automatically - do not call it explicitly! This SocketSubsystem must also outlive the sockets it creates.  <a href="../../d6/dac/classISocketSubsystem.html#aa40e5c29038f5965f9ca51ab11be6355">更多...</a><br /></td></tr>
+<tr class="separator:aa40e5c29038f5965f9ca51ab11be6355"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7cb41ad5a5abe334ea41abfd4fabe36"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#ae7cb41ad5a5abe334ea41abfd4fabe36">DestroySocket</a> (<a class="el" href="../../d1/dab/classFSocket.html">FSocket</a> *Socket)=0</td></tr>
+<tr class="memdesc:ae7cb41ad5a5abe334ea41abfd4fabe36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cleans up a socket class  <a href="../../d6/dac/classISocketSubsystem.html#ae7cb41ad5a5abe334ea41abfd4fabe36">更多...</a><br /></td></tr>
+<tr class="separator:ae7cb41ad5a5abe334ea41abfd4fabe36"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6b103e1ed971f2c9954c052a4d3e8579"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a6b103e1ed971f2c9954c052a4d3e8579">GetAddressFromString</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InAddress)=0</td></tr>
+<tr class="memdesc:a6b103e1ed971f2c9954c052a4d3e8579"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes a string that only contains an address.  <a href="../../d6/dac/classISocketSubsystem.html#a6b103e1ed971f2c9954c052a4d3e8579">更多...</a><br /></td></tr>
+<tr class="separator:a6b103e1ed971f2c9954c052a4d3e8579"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af28917c5ced536acc3d47a04453fb360"><td class="memItemLeft" align="right" valign="top">virtual FAddressInfoResult&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#af28917c5ced536acc3d47a04453fb360">GetAddressInfo</a> (const TCHAR *HostName, const TCHAR *ServiceName=nullptr, EAddressInfoFlags QueryFlags=EAddressInfoFlags::Default, const <a class="el" href="../../d0/d53/classFName.html">FName</a> ProtocolTypeName=NAME_None, ESocketType SocketType=ESocketType::SOCKTYPE_Unknown)=0</td></tr>
+<tr class="memdesc:af28917c5ced536acc3d47a04453fb360"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the address information of the given hostname and outputs it into an array of resolvable addresses.  <a href="../../d6/dac/classISocketSubsystem.html#af28917c5ced536acc3d47a04453fb360">更多...</a><br /></td></tr>
+<tr class="separator:af28917c5ced536acc3d47a04453fb360"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e9261ebfca6685c110f03b55ea70941"><td class="memItemLeft" align="right" valign="top">virtual FAddressInfoResult&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a7e9261ebfca6685c110f03b55ea70941">GetAddressInfo</a> (const TCHAR *HostName, const TCHAR *ServiceName=nullptr, EAddressInfoFlags QueryFlags=EAddressInfoFlags::Default, ESocketProtocolFamily ProtocolType=ESocketProtocolFamily::None, ESocketType SocketType=ESocketType::SOCKTYPE_Unknown)</td></tr>
+<tr class="memdesc:a7e9261ebfca6685c110f03b55ea70941"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the address information of the given hostname and outputs it into an array of resolvable addresses.  <a href="../../d6/dac/classISocketSubsystem.html#a7e9261ebfca6685c110f03b55ea70941">更多...</a><br /></td></tr>
+<tr class="separator:a7e9261ebfca6685c110f03b55ea70941"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0017e88680501c5267656459ca0ab7fa"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a0017e88680501c5267656459ca0ab7fa">GetAddressInfoAsync</a> (<a class="el" href="../../dd/dde/classTFunction.html">FAsyncGetAddressInfoCallback</a> Callback, const TCHAR *HostName, const TCHAR *ServiceName=nullptr, EAddressInfoFlags QueryFlags=EAddressInfoFlags::Default, const <a class="el" href="../../d0/d53/classFName.html">FName</a> ProtocolTypeName=NAME_None, ESocketType SocketType=ESocketType::SOCKTYPE_Unknown)</td></tr>
+<tr class="memdesc:a0017e88680501c5267656459ca0ab7fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Async variant of GetAddressInfo that fetches the data from the above function in an asynchronous task executed on an available background thread.  <a href="../../d6/dac/classISocketSubsystem.html#a0017e88680501c5267656459ca0ab7fa">更多...</a><br /></td></tr>
+<tr class="separator:a0017e88680501c5267656459ca0ab7fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f17fe9bbd724e5ae3e4f1aed67cb249"><td class="memItemLeft" align="right" valign="top">virtual class <a class="el" href="../../d7/d90/classFResolveInfo.html">FResolveInfo</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a6f17fe9bbd724e5ae3e4f1aed67cb249">GetHostByName</a> (const ANSICHAR *HostName)</td></tr>
+<tr class="memdesc:a6f17fe9bbd724e5ae3e4f1aed67cb249"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a platform specific async hostname resolution object  <a href="../../d6/dac/classISocketSubsystem.html#a6f17fe9bbd724e5ae3e4f1aed67cb249">更多...</a><br /></td></tr>
+<tr class="separator:a6f17fe9bbd724e5ae3e4f1aed67cb249"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8f92762f3a7cee33056889ab74abf1d"><td class="memItemLeft" align="right" valign="top">virtual ESocketErrors&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#ad8f92762f3a7cee33056889ab74abf1d">GetHostByName</a> (const ANSICHAR *HostName, <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &amp;OutAddr)</td></tr>
+<tr class="memdesc:ad8f92762f3a7cee33056889ab74abf1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does a DNS look up of a host name This code assumes a lot, and as such, it's not guaranteed that the results provided by it are correct.  <a href="../../d6/dac/classISocketSubsystem.html#ad8f92762f3a7cee33056889ab74abf1d">更多...</a><br /></td></tr>
+<tr class="separator:ad8f92762f3a7cee33056889ab74abf1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2cf6598562c3a5b153684fd89b5a18f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#ab2cf6598562c3a5b153684fd89b5a18f">GetHostByNameFromCache</a> (const ANSICHAR *HostName, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; class <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &amp;Addr)</td></tr>
+<tr class="memdesc:ab2cf6598562c3a5b153684fd89b5a18f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks the host name cache for an existing entry (faster than resolving again)  <a href="../../d6/dac/classISocketSubsystem.html#ab2cf6598562c3a5b153684fd89b5a18f">更多...</a><br /></td></tr>
+<tr class="separator:ab2cf6598562c3a5b153684fd89b5a18f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb120af3337d9d190cacfbc7a4c73558"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#aeb120af3337d9d190cacfbc7a4c73558">GetHostName</a> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;HostName)=0</td></tr>
+<tr class="memdesc:aeb120af3337d9d190cacfbc7a4c73558"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the name of the local machine  <a href="../../d6/dac/classISocketSubsystem.html#aeb120af3337d9d190cacfbc7a4c73558">更多...</a><br /></td></tr>
+<tr class="separator:aeb120af3337d9d190cacfbc7a4c73558"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac7ca6470f2e4e688c82a7cbc245cb2e7"><td class="memItemLeft" align="right" valign="top"><a id="ac7ca6470f2e4e688c82a7cbc245cb2e7" name="ac7ca6470f2e4e688c82a7cbc245cb2e7"></a>
+virtual ESocketErrors&#160;</td><td class="memItemRight" valign="bottom"><b>GetLastErrorCode</b> ()=0</td></tr>
+<tr class="memdesc:ac7ca6470f2e4e688c82a7cbc245cb2e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the last error that has happened <br /></td></tr>
+<tr class="separator:ac7ca6470f2e4e688c82a7cbc245cb2e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab58f733f5feedbce3162419a1170126a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#ab58f733f5feedbce3162419a1170126a">GetLocalAdapterAddresses</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &gt; &amp;OutAddresses)</td></tr>
+<tr class="memdesc:ab58f733f5feedbce3162419a1170126a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the list of addresses associated with the adapters on the local computer.  <a href="../../d6/dac/classISocketSubsystem.html#ab58f733f5feedbce3162419a1170126a">更多...</a><br /></td></tr>
+<tr class="separator:ab58f733f5feedbce3162419a1170126a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d66ce3ee814994be6b39ae51af98943"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a1d66ce3ee814994be6b39ae51af98943">GetLocalBindAddr</a> (FOutputDevice &amp;Out)</td></tr>
+<tr class="memdesc:a1d66ce3ee814994be6b39ae51af98943"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a local IP to bind to.  <a href="../../d6/dac/classISocketSubsystem.html#a1d66ce3ee814994be6b39ae51af98943">更多...</a><br /></td></tr>
+<tr class="separator:a1d66ce3ee814994be6b39ae51af98943"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae68be00dbc49221ebefda2c21a5532d0"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#ae68be00dbc49221ebefda2c21a5532d0">GetLocalBindAddresses</a> ()</td></tr>
+<tr class="memdesc:ae68be00dbc49221ebefda2c21a5532d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get bindable addresses that this machine can use as reported by GetAddressInfo with the BindableAddress flag.  <a href="../../d6/dac/classISocketSubsystem.html#ae68be00dbc49221ebefda2c21a5532d0">更多...</a><br /></td></tr>
+<tr class="separator:ae68be00dbc49221ebefda2c21a5532d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67778da5f25e57ada1e627bd4a8b3e8c"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a67778da5f25e57ada1e627bd4a8b3e8c">GetLocalHostAddr</a> (FOutputDevice &amp;Out, bool &amp;bCanBindAll)</td></tr>
+<tr class="memdesc:a67778da5f25e57ada1e627bd4a8b3e8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Uses the platform specific look up to determine the host address  <a href="../../d6/dac/classISocketSubsystem.html#a67778da5f25e57ada1e627bd4a8b3e8c">更多...</a><br /></td></tr>
+<tr class="separator:a67778da5f25e57ada1e627bd4a8b3e8c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f1844527259d0924f4deacfa281f665"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a3f1844527259d0924f4deacfa281f665">GetMultihomeAddress</a> (<a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &amp;Addr)</td></tr>
+<tr class="memdesc:a3f1844527259d0924f4deacfa281f665"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the multihome address if the flag is present and valid.  <a href="../../d6/dac/classISocketSubsystem.html#a3f1844527259d0924f4deacfa281f665">更多...</a><br /></td></tr>
+<tr class="separator:a3f1844527259d0924f4deacfa281f665"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aabfc6c3d19d138319af7d5f40aa31696"><td class="memItemLeft" align="right" valign="top">virtual const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#aabfc6c3d19d138319af7d5f40aa31696">GetSocketAPIName</a> () const =0</td></tr>
+<tr class="memdesc:aabfc6c3d19d138319af7d5f40aa31696"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the name of the socket subsystem  <a href="../../d6/dac/classISocketSubsystem.html#aabfc6c3d19d138319af7d5f40aa31696">更多...</a><br /></td></tr>
+<tr class="separator:aabfc6c3d19d138319af7d5f40aa31696"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8ce4625ef5e733c881b56915ad73810d"><td class="memItemLeft" align="right" valign="top">const TCHAR *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a8ce4625ef5e733c881b56915ad73810d">GetSocketError</a> (ESocketErrors Code=SE_GET_LAST_ERROR_CODE)</td></tr>
+<tr class="memdesc:a8ce4625ef5e733c881b56915ad73810d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a human readable string from an error code  <a href="../../d6/dac/classISocketSubsystem.html#a8ce4625ef5e733c881b56915ad73810d">更多...</a><br /></td></tr>
+<tr class="separator:a8ce4625ef5e733c881b56915ad73810d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a210a4b0391d39640027da653ea981b81"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a210a4b0391d39640027da653ea981b81">HasNetworkDevice</a> ()=0</td></tr>
+<tr class="separator:a210a4b0391d39640027da653ea981b81"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46b753a5c44b0e2d3c4fa67c386ff84f"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a46b753a5c44b0e2d3c4fa67c386ff84f">Init</a> (<a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Error)=0</td></tr>
+<tr class="memdesc:a46b753a5c44b0e2d3c4fa67c386ff84f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does per platform initialization of the sockets library  <a href="../../d6/dac/classISocketSubsystem.html#a46b753a5c44b0e2d3c4fa67c386ff84f">更多...</a><br /></td></tr>
+<tr class="separator:a46b753a5c44b0e2d3c4fa67c386ff84f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad5679b248d39401d250a6a765c50c758"><td class="memItemLeft" align="right" valign="top"><a id="ad5679b248d39401d250a6a765c50c758" name="ad5679b248d39401d250a6a765c50c758"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsSocketRecvMultiSupported</b> () const</td></tr>
+<tr class="memdesc:ad5679b248d39401d250a6a765c50c758"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if <a class="el" href="../../d1/dab/classFSocket.html#a8199195f74a73dbeb7331714ca40b470" title="Reads multiple packets from the socket at once, gathering the source address and other optional platf...">FSocket::RecvMulti</a> is supported by this socket subsystem <br /></td></tr>
+<tr class="separator:ad5679b248d39401d250a6a765c50c758"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5969b18c2022e939bb7475a18c925a88"><td class="memItemLeft" align="right" valign="top"><a id="a5969b18c2022e939bb7475a18c925a88" name="a5969b18c2022e939bb7475a18c925a88"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsSocketWaitSupported</b> () const =0</td></tr>
+<tr class="memdesc:a5969b18c2022e939bb7475a18c925a88"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if <a class="el" href="../../d1/dab/classFSocket.html#a835bb814ef278a07d6032e7635d69b51" title="Blocks until the specified condition is met.">FSocket::Wait</a> is supported by this socket subsystem. <br /></td></tr>
+<tr class="separator:a5969b18c2022e939bb7475a18c925a88"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2fb34ea54749860fadb933203497e6ee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a2fb34ea54749860fadb933203497e6ee">RemoveHostNameFromCache</a> (const ANSICHAR *HostName)</td></tr>
+<tr class="memdesc:a2fb34ea54749860fadb933203497e6ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the host name to ip mapping from the cache  <a href="../../d6/dac/classISocketSubsystem.html#a2fb34ea54749860fadb933203497e6ee">更多...</a><br /></td></tr>
+<tr class="separator:a2fb34ea54749860fadb933203497e6ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abae95394b94f090edfe8016a6d232c40"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#abae95394b94f090edfe8016a6d232c40">RequiresChatDataBeSeparate</a> ()=0</td></tr>
+<tr class="memdesc:abae95394b94f090edfe8016a6d232c40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Some platforms require chat data (voice, text, etc.) to be placed into packets in a special way.  <a href="../../d6/dac/classISocketSubsystem.html#abae95394b94f090edfe8016a6d232c40">更多...</a><br /></td></tr>
+<tr class="separator:abae95394b94f090edfe8016a6d232c40"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe8154e0517e8454abdc5ec40c2b5181"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#afe8154e0517e8454abdc5ec40c2b5181">RequiresEncryptedPackets</a> ()=0</td></tr>
+<tr class="memdesc:afe8154e0517e8454abdc5ec40c2b5181"><td class="mdescLeft">&#160;</td><td class="mdescRight">Some platforms require packets be encrypted.  <a href="../../d6/dac/classISocketSubsystem.html#afe8154e0517e8454abdc5ec40c2b5181">更多...</a><br /></td></tr>
+<tr class="separator:afe8154e0517e8454abdc5ec40c2b5181"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab50f31526facaf94ff8164d5489e0fa"><td class="memItemLeft" align="right" valign="top"><a id="aab50f31526facaf94ff8164d5489e0fa" name="aab50f31526facaf94ff8164d5489e0fa"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Shutdown</b> ()=0</td></tr>
+<tr class="memdesc:aab50f31526facaf94ff8164d5489e0fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs platform specific socket clean up <br /></td></tr>
+<tr class="separator:aab50f31526facaf94ff8164d5489e0fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee4bc9064e880a3c5e32bc7704f2fe4f"><td class="memItemLeft" align="right" valign="top"><a id="aee4bc9064e880a3c5e32bc7704f2fe4f" name="aee4bc9064e880a3c5e32bc7704f2fe4f"></a>
+virtual ESocketErrors&#160;</td><td class="memItemRight" valign="bottom"><b>TranslateErrorCode</b> (int32 Code)=0</td></tr>
+<tr class="memdesc:aee4bc9064e880a3c5e32bc7704f2fe4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Translates the platform error code to a ESocketErrors enum <br /></td></tr>
+<tr class="separator:aee4bc9064e880a3c5e32bc7704f2fe4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6628d91d3f138aa6bb03031be96bd0a4"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a6628d91d3f138aa6bb03031be96bd0a4">TranslatePacketTimestamp</a> (const <a class="el" href="../../d3/d4f/structFPacketTimestamp.html">FPacketTimestamp</a> &amp;Timestamp, ETimestampTranslation Translation=ETimestampTranslation::LocalTimestamp)</td></tr>
+<tr class="memdesc:a6628d91d3f138aa6bb03031be96bd0a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts a platform packet timestamp, into a local timestamp, or into a time delta etc.  <a href="../../d6/dac/classISocketSubsystem.html#a6628d91d3f138aa6bb03031be96bd0a4">更多...</a><br /></td></tr>
+<tr class="separator:a6628d91d3f138aa6bb03031be96bd0a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:ac99a99a079a2a5d6083e25db5dc518c6"><td class="memItemLeft" align="right" valign="top"><a id="ac99a99a079a2a5d6083e25db5dc518c6" name="ac99a99a079a2a5d6083e25db5dc518c6"></a>
+static <a class="el" href="../../d6/dac/classISocketSubsystem.html">ISocketSubsystem</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>Get</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;SubsystemName=NAME_None)</td></tr>
+<tr class="memdesc:ac99a99a079a2a5d6083e25db5dc518c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the singleton socket subsystem for the given named subsystem <br /></td></tr>
+<tr class="separator:ac99a99a079a2a5d6083e25db5dc518c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac152312c3932a94fa43d11673f9df15e"><td class="memItemLeft" align="right" valign="top"><a id="ac152312c3932a94fa43d11673f9df15e" name="ac152312c3932a94fa43d11673f9df15e"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>ShutdownAllSystems</b> ()</td></tr>
+<tr class="memdesc:ac152312c3932a94fa43d11673f9df15e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shutdown all registered subsystems <br /></td></tr>
+<tr class="separator:ac152312c3932a94fa43d11673f9df15e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a395b26642cbe1021f572a35d285a53ce"><td class="memItemLeft" align="right" valign="top">virtual ESocketProtocolFamily&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dac/classISocketSubsystem.html#a395b26642cbe1021f572a35d285a53ce">GetProtocolFamilyFromName</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;InProtocolName) const</td></tr>
+<tr class="memdesc:a395b26642cbe1021f572a35d285a53ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Conversion functions from the SocketProtocolFamily enum to the new <a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> system.  <a href="../../d6/dac/classISocketSubsystem.html#a395b26642cbe1021f572a35d285a53ce">更多...</a><br /></td></tr>
+<tr class="separator:a395b26642cbe1021f572a35d285a53ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >This is the base interface to abstract platform specific sockets API differences. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a7a33950b1aa125691ebe22975212ca7f" name="a7a33950b1aa125691ebe22975212ca7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a33950b1aa125691ebe22975212ca7f">&#9670;&#160;</a></span>AddHostNameToCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ISocketSubsystem::AddHostNameToCache </td>
+          <td>(</td>
+          <td class="paramtype">const ANSICHAR *&#160;</td>
+          <td class="paramname"><em>HostName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; class <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt;&#160;</td>
+          <td class="paramname"><em>Addr</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Stores the ip address with the matching host name </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">HostName</td><td>the host name to search for </td></tr>
+    <tr><td class="paramname">Addr</td><td>the IP that will be copied from </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a831247b69e43cae79e39b9cc6b06acae" name="a831247b69e43cae79e39b9cc6b06acae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a831247b69e43cae79e39b9cc6b06acae">&#9670;&#160;</a></span>BindNextPort()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 ISocketSubsystem::BindNextPort </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/dab/classFSocket.html">FSocket</a> *&#160;</td>
+          <td class="paramname"><em>Socket</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &amp;&#160;</td>
+          <td class="paramname"><em>Addr</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>PortCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>PortIncrement</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Bind to next available port. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Socket</td><td>The socket that that will bind to the port </td></tr>
+    <tr><td class="paramname">Addr</td><td>The local address and port that is being bound to (usually the result of <a class="el" href="../../d6/dac/classISocketSubsystem.html#a1d66ce3ee814994be6b39ae51af98943" title="Get a local IP to bind to.">GetLocalBindAddr()</a>). This addresses port number will be modified in place </td></tr>
+    <tr><td class="paramname">PortCount</td><td>How many ports to try </td></tr>
+    <tr><td class="paramname">PortIncrement</td><td>The amount to increase the port number by on each attempt</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The bound port number, or 0 on failure </dd></dl>
+
+</div>
+</div>
+<a id="a83e76ae8b75d97b82b2b92739960bd1e" name="a83e76ae8b75d97b82b2b92739960bd1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83e76ae8b75d97b82b2b92739960bd1e">&#9670;&#160;</a></span>CreateInternetAddr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; ISocketSubsystem::CreateInternetAddr </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Address</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>Port</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a proper <a class="el" href="../../d1/d2a/classFInternetAddr.html" title="Represents an internet address.">FInternetAddr</a> representation </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Address</td><td>host address </td></tr>
+    <tr><td class="paramname">Port</td><td>host port </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a002b2444dfb31b1c96a6f6b40e42960f" name="a002b2444dfb31b1c96a6f6b40e42960f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a002b2444dfb31b1c96a6f6b40e42960f">&#9670;&#160;</a></span>CreateRecvMulti()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual TUniquePtr&lt; <a class="el" href="../../de/dfb/structFRecvMulti.html">FRecvMulti</a> &gt; ISocketSubsystem::CreateRecvMulti </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>MaxNumPackets</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>MaxPacketSize</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ERecvMultiFlags&#160;</td>
+          <td class="paramname"><em>Flags</em> = <code>ERecvMultiFlags::None</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a platform specific <a class="el" href="../../de/dfb/structFRecvMulti.html" title="Stores the persistent state and packet buffers/data, for receiving packets with FSocket::RecvMulti.">FRecvMulti</a> representation </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MaxNumPackets</td><td>The maximum number of packet receives supported </td></tr>
+    <tr><td class="paramname">MaxPacketSize</td><td>The maximum supported packet size </td></tr>
+    <tr><td class="paramname">Flags</td><td>Flags for specifying how <a class="el" href="../../de/dfb/structFRecvMulti.html" title="Stores the persistent state and packet buffers/data, for receiving packets with FSocket::RecvMulti.">FRecvMulti</a> should be initialized (for e.g. retrieving timestamps) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns the platform specific <a class="el" href="../../de/dfb/structFRecvMulti.html" title="Stores the persistent state and packet buffers/data, for receiving packets with FSocket::RecvMulti.">FRecvMulti</a> instance </dd></dl>
+
+</div>
+</div>
+<a id="a2e700868db0fa07f11a3ac2bd9550d4e" name="a2e700868db0fa07f11a3ac2bd9550d4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e700868db0fa07f11a3ac2bd9550d4e">&#9670;&#160;</a></span>CreateResolveInfoCached()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual class <a class="el" href="../../dd/db2/classFResolveInfoCached.html">FResolveInfoCached</a> * ISocketSubsystem::CreateResolveInfoCached </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt;&#160;</td>
+          <td class="paramname"><em>Addr</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a resolve info cached struct to hold the resolved address </p>
+<p >@Param Addr address to resolve for the socket subsystem</p>
+<dl class="section return"><dt>返回</dt><dd>the new resolved address or NULL if failed </dd></dl>
+
+</div>
+</div>
+<a id="ab84abf8b788fbc8b97ed0f66fba8981e" name="ab84abf8b788fbc8b97ed0f66fba8981e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab84abf8b788fbc8b97ed0f66fba8981e">&#9670;&#160;</a></span>CreateSocket() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/dab/classFSocket.html">FSocket</a> * ISocketSubsystem::CreateSocket </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>SocketType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>SocketDescription</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bForceUDP</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a socket </p>
+<p >@Param SocketType type of socket to create (DGram, Stream, etc) </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SocketDescription</td><td>debug description </td></tr>
+    <tr><td class="paramname">bForceUDP</td><td>overrides any platform specific protocol with UDP instead</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>the new socket or NULL if failed </dd></dl>
+
+</div>
+</div>
+<a id="a1a4f92c9c46b15e9b31111280da3ca0d" name="a1a4f92c9c46b15e9b31111280da3ca0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a4f92c9c46b15e9b31111280da3ca0d">&#9670;&#160;</a></span>CreateSocket() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/dab/classFSocket.html">FSocket</a> * ISocketSubsystem::CreateSocket </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>SocketType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>SocketDescription</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>ProtocolName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a socket using the given protocol name. </p>
+<p >@Param SocketType type of socket to create (DGram, Stream, etc) </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SocketDescription</td><td>debug description </td></tr>
+    <tr><td class="paramname">ProtocolName</td><td>the name of the internet protocol to use for this socket. None should be handled.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>the new socket or NULL if failed </dd></dl>
+
+</div>
+</div>
+<a id="aeb0b6efe759b1484efe173a4f901be15" name="aeb0b6efe759b1484efe173a4f901be15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb0b6efe759b1484efe173a4f901be15">&#9670;&#160;</a></span>CreateSocket() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d1/dab/classFSocket.html">FSocket</a> * ISocketSubsystem::CreateSocket </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>SocketType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>SocketDescription</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ESocketProtocolFamily&#160;</td>
+          <td class="paramname"><em>ProtocolType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a socket </p>
+<p >@Param SocketType type of socket to create (DGram, Stream, etc) </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SocketDescription</td><td>debug description </td></tr>
+    <tr><td class="paramname">ProtocolType</td><td>the socket protocol to be used. Each subsystem must handle the None case and output a valid socket regardless.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>the new socket or NULL if failed </dd></dl>
+
+</div>
+</div>
+<a id="a937b1dd04ebcf77bb57a94592ace8c43" name="a937b1dd04ebcf77bb57a94592ace8c43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a937b1dd04ebcf77bb57a94592ace8c43">&#9670;&#160;</a></span>CreateUniqueSocket() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FUniqueSocket ISocketSubsystem::CreateUniqueSocket </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>SocketType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>SocketDescription</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bForceUDP</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates a socket wrapped in a unique pointer that will call DestroySocket automatically - do not call it explicitly! This SocketSubsystem must also outlive the sockets it creates. </p>
+<p >@Param SocketType type of socket to create (DGram, Stream, etc) </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SocketDescription</td><td>debug description </td></tr>
+    <tr><td class="paramname">bForceUDP</td><td>overrides any platform specific protocol with UDP instead</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>the new socket or NULL if failed </dd></dl>
+
+</div>
+</div>
+<a id="aa40e5c29038f5965f9ca51ab11be6355" name="aa40e5c29038f5965f9ca51ab11be6355"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa40e5c29038f5965f9ca51ab11be6355">&#9670;&#160;</a></span>CreateUniqueSocket() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FUniqueSocket ISocketSubsystem::CreateUniqueSocket </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>SocketType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>SocketDescription</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>ProtocolName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates a socket using the given protocol name, wrapped in a unique pointer that will call DestroySocket automatically - do not call it explicitly! This SocketSubsystem must also outlive the sockets it creates. </p>
+<p >@Param SocketType type of socket to create (DGram, Stream, etc) </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">SocketDescription</td><td>debug description </td></tr>
+    <tr><td class="paramname">ProtocolName</td><td>the name of the internet protocol to use for this socket. None should be handled.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>the new socket or NULL if failed </dd></dl>
+
+</div>
+</div>
+<a id="ae7cb41ad5a5abe334ea41abfd4fabe36" name="ae7cb41ad5a5abe334ea41abfd4fabe36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7cb41ad5a5abe334ea41abfd4fabe36">&#9670;&#160;</a></span>DestroySocket()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ISocketSubsystem::DestroySocket </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/dab/classFSocket.html">FSocket</a> *&#160;</td>
+          <td class="paramname"><em>Socket</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cleans up a socket class </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Socket</td><td>the socket object to destroy </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6b103e1ed971f2c9954c052a4d3e8579" name="a6b103e1ed971f2c9954c052a4d3e8579"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b103e1ed971f2c9954c052a4d3e8579">&#9670;&#160;</a></span>GetAddressFromString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; ISocketSubsystem::GetAddressFromString </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InAddress</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes a string that only contains an address. </p>
+<p >This is a what you see is what you get, there is no DNS resolution of the input string, so only use this if you know you already have a valid address and will not need to convert. Otherwise, feed the address to GetAddressInfo for guaranteed results.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InAddress</td><td>the address to serialize</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The <a class="el" href="../../d1/d2a/classFInternetAddr.html" title="Represents an internet address.">FInternetAddr</a> of the given string address. This will point to nullptr on failure. </dd></dl>
+
+</div>
+</div>
+<a id="af28917c5ced536acc3d47a04453fb360" name="af28917c5ced536acc3d47a04453fb360"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af28917c5ced536acc3d47a04453fb360">&#9670;&#160;</a></span>GetAddressInfo() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FAddressInfoResult ISocketSubsystem::GetAddressInfo </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>HostName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>ServiceName</em> = <code>nullptr</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EAddressInfoFlags&#160;</td>
+          <td class="paramname"><em>QueryFlags</em> = <code>EAddressInfoFlags::Default</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>ProtocolTypeName</em> = <code>NAME_None</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ESocketType&#160;</td>
+          <td class="paramname"><em>SocketType</em> = <code>ESocketType::SOCKTYPE_Unknown</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the address information of the given hostname and outputs it into an array of resolvable addresses. </p>
+<p >It is up to the caller to determine which one is valid for their environment.</p>
+<p >This function allows for specifying FNames for the protocol type, allowing for support of other platform protocols</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">HostName</td><td>string version of the queryable hostname or ip address </td></tr>
+    <tr><td class="paramname">ServiceName</td><td>string version of a service name ("http") or a port number ("80") </td></tr>
+    <tr><td class="paramname">QueryFlags</td><td>What flags are used in making the getaddrinfo call. Several flags can be used at once by bitwise OR-ing the flags together. Platforms are required to translate this value into a the correct flag representation. </td></tr>
+    <tr><td class="paramname">ProtocolTypeName</td><td>Used to limit results from the call. Specifying None will search all valid protocols. Callers will find they rarely have to specify this flag. </td></tr>
+    <tr><td class="paramname">SocketType</td><td>What socket type should the results be formatted for. This typically does not change any formatting results and can be safely left to the default value.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>the results structure containing the array of address results to this query </dd></dl>
+
+</div>
+</div>
+<a id="a7e9261ebfca6685c110f03b55ea70941" name="a7e9261ebfca6685c110f03b55ea70941"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e9261ebfca6685c110f03b55ea70941">&#9670;&#160;</a></span>GetAddressInfo() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FAddressInfoResult ISocketSubsystem::GetAddressInfo </td>
+          <td>(</td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>HostName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>ServiceName</em> = <code>nullptr</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EAddressInfoFlags&#160;</td>
+          <td class="paramname"><em>QueryFlags</em> = <code>EAddressInfoFlags::Default</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ESocketProtocolFamily&#160;</td>
+          <td class="paramname"><em>ProtocolType</em> = <code>ESocketProtocolFamily::None</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ESocketType&#160;</td>
+          <td class="paramname"><em>SocketType</em> = <code>ESocketType::SOCKTYPE_Unknown</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the address information of the given hostname and outputs it into an array of resolvable addresses. </p>
+<p >It is up to the caller to determine which one is valid for their environment.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">HostName</td><td>string version of the queryable hostname or ip address </td></tr>
+    <tr><td class="paramname">ServiceName</td><td>string version of a service name ("http") or a port number ("80") </td></tr>
+    <tr><td class="paramname">QueryFlags</td><td>What flags are used in making the getaddrinfo call. Several flags can be used at once by bitwise OR-ing the flags together. Platforms are required to translate this value into a the correct flag representation. </td></tr>
+    <tr><td class="paramname">ProtocolType</td><td>Used to limit results from the call. Specifying None will search all valid protocols. Callers will find they rarely have to specify this flag. </td></tr>
+    <tr><td class="paramname">SocketType</td><td>What socket type should the results be formatted for. This typically does not change any formatting results and can be safely left to the default value.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>the results structure containing the array of address results to this query </dd></dl>
+
+</div>
+</div>
+<a id="a0017e88680501c5267656459ca0ab7fa" name="a0017e88680501c5267656459ca0ab7fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0017e88680501c5267656459ca0ab7fa">&#9670;&#160;</a></span>GetAddressInfoAsync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ISocketSubsystem::GetAddressInfoAsync </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../dd/dde/classTFunction.html">FAsyncGetAddressInfoCallback</a>&#160;</td>
+          <td class="paramname"><em>Callback</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>HostName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>ServiceName</em> = <code>nullptr</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EAddressInfoFlags&#160;</td>
+          <td class="paramname"><em>QueryFlags</em> = <code>EAddressInfoFlags::Default</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>ProtocolTypeName</em> = <code>NAME_None</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ESocketType&#160;</td>
+          <td class="paramname"><em>SocketType</em> = <code>ESocketType::SOCKTYPE_Unknown</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Async variant of GetAddressInfo that fetches the data from the above function in an asynchronous task executed on an available background thread. </p>
+<p >On Completion, this fires a callback function that will be executed on the same thread as the task's execution. The caller is responsible for either dispatching the result to the thread of their choosing or to allow the result callback execute on the task's thread.</p>
+<p >This function allows for specifying FNames for the protocol type, allowing for support of other platform protocols</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Callback</td><td>the callback function to fire when this query completes. Contains the FAddressInfoResult structure. </td></tr>
+    <tr><td class="paramname">HostName</td><td>string version of the queryable hostname or ip address </td></tr>
+    <tr><td class="paramname">ServiceName</td><td>string version of a service name ("http") or a port number ("80") </td></tr>
+    <tr><td class="paramname">QueryFlags</td><td>What flags are used in making the getaddrinfo call. Several flags can be used at once by bitwise OR-ing the flags together. Platforms are required to translate this value into a the correct flag representation. </td></tr>
+    <tr><td class="paramname">ProtocolTypeName</td><td>Used to limit results from the call. Specifying None will search all valid protocols. Callers will find they rarely have to specify this flag. </td></tr>
+    <tr><td class="paramname">SocketType</td><td>What socket type should the results be formatted for. This typically does not change any formatting results and can be safely left to the default value. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6f17fe9bbd724e5ae3e4f1aed67cb249" name="a6f17fe9bbd724e5ae3e4f1aed67cb249"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f17fe9bbd724e5ae3e4f1aed67cb249">&#9670;&#160;</a></span>GetHostByName() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual class <a class="el" href="../../d7/d90/classFResolveInfo.html">FResolveInfo</a> * ISocketSubsystem::GetHostByName </td>
+          <td>(</td>
+          <td class="paramtype">const ANSICHAR *&#160;</td>
+          <td class="paramname"><em>HostName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a platform specific async hostname resolution object </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">HostName</td><td>the name of the host to look up</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>the resolve info to query for the address </dd></dl>
+
+</div>
+</div>
+<a id="ad8f92762f3a7cee33056889ab74abf1d" name="ad8f92762f3a7cee33056889ab74abf1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8f92762f3a7cee33056889ab74abf1d">&#9670;&#160;</a></span>GetHostByName() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ESocketErrors ISocketSubsystem::GetHostByName </td>
+          <td>(</td>
+          <td class="paramtype">const ANSICHAR *&#160;</td>
+          <td class="paramname"><em>HostName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &amp;&#160;</td>
+          <td class="paramname"><em>OutAddr</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Does a DNS look up of a host name This code assumes a lot, and as such, it's not guaranteed that the results provided by it are correct. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">HostName</td><td>the name of the host to look up </td></tr>
+    <tr><td class="paramname">Addr</td><td>the address to copy the IP address to </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab2cf6598562c3a5b153684fd89b5a18f" name="ab2cf6598562c3a5b153684fd89b5a18f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2cf6598562c3a5b153684fd89b5a18f">&#9670;&#160;</a></span>GetHostByNameFromCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ISocketSubsystem::GetHostByNameFromCache </td>
+          <td>(</td>
+          <td class="paramtype">const ANSICHAR *&#160;</td>
+          <td class="paramname"><em>HostName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; class <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Addr</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks the host name cache for an existing entry (faster than resolving again) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">HostName</td><td>the host name to search for </td></tr>
+    <tr><td class="paramname">Addr</td><td>the out param that the IP will be copied to</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the host was found, false otherwise </dd></dl>
+
+</div>
+</div>
+<a id="aeb120af3337d9d190cacfbc7a4c73558" name="aeb120af3337d9d190cacfbc7a4c73558"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb120af3337d9d190cacfbc7a4c73558">&#9670;&#160;</a></span>GetHostName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISocketSubsystem::GetHostName </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>HostName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Determines the name of the local machine </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">HostName</td><td>the string that receives the data</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if successful, false otherwise </dd></dl>
+
+</div>
+</div>
+<a id="ab58f733f5feedbce3162419a1170126a" name="ab58f733f5feedbce3162419a1170126a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab58f733f5feedbce3162419a1170126a">&#9670;&#160;</a></span>GetLocalAdapterAddresses()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISocketSubsystem::GetLocalAdapterAddresses </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutAddresses</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the list of addresses associated with the adapters on the local computer. </p>
+<p >Unlike GetLocalHostAddr, this function does not give preferential treatment to multihome options in results. It's encouraged that users check for multihome before using the results of this function.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">OutAddresses</td><td>- Will hold the address list.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true on success, false otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="a1d66ce3ee814994be6b39ae51af98943" name="a1d66ce3ee814994be6b39ae51af98943"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d66ce3ee814994be6b39ae51af98943">&#9670;&#160;</a></span>GetLocalBindAddr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; ISocketSubsystem::GetLocalBindAddr </td>
+          <td>(</td>
+          <td class="paramtype">FOutputDevice &amp;&#160;</td>
+          <td class="paramname"><em>Out</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get a local IP to bind to. </p>
+<p >Typically, it is better to use GetLocalBindAddresses as it better supports hybrid network functionality and less chances for connections to fail due to mismatched protocols. </p>
+
+</div>
+</div>
+<a id="ae68be00dbc49221ebefda2c21a5532d0" name="ae68be00dbc49221ebefda2c21a5532d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae68be00dbc49221ebefda2c21a5532d0">&#9670;&#160;</a></span>GetLocalBindAddresses()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &gt; ISocketSubsystem::GetLocalBindAddresses </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get bindable addresses that this machine can use as reported by GetAddressInfo with the BindableAddress flag. </p>
+<p >This will return the various any address for usage. If multihome has been specified, only the multihome address will be returned in the array.</p>
+<dl class="section return"><dt>返回</dt><dd>If GetAddressInfo succeeded or multihome is specified, an array of addresses that can be binded on. Failure returns an empty array. </dd></dl>
+
+</div>
+</div>
+<a id="a67778da5f25e57ada1e627bd4a8b3e8c" name="a67778da5f25e57ada1e627bd4a8b3e8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67778da5f25e57ada1e627bd4a8b3e8c">&#9670;&#160;</a></span>GetLocalHostAddr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; ISocketSubsystem::GetLocalHostAddr </td>
+          <td>(</td>
+          <td class="paramtype">FOutputDevice &amp;&#160;</td>
+          <td class="paramname"><em>Out</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;&#160;</td>
+          <td class="paramname"><em>bCanBindAll</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Uses the platform specific look up to determine the host address </p>
+<p >To better support multiple network interfaces and remove ambiguity between address protocols, it is encouraged to use GetLocalAdapterAddresses to determine machine addresses. Be sure to check GetMultihomeAddress ahead of time.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Out</td><td>the output device to log messages to </td></tr>
+    <tr><td class="paramname">bCanBindAll</td><td>true if all can be bound (no primarynet), false otherwise</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The local host address </dd></dl>
+
+</div>
+</div>
+<a id="a3f1844527259d0924f4deacfa281f665" name="a3f1844527259d0924f4deacfa281f665"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f1844527259d0924f4deacfa281f665">&#9670;&#160;</a></span>GetMultihomeAddress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISocketSubsystem::GetMultihomeAddress </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Addr</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the multihome address if the flag is present and valid. </p>
+<p >For ease of use, this function will check validity of the address for the caller.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Addr</td><td>the address structure which will have the Multihome address in it if set.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>If the multihome address was set and valid </dd></dl>
+
+</div>
+</div>
+<a id="a395b26642cbe1021f572a35d285a53ce" name="a395b26642cbe1021f572a35d285a53ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a395b26642cbe1021f572a35d285a53ce">&#9670;&#160;</a></span>GetProtocolFamilyFromName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ESocketProtocolFamily ISocketSubsystem::GetProtocolFamilyFromName </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>InProtocolName</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Conversion functions from the SocketProtocolFamily enum to the new <a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> system. </p>
+<p >For now, both are supported, but it's better to use the <a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> when possible. </p>
+
+</div>
+</div>
+<a id="aabfc6c3d19d138319af7d5f40aa31696" name="aabfc6c3d19d138319af7d5f40aa31696"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabfc6c3d19d138319af7d5f40aa31696">&#9670;&#160;</a></span>GetSocketAPIName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const TCHAR * ISocketSubsystem::GetSocketAPIName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the name of the socket subsystem </p>
+<dl class="section return"><dt>返回</dt><dd>a string naming this subsystem </dd></dl>
+
+</div>
+</div>
+<a id="a8ce4625ef5e733c881b56915ad73810d" name="a8ce4625ef5e733c881b56915ad73810d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ce4625ef5e733c881b56915ad73810d">&#9670;&#160;</a></span>GetSocketError()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const TCHAR * ISocketSubsystem::GetSocketError </td>
+          <td>(</td>
+          <td class="paramtype">ESocketErrors&#160;</td>
+          <td class="paramname"><em>Code</em> = <code>SE_GET_LAST_ERROR_CODE</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a human readable string from an error code </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Code</td><td>the error code to check </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a210a4b0391d39640027da653ea981b81" name="a210a4b0391d39640027da653ea981b81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a210a4b0391d39640027da653ea981b81">&#9670;&#160;</a></span>HasNetworkDevice()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISocketSubsystem::HasNetworkDevice </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>Whether the machine has a properly configured network device or not </dd></dl>
+
+</div>
+</div>
+<a id="a46b753a5c44b0e2d3c4fa67c386ff84f" name="a46b753a5c44b0e2d3c4fa67c386ff84f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46b753a5c44b0e2d3c4fa67c386ff84f">&#9670;&#160;</a></span>Init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISocketSubsystem::Init </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>Error</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Does per platform initialization of the sockets library </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Error</td><td>a string that is filled with error information</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if initialized ok, false otherwise </dd></dl>
+
+</div>
+</div>
+<a id="a2fb34ea54749860fadb933203497e6ee" name="a2fb34ea54749860fadb933203497e6ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fb34ea54749860fadb933203497e6ee">&#9670;&#160;</a></span>RemoveHostNameFromCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ISocketSubsystem::RemoveHostNameFromCache </td>
+          <td>(</td>
+          <td class="paramtype">const ANSICHAR *&#160;</td>
+          <td class="paramname"><em>HostName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes the host name to ip mapping from the cache </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">HostName</td><td>the host name to search for </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="abae95394b94f090edfe8016a6d232c40" name="abae95394b94f090edfe8016a6d232c40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abae95394b94f090edfe8016a6d232c40">&#9670;&#160;</a></span>RequiresChatDataBeSeparate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISocketSubsystem::RequiresChatDataBeSeparate </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Some platforms require chat data (voice, text, etc.) to be placed into packets in a special way. </p>
+<p >This function tells the net connection whether this is required for this platform </p>
+
+</div>
+</div>
+<a id="afe8154e0517e8454abdc5ec40c2b5181" name="afe8154e0517e8454abdc5ec40c2b5181"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe8154e0517e8454abdc5ec40c2b5181">&#9670;&#160;</a></span>RequiresEncryptedPackets()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ISocketSubsystem::RequiresEncryptedPackets </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Some platforms require packets be encrypted. </p>
+<p >This function tells the net connection whether this is required for this platform </p>
+
+</div>
+</div>
+<a id="a6628d91d3f138aa6bb03031be96bd0a4" name="a6628d91d3f138aa6bb03031be96bd0a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6628d91d3f138aa6bb03031be96bd0a4">&#9670;&#160;</a></span>TranslatePacketTimestamp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double ISocketSubsystem::TranslatePacketTimestamp </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d3/d4f/structFPacketTimestamp.html">FPacketTimestamp</a> &amp;&#160;</td>
+          <td class="paramname"><em>Timestamp</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ETimestampTranslation&#160;</td>
+          <td class="paramname"><em>Translation</em> = <code>ETimestampTranslation::LocalTimestamp</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converts a platform packet timestamp, into a local timestamp, or into a time delta etc. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Timestamp</td><td>The timestamp to translate </td></tr>
+    <tr><td class="paramname">Translation</td><td>The type of translation to perform on the timestamp (time delta is usually faster than local timestamp) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns the translated timestamp or delta </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>SocketSubsystem.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

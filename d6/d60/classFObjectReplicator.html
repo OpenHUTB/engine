@@ -1,0 +1,196 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FObjectReplicator类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../d2/d70/classFObjectReplicator-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FObjectReplicator类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Represents an object that is currently being replicated or handling RPCs.  
+ <a href="../../d6/d60/classFObjectReplicator.html#details">更多...</a></p>
+
+<p><code>#include &lt;DataReplication.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ac857ecd14e7fa60772152482747ae5ae"><td class="memItemLeft" align="right" valign="top"><a id="ac857ecd14e7fa60772152482747ae5ae" name="ac857ecd14e7fa60772152482747ae5ae"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>InitRecentProperties</b> (uint8 *Source)</td></tr>
+<tr class="memdesc:ac857ecd14e7fa60772152482747ae5ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recent/dirty related functions <br /></td></tr>
+<tr class="separator:ac857ecd14e7fa60772152482747ae5ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7cb89baf4c1e7d8126bac74dd88a3aa2"><td class="memItemLeft" align="right" valign="top"><a id="a7cb89baf4c1e7d8126bac74dd88a3aa2" name="a7cb89baf4c1e7d8126bac74dd88a3aa2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReceivedNak</b> (int32 NakPacketId)</td></tr>
+<tr class="memdesc:a7cb89baf4c1e7d8126bac74dd88a3aa2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Packet was dropped <br /></td></tr>
+<tr class="separator:a7cb89baf4c1e7d8126bac74dd88a3aa2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acb231b8ed53a70d61276787cd7957d3f"><td class="memItemLeft" align="right" valign="top"><a id="acb231b8ed53a70d61276787cd7957d3f" name="acb231b8ed53a70d61276787cd7957d3f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ReplicateCustomDeltaProperties</b> (<a class="el" href="../../d1/d1a/classFNetBitWriter.html">FNetBitWriter</a> &amp;Bunch, <a class="el" href="../../dc/d50/structFReplicationFlags.html">FReplicationFlags</a> RepFlags)</td></tr>
+<tr class="memdesc:acb231b8ed53a70d61276787cd7957d3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes dirty properties to bunch <br /></td></tr>
+<tr class="separator:acb231b8ed53a70d61276787cd7957d3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf7ff2648ac59a8ece25d9f845e26631"><td class="memItemLeft" align="right" valign="top"><a id="abf7ff2648ac59a8ece25d9f845e26631" name="abf7ff2648ac59a8ece25d9f845e26631"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateCheckpoint</b> ()</td></tr>
+<tr class="memdesc:abf7ff2648ac59a8ece25d9f845e26631"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the custom delta state for a replay delta checkpoint <br /></td></tr>
+<tr class="separator:abf7ff2648ac59a8ece25d9f845e26631"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37c02800b19d3a6f2ed7cd26729858ee"><td class="memItemLeft" align="right" valign="top"><a id="a37c02800b19d3a6f2ed7cd26729858ee" name="a37c02800b19d3a6f2ed7cd26729858ee"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ValidateAgainstState</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *ObjectState)</td></tr>
+<tr class="memdesc:a37c02800b19d3a6f2ed7cd26729858ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Takes Data, and compares against shadow state to log differences <br /></td></tr>
+<tr class="separator:a37c02800b19d3a6f2ed7cd26729858ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:ab5beec9f5637ba279befd8c5d3013114"><td class="memItemLeft" align="right" valign="top"><a id="ab5beec9f5637ba279befd8c5d3013114" name="ab5beec9f5637ba279befd8c5d3013114"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>bForceUpdateUnmapped</b>: 1</td></tr>
+<tr class="memdesc:ab5beec9f5637ba279befd8c5d3013114"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if we need to do an unmapped check next frame. <br /></td></tr>
+<tr class="separator:ab5beec9f5637ba279befd8c5d3013114"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52174c0bb0caf3e8229d262e9661d3e3"><td class="memItemLeft" align="right" valign="top"><a id="a52174c0bb0caf3e8229d262e9661d3e3" name="a52174c0bb0caf3e8229d262e9661d3e3"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>bHasReplicatedProperties</b>: 1</td></tr>
+<tr class="memdesc:a52174c0bb0caf3e8229d262e9661d3e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not we've already replicated properties this frame. <br /></td></tr>
+<tr class="separator:a52174c0bb0caf3e8229d262e9661d3e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa59131ad2ca99ce118bacb19b496192d"><td class="memItemLeft" align="right" valign="top"><a id="aa59131ad2ca99ce118bacb19b496192d" name="aa59131ad2ca99ce118bacb19b496192d"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>bLastUpdateEmpty</b>: 1</td></tr>
+<tr class="memdesc:aa59131ad2ca99ce118bacb19b496192d"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if last update (ReplicateActor) produced no replicated properties <br /></td></tr>
+<tr class="separator:aa59131ad2ca99ce118bacb19b496192d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65260f5454852cacf6f8172b43e5b332"><td class="memItemLeft" align="right" valign="top"><a id="a65260f5454852cacf6f8172b43e5b332" name="a65260f5454852cacf6f8172b43e5b332"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>bOpenAckCalled</b>: 1</td></tr>
+<tr class="memdesc:a65260f5454852cacf6f8172b43e5b332"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not the Actor Channel on which we're replicating has been Opened / Acked by the receiver. <br /></td></tr>
+<tr class="separator:a65260f5454852cacf6f8172b43e5b332"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94788ee7762eb09c6424d5b0a3ff27a2"><td class="memItemLeft" align="right" valign="top"><a id="a94788ee7762eb09c6424d5b0a3ff27a2" name="a94788ee7762eb09c6424d5b0a3ff27a2"></a>
+UNetConnection *&#160;</td><td class="memItemRight" valign="bottom"><b>Connection</b></td></tr>
+<tr class="memdesc:a94788ee7762eb09c6424d5b0a3ff27a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Connection this replicator was created on. <br /></td></tr>
+<tr class="separator:a94788ee7762eb09c6424d5b0a3ff27a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0660d5226b4d38f9bd57337c6be13803"><td class="memItemLeft" align="right" valign="top"><a id="a0660d5226b4d38f9bd57337c6be13803" name="a0660d5226b4d38f9bd57337c6be13803"></a>
+<a class="el" href="../../d1/df4/classFNetworkGUID.html">FNetworkGUID</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ObjectNetGUID</b></td></tr>
+<tr class="memdesc:a0660d5226b4d38f9bd57337c6be13803"><td class="mdescLeft">&#160;</td><td class="mdescRight">Net GUID for the object we're replicating. <br /></td></tr>
+<tr class="separator:a0660d5226b4d38f9bd57337c6be13803"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa5795ee4dfcd654e3290bedcb692a15"><td class="memItemLeft" align="right" valign="top">class <a class="el" href="../../d7/d07/classUActorChannel.html">UActorChannel</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d60/classFObjectReplicator.html#afa5795ee4dfcd654e3290bedcb692a15">OwningChannel</a></td></tr>
+<tr class="memdesc:afa5795ee4dfcd654e3290bedcb692a15"><td class="mdescLeft">&#160;</td><td class="mdescRight">The Actor Channel that we're replicating on.  <a href="../../d6/d60/classFObjectReplicator.html#afa5795ee4dfcd654e3290bedcb692a15">更多...</a><br /></td></tr>
+<tr class="separator:afa5795ee4dfcd654e3290bedcb692a15"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad863f59d61d86ba36a163b7160bf36de"><td class="memItemLeft" align="right" valign="top"><a id="ad863f59d61d86ba36a163b7160bf36de" name="ad863f59d61d86ba36a163b7160bf36de"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FRPCPendingLocalCall &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>PendingLocalRPCs</b></td></tr>
+<tr class="memdesc:ad863f59d61d86ba36a163b7160bf36de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Information on RPCs that have been received but not yet executed <br /></td></tr>
+<tr class="separator:ad863f59d61d86ba36a163b7160bf36de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d0d388ebdce10543b79034757073fdd"><td class="memItemLeft" align="right" valign="top"><a id="a0d0d388ebdce10543b79034757073fdd" name="a0d0d388ebdce10543b79034757073fdd"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FRPCCallInfo &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>RemoteFuncInfo</b></td></tr>
+<tr class="memdesc:a0d0d388ebdce10543b79034757073fdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Meta information on pending net RPCs (to be sent) <br /></td></tr>
+<tr class="separator:a0d0d388ebdce10543b79034757073fdd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4f4909f4670383601611c277a6434790"><td class="memItemLeft" align="right" valign="top"><a id="a4f4909f4670383601611c277a6434790" name="a4f4909f4670383601611c277a6434790"></a>
+int32&#160;</td><td class="memItemRight" valign="bottom"><b>TrackedGuidMemoryBytes</b></td></tr>
+<tr class="memdesc:a4f4909f4670383601611c277a6434790"><td class="mdescLeft">&#160;</td><td class="mdescRight">The amount of memory (in bytes) that we're using to track Unmapped GUIDs. <br /></td></tr>
+<tr class="separator:a4f4909f4670383601611c277a6434790"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Represents an object that is currently being replicated or handling RPCs. </p>
+<pre class="fragment">|----------------|
+| NetGUID ObjRef |
+    |----------------|
+ |                |     
+| Properties...  |
+|                |  
+| RPCs...        |
+ |                |
+ |----------------|
+| &lt;/End Tag&gt;     |
+|----------------|
+</pre> </div><h2 class="groupheader">类成员变量说明</h2>
+<a id="afa5795ee4dfcd654e3290bedcb692a15" name="afa5795ee4dfcd654e3290bedcb692a15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa5795ee4dfcd654e3290bedcb692a15">&#9670;&#160;</a></span>OwningChannel</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">class <a class="el" href="../../d7/d07/classUActorChannel.html">UActorChannel</a>* FObjectReplicator::OwningChannel</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The Actor Channel that we're replicating on. </p>
+<p >This expected to be owned by Connection. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>DataReplication.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

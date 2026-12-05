@@ -1,0 +1,152 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FConcurrencyGroup类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d4/ddc/classFConcurrencyGroup-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FConcurrencyGroup类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Class which tracks array of active sound pointers for concurrency management  
+ <a href="../../d9/d48/classFConcurrencyGroup.html#details">更多...</a></p>
+
+<p><code>#include &lt;SoundConcurrency.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a8507de7ea8288360f72e399e41d022bd"><td class="memItemLeft" align="right" valign="top"><a id="a8507de7ea8288360f72e399e41d022bd" name="a8507de7ea8288360f72e399e41d022bd"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddActiveSound</b> (FActiveSound &amp;ActiveSound)</td></tr>
+<tr class="memdesc:a8507de7ea8288360f72e399e41d022bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds an active sound to the active sound array. <br /></td></tr>
+<tr class="separator:a8507de7ea8288360f72e399e41d022bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4cddcda8614d4bc2fdc09a81b3f4fbcd"><td class="memItemLeft" align="right" valign="top"><a id="a4cddcda8614d4bc2fdc09a81b3f4fbcd" name="a4cddcda8614d4bc2fdc09a81b3f4fbcd"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CullSoundsDueToMaxConcurrency</b> ()</td></tr>
+<tr class="memdesc:a4cddcda8614d4bc2fdc09a81b3f4fbcd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sorts the active sound if concurrency settings require culling post playback <br /></td></tr>
+<tr class="separator:a4cddcda8614d4bc2fdc09a81b3f4fbcd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f6297cc4de67314590a8b8b1ed00936"><td class="memItemLeft" align="right" valign="top"><a id="a5f6297cc4de67314590a8b8b1ed00936" name="a5f6297cc4de67314590a8b8b1ed00936"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FConcurrencyGroup</b> (FConcurrencyGroupID GroupID, const <a class="el" href="../../d4/d49/structFConcurrencyHandle.html">FConcurrencyHandle</a> &amp;ConcurrencyHandle)</td></tr>
+<tr class="memdesc:a5f6297cc4de67314590a8b8b1ed00936"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor for the max concurrency active sound entry. <br /></td></tr>
+<tr class="separator:a5f6297cc4de67314590a8b8b1ed00936"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93f7bbbcf36e05e5100e42b98ff60097"><td class="memItemLeft" align="right" valign="top"><a id="a93f7bbbcf36e05e5100e42b98ff60097" name="a93f7bbbcf36e05e5100e42b98ff60097"></a>
+const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FActiveSound * &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetActiveSounds</b> () const</td></tr>
+<tr class="memdesc:a93f7bbbcf36e05e5100e42b98ff60097"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the active sounds array. <br /></td></tr>
+<tr class="separator:a93f7bbbcf36e05e5100e42b98ff60097"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29989a7f5fe45e62b8adb5ebdcac4d3a"><td class="memItemLeft" align="right" valign="top"><a id="a29989a7f5fe45e62b8adb5ebdcac4d3a" name="a29989a7f5fe45e62b8adb5ebdcac4d3a"></a>
+FConcurrencyGroupID&#160;</td><td class="memItemRight" valign="bottom"><b>GetGroupID</b> () const</td></tr>
+<tr class="memdesc:a29989a7f5fe45e62b8adb5ebdcac4d3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the id of the concurrency group <br /></td></tr>
+<tr class="separator:a29989a7f5fe45e62b8adb5ebdcac4d3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9c867ba102547a0054ddfeb6b7625e5"><td class="memItemLeft" align="right" valign="top"><a id="ac9c867ba102547a0054ddfeb6b7625e5" name="ac9c867ba102547a0054ddfeb6b7625e5"></a>
+const int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetNextGeneration</b> () const</td></tr>
+<tr class="memdesc:ac9c867ba102547a0054ddfeb6b7625e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the current generation (effectively, the number of concurrency sound instances active) <br /></td></tr>
+<tr class="separator:ac9c867ba102547a0054ddfeb6b7625e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63b322fb7f7c9852ec12c82558654e61"><td class="memItemLeft" align="right" valign="top"><a id="a63b322fb7f7c9852ec12c82558654e61" name="a63b322fb7f7c9852ec12c82558654e61"></a>
+FConcurrencyObjectID&#160;</td><td class="memItemRight" valign="bottom"><b>GetObjectID</b> () const</td></tr>
+<tr class="memdesc:a63b322fb7f7c9852ec12c82558654e61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the parent object ID <br /></td></tr>
+<tr class="separator:a63b322fb7f7c9852ec12c82558654e61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4f86f78b4ab0ec2803e32880410e3e59"><td class="memItemLeft" align="right" valign="top"><a id="a4f86f78b4ab0ec2803e32880410e3e59" name="a4f86f78b4ab0ec2803e32880410e3e59"></a>
+const FSoundConcurrencySettings &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetSettings</b> () const</td></tr>
+<tr class="memdesc:a4f86f78b4ab0ec2803e32880410e3e59"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the settings associated with the group <br /></td></tr>
+<tr class="separator:a4f86f78b4ab0ec2803e32880410e3e59"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb0178e9abd20169d23c4ead6ff3eaa7"><td class="memItemLeft" align="right" valign="top"><a id="aeb0178e9abd20169d23c4ead6ff3eaa7" name="aeb0178e9abd20169d23c4ead6ff3eaa7"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsEmpty</b> () const</td></tr>
+<tr class="memdesc:aeb0178e9abd20169d23c4ead6ff3eaa7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines if the group is full. <br /></td></tr>
+<tr class="separator:aeb0178e9abd20169d23c4ead6ff3eaa7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6d626f87eb0c7b443431194ebdf37ba"><td class="memItemLeft" align="right" valign="top"><a id="ac6d626f87eb0c7b443431194ebdf37ba" name="ac6d626f87eb0c7b443431194ebdf37ba"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsFull</b> () const</td></tr>
+<tr class="memdesc:ac6d626f87eb0c7b443431194ebdf37ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines if the group is full. <br /></td></tr>
+<tr class="separator:ac6d626f87eb0c7b443431194ebdf37ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ee15eabe4da9da4f91ee8fbac61779a"><td class="memItemLeft" align="right" valign="top"><a id="a3ee15eabe4da9da4f91ee8fbac61779a" name="a3ee15eabe4da9da4f91ee8fbac61779a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveActiveSound</b> (FActiveSound &amp;ActiveSound)</td></tr>
+<tr class="memdesc:a3ee15eabe4da9da4f91ee8fbac61779a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes an active sound from the active sound array. <br /></td></tr>
+<tr class="separator:a3ee15eabe4da9da4f91ee8fbac61779a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad3c0d3d2fa85129f253e963868dbda92"><td class="memItemLeft" align="right" valign="top"><a id="ad3c0d3d2fa85129f253e963868dbda92" name="ad3c0d3d2fa85129f253e963868dbda92"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateGeneration</b> (FActiveSound *NewActiveSound=nullptr)</td></tr>
+<tr class="memdesc:ad3c0d3d2fa85129f253e963868dbda92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates volume based on distance generation if set as VolumeScaleMode <br /></td></tr>
+<tr class="separator:ad3c0d3d2fa85129f253e963868dbda92"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Class which tracks array of active sound pointers for concurrency management </p>
+</div><hr/>该类的文档由以下文件生成:<ul>
+<li>SoundConcurrency.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

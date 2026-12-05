@@ -1,0 +1,219 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FDynamicMeshBuilder类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../da/d80/classFDynamicMeshBuilder-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FDynamicMeshBuilder类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>A utility used to construct dynamically generated meshes, and render them to a <a class="el" href="../../dc/d38/classFPrimitiveDrawInterface.html" title="The base interface used to query a primitive for its dynamic elements.">FPrimitiveDrawInterface</a>.  
+ <a href="../../d5/d18/classFDynamicMeshBuilder.html#details">更多...</a></p>
+
+<p><code>#include &lt;DynamicMeshBuilder.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a3bb7c6e726330c1979b36b50d3abd86a"><td class="memItemLeft" align="right" valign="top"><a id="a3bb7c6e726330c1979b36b50d3abd86a" name="a3bb7c6e726330c1979b36b50d3abd86a"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>AddTriangle</b> (int32 V0, int32 V1, int32 V2)</td></tr>
+<tr class="memdesc:a3bb7c6e726330c1979b36b50d3abd86a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a triangle to the mesh. <br /></td></tr>
+<tr class="separator:a3bb7c6e726330c1979b36b50d3abd86a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4d70b14e134ac1283c62c86d72838a3"><td class="memItemLeft" align="right" valign="top"><a id="ad4d70b14e134ac1283c62c86d72838a3" name="ad4d70b14e134ac1283c62c86d72838a3"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>AddTriangles</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint32 &gt; &amp;InIndices)</td></tr>
+<tr class="memdesc:ad4d70b14e134ac1283c62c86d72838a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add many indices to the mesh. <br /></td></tr>
+<tr class="separator:ad4d70b14e134ac1283c62c86d72838a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4794918febf8b4eb9006c2f5dc281b49"><td class="memItemLeft" align="right" valign="top"><a id="a4794918febf8b4eb9006c2f5dc281b49" name="a4794918febf8b4eb9006c2f5dc281b49"></a>
+ENGINE_API int32&#160;</td><td class="memItemRight" valign="bottom"><b>AddVertex</b> (const <a class="el" href="../../dd/d8c/structFDynamicMeshVertex.html">FDynamicMeshVertex</a> &amp;InVertex)</td></tr>
+<tr class="memdesc:a4794918febf8b4eb9006c2f5dc281b49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a vertex to the mesh. <br /></td></tr>
+<tr class="separator:a4794918febf8b4eb9006c2f5dc281b49"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aff4f76bde5f6b939af4fae26a520beb4"><td class="memItemLeft" align="right" valign="top"><a id="aff4f76bde5f6b939af4fae26a520beb4" name="aff4f76bde5f6b939af4fae26a520beb4"></a>
+ENGINE_API int32&#160;</td><td class="memItemRight" valign="bottom"><b>AddVertex</b> (const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InPosition, const <a class="el" href="../../d4/d66/structFVector2D.html">FVector2D</a> &amp;InTextureCoordinate, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InTangentX, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InTangentY, const <a class="el" href="../../d9/d59/structFVector.html">FVector</a> &amp;InTangentZ, const FColor &amp;InColor)</td></tr>
+<tr class="memdesc:aff4f76bde5f6b939af4fae26a520beb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a vertex to the mesh. <br /></td></tr>
+<tr class="separator:aff4f76bde5f6b939af4fae26a520beb4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61fdf6e9e2309140c5b0076ebf03ea73"><td class="memItemLeft" align="right" valign="top"><a id="a61fdf6e9e2309140c5b0076ebf03ea73" name="a61fdf6e9e2309140c5b0076ebf03ea73"></a>
+ENGINE_API int32&#160;</td><td class="memItemRight" valign="bottom"><b>AddVertices</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../dd/d8c/structFDynamicMeshVertex.html">FDynamicMeshVertex</a> &gt; &amp;InVertices)</td></tr>
+<tr class="memdesc:a61fdf6e9e2309140c5b0076ebf03ea73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds many vertices to the mesh. <br /></td></tr>
+<tr class="separator:a61fdf6e9e2309140c5b0076ebf03ea73"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2fc9377a7080b296eb53f02769fe0bd9"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d18/classFDynamicMeshBuilder.html#a2fc9377a7080b296eb53f02769fe0bd9">Draw</a> (<a class="el" href="../../dc/d38/classFPrimitiveDrawInterface.html">FPrimitiveDrawInterface</a> *PDI, const <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a> &amp;LocalToWorld, const <a class="el" href="../../d5/d6d/classFMaterialRenderProxy.html">FMaterialRenderProxy</a> *MaterialRenderProxy, uint8 DepthPriorityGroup, bool bDisableBackfaceCulling=false, bool bReceivesDecals=true, const <a class="el" href="../../d0/d95/classFHitProxyId.html">FHitProxyId</a> HitProxyId=<a class="el" href="../../d0/d95/classFHitProxyId.html">FHitProxyId</a>())</td></tr>
+<tr class="memdesc:a2fc9377a7080b296eb53f02769fe0bd9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draws the mesh to the given primitive draw interface.  <a href="../../d5/d18/classFDynamicMeshBuilder.html#a2fc9377a7080b296eb53f02769fe0bd9">更多...</a><br /></td></tr>
+<tr class="separator:a2fc9377a7080b296eb53f02769fe0bd9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1cdeddfa50504c77548a75e11e9e158c"><td class="memItemLeft" align="right" valign="top"><a id="a1cdeddfa50504c77548a75e11e9e158c" name="a1cdeddfa50504c77548a75e11e9e158c"></a>
+ENGINE_API&#160;</td><td class="memItemRight" valign="bottom"><b>FDynamicMeshBuilder</b> (<a class="el" href="../../da/d95/namespaceERHIFeatureLevel.html#a75c8c7d7a8fd491c611674d80a3304f6">ERHIFeatureLevel::Type</a> InFeatureLevel, uint32 InNumTexCoords=1, uint32 InLightmapCoordinateIndex=0, bool InUse16bitTexCoord=false, <a class="el" href="../../d2/d6c/classFDynamicMeshBufferAllocator.html">FDynamicMeshBufferAllocator</a> *InDynamicMeshBufferAllocator=nullptr)</td></tr>
+<tr class="memdesc:a1cdeddfa50504c77548a75e11e9e158c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialization constructor. <br /></td></tr>
+<tr class="separator:a1cdeddfa50504c77548a75e11e9e158c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af15dde969fb25a8821cffd94745ed56b"><td class="memItemLeft" align="right" valign="top"><a id="af15dde969fb25a8821cffd94745ed56b" name="af15dde969fb25a8821cffd94745ed56b"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>GetMesh</b> (const <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a> &amp;LocalToWorld, const <a class="el" href="../../d5/d6d/classFMaterialRenderProxy.html">FMaterialRenderProxy</a> *MaterialRenderProxy, uint8 DepthPriorityGroup, bool bDisableBackfaceCulling, bool bReceivesDecals, int32 ViewIndex, <a class="el" href="../../d4/d24/classFMeshElementCollector.html">FMeshElementCollector</a> &amp;Collector)</td></tr>
+<tr class="memdesc:af15dde969fb25a8821cffd94745ed56b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a mesh of what's been built so far to the collector. <br /></td></tr>
+<tr class="separator:af15dde969fb25a8821cffd94745ed56b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ad8eb3ace1b4007f5ea1fe2b53f6fec"><td class="memItemLeft" align="right" valign="top"><a id="a7ad8eb3ace1b4007f5ea1fe2b53f6fec" name="a7ad8eb3ace1b4007f5ea1fe2b53f6fec"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>ReserveTriangles</b> (int32 InNumTriangles)</td></tr>
+<tr class="memdesc:a7ad8eb3ace1b4007f5ea1fe2b53f6fec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pre-allocate space for the given number of triangles. <br /></td></tr>
+<tr class="separator:a7ad8eb3ace1b4007f5ea1fe2b53f6fec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7fd49d8aa8cce3b9840d89330b2b0da4"><td class="memItemLeft" align="right" valign="top"><a id="a7fd49d8aa8cce3b9840d89330b2b0da4" name="a7fd49d8aa8cce3b9840d89330b2b0da4"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>ReserveVertices</b> (int32 InNumVertices)</td></tr>
+<tr class="memdesc:a7fd49d8aa8cce3b9840d89330b2b0da4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pre-allocate space for the given number of vertices. <br /></td></tr>
+<tr class="separator:a7fd49d8aa8cce3b9840d89330b2b0da4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac38b20e2565375dd91807c80c89da122"><td class="memItemLeft" align="right" valign="top"><a id="ac38b20e2565375dd91807c80c89da122" name="ac38b20e2565375dd91807c80c89da122"></a>
+ENGINE_API&#160;</td><td class="memItemRight" valign="bottom"><b>~FDynamicMeshBuilder</b> ()</td></tr>
+<tr class="memdesc:ac38b20e2565375dd91807c80c89da122"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor. <br /></td></tr>
+<tr class="separator:ac38b20e2565375dd91807c80c89da122"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >A utility used to construct dynamically generated meshes, and render them to a <a class="el" href="../../dc/d38/classFPrimitiveDrawInterface.html" title="The base interface used to query a primitive for its dynamic elements.">FPrimitiveDrawInterface</a>. </p>
+<p >Note: This is meant to be easy to use, not fast. It moves the data around more than necessary, and requires dynamically allocating RHI resources. Exercise caution. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a2fc9377a7080b296eb53f02769fe0bd9" name="a2fc9377a7080b296eb53f02769fe0bd9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fc9377a7080b296eb53f02769fe0bd9">&#9670;&#160;</a></span>Draw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API void FDynamicMeshBuilder::Draw </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../dc/d38/classFPrimitiveDrawInterface.html">FPrimitiveDrawInterface</a> *&#160;</td>
+          <td class="paramname"><em>PDI</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../da/da5/structFMatrix.html">FMatrix</a> &amp;&#160;</td>
+          <td class="paramname"><em>LocalToWorld</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d5/d6d/classFMaterialRenderProxy.html">FMaterialRenderProxy</a> *&#160;</td>
+          <td class="paramname"><em>MaterialRenderProxy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8&#160;</td>
+          <td class="paramname"><em>DepthPriorityGroup</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bDisableBackfaceCulling</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bReceivesDecals</em> = <code>true</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d95/classFHitProxyId.html">FHitProxyId</a>&#160;</td>
+          <td class="paramname"><em>HitProxyId</em> = <code><a class="el" href="../../d0/d95/classFHitProxyId.html">FHitProxyId</a>()</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draws the mesh to the given primitive draw interface. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PDI</td><td>- The primitive draw interface to draw the mesh on. </td></tr>
+    <tr><td class="paramname">LocalToWorld</td><td>- The local to world transform to apply to the vertices of the mesh. </td></tr>
+    <tr><td class="paramname"><a class="el" href="../../d5/d6d/classFMaterialRenderProxy.html" title="A material render proxy used by the renderer.">FMaterialRenderProxy</a></td><td>- The material instance to render on the mesh. </td></tr>
+    <tr><td class="paramname">DepthPriorityGroup</td><td>- The depth priority group to render the mesh in. </td></tr>
+    <tr><td class="paramname">HitProxyId</td><td>- Hit proxy to use for this mesh. Use INDEX_NONE for no hit proxy. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>DynamicMeshBuilder.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: ITimedDataInput类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d5/d83/classITimedDataInput-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">ITimedDataInput类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for data sources that can be synchronized with time  
+ <a href="../../d3/d22/classITimedDataInput.html#details">更多...</a></p>
+
+<p><code>#include &lt;ITimedDataInput.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ae2a2d989c525f15e2721a7b342b54d15"><td class="memItemLeft" align="right" valign="top"><a id="ae2a2d989c525f15e2721a7b342b54d15" name="ae2a2d989c525f15e2721a7b342b54d15"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>AddChannel</b> (<a class="el" href="../../d5/d21/classITimedDataInputChannel.html">ITimedDataInputChannel</a> *Channel)=0</td></tr>
+<tr class="memdesc:ae2a2d989c525f15e2721a7b342b54d15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a channel belonging to this input <br /></td></tr>
+<tr class="separator:ae2a2d989c525f15e2721a7b342b54d15"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72f4aa4b6ce56ecc9ca18dcee9e43e8d"><td class="memItemLeft" align="right" valign="top"><a id="a72f4aa4b6ce56ecc9ca18dcee9e43e8d" name="a72f4aa4b6ce56ecc9ca18dcee9e43e8d"></a>
+virtual <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d5/d21/classITimedDataInputChannel.html">ITimedDataInputChannel</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetChannels</b> () const =0</td></tr>
+<tr class="memdesc:a72f4aa4b6ce56ecc9ca18dcee9e43e8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a list of the channel this input has. <br /></td></tr>
+<tr class="separator:a72f4aa4b6ce56ecc9ca18dcee9e43e8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac64c362e3206c72f4cd7d556baa3f3cb"><td class="memItemLeft" align="right" valign="top"><a id="ac64c362e3206c72f4cd7d556baa3f3cb" name="ac64c362e3206c72f4cd7d556baa3f3cb"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetDataBufferSize</b> () const</td></tr>
+<tr class="memdesc:ac64c362e3206c72f4cd7d556baa3f3cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">If the input does supported it, get the size of the buffer used by the input. <br /></td></tr>
+<tr class="separator:ac64c362e3206c72f4cd7d556baa3f3cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71baf5396f042b8ce7067de124cfcb30"><td class="memItemLeft" align="right" valign="top"><a id="a71baf5396f042b8ce7067de124cfcb30" name="a71baf5396f042b8ce7067de124cfcb30"></a>
+virtual FText&#160;</td><td class="memItemRight" valign="bottom"><b>GetDisplayName</b> () const =0</td></tr>
+<tr class="memdesc:a71baf5396f042b8ce7067de124cfcb30"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the name used when displayed. <br /></td></tr>
+<tr class="separator:a71baf5396f042b8ce7067de124cfcb30"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a096b5cb6a4e455fa23596065069200c4"><td class="memItemLeft" align="right" valign="top"><a id="a096b5cb6a4e455fa23596065069200c4" name="a096b5cb6a4e455fa23596065069200c4"></a>
+virtual double&#160;</td><td class="memItemRight" valign="bottom"><b>GetEvaluationOffsetInSeconds</b> () const =0</td></tr>
+<tr class="memdesc:a096b5cb6a4e455fa23596065069200c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the offset in seconds used at evaluation. <br /></td></tr>
+<tr class="separator:a096b5cb6a4e455fa23596065069200c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a632d5097e6136e75374361b06c2bd9e6"><td class="memItemLeft" align="right" valign="top"><a id="a632d5097e6136e75374361b06c2bd9e6" name="a632d5097e6136e75374361b06c2bd9e6"></a>
+virtual ETimedDataInputEvaluationType&#160;</td><td class="memItemRight" valign="bottom"><b>GetEvaluationType</b> () const =0</td></tr>
+<tr class="memdesc:a632d5097e6136e75374361b06c2bd9e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get how the input is evaluated. <br /></td></tr>
+<tr class="separator:a632d5097e6136e75374361b06c2bd9e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaea3d78700d0d2bb24219c6a6b2ffa85"><td class="memItemLeft" align="right" valign="top"><a id="aaea3d78700d0d2bb24219c6a6b2ffa85" name="aaea3d78700d0d2bb24219c6a6b2ffa85"></a>
+virtual <a class="el" href="../../df/d97/structFFrameRate.html">FFrameRate</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetFrameRate</b> () const =0</td></tr>
+<tr class="memdesc:aaea3d78700d0d2bb24219c6a6b2ffa85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the frame rate at which the samples is produce. <br /></td></tr>
+<tr class="separator:aaea3d78700d0d2bb24219c6a6b2ffa85"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c8e63c9b603ce7a6b34cde1ae6ea2f7"><td class="memItemLeft" align="right" valign="top"><a id="a7c8e63c9b603ce7a6b34cde1ae6ea2f7" name="a7c8e63c9b603ce7a6b34cde1ae6ea2f7"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsDataBufferSizeControlledByInput</b> () const =0</td></tr>
+<tr class="memdesc:a7c8e63c9b603ce7a6b34cde1ae6ea2f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does channel from this input support a different buffer size than it's input. <br /></td></tr>
+<tr class="separator:a7c8e63c9b603ce7a6b34cde1ae6ea2f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acd15e008941785e1212ff777037f983b"><td class="memItemLeft" align="right" valign="top"><a id="acd15e008941785e1212ff777037f983b" name="acd15e008941785e1212ff777037f983b"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveChannel</b> (<a class="el" href="../../d5/d21/classITimedDataInputChannel.html">ITimedDataInputChannel</a> *Channel)=0</td></tr>
+<tr class="memdesc:acd15e008941785e1212ff777037f983b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove channel from the input <br /></td></tr>
+<tr class="separator:acd15e008941785e1212ff777037f983b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5dab2f3a3e1224826d9f080ed500dc5d"><td class="memItemLeft" align="right" valign="top"><a id="a5dab2f3a3e1224826d9f080ed500dc5d" name="a5dab2f3a3e1224826d9f080ed500dc5d"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetDataBufferSize</b> (int32 BufferSize)</td></tr>
+<tr class="memdesc:a5dab2f3a3e1224826d9f080ed500dc5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">If the input does supported it, set the size of the buffer used by the input. <br /></td></tr>
+<tr class="separator:a5dab2f3a3e1224826d9f080ed500dc5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad33ff544afbd8d3dc44570ab9a09847e"><td class="memItemLeft" align="right" valign="top"><a id="ad33ff544afbd8d3dc44570ab9a09847e" name="ad33ff544afbd8d3dc44570ab9a09847e"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetEvaluationOffsetInSeconds</b> (double Offset)=0</td></tr>
+<tr class="memdesc:ad33ff544afbd8d3dc44570ab9a09847e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the offset in seconds used at evaluation. <br /></td></tr>
+<tr class="separator:ad33ff544afbd8d3dc44570ab9a09847e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33c748da7ec1161e1fc10d49c889fc36"><td class="memItemLeft" align="right" valign="top"><a id="a33c748da7ec1161e1fc10d49c889fc36" name="a33c748da7ec1161e1fc10d49c889fc36"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SetEvaluationType</b> (ETimedDataInputEvaluationType Evaluation)=0</td></tr>
+<tr class="memdesc:a33c748da7ec1161e1fc10d49c889fc36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set how the input is evaluated. <br /></td></tr>
+<tr class="separator:a33c748da7ec1161e1fc10d49c889fc36"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for data sources that can be synchronized with time </p>
+</div><hr/>该类的文档由以下文件生成:<ul>
+<li>ITimedDataInput.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

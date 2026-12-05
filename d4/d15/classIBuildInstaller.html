@@ -1,0 +1,807 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: IBuildInstaller类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d1/daa/classIBuildInstaller-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">IBuildInstaller类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface to a Build Installer, exposes installation control, progress, and state information.  
+ <a href="../../d4/d15/classIBuildInstaller.html#details">更多...</a></p>
+
+<p><code>#include &lt;IBuildInstaller.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:adbcb144984e444a262401353ddf6b50e"><td class="memItemLeft" align="right" valign="top"><a id="adbcb144984e444a262401353ddf6b50e" name="adbcb144984e444a262401353ddf6b50e"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>CancelInstall</b> ()=0</td></tr>
+<tr class="memdesc:adbcb144984e444a262401353ddf6b50e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cancel the current install <br /></td></tr>
+<tr class="separator:adbcb144984e444a262401353ddf6b50e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae4b20345c8c3569942c947d2a94248d0"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#ae4b20345c8c3569942c947d2a94248d0">CompletedSuccessfully</a> () const =0</td></tr>
+<tr class="memdesc:ae4b20345c8c3569942c947d2a94248d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get whether the process was successfully complete, meaning no errors, and was not cancelled.  <a href="../../d4/d15/classIBuildInstaller.html#ae4b20345c8c3569942c947d2a94248d0">更多...</a><br /></td></tr>
+<tr class="separator:ae4b20345c8c3569942c947d2a94248d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aba7fb7b08fa55755355fa0d2fba4edb7"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/d6d/structFBuildInstallStats.html">FBuildInstallStats</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#aba7fb7b08fa55755355fa0d2fba4edb7">GetBuildStatistics</a> () const =0</td></tr>
+<tr class="memdesc:aba7fb7b08fa55755355fa0d2fba4edb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the build stats for the process.  <a href="../../d4/d15/classIBuildInstaller.html#aba7fb7b08fa55755355fa0d2fba4edb7">更多...</a><br /></td></tr>
+<tr class="separator:aba7fb7b08fa55755355fa0d2fba4edb7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a565f9faf106c1d90d53b9afc4d7ea889"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="../../d9/d68/structBuildPatchServices_1_1FBuildInstallerConfiguration.html">BuildPatchServices::FBuildInstallerConfiguration</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a565f9faf106c1d90d53b9afc4d7ea889">GetConfiguration</a> () const =0</td></tr>
+<tr class="memdesc:a565f9faf106c1d90d53b9afc4d7ea889"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the installation configuration object  <a href="../../d4/d15/classIBuildInstaller.html#a565f9faf106c1d90d53b9afc4d7ea889">更多...</a><br /></td></tr>
+<tr class="separator:a565f9faf106c1d90d53b9afc4d7ea889"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a293289d4f16b1bbc502260373569c3c1"><td class="memItemLeft" align="right" valign="top">virtual EBuildPatchDownloadHealth&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a293289d4f16b1bbc502260373569c3c1">GetDownloadHealth</a> () const =0</td></tr>
+<tr class="memdesc:a293289d4f16b1bbc502260373569c3c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the current download health rating.  <a href="../../d4/d15/classIBuildInstaller.html#a293289d4f16b1bbc502260373569c3c1">更多...</a><br /></td></tr>
+<tr class="separator:a293289d4f16b1bbc502260373569c3c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d3aaa2e6ff166aae4f61f1f0586d34f"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a7d3aaa2e6ff166aae4f61f1f0586d34f">GetDownloadSpeed</a> () const =0</td></tr>
+<tr class="memdesc:a7d3aaa2e6ff166aae4f61f1f0586d34f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the download speed for the current process  <a href="../../d4/d15/classIBuildInstaller.html#a7d3aaa2e6ff166aae4f61f1f0586d34f">更多...</a><br /></td></tr>
+<tr class="separator:a7d3aaa2e6ff166aae4f61f1f0586d34f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af18910ff6ed6662989e6aa81b8d89e32"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#af18910ff6ed6662989e6aa81b8d89e32">GetErrorCode</a> () const =0</td></tr>
+<tr class="memdesc:af18910ff6ed6662989e6aa81b8d89e32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the installation error code.  <a href="../../d4/d15/classIBuildInstaller.html#af18910ff6ed6662989e6aa81b8d89e32">更多...</a><br /></td></tr>
+<tr class="separator:af18910ff6ed6662989e6aa81b8d89e32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa2575c884aadbb7039ece3051d5526c9"><td class="memItemLeft" align="right" valign="top">virtual FText&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#aa2575c884aadbb7039ece3051d5526c9">GetErrorText</a> () const =0</td></tr>
+<tr class="memdesc:aa2575c884aadbb7039ece3051d5526c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the display text for the error that occurred.  <a href="../../d4/d15/classIBuildInstaller.html#aa2575c884aadbb7039ece3051d5526c9">更多...</a><br /></td></tr>
+<tr class="separator:aa2575c884aadbb7039ece3051d5526c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6bef61c2d7c6be7db699132f99ab6e02"><td class="memItemLeft" align="right" valign="top">virtual EBuildPatchInstallError&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a6bef61c2d7c6be7db699132f99ab6e02">GetErrorType</a> () const =0</td></tr>
+<tr class="memdesc:a6bef61c2d7c6be7db699132f99ab6e02"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the type of error for a failure that has occurred.  <a href="../../d4/d15/classIBuildInstaller.html#a6bef61c2d7c6be7db699132f99ab6e02">更多...</a><br /></td></tr>
+<tr class="separator:a6bef61c2d7c6be7db699132f99ab6e02"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a01f894d99d6f3bbc731208b9618d5742"><td class="memItemLeft" align="right" valign="top">virtual BuildPatchServices::EBuildPatchState&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a01f894d99d6f3bbc731208b9618d5742">GetState</a> () const =0</td></tr>
+<tr class="memdesc:a01f894d99d6f3bbc731208b9618d5742"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the status of the install process.  <a href="../../d4/d15/classIBuildInstaller.html#a01f894d99d6f3bbc731208b9618d5742">更多...</a><br /></td></tr>
+<tr class="separator:a01f894d99d6f3bbc731208b9618d5742"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52d5f6d323021467d71df1b9b860fe8f"><td class="memItemLeft" align="right" valign="top">virtual int64&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a52d5f6d323021467d71df1b9b860fe8f">GetTotalDownloaded</a> () const =0</td></tr>
+<tr class="memdesc:a52d5f6d323021467d71df1b9b860fe8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the total bytes downloaded  <a href="../../d4/d15/classIBuildInstaller.html#a52d5f6d323021467d71df1b9b860fe8f">更多...</a><br /></td></tr>
+<tr class="separator:a52d5f6d323021467d71df1b9b860fe8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a634f08f356bfec93346676126955283a"><td class="memItemLeft" align="right" valign="top">virtual int64&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a634f08f356bfec93346676126955283a">GetTotalDownloadRequired</a> () const =0</td></tr>
+<tr class="memdesc:a634f08f356bfec93346676126955283a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the total download bytes required to complete  <a href="../../d4/d15/classIBuildInstaller.html#a634f08f356bfec93346676126955283a">更多...</a><br /></td></tr>
+<tr class="separator:a634f08f356bfec93346676126955283a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a178392a56b960bf5fdaceb9419ea6af5"><td class="memItemLeft" align="right" valign="top">virtual float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a178392a56b960bf5fdaceb9419ea6af5">GetUpdateProgress</a> () const =0</td></tr>
+<tr class="memdesc:a178392a56b960bf5fdaceb9419ea6af5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the update progress  <a href="../../d4/d15/classIBuildInstaller.html#a178392a56b960bf5fdaceb9419ea6af5">更多...</a><br /></td></tr>
+<tr class="separator:a178392a56b960bf5fdaceb9419ea6af5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e15defcb77949c008ad8069e3c92005"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a8e15defcb77949c008ad8069e3c92005">HasError</a> () const =0</td></tr>
+<tr class="memdesc:a8e15defcb77949c008ad8069e3c92005"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get whether the install failed.  <a href="../../d4/d15/classIBuildInstaller.html#a8e15defcb77949c008ad8069e3c92005">更多...</a><br /></td></tr>
+<tr class="separator:a8e15defcb77949c008ad8069e3c92005"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a15861d6c008e7f17cb1a29e856355e50"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a15861d6c008e7f17cb1a29e856355e50">IsCanceled</a> () const =0</td></tr>
+<tr class="memdesc:a15861d6c008e7f17cb1a29e856355e50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get whether the install was canceled.  <a href="../../d4/d15/classIBuildInstaller.html#a15861d6c008e7f17cb1a29e856355e50">更多...</a><br /></td></tr>
+<tr class="separator:a15861d6c008e7f17cb1a29e856355e50"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeae1076e272040e5677e04d7b6075261"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#aeae1076e272040e5677e04d7b6075261">IsComplete</a> () const =0</td></tr>
+<tr class="memdesc:aeae1076e272040e5677e04d7b6075261"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get whether the install has complete  <a href="../../d4/d15/classIBuildInstaller.html#aeae1076e272040e5677e04d7b6075261">更多...</a><br /></td></tr>
+<tr class="separator:aeae1076e272040e5677e04d7b6075261"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a9409027150796911c1517595079e87"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a2a9409027150796911c1517595079e87">IsPaused</a> () const =0</td></tr>
+<tr class="memdesc:a2a9409027150796911c1517595079e87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get whether the install is currently paused.  <a href="../../d4/d15/classIBuildInstaller.html#a2a9409027150796911c1517595079e87">更多...</a><br /></td></tr>
+<tr class="separator:a2a9409027150796911c1517595079e87"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4b58f4b0c14acd470becfba29ec65bc0"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a4b58f4b0c14acd470becfba29ec65bc0">IsResumable</a> () const =0</td></tr>
+<tr class="memdesc:a4b58f4b0c14acd470becfba29ec65bc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get whether the install can be resumed.  <a href="../../d4/d15/classIBuildInstaller.html#a4b58f4b0c14acd470becfba29ec65bc0">更多...</a><br /></td></tr>
+<tr class="separator:a4b58f4b0c14acd470becfba29ec65bc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2474dd88a9f7712acc739cfae0c12d3"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#ab2474dd88a9f7712acc739cfae0c12d3">IsUpdate</a> () const =0</td></tr>
+<tr class="memdesc:ab2474dd88a9f7712acc739cfae0c12d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get whether the install is performing an update of an existing install.  <a href="../../d4/d15/classIBuildInstaller.html#ab2474dd88a9f7712acc739cfae0c12d3">更多...</a><br /></td></tr>
+<tr class="separator:ab2474dd88a9f7712acc739cfae0c12d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acded6448efb751335e55b1f80716ea66"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#acded6448efb751335e55b1f80716ea66">RegisterMessageHandler</a> (<a class="el" href="../../d0/d29/classBuildPatchServices_1_1FMessageHandler.html">BuildPatchServices::FMessageHandler</a> *MessageHandler)=0</td></tr>
+<tr class="memdesc:acded6448efb751335e55b1f80716ea66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers a message handler with the installer.  <a href="../../d4/d15/classIBuildInstaller.html#acded6448efb751335e55b1f80716ea66">更多...</a><br /></td></tr>
+<tr class="separator:acded6448efb751335e55b1f80716ea66"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7beeb3da10bd869d10b435cbbc2c747b"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a7beeb3da10bd869d10b435cbbc2c747b">StartInstallation</a> ()=0</td></tr>
+<tr class="memdesc:a7beeb3da10bd869d10b435cbbc2c747b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Begin the installation process.  <a href="../../d4/d15/classIBuildInstaller.html#a7beeb3da10bd869d10b435cbbc2c747b">更多...</a><br /></td></tr>
+<tr class="separator:a7beeb3da10bd869d10b435cbbc2c747b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11ed80585131d72bfd6445e5127af4d9"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a11ed80585131d72bfd6445e5127af4d9">TogglePauseInstall</a> ()=0</td></tr>
+<tr class="memdesc:a11ed80585131d72bfd6445e5127af4d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Toggle the install paused state  <a href="../../d4/d15/classIBuildInstaller.html#a11ed80585131d72bfd6445e5127af4d9">更多...</a><br /></td></tr>
+<tr class="separator:a11ed80585131d72bfd6445e5127af4d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49d17cf43efe133f4beb1d566bf7e98b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d15/classIBuildInstaller.html#a49d17cf43efe133f4beb1d566bf7e98b">UnregisterMessageHandler</a> (<a class="el" href="../../d0/d29/classBuildPatchServices_1_1FMessageHandler.html">BuildPatchServices::FMessageHandler</a> *MessageHandler)=0</td></tr>
+<tr class="memdesc:a49d17cf43efe133f4beb1d566bf7e98b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregisters a message handler, will no longer receive HandleMessage calls.  <a href="../../d4/d15/classIBuildInstaller.html#a49d17cf43efe133f4beb1d566bf7e98b">更多...</a><br /></td></tr>
+<tr class="separator:a49d17cf43efe133f4beb1d566bf7e98b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a603edc8b238a5456255a2204899535c1"><td class="memItemLeft" align="right" valign="top"><a id="a603edc8b238a5456255a2204899535c1" name="a603edc8b238a5456255a2204899535c1"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IBuildInstaller</b> ()</td></tr>
+<tr class="memdesc:a603edc8b238a5456255a2204899535c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor. <br /></td></tr>
+<tr class="separator:a603edc8b238a5456255a2204899535c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface to a Build Installer, exposes installation control, progress, and state information. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ae4b20345c8c3569942c947d2a94248d0" name="ae4b20345c8c3569942c947d2a94248d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4b20345c8c3569942c947d2a94248d0">&#9670;&#160;</a></span>CompletedSuccessfully()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IBuildInstaller::CompletedSuccessfully </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get whether the process was successfully complete, meaning no errors, and was not cancelled. </p>
+<p >Only valid if complete. </p><dl class="section return"><dt>返回</dt><dd>true if installation process completed successfully. </dd></dl>
+
+</div>
+</div>
+<a id="aba7fb7b08fa55755355fa0d2fba4edb7" name="aba7fb7b08fa55755355fa0d2fba4edb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba7fb7b08fa55755355fa0d2fba4edb7">&#9670;&#160;</a></span>GetBuildStatistics()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/d6d/structFBuildInstallStats.html">FBuildInstallStats</a> IBuildInstaller::GetBuildStatistics </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the build stats for the process. </p>
+<p >This should only be called after the install has completed </p><dl class="section return"><dt>返回</dt><dd>A struct containing information about the build </dd></dl>
+
+</div>
+</div>
+<a id="a565f9faf106c1d90d53b9afc4d7ea889" name="a565f9faf106c1d90d53b9afc4d7ea889"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a565f9faf106c1d90d53b9afc4d7ea889">&#9670;&#160;</a></span>GetConfiguration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="../../d9/d68/structBuildPatchServices_1_1FBuildInstallerConfiguration.html">BuildPatchServices::FBuildInstallerConfiguration</a> &amp; IBuildInstaller::GetConfiguration </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the installation configuration object </p>
+<dl class="section return"><dt>返回</dt><dd>a const reference to the configuration </dd></dl>
+
+</div>
+</div>
+<a id="a293289d4f16b1bbc502260373569c3c1" name="a293289d4f16b1bbc502260373569c3c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a293289d4f16b1bbc502260373569c3c1">&#9670;&#160;</a></span>GetDownloadHealth()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual EBuildPatchDownloadHealth IBuildInstaller::GetDownloadHealth </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the current download health rating. </p>
+<dl class="section return"><dt>返回</dt><dd>the enum representing the download health </dd></dl>
+
+</div>
+</div>
+<a id="a7d3aaa2e6ff166aae4f61f1f0586d34f" name="a7d3aaa2e6ff166aae4f61f1f0586d34f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d3aaa2e6ff166aae4f61f1f0586d34f">&#9670;&#160;</a></span>GetDownloadSpeed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double IBuildInstaller::GetDownloadSpeed </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the download speed for the current process </p>
+<dl class="section return"><dt>返回</dt><dd>download speed progress </dd></dl>
+
+</div>
+</div>
+<a id="af18910ff6ed6662989e6aa81b8d89e32" name="af18910ff6ed6662989e6aa81b8d89e32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af18910ff6ed6662989e6aa81b8d89e32">&#9670;&#160;</a></span>GetErrorCode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../df/dc0/classFString.html">FString</a> IBuildInstaller::GetErrorCode </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the installation error code. </p>
+<p >This includes the failure type as well as specific code associated. The value is alphanumeric. This is only guaranteed to be set once the installation has completed. </p><dl class="section return"><dt>返回</dt><dd>the code as a string. </dd></dl>
+
+</div>
+</div>
+<a id="aa2575c884aadbb7039ece3051d5526c9" name="aa2575c884aadbb7039ece3051d5526c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2575c884aadbb7039ece3051d5526c9">&#9670;&#160;</a></span>GetErrorText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FText IBuildInstaller::GetErrorText </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the display text for the error that occurred. </p>
+<p >Only valid to call after completion </p><dl class="section return"><dt>返回</dt><dd>display error text </dd></dl>
+
+</div>
+</div>
+<a id="a6bef61c2d7c6be7db699132f99ab6e02" name="a6bef61c2d7c6be7db699132f99ab6e02"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bef61c2d7c6be7db699132f99ab6e02">&#9670;&#160;</a></span>GetErrorType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual EBuildPatchInstallError IBuildInstaller::GetErrorType </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the type of error for a failure that has occurred. </p>
+<dl class="section return"><dt>返回</dt><dd>the enum representing the type of error </dd></dl>
+
+</div>
+</div>
+<a id="a01f894d99d6f3bbc731208b9618d5742" name="a01f894d99d6f3bbc731208b9618d5742"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01f894d99d6f3bbc731208b9618d5742">&#9670;&#160;</a></span>GetState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual BuildPatchServices::EBuildPatchState IBuildInstaller::GetState </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the status of the install process. </p>
+<dl class="section return"><dt>返回</dt><dd>Status of the install process. </dd></dl>
+
+</div>
+</div>
+<a id="a52d5f6d323021467d71df1b9b860fe8f" name="a52d5f6d323021467d71df1b9b860fe8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52d5f6d323021467d71df1b9b860fe8f">&#9670;&#160;</a></span>GetTotalDownloaded()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int64 IBuildInstaller::GetTotalDownloaded </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the total bytes downloaded </p>
+<dl class="section return"><dt>返回</dt><dd>the total bytes downloaded </dd></dl>
+
+</div>
+</div>
+<a id="a634f08f356bfec93346676126955283a" name="a634f08f356bfec93346676126955283a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a634f08f356bfec93346676126955283a">&#9670;&#160;</a></span>GetTotalDownloadRequired()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int64 IBuildInstaller::GetTotalDownloadRequired </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the total download bytes required to complete </p>
+<dl class="section return"><dt>返回</dt><dd>the total required bytes </dd></dl>
+
+</div>
+</div>
+<a id="a178392a56b960bf5fdaceb9419ea6af5" name="a178392a56b960bf5fdaceb9419ea6af5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a178392a56b960bf5fdaceb9419ea6af5">&#9670;&#160;</a></span>GetUpdateProgress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual float IBuildInstaller::GetUpdateProgress </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the update progress </p>
+<dl class="section return"><dt>返回</dt><dd>A float describing progress: Between 0 and 1 for known progress, or less than 0 for unknown progress. </dd></dl>
+
+</div>
+</div>
+<a id="a8e15defcb77949c008ad8069e3c92005" name="a8e15defcb77949c008ad8069e3c92005"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e15defcb77949c008ad8069e3c92005">&#9670;&#160;</a></span>HasError()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IBuildInstaller::HasError </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get whether the install failed. </p>
+<p >Only valid if complete. </p><dl class="section return"><dt>返回</dt><dd>true if installation was a failure </dd></dl>
+
+</div>
+</div>
+<a id="a15861d6c008e7f17cb1a29e856355e50" name="a15861d6c008e7f17cb1a29e856355e50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15861d6c008e7f17cb1a29e856355e50">&#9670;&#160;</a></span>IsCanceled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IBuildInstaller::IsCanceled </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get whether the install was canceled. </p>
+<p >Only valid if complete. </p><dl class="section return"><dt>返回</dt><dd>true if installation was canceled </dd></dl>
+
+</div>
+</div>
+<a id="aeae1076e272040e5677e04d7b6075261" name="aeae1076e272040e5677e04d7b6075261"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeae1076e272040e5677e04d7b6075261">&#9670;&#160;</a></span>IsComplete()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IBuildInstaller::IsComplete </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get whether the install has complete </p>
+<dl class="section return"><dt>返回</dt><dd>true if the thread completed </dd></dl>
+
+</div>
+</div>
+<a id="a2a9409027150796911c1517595079e87" name="a2a9409027150796911c1517595079e87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a9409027150796911c1517595079e87">&#9670;&#160;</a></span>IsPaused()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IBuildInstaller::IsPaused </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get whether the install is currently paused. </p>
+<dl class="section return"><dt>返回</dt><dd>true if installation is paused </dd></dl>
+
+</div>
+</div>
+<a id="a4b58f4b0c14acd470becfba29ec65bc0" name="a4b58f4b0c14acd470becfba29ec65bc0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b58f4b0c14acd470becfba29ec65bc0">&#9670;&#160;</a></span>IsResumable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IBuildInstaller::IsResumable </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get whether the install can be resumed. </p>
+<dl class="section return"><dt>返回</dt><dd>true if installation is resumable </dd></dl>
+
+</div>
+</div>
+<a id="ab2474dd88a9f7712acc739cfae0c12d3" name="ab2474dd88a9f7712acc739cfae0c12d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2474dd88a9f7712acc739cfae0c12d3">&#9670;&#160;</a></span>IsUpdate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IBuildInstaller::IsUpdate </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get whether the install is performing an update of an existing install. </p>
+<dl class="section return"><dt>返回</dt><dd>true if installation is an update </dd></dl>
+
+</div>
+</div>
+<a id="acded6448efb751335e55b1f80716ea66" name="acded6448efb751335e55b1f80716ea66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acded6448efb751335e55b1f80716ea66">&#9670;&#160;</a></span>RegisterMessageHandler()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IBuildInstaller::RegisterMessageHandler </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d29/classBuildPatchServices_1_1FMessageHandler.html">BuildPatchServices::FMessageHandler</a> *&#160;</td>
+          <td class="paramname"><em>MessageHandler</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Registers a message handler with the installer. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MessageHandler</td><td>Ptr to the message handler to add. Must not be null. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7beeb3da10bd869d10b435cbbc2c747b" name="a7beeb3da10bd869d10b435cbbc2c747b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7beeb3da10bd869d10b435cbbc2c747b">&#9670;&#160;</a></span>StartInstallation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IBuildInstaller::StartInstallation </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Begin the installation process. </p>
+<dl class="section return"><dt>返回</dt><dd>true if the installation started successfully, or is already running. </dd></dl>
+
+</div>
+</div>
+<a id="a11ed80585131d72bfd6445e5127af4d9" name="a11ed80585131d72bfd6445e5127af4d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11ed80585131d72bfd6445e5127af4d9">&#9670;&#160;</a></span>TogglePauseInstall()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IBuildInstaller::TogglePauseInstall </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Toggle the install paused state </p>
+<dl class="section return"><dt>返回</dt><dd>true if the installer is now paused </dd></dl>
+
+</div>
+</div>
+<a id="a49d17cf43efe133f4beb1d566bf7e98b" name="a49d17cf43efe133f4beb1d566bf7e98b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49d17cf43efe133f4beb1d566bf7e98b">&#9670;&#160;</a></span>UnregisterMessageHandler()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IBuildInstaller::UnregisterMessageHandler </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d29/classBuildPatchServices_1_1FMessageHandler.html">BuildPatchServices::FMessageHandler</a> *&#160;</td>
+          <td class="paramname"><em>MessageHandler</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Unregisters a message handler, will no longer receive HandleMessage calls. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">MessageHandler</td><td>Ptr to the message handler to remove. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>IBuildInstaller.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

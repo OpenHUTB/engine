@@ -1,0 +1,214 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FStackTracker结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">类</a> &#124;
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-attribs">静态 Public 属性</a> &#124;
+<a href="../../da/d42/structFStackTracker-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FStackTracker结构体 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Stack tracker.  
+ <a href="../../d2/d77/structFStackTracker.html#details">更多...</a></p>
+
+<p><code>#include &lt;StackTracker.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d9d/structFStackTracker_1_1FCallStack.html">FCallStack</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper structure to capture callstack addresses and stack count.  <a href="../../d7/d9d/structFStackTracker_1_1FCallStack.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:a10ab6583ab87cc03d0fb67c5cc69d9c9"><td class="memItemLeft" align="right" valign="top"><a id="a10ab6583ab87cc03d0fb67c5cc69d9c9" name="a10ab6583ab87cc03d0fb67c5cc69d9c9"></a>
+typedef void(*&#160;</td><td class="memItemRight" valign="bottom"><b>StackTrackerReportFn</b>) (const <a class="el" href="../../d7/d9d/structFStackTracker_1_1FCallStack.html">FCallStack</a> &amp;CallStack, uint64 TotalStackCount, FOutputDevice &amp;Ar)</td></tr>
+<tr class="memdesc:a10ab6583ab87cc03d0fb67c5cc69d9c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to optionally report information based on the current stack <br /></td></tr>
+<tr class="separator:a10ab6583ab87cc03d0fb67c5cc69d9c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7961c7e8b4df931c6e52a45209180625"><td class="memItemLeft" align="right" valign="top"><a id="a7961c7e8b4df931c6e52a45209180625" name="a7961c7e8b4df931c6e52a45209180625"></a>
+typedef void(*&#160;</td><td class="memItemRight" valign="bottom"><b>StackTrackerUpdateFn</b>) (const <a class="el" href="../../d7/d9d/structFStackTracker_1_1FCallStack.html">FCallStack</a> &amp;CallStack, void *UserData)</td></tr>
+<tr class="memdesc:a7961c7e8b4df931c6e52a45209180625"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to optionally update the information currently stored with the callstack <br /></td></tr>
+<tr class="separator:a7961c7e8b4df931c6e52a45209180625"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a68fcc93cec63a6d3e9f2886dab2eb258"><td class="memItemLeft" align="right" valign="top">CORE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d77/structFStackTracker.html#a68fcc93cec63a6d3e9f2886dab2eb258">CaptureStackTrace</a> (int32 EntriesToIgnore=2, void *UserData=nullptr, int32 StackLen=MAX_int32, bool bLookupStringsForAliasRemoval=false)</td></tr>
+<tr class="memdesc:a68fcc93cec63a6d3e9f2886dab2eb258"><td class="mdescLeft">&#160;</td><td class="mdescRight">Captures the current stack and updates stack tracking information.  <a href="../../d2/d77/structFStackTracker.html#a68fcc93cec63a6d3e9f2886dab2eb258">更多...</a><br /></td></tr>
+<tr class="separator:a68fcc93cec63a6d3e9f2886dab2eb258"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a90c8d82a619e9ec944e12e7c4814c283"><td class="memItemLeft" align="right" valign="top"><a id="a90c8d82a619e9ec944e12e7c4814c283" name="a90c8d82a619e9ec944e12e7c4814c283"></a>
+CORE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>DumpStackTraces</b> (int32 StackThreshold, FOutputDevice &amp;Ar, float SampleCountCorrectionFactor=1.0)</td></tr>
+<tr class="memdesc:a90c8d82a619e9ec944e12e7c4814c283"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dumps capture stack trace summary to the passed in log. <br /></td></tr>
+<tr class="separator:a90c8d82a619e9ec944e12e7c4814c283"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abfeca19572e9911a36112bb60ae29887"><td class="memItemLeft" align="right" valign="top"><a id="abfeca19572e9911a36112bb60ae29887" name="abfeca19572e9911a36112bb60ae29887"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FStackTracker</b> (<a class="el" href="../../d2/d77/structFStackTracker.html#a7961c7e8b4df931c6e52a45209180625">StackTrackerUpdateFn</a> InUpdateFn=NULL, <a class="el" href="../../d2/d77/structFStackTracker.html#a10ab6583ab87cc03d0fb67c5cc69d9c9">StackTrackerReportFn</a> InReportFn=NULL, bool bInIsEnabled=false)</td></tr>
+<tr class="memdesc:abfeca19572e9911a36112bb60ae29887"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor, initializing all member variables <br /></td></tr>
+<tr class="separator:abfeca19572e9911a36112bb60ae29887"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb59759f150f19c9e69447e7057feec3"><td class="memItemLeft" align="right" valign="top">CORE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d77/structFStackTracker.html#aeb59759f150f19c9e69447e7057feec3">ResetTracking</a> ()</td></tr>
+<tr class="memdesc:aeb59759f150f19c9e69447e7057feec3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resets stack tracking.  <a href="../../d2/d77/structFStackTracker.html#aeb59759f150f19c9e69447e7057feec3">更多...</a><br /></td></tr>
+<tr class="separator:aeb59759f150f19c9e69447e7057feec3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac524bce8a310a41527e4a7b2bf7fdeca"><td class="memItemLeft" align="right" valign="top"><a id="ac524bce8a310a41527e4a7b2bf7fdeca" name="ac524bce8a310a41527e4a7b2bf7fdeca"></a>
+CORE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>ToggleTracking</b> ()</td></tr>
+<tr class="memdesc:ac524bce8a310a41527e4a7b2bf7fdeca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Toggles tracking. <br /></td></tr>
+<tr class="separator:ac524bce8a310a41527e4a7b2bf7fdeca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静态 Public 属性</h2></td></tr>
+<tr class="memitem:a02fb0bd9b435f5e29eb1d8107b9a8f61"><td class="memItemLeft" align="right" valign="top"><a id="a02fb0bd9b435f5e29eb1d8107b9a8f61" name="a02fb0bd9b435f5e29eb1d8107b9a8f61"></a>
+static const int32&#160;</td><td class="memItemRight" valign="bottom"><b>MAX_BACKTRACE_DEPTH</b> = 50</td></tr>
+<tr class="memdesc:a02fb0bd9b435f5e29eb1d8107b9a8f61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum number of backtrace depth. <br /></td></tr>
+<tr class="separator:a02fb0bd9b435f5e29eb1d8107b9a8f61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Stack tracker. </p>
+<p >Used to identify callstacks at any point in the codebase. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a68fcc93cec63a6d3e9f2886dab2eb258" name="a68fcc93cec63a6d3e9f2886dab2eb258"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68fcc93cec63a6d3e9f2886dab2eb258">&#9670;&#160;</a></span>CaptureStackTrace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">CORE_API void FStackTracker::CaptureStackTrace </td>
+          <td>(</td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>EntriesToIgnore</em> = <code>2</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>UserData</em> = <code>nullptr</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>StackLen</em> = <code>MAX_int32</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bLookupStringsForAliasRemoval</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Captures the current stack and updates stack tracking information. </p>
+<p >optionally stores a user data pointer that the tracker will take ownership of and delete upon reset you must allocate the memory with FMemory::Malloc() EntriesToIgnore are removed from the top of then stack, then we keep at most StackLen of the remaining entries. </p>
+
+</div>
+</div>
+<a id="aeb59759f150f19c9e69447e7057feec3" name="aeb59759f150f19c9e69447e7057feec3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb59759f150f19c9e69447e7057feec3">&#9670;&#160;</a></span>ResetTracking()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">CORE_API void FStackTracker::ResetTracking </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Resets stack tracking. </p>
+<p >Deletes all user pointers passed in via <a class="el" href="../../d2/d77/structFStackTracker.html#a68fcc93cec63a6d3e9f2886dab2eb258" title="Captures the current stack and updates stack tracking information.">CaptureStackTrace()</a> </p>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>StackTracker.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

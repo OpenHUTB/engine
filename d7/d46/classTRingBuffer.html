@@ -1,0 +1,1426 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: TRingBuffer&lt; T, AllocatorT &gt; 模板类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d4/d5b/classTRingBuffer-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">TRingBuffer&lt; T, AllocatorT &gt; 模板类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>RingBuffer - an array with a Front and Back pointer and with implicit wraparound to the beginning of the array when reaching the end of the array when iterating from Front to Back Useful for providing O(1) push/pop at the end of the array (for Queue or Stack) while still having high cache coherency during iteration.  
+ <a href="../../d7/d46/classTRingBuffer.html#details">更多...</a></p>
+
+<p><code>#include &lt;RingBuffer.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:a4f07da8fae2610d2caa78c8fe2ebe517"><td class="memItemLeft" align="right" valign="top"><a id="a4f07da8fae2610d2caa78c8fe2ebe517" name="a4f07da8fae2610d2caa78c8fe2ebe517"></a>
+typedef T&#160;</td><td class="memItemRight" valign="bottom"><b>ElementType</b></td></tr>
+<tr class="memdesc:a4f07da8fae2610d2caa78c8fe2ebe517"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type of the Elements in the container. <br /></td></tr>
+<tr class="separator:a4f07da8fae2610d2caa78c8fe2ebe517"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a99f7eb1a4f5beca7cfd63ea80db72240"><td class="memItemLeft" align="right" valign="top"><a id="a99f7eb1a4f5beca7cfd63ea80db72240" name="a99f7eb1a4f5beca7cfd63ea80db72240"></a>
+typedef TMakeSigned&lt; typenameAllocator::SizeType &gt;::Type&#160;</td><td class="memItemRight" valign="bottom"><b>IndexType</b></td></tr>
+<tr class="memdesc:a99f7eb1a4f5beca7cfd63ea80db72240"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type used to request values at a given index in the container. <br /></td></tr>
+<tr class="separator:a99f7eb1a4f5beca7cfd63ea80db72240"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab42b1cc613bbc5d4331832aa0f740853"><td class="memItemLeft" align="right" valign="top"><a id="ab42b1cc613bbc5d4331832aa0f740853" name="ab42b1cc613bbc5d4331832aa0f740853"></a>
+typedef TMakeUnsigned&lt; typenameAllocator::SizeType &gt;::Type&#160;</td><td class="memItemRight" valign="bottom"><b>SizeType</b></td></tr>
+<tr class="memdesc:ab42b1cc613bbc5d4331832aa0f740853"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type used to communicate size and capacity and counts <br /></td></tr>
+<tr class="separator:ab42b1cc613bbc5d4331832aa0f740853"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a82725d71fffa3b9d2a85a6fd0e31cfa7"><td class="memItemLeft" align="right" valign="top"><a id="a82725d71fffa3b9d2a85a6fd0e31cfa7" name="a82725d71fffa3b9d2a85a6fd0e31cfa7"></a>
+typedef <a class="el" href="../../d4/d2c/classTIndexedContainerIterator.html">TIndexedContainerIterator</a>&lt; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>, <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a>, typename Allocator::SizeType &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>TIterator</b></td></tr>
+<tr class="memdesc:a82725d71fffa3b9d2a85a6fd0e31cfa7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Iterator type used for ranged-for traversal. <br /></td></tr>
+<tr class="separator:a82725d71fffa3b9d2a85a6fd0e31cfa7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:af9f2d32099ca5bab1c35d9f812981da9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#af9f2d32099ca5bab1c35d9f812981da9">Add</a> (const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;Element)</td></tr>
+<tr class="memdesc:af9f2d32099ca5bab1c35d9f812981da9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element after the back pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#af9f2d32099ca5bab1c35d9f812981da9">更多...</a><br /></td></tr>
+<tr class="separator:af9f2d32099ca5bab1c35d9f812981da9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc0d4af47b8bdcdc564de8a0f981ca0e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#afc0d4af47b8bdcdc564de8a0f981ca0e">Add</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&amp;Element)</td></tr>
+<tr class="memdesc:afc0d4af47b8bdcdc564de8a0f981ca0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element after the back pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#afc0d4af47b8bdcdc564de8a0f981ca0e">更多...</a><br /></td></tr>
+<tr class="separator:afc0d4af47b8bdcdc564de8a0f981ca0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ce01bd04b93fb065134be55c6cfabdc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a5ce01bd04b93fb065134be55c6cfabdc">Add_GetRef</a> (const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;Element)</td></tr>
+<tr class="memdesc:a5ce01bd04b93fb065134be55c6cfabdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element after the back pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#a5ce01bd04b93fb065134be55c6cfabdc">更多...</a><br /></td></tr>
+<tr class="separator:a5ce01bd04b93fb065134be55c6cfabdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9ec58736bd2b2145a5f7b85d6d24c30d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a9ec58736bd2b2145a5f7b85d6d24c30d">Add_GetRef</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&amp;Element)</td></tr>
+<tr class="memdesc:a9ec58736bd2b2145a5f7b85d6d24c30d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element after the back pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#a9ec58736bd2b2145a5f7b85d6d24c30d">更多...</a><br /></td></tr>
+<tr class="separator:a9ec58736bd2b2145a5f7b85d6d24c30d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8086ab33643565a997b4197e18c46ce9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a8086ab33643565a997b4197e18c46ce9">AddFront</a> (const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;Element)</td></tr>
+<tr class="memdesc:a8086ab33643565a997b4197e18c46ce9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element before the front pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#a8086ab33643565a997b4197e18c46ce9">更多...</a><br /></td></tr>
+<tr class="separator:a8086ab33643565a997b4197e18c46ce9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afecab01b944e8105ee3ef8aac0ff5b89"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#afecab01b944e8105ee3ef8aac0ff5b89">AddFront</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&amp;Element)</td></tr>
+<tr class="memdesc:afecab01b944e8105ee3ef8aac0ff5b89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element before the front pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#afecab01b944e8105ee3ef8aac0ff5b89">更多...</a><br /></td></tr>
+<tr class="separator:afecab01b944e8105ee3ef8aac0ff5b89"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab28fb406a54c1f35d925a31a7ad1121b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#ab28fb406a54c1f35d925a31a7ad1121b">AddFront_GetRef</a> (const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;Element)</td></tr>
+<tr class="memdesc:ab28fb406a54c1f35d925a31a7ad1121b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element before the front pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#ab28fb406a54c1f35d925a31a7ad1121b">更多...</a><br /></td></tr>
+<tr class="separator:ab28fb406a54c1f35d925a31a7ad1121b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc9361e3cb4ea129c868321fa05f8bfe"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#afc9361e3cb4ea129c868321fa05f8bfe">AddFront_GetRef</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&amp;Element)</td></tr>
+<tr class="memdesc:afc9361e3cb4ea129c868321fa05f8bfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element before the front pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#afc9361e3cb4ea129c868321fa05f8bfe">更多...</a><br /></td></tr>
+<tr class="separator:afc9361e3cb4ea129c868321fa05f8bfe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b34a885ae96c31e27fda8137157d6fa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a7b34a885ae96c31e27fda8137157d6fa">AddFrontUninitialized</a> ()</td></tr>
+<tr class="memdesc:a7b34a885ae96c31e27fda8137157d6fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element before the front pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#a7b34a885ae96c31e27fda8137157d6fa">更多...</a><br /></td></tr>
+<tr class="separator:a7b34a885ae96c31e27fda8137157d6fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae8809d98b80a74938610c202aeba4b72"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#ae8809d98b80a74938610c202aeba4b72">AddFrontUninitialized_GetRef</a> ()</td></tr>
+<tr class="memdesc:ae8809d98b80a74938610c202aeba4b72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element before the front pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#ae8809d98b80a74938610c202aeba4b72">更多...</a><br /></td></tr>
+<tr class="separator:ae8809d98b80a74938610c202aeba4b72"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e16df156354a762285ba0f69c6e3260"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a5e16df156354a762285ba0f69c6e3260">AddUninitialized</a> ()</td></tr>
+<tr class="memdesc:a5e16df156354a762285ba0f69c6e3260"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element after the back pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#a5e16df156354a762285ba0f69c6e3260">更多...</a><br /></td></tr>
+<tr class="separator:a5e16df156354a762285ba0f69c6e3260"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8249882650821399ee833926d6ab83b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#ac8249882650821399ee833926d6ab83b">AddUninitialized_GetRef</a> ()</td></tr>
+<tr class="memdesc:ac8249882650821399ee833926d6ab83b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element after the back pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#ac8249882650821399ee833926d6ab83b">更多...</a><br /></td></tr>
+<tr class="separator:ac8249882650821399ee833926d6ab83b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0cdb22b1f972756e4e77e58c5739cef4"><td class="memItemLeft" align="right" valign="top"><a id="a0cdb22b1f972756e4e77e58c5739cef4" name="a0cdb22b1f972756e4e77e58c5739cef4"></a>
+<a class="el" href="../../d7/d46/classTRingBuffer.html#a82725d71fffa3b9d2a85a6fd0e31cfa7">TIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>begin</b> ()</td></tr>
+<tr class="memdesc:a0cdb22b1f972756e4e77e58c5739cef4"><td class="mdescLeft">&#160;</td><td class="mdescRight">begin iterator for ranged-for <br /></td></tr>
+<tr class="separator:a0cdb22b1f972756e4e77e58c5739cef4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac1bc1c16582da21d4fed3043ea0e5f46"><td class="memItemLeft" align="right" valign="top"><a id="ac1bc1c16582da21d4fed3043ea0e5f46" name="ac1bc1c16582da21d4fed3043ea0e5f46"></a>
+<a class="el" href="../../d4/d2c/classTIndexedContainerIterator.html">TConstIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>begin</b> () const</td></tr>
+<tr class="memdesc:ac1bc1c16582da21d4fed3043ea0e5f46"><td class="mdescLeft">&#160;</td><td class="mdescRight">begin iterator for const ranged-for <br /></td></tr>
+<tr class="separator:ac1bc1c16582da21d4fed3043ea0e5f46"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5013bf0f45ef7bc6fbd87388d4124a3e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a5013bf0f45ef7bc6fbd87388d4124a3e">Compact</a> ()</td></tr>
+<tr class="memdesc:a5013bf0f45ef7bc6fbd87388d4124a3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shift all elements so that the front pointer's location in memory is less than the back pointer's.  <a href="../../d7/d46/classTRingBuffer.html#a5013bf0f45ef7bc6fbd87388d4124a3e">更多...</a><br /></td></tr>
+<tr class="separator:a5013bf0f45ef7bc6fbd87388d4124a3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae51bd0f0c967bf02658256b362ac50e9"><td class="memItemLeft" align="right" valign="top"><a id="ae51bd0f0c967bf02658256b362ac50e9" name="ae51bd0f0c967bf02658256b362ac50e9"></a>
+<a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ConvertPointerToIndex</b> (const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> *Ptr) const</td></tr>
+<tr class="memdesc:ae51bd0f0c967bf02658256b362ac50e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given a pointer to an Element anywhere in memory, return the index of the element in the RingBuffer, or INDEX_NONE if it is not present. <br /></td></tr>
+<tr class="separator:ae51bd0f0c967bf02658256b362ac50e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af5be7ea54c110bfd8cd1b98962706923"><td class="memTemplParams" colspan="2">template&lt;typename... ArgsType&gt; </td></tr>
+<tr class="memitem:af5be7ea54c110bfd8cd1b98962706923"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#af5be7ea54c110bfd8cd1b98962706923">Emplace</a> (ArgsType &amp;&amp;... Args)</td></tr>
+<tr class="memdesc:af5be7ea54c110bfd8cd1b98962706923"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element after the back pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#af5be7ea54c110bfd8cd1b98962706923">更多...</a><br /></td></tr>
+<tr class="separator:af5be7ea54c110bfd8cd1b98962706923"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa4cef7a05257a7d5078a9b347ab7497a"><td class="memTemplParams" colspan="2">template&lt;typename... ArgsType&gt; </td></tr>
+<tr class="memitem:aa4cef7a05257a7d5078a9b347ab7497a"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#aa4cef7a05257a7d5078a9b347ab7497a">Emplace_GetRef</a> (ArgsType &amp;&amp;... Args)</td></tr>
+<tr class="memdesc:aa4cef7a05257a7d5078a9b347ab7497a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element after the back pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#aa4cef7a05257a7d5078a9b347ab7497a">更多...</a><br /></td></tr>
+<tr class="separator:aa4cef7a05257a7d5078a9b347ab7497a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88b7c3a3dc2274de08b169345385f45c"><td class="memTemplParams" colspan="2">template&lt;typename... ArgsType&gt; </td></tr>
+<tr class="memitem:a88b7c3a3dc2274de08b169345385f45c"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a88b7c3a3dc2274de08b169345385f45c">EmplaceFront</a> (ArgsType &amp;&amp;... Args)</td></tr>
+<tr class="memdesc:a88b7c3a3dc2274de08b169345385f45c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element before the front pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#a88b7c3a3dc2274de08b169345385f45c">更多...</a><br /></td></tr>
+<tr class="separator:a88b7c3a3dc2274de08b169345385f45c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc11437d19240f16ca049e997ddcf597"><td class="memTemplParams" colspan="2">template&lt;typename... ArgsType&gt; </td></tr>
+<tr class="memitem:acc11437d19240f16ca049e997ddcf597"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#acc11437d19240f16ca049e997ddcf597">EmplaceFront_GetRef</a> (ArgsType &amp;&amp;... Args)</td></tr>
+<tr class="memdesc:acc11437d19240f16ca049e997ddcf597"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a new element before the front pointer of the RingBuffer, resizing if necessary.  <a href="../../d7/d46/classTRingBuffer.html#acc11437d19240f16ca049e997ddcf597">更多...</a><br /></td></tr>
+<tr class="separator:acc11437d19240f16ca049e997ddcf597"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea0fa9d59080cf35c96efe1a7639dd41"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#aea0fa9d59080cf35c96efe1a7639dd41">Empty</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a> Capacity=0)</td></tr>
+<tr class="memdesc:aea0fa9d59080cf35c96efe1a7639dd41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Empty the RingBuffer, destructing any elements and releasing the RingBuffer's storage.  <a href="../../d7/d46/classTRingBuffer.html#aea0fa9d59080cf35c96efe1a7639dd41">更多...</a><br /></td></tr>
+<tr class="separator:aea0fa9d59080cf35c96efe1a7639dd41"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a04a11d767e7652384f88aa45b396fc52"><td class="memItemLeft" align="right" valign="top"><a id="a04a11d767e7652384f88aa45b396fc52" name="a04a11d767e7652384f88aa45b396fc52"></a>
+<a class="el" href="../../d7/d46/classTRingBuffer.html#a82725d71fffa3b9d2a85a6fd0e31cfa7">TIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>end</b> ()</td></tr>
+<tr class="memdesc:a04a11d767e7652384f88aa45b396fc52"><td class="mdescLeft">&#160;</td><td class="mdescRight">end iterator for ranged-for <br /></td></tr>
+<tr class="separator:a04a11d767e7652384f88aa45b396fc52"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4fc59b2f98df068cb8171669f9e3df0f"><td class="memItemLeft" align="right" valign="top"><a id="a4fc59b2f98df068cb8171669f9e3df0f" name="a4fc59b2f98df068cb8171669f9e3df0f"></a>
+<a class="el" href="../../d4/d2c/classTIndexedContainerIterator.html">TConstIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><b>end</b> () const</td></tr>
+<tr class="memdesc:a4fc59b2f98df068cb8171669f9e3df0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">end iterator for const ranged-for <br /></td></tr>
+<tr class="separator:a4fc59b2f98df068cb8171669f9e3df0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b5dacb59a22d7b38fee858e63ed7289"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a1b5dacb59a22d7b38fee858e63ed7289">First</a> ()</td></tr>
+<tr class="memdesc:a1b5dacb59a22d7b38fee858e63ed7289"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a reference to the element at the front pointer of the RingBuffer.  <a href="../../d7/d46/classTRingBuffer.html#a1b5dacb59a22d7b38fee858e63ed7289">更多...</a><br /></td></tr>
+<tr class="separator:a1b5dacb59a22d7b38fee858e63ed7289"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afadf8101d6845e23e7823871bdbe791b"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#afadf8101d6845e23e7823871bdbe791b">First</a> () const</td></tr>
+<tr class="memdesc:afadf8101d6845e23e7823871bdbe791b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a const reference to the element at the front pointer of the RingBuffer.  <a href="../../d7/d46/classTRingBuffer.html#afadf8101d6845e23e7823871bdbe791b">更多...</a><br /></td></tr>
+<tr class="separator:afadf8101d6845e23e7823871bdbe791b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac69e19bfd838e063c4ea5aab67cdb61d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#ac69e19bfd838e063c4ea5aab67cdb61d">GetAtIndexNoCheck</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> Index)</td></tr>
+<tr class="memdesc:ac69e19bfd838e063c4ea5aab67cdb61d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unsafely return a writable reference to the value at the given Index.  <a href="../../d7/d46/classTRingBuffer.html#ac69e19bfd838e063c4ea5aab67cdb61d">更多...</a><br /></td></tr>
+<tr class="separator:ac69e19bfd838e063c4ea5aab67cdb61d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae202b85847a733f41c271a3f1371fd1b"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#ae202b85847a733f41c271a3f1371fd1b">GetAtIndexNoCheck</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> Index) const</td></tr>
+<tr class="memdesc:ae202b85847a733f41c271a3f1371fd1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unsafely return a const reference to the value at the given Index.  <a href="../../d7/d46/classTRingBuffer.html#ae202b85847a733f41c271a3f1371fd1b">更多...</a><br /></td></tr>
+<tr class="separator:ae202b85847a733f41c271a3f1371fd1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a968e90a0e29faa9cfa38f058ec9e0837"><td class="memItemLeft" align="right" valign="top"><a id="a968e90a0e29faa9cfa38f058ec9e0837" name="a968e90a0e29faa9cfa38f058ec9e0837"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsEmpty</b> () const</td></tr>
+<tr class="memdesc:a968e90a0e29faa9cfa38f058ec9e0837"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the RingBuffer is empty. <br /></td></tr>
+<tr class="separator:a968e90a0e29faa9cfa38f058ec9e0837"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa05d6d562196e95b8bff54a2c5474570"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#aa05d6d562196e95b8bff54a2c5474570">IsValidIndex</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> Index) const</td></tr>
+<tr class="memdesc:aa05d6d562196e95b8bff54a2c5474570"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests if index is valid, i.e.  <a href="../../d7/d46/classTRingBuffer.html#aa05d6d562196e95b8bff54a2c5474570">更多...</a><br /></td></tr>
+<tr class="separator:aa05d6d562196e95b8bff54a2c5474570"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d50fb1ac3682b9bb10b9dd3d14c49e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4d50fb1ac3682b9bb10b9dd3d14c49e6">Last</a> ()</td></tr>
+<tr class="memdesc:a4d50fb1ac3682b9bb10b9dd3d14c49e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a reference to the element at the back pointer of the RingBuffer.  <a href="../../d7/d46/classTRingBuffer.html#a4d50fb1ac3682b9bb10b9dd3d14c49e6">更多...</a><br /></td></tr>
+<tr class="separator:a4d50fb1ac3682b9bb10b9dd3d14c49e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a351db81c2729519ae1e5556a484e2220"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a351db81c2729519ae1e5556a484e2220">Last</a> () const</td></tr>
+<tr class="memdesc:a351db81c2729519ae1e5556a484e2220"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a const reference to the element at the back pointer of the RingBuffer.  <a href="../../d7/d46/classTRingBuffer.html#a351db81c2729519ae1e5556a484e2220">更多...</a><br /></td></tr>
+<tr class="separator:a351db81c2729519ae1e5556a484e2220"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a841b0cf4b4a9b0ba7a1340fa47e50bb1"><td class="memItemLeft" align="right" valign="top"><a id="a841b0cf4b4a9b0ba7a1340fa47e50bb1" name="a841b0cf4b4a9b0ba7a1340fa47e50bb1"></a>
+<a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Max</b> () const</td></tr>
+<tr class="memdesc:a841b0cf4b4a9b0ba7a1340fa47e50bb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Current allocated Capacity, note this will always be a power of two, or the special case 0. <br /></td></tr>
+<tr class="separator:a841b0cf4b4a9b0ba7a1340fa47e50bb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c37b30f4de47dfe15a368ba4c353568"><td class="memItemLeft" align="right" valign="top"><a id="a5c37b30f4de47dfe15a368ba4c353568" name="a5c37b30f4de47dfe15a368ba4c353568"></a>
+<a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Num</b> () const</td></tr>
+<tr class="memdesc:a5c37b30f4de47dfe15a368ba4c353568"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the number of elements in the RingBuffer. <br /></td></tr>
+<tr class="separator:a5c37b30f4de47dfe15a368ba4c353568"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae118993c69481007465bb094a9000b2e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#ae118993c69481007465bb094a9000b2e">operator[]</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> Index)</td></tr>
+<tr class="memdesc:ae118993c69481007465bb094a9000b2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a writable reference to the value at the given Index.  <a href="../../d7/d46/classTRingBuffer.html#ae118993c69481007465bb094a9000b2e">更多...</a><br /></td></tr>
+<tr class="separator:ae118993c69481007465bb094a9000b2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aabcdbc547638d9bd2954c65b1e927469"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#aabcdbc547638d9bd2954c65b1e927469">operator[]</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> Index) const</td></tr>
+<tr class="memdesc:aabcdbc547638d9bd2954c65b1e927469"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a const reference to the value at the given Index.  <a href="../../d7/d46/classTRingBuffer.html#aabcdbc547638d9bd2954c65b1e927469">更多...</a><br /></td></tr>
+<tr class="separator:aabcdbc547638d9bd2954c65b1e927469"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f99ddb532c6f8eaf5ddc885c38eed3d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a3f99ddb532c6f8eaf5ddc885c38eed3d">Pop</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a> PopCount=1)</td></tr>
+<tr class="memdesc:a3f99ddb532c6f8eaf5ddc885c38eed3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pop the given number of arguments (default: 1) from the back pointer of the RingBuffer.  <a href="../../d7/d46/classTRingBuffer.html#a3f99ddb532c6f8eaf5ddc885c38eed3d">更多...</a><br /></td></tr>
+<tr class="separator:a3f99ddb532c6f8eaf5ddc885c38eed3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a302db50eda09a23fd1dbd5602473bdf7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a302db50eda09a23fd1dbd5602473bdf7">PopFront</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a> PopCount=1)</td></tr>
+<tr class="memdesc:a302db50eda09a23fd1dbd5602473bdf7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pop the given number of elements (default: 1) from the front pointer of the RingBuffer.  <a href="../../d7/d46/classTRingBuffer.html#a302db50eda09a23fd1dbd5602473bdf7">更多...</a><br /></td></tr>
+<tr class="separator:a302db50eda09a23fd1dbd5602473bdf7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a031e34e20a32b7940da154f3524a5833"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a031e34e20a32b7940da154f3524a5833">PopFrontNoCheck</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a> PopCount=1)</td></tr>
+<tr class="memdesc:a031e34e20a32b7940da154f3524a5833"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unsafely pop the given number of arguments (default: 1) from the front pointer of the RingBuffer.  <a href="../../d7/d46/classTRingBuffer.html#a031e34e20a32b7940da154f3524a5833">更多...</a><br /></td></tr>
+<tr class="separator:a031e34e20a32b7940da154f3524a5833"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e60249218c9477a26259f21712253d8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a9e60249218c9477a26259f21712253d8">PopNoCheck</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a> PopCount=1)</td></tr>
+<tr class="memdesc:a9e60249218c9477a26259f21712253d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pop the given number of elements (default: 1) from the back pointer of the RingBuffer.  <a href="../../d7/d46/classTRingBuffer.html#a9e60249218c9477a26259f21712253d8">更多...</a><br /></td></tr>
+<tr class="separator:a9e60249218c9477a26259f21712253d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6558e13172088ce88821c0e98f3e969"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#ac6558e13172088ce88821c0e98f3e969">Remove</a> (const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;Item)</td></tr>
+<tr class="memdesc:ac6558e13172088ce88821c0e98f3e969"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes as many instances of Item as there are in the array, maintaining order but not indices.  <a href="../../d7/d46/classTRingBuffer.html#ac6558e13172088ce88821c0e98f3e969">更多...</a><br /></td></tr>
+<tr class="separator:ac6558e13172088ce88821c0e98f3e969"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13c7384936310fe15b4b3232a875ec7f"><td class="memTemplParams" colspan="2">template&lt;typename PredicateType &gt; </td></tr>
+<tr class="memitem:a13c7384936310fe15b4b3232a875ec7f"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a13c7384936310fe15b4b3232a875ec7f">RemoveAll</a> (PredicateType Predicate)</td></tr>
+<tr class="memdesc:a13c7384936310fe15b4b3232a875ec7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes as many instances of Item as there are in the array, maintaining order but not indices.  <a href="../../d7/d46/classTRingBuffer.html#a13c7384936310fe15b4b3232a875ec7f">更多...</a><br /></td></tr>
+<tr class="separator:a13c7384936310fe15b4b3232a875ec7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adf0b3e11b11d503a9d8027bfc6cc1abe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#adf0b3e11b11d503a9d8027bfc6cc1abe">RemoveAt</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> Index)</td></tr>
+<tr class="memdesc:adf0b3e11b11d503a9d8027bfc6cc1abe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the value at the given index from the RingBuffer, and shift values ahead or behind it into its location to fill the hole.  <a href="../../d7/d46/classTRingBuffer.html#adf0b3e11b11d503a9d8027bfc6cc1abe">更多...</a><br /></td></tr>
+<tr class="separator:adf0b3e11b11d503a9d8027bfc6cc1abe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad5afdf357d92063d22eeae51e6a0b66d"><td class="memItemLeft" align="right" valign="top"><a id="ad5afdf357d92063d22eeae51e6a0b66d" name="ad5afdf357d92063d22eeae51e6a0b66d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Reserve</b> (<a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a> RequiredCapacity)</td></tr>
+<tr class="memdesc:ad5afdf357d92063d22eeae51e6a0b66d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the capacity to the maximum of the current capacity and the (next power of two greater than or equal to) the given capacity. <br /></td></tr>
+<tr class="separator:ad5afdf357d92063d22eeae51e6a0b66d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5934c1e950e12a5f8889ea4f285e96a0"><td class="memItemLeft" align="right" valign="top"><a id="a5934c1e950e12a5f8889ea4f285e96a0" name="a5934c1e950e12a5f8889ea4f285e96a0"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Reset</b> ()</td></tr>
+<tr class="memdesc:a5934c1e950e12a5f8889ea4f285e96a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Empty the RingBuffer, destructing any elements in the RingBuffer but not releasing the RingBuffer's storage. <br /></td></tr>
+<tr class="separator:a5934c1e950e12a5f8889ea4f285e96a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a70bbe334b8c3853eaad03e511e408580"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a70bbe334b8c3853eaad03e511e408580">ShiftIndexToBack</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> Index)</td></tr>
+<tr class="memdesc:a70bbe334b8c3853eaad03e511e408580"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move the value at the given index into the back pointer of the RingBuffer, and shift all elements behind of it up by one to make room for it.  <a href="../../d7/d46/classTRingBuffer.html#a70bbe334b8c3853eaad03e511e408580">更多...</a><br /></td></tr>
+<tr class="separator:a70bbe334b8c3853eaad03e511e408580"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8c314f69b9645f12345c3b48899e756b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d46/classTRingBuffer.html#a8c314f69b9645f12345c3b48899e756b">ShiftIndexToFront</a> (<a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> Index)</td></tr>
+<tr class="memdesc:a8c314f69b9645f12345c3b48899e756b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move the value at the given index into the front pointer of the RingBuffer, and shift all elements ahead of it down by one to make room for it.  <a href="../../d7/d46/classTRingBuffer.html#a8c314f69b9645f12345c3b48899e756b">更多...</a><br /></td></tr>
+<tr class="separator:a8c314f69b9645f12345c3b48899e756b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a0957509e32c91acad0fab35186a08c"><td class="memItemLeft" align="right" valign="top"><a id="a1a0957509e32c91acad0fab35186a08c" name="a1a0957509e32c91acad0fab35186a08c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Trim</b> ()</td></tr>
+<tr class="memdesc:a1a0957509e32c91acad0fab35186a08c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the capacity to the minimum power of two (or 0) greater than or equal to the current number of elements in the RingBuffer. <br /></td></tr>
+<tr class="separator:a1a0957509e32c91acad0fab35186a08c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8c285901c0c99ff13fe22f8035b51cb0"><td class="memItemLeft" align="right" valign="top"><a id="a8c285901c0c99ff13fe22f8035b51cb0" name="a8c285901c0c99ff13fe22f8035b51cb0"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TRingBuffer</b> ()</td></tr>
+<tr class="memdesc:a8c285901c0c99ff13fe22f8035b51cb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct Empty Queue with capacity 0. <br /></td></tr>
+<tr class="separator:a8c285901c0c99ff13fe22f8035b51cb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63ad3b7ca3109de65a9100cf35b2be64"><td class="memItemLeft" align="right" valign="top"><a id="a63ad3b7ca3109de65a9100cf35b2be64" name="a63ad3b7ca3109de65a9100cf35b2be64"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TRingBuffer</b> (<a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a> InitialCapacity)</td></tr>
+<tr class="memdesc:a63ad3b7ca3109de65a9100cf35b2be64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct Empty Queue with the given initial requested capacity. <br /></td></tr>
+<tr class="separator:a63ad3b7ca3109de65a9100cf35b2be64"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac279053205766cda6f80127a896e8591"><td class="memItemLeft" align="right" valign="top"><a id="ac279053205766cda6f80127a896e8591" name="ac279053205766cda6f80127a896e8591"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TRingBuffer</b> (std::initializer_list&lt; <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &gt; InitList)</td></tr>
+<tr class="memdesc:ac279053205766cda6f80127a896e8591"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a Queue with initial state (from front to back) equal to the given list. <br /></td></tr>
+<tr class="separator:ac279053205766cda6f80127a896e8591"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename T, typename AllocatorT = FDefaultAllocator&gt;<br />
+class TRingBuffer&lt; T, AllocatorT &gt;</div><p >RingBuffer - an array with a Front and Back pointer and with implicit wraparound to the beginning of the array when reaching the end of the array when iterating from Front to Back Useful for providing O(1) push/pop at the end of the array (for Queue or Stack) while still having high cache coherency during iteration. </p>
+<p >Not threadsafe; caller must ensure there is no simultaneous access from multiple threads.</p>
+<p >Implementation Details: Relies on unsigned arithmetics and ever increasing Front and Back indices to avoid having to store an extra element or maintain explicit empty state. Capacity will always be rounded up to the next power of two, to provide rapid masking of the index. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="af9f2d32099ca5bab1c35d9f812981da9" name="af9f2d32099ca5bab1c35d9f812981da9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9f2d32099ca5bab1c35d9f812981da9">&#9670;&#160;</a></span>Add() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Add </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td>
+          <td class="paramname"><em>Element</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element after the back pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is copy constructed from the argument. Returns the index to the added element. </p>
+
+</div>
+</div>
+<a id="afc0d4af47b8bdcdc564de8a0f981ca0e" name="afc0d4af47b8bdcdc564de8a0f981ca0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc0d4af47b8bdcdc564de8a0f981ca0e">&#9670;&#160;</a></span>Add() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Add </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&amp;&#160;</td>
+          <td class="paramname"><em>Element</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element after the back pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is move constructed from the argument. Returns the index of the added element. </p>
+
+</div>
+</div>
+<a id="a5ce01bd04b93fb065134be55c6cfabdc" name="a5ce01bd04b93fb065134be55c6cfabdc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ce01bd04b93fb065134be55c6cfabdc">&#9670;&#160;</a></span>Add_GetRef() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Add_GetRef </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td>
+          <td class="paramname"><em>Element</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element after the back pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is copy constructed from the argument. Returns a reference to the added element. </p>
+
+</div>
+</div>
+<a id="a9ec58736bd2b2145a5f7b85d6d24c30d" name="a9ec58736bd2b2145a5f7b85d6d24c30d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ec58736bd2b2145a5f7b85d6d24c30d">&#9670;&#160;</a></span>Add_GetRef() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Add_GetRef </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&amp;&#160;</td>
+          <td class="paramname"><em>Element</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element after the back pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is move constructed from the argument. Returns a reference to the added element. </p>
+
+</div>
+</div>
+<a id="a8086ab33643565a997b4197e18c46ce9" name="a8086ab33643565a997b4197e18c46ce9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8086ab33643565a997b4197e18c46ce9">&#9670;&#160;</a></span>AddFront() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::AddFront </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td>
+          <td class="paramname"><em>Element</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element before the front pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is copy constructed from the argument. Returns the index to the added element. </p>
+
+</div>
+</div>
+<a id="afecab01b944e8105ee3ef8aac0ff5b89" name="afecab01b944e8105ee3ef8aac0ff5b89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afecab01b944e8105ee3ef8aac0ff5b89">&#9670;&#160;</a></span>AddFront() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::AddFront </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&amp;&#160;</td>
+          <td class="paramname"><em>Element</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element before the front pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is move constructed from the argument. Returns the index of the added element. </p>
+
+</div>
+</div>
+<a id="ab28fb406a54c1f35d925a31a7ad1121b" name="ab28fb406a54c1f35d925a31a7ad1121b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab28fb406a54c1f35d925a31a7ad1121b">&#9670;&#160;</a></span>AddFront_GetRef() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::AddFront_GetRef </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td>
+          <td class="paramname"><em>Element</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element before the front pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is copy constructed from the argument. Returns a reference to the added element. </p>
+
+</div>
+</div>
+<a id="afc9361e3cb4ea129c868321fa05f8bfe" name="afc9361e3cb4ea129c868321fa05f8bfe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc9361e3cb4ea129c868321fa05f8bfe">&#9670;&#160;</a></span>AddFront_GetRef() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::AddFront_GetRef </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&amp;&#160;</td>
+          <td class="paramname"><em>Element</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element before the front pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is move constructed from the argument. Returns a reference to the added element. </p>
+
+</div>
+</div>
+<a id="a7b34a885ae96c31e27fda8137157d6fa" name="a7b34a885ae96c31e27fda8137157d6fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b34a885ae96c31e27fda8137157d6fa">&#9670;&#160;</a></span>AddFrontUninitialized()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::AddFrontUninitialized </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element before the front pointer of the RingBuffer, resizing if necessary. </p>
+<p >The constructor is not called on the new element and its values in memory are arbitrary. Returns the index to the added element. </p>
+
+</div>
+</div>
+<a id="ae8809d98b80a74938610c202aeba4b72" name="ae8809d98b80a74938610c202aeba4b72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8809d98b80a74938610c202aeba4b72">&#9670;&#160;</a></span>AddFrontUninitialized_GetRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::AddFrontUninitialized_GetRef </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element before the front pointer of the RingBuffer, resizing if necessary. </p>
+<p >The constructor is not called on the new element and its values in memory are arbitrary. Returns a reference to the added element. </p>
+
+</div>
+</div>
+<a id="a5e16df156354a762285ba0f69c6e3260" name="a5e16df156354a762285ba0f69c6e3260"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e16df156354a762285ba0f69c6e3260">&#9670;&#160;</a></span>AddUninitialized()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::AddUninitialized </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element after the back pointer of the RingBuffer, resizing if necessary. </p>
+<p >The constructor is not called on the new element and its values in memory are arbitrary. Returns the index to the added element. </p>
+
+</div>
+</div>
+<a id="ac8249882650821399ee833926d6ab83b" name="ac8249882650821399ee833926d6ab83b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8249882650821399ee833926d6ab83b">&#9670;&#160;</a></span>AddUninitialized_GetRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::AddUninitialized_GetRef </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element after the back pointer of the RingBuffer, resizing if necessary. </p>
+<p >The constructor is not called on the new element and its values in memory are arbitrary. Returns a reference to the added element. </p>
+
+</div>
+</div>
+<a id="a5013bf0f45ef7bc6fbd87388d4124a3e" name="a5013bf0f45ef7bc6fbd87388d4124a3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5013bf0f45ef7bc6fbd87388d4124a3e">&#9670;&#160;</a></span>Compact()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; T &gt; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Compact </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Shift all elements so that the front pointer's location in memory is less than the back pointer's. </p>
+<p >Returns a temporary ArrayView for the RingBuffer's elements; the returned ArrayView will be invalid after the next write operation on the RingBuffer. </p>
+
+</div>
+</div>
+<a id="af5be7ea54c110bfd8cd1b98962706923" name="af5be7ea54c110bfd8cd1b98962706923"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5be7ea54c110bfd8cd1b98962706923">&#9670;&#160;</a></span>Emplace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<div class="memtemplate">
+template&lt;typename... ArgsType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Emplace </td>
+          <td>(</td>
+          <td class="paramtype">ArgsType &amp;&amp;...&#160;</td>
+          <td class="paramname"><em>Args</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element after the back pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is constructed from the given arguments. Returns the index to the added element. </p>
+
+</div>
+</div>
+<a id="aa4cef7a05257a7d5078a9b347ab7497a" name="aa4cef7a05257a7d5078a9b347ab7497a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4cef7a05257a7d5078a9b347ab7497a">&#9670;&#160;</a></span>Emplace_GetRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<div class="memtemplate">
+template&lt;typename... ArgsType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Emplace_GetRef </td>
+          <td>(</td>
+          <td class="paramtype">ArgsType &amp;&amp;...&#160;</td>
+          <td class="paramname"><em>Args</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element after the back pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is constructed from the given arguments. Returns a reference to the added element. </p>
+
+</div>
+</div>
+<a id="a88b7c3a3dc2274de08b169345385f45c" name="a88b7c3a3dc2274de08b169345385f45c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88b7c3a3dc2274de08b169345385f45c">&#9670;&#160;</a></span>EmplaceFront()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<div class="memtemplate">
+template&lt;typename... ArgsType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a> <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::EmplaceFront </td>
+          <td>(</td>
+          <td class="paramtype">ArgsType &amp;&amp;...&#160;</td>
+          <td class="paramname"><em>Args</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element before the front pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is constructed from the given arguments. Returns the index to the added element. </p>
+
+</div>
+</div>
+<a id="acc11437d19240f16ca049e997ddcf597" name="acc11437d19240f16ca049e997ddcf597"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc11437d19240f16ca049e997ddcf597">&#9670;&#160;</a></span>EmplaceFront_GetRef()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<div class="memtemplate">
+template&lt;typename... ArgsType&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::EmplaceFront_GetRef </td>
+          <td>(</td>
+          <td class="paramtype">ArgsType &amp;&amp;...&#160;</td>
+          <td class="paramname"><em>Args</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a new element before the front pointer of the RingBuffer, resizing if necessary. </p>
+<p >The new element is constructed from the given arguments. Returns a reference to the added element. </p>
+
+</div>
+</div>
+<a id="aea0fa9d59080cf35c96efe1a7639dd41" name="aea0fa9d59080cf35c96efe1a7639dd41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea0fa9d59080cf35c96efe1a7639dd41">&#9670;&#160;</a></span>Empty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Empty </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a>&#160;</td>
+          <td class="paramname"><em>Capacity</em> = <code>0</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Empty the RingBuffer, destructing any elements and releasing the RingBuffer's storage. </p>
+<p >Sets the new capacity after release to the given capacity. </p>
+
+</div>
+</div>
+<a id="a1b5dacb59a22d7b38fee858e63ed7289" name="a1b5dacb59a22d7b38fee858e63ed7289"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b5dacb59a22d7b38fee858e63ed7289">&#9670;&#160;</a></span>First() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::First </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return a reference to the element at the front pointer of the RingBuffer. </p>
+<p >Invalid to call on an empty RingBuffer. </p>
+
+</div>
+</div>
+<a id="afadf8101d6845e23e7823871bdbe791b" name="afadf8101d6845e23e7823871bdbe791b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afadf8101d6845e23e7823871bdbe791b">&#9670;&#160;</a></span>First() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::First </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return a const reference to the element at the front pointer of the RingBuffer. </p>
+<p >Invalid to call on an empty RingBuffer. </p>
+
+</div>
+</div>
+<a id="ac69e19bfd838e063c4ea5aab67cdb61d" name="ac69e19bfd838e063c4ea5aab67cdb61d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac69e19bfd838e063c4ea5aab67cdb61d">&#9670;&#160;</a></span>GetAtIndexNoCheck() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::GetAtIndexNoCheck </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Unsafely return a writable reference to the value at the given Index. </p>
+<p >Invalid to call (and does not warn) with an index less than 0 or greater than or equal to the number of elements in the RingBuffer. </p>
+
+</div>
+</div>
+<a id="ae202b85847a733f41c271a3f1371fd1b" name="ae202b85847a733f41c271a3f1371fd1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae202b85847a733f41c271a3f1371fd1b">&#9670;&#160;</a></span>GetAtIndexNoCheck() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::GetAtIndexNoCheck </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Unsafely return a const reference to the value at the given Index. </p>
+<p >Invalid to call (and does not warn) with an index less than 0 or greater than or equal to the number of elements in the RingBuffer. </p>
+
+</div>
+</div>
+<a id="aa05d6d562196e95b8bff54a2c5474570" name="aa05d6d562196e95b8bff54a2c5474570"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa05d6d562196e95b8bff54a2c5474570">&#9670;&#160;</a></span>IsValidIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::IsValidIndex </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tests if index is valid, i.e. </p>
+<p >greater than or equal to zero, and less than the number of elements in the array. </p>
+
+</div>
+</div>
+<a id="a4d50fb1ac3682b9bb10b9dd3d14c49e6" name="a4d50fb1ac3682b9bb10b9dd3d14c49e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d50fb1ac3682b9bb10b9dd3d14c49e6">&#9670;&#160;</a></span>Last() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Last </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return a reference to the element at the back pointer of the RingBuffer. </p>
+<p >Invalid to call on an empty RingBuffer. </p>
+
+</div>
+</div>
+<a id="a351db81c2729519ae1e5556a484e2220" name="a351db81c2729519ae1e5556a484e2220"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a351db81c2729519ae1e5556a484e2220">&#9670;&#160;</a></span>Last() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Last </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return a const reference to the element at the back pointer of the RingBuffer. </p>
+<p >Invalid to call on an empty RingBuffer. </p>
+
+</div>
+</div>
+<a id="ae118993c69481007465bb094a9000b2e" name="ae118993c69481007465bb094a9000b2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae118993c69481007465bb094a9000b2e">&#9670;&#160;</a></span>operator[]() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::operator[] </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return a writable reference to the value at the given Index. </p>
+<p >Invalid to call with an index less than 0 or greater than or equal to the number of elements in the RingBuffer. </p>
+
+</div>
+</div>
+<a id="aabcdbc547638d9bd2954c65b1e927469" name="aabcdbc547638d9bd2954c65b1e927469"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabcdbc547638d9bd2954c65b1e927469">&#9670;&#160;</a></span>operator[]() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp; <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::operator[] </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return a const reference to the value at the given Index. </p>
+<p >Invalid to call with an index less than 0 or greater than or equal to the number of elements in the RingBuffer. </p>
+
+</div>
+</div>
+<a id="a3f99ddb532c6f8eaf5ddc885c38eed3d" name="a3f99ddb532c6f8eaf5ddc885c38eed3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f99ddb532c6f8eaf5ddc885c38eed3d">&#9670;&#160;</a></span>Pop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Pop </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a>&#160;</td>
+          <td class="paramname"><em>PopCount</em> = <code>1</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Pop the given number of arguments (default: 1) from the back pointer of the RingBuffer. </p>
+<p >Invalid to call with a number of elements greater than the current number of elements in the RingBuffer. </p>
+
+</div>
+</div>
+<a id="a302db50eda09a23fd1dbd5602473bdf7" name="a302db50eda09a23fd1dbd5602473bdf7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a302db50eda09a23fd1dbd5602473bdf7">&#9670;&#160;</a></span>PopFront()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::PopFront </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a>&#160;</td>
+          <td class="paramname"><em>PopCount</em> = <code>1</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Pop the given number of elements (default: 1) from the front pointer of the RingBuffer. </p>
+<p >Invalid to call with a number of elements greater than the current number of elements in the RingBuffer. </p>
+
+</div>
+</div>
+<a id="a031e34e20a32b7940da154f3524a5833" name="a031e34e20a32b7940da154f3524a5833"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a031e34e20a32b7940da154f3524a5833">&#9670;&#160;</a></span>PopFrontNoCheck()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::PopFrontNoCheck </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a>&#160;</td>
+          <td class="paramname"><em>PopCount</em> = <code>1</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Unsafely pop the given number of arguments (default: 1) from the front pointer of the RingBuffer. </p>
+<p >Invalid to call (and does not warn) with a number of elements greater than the current number of elements in the RingBuffer. </p>
+
+</div>
+</div>
+<a id="a9e60249218c9477a26259f21712253d8" name="a9e60249218c9477a26259f21712253d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e60249218c9477a26259f21712253d8">&#9670;&#160;</a></span>PopNoCheck()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::PopNoCheck </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a>&#160;</td>
+          <td class="paramname"><em>PopCount</em> = <code>1</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Pop the given number of elements (default: 1) from the back pointer of the RingBuffer. </p>
+<p >Invalid to call (and does not warn) with a number of elements greater than the current number of elements in the RingBuffer. </p>
+
+</div>
+</div>
+<a id="ac6558e13172088ce88821c0e98f3e969" name="ac6558e13172088ce88821c0e98f3e969"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6558e13172088ce88821c0e98f3e969">&#9670;&#160;</a></span>Remove()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a> <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::Remove </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/d46/classTRingBuffer.html#a4f07da8fae2610d2caa78c8fe2ebe517">ElementType</a> &amp;&#160;</td>
+          <td class="paramname"><em>Item</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes as many instances of Item as there are in the array, maintaining order but not indices. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Item</td><td>Item to remove from array. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Number of removed elements. </dd></dl>
+
+</div>
+</div>
+<a id="a13c7384936310fe15b4b3232a875ec7f" name="a13c7384936310fe15b4b3232a875ec7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13c7384936310fe15b4b3232a875ec7f">&#9670;&#160;</a></span>RemoveAll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<div class="memtemplate">
+template&lt;typename PredicateType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d46/classTRingBuffer.html#ab42b1cc613bbc5d4331832aa0f740853">SizeType</a> <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::RemoveAll </td>
+          <td>(</td>
+          <td class="paramtype">PredicateType&#160;</td>
+          <td class="paramname"><em>Predicate</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes as many instances of Item as there are in the array, maintaining order but not indices. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Item</td><td>Item to remove from array. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Number of removed elements. </dd></dl>
+
+</div>
+</div>
+<a id="adf0b3e11b11d503a9d8027bfc6cc1abe" name="adf0b3e11b11d503a9d8027bfc6cc1abe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf0b3e11b11d503a9d8027bfc6cc1abe">&#9670;&#160;</a></span>RemoveAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::RemoveAt </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove the value at the given index from the RingBuffer, and shift values ahead or behind it into its location to fill the hole. </p>
+<p >It is valid to call with Index outside of the range of the array; does nothing in that case. </p>
+
+</div>
+</div>
+<a id="a70bbe334b8c3853eaad03e511e408580" name="a70bbe334b8c3853eaad03e511e408580"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70bbe334b8c3853eaad03e511e408580">&#9670;&#160;</a></span>ShiftIndexToBack()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::ShiftIndexToBack </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Move the value at the given index into the back pointer of the RingBuffer, and shift all elements behind of it up by one to make room for it. </p>
+<p >Invalid to call with an index less than 0 or greater than or equal to the number of elements in the RingBuffer. </p>
+
+</div>
+</div>
+<a id="a8c314f69b9645f12345c3b48899e756b" name="a8c314f69b9645f12345c3b48899e756b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c314f69b9645f12345c3b48899e756b">&#9670;&#160;</a></span>ShiftIndexToFront()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename AllocatorT  = FDefaultAllocator&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d46/classTRingBuffer.html">TRingBuffer</a>&lt; T, AllocatorT &gt;::ShiftIndexToFront </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d46/classTRingBuffer.html#a99f7eb1a4f5beca7cfd63ea80db72240">IndexType</a>&#160;</td>
+          <td class="paramname"><em>Index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Move the value at the given index into the front pointer of the RingBuffer, and shift all elements ahead of it down by one to make room for it. </p>
+<p >Invalid to call with a negative index or index greater than the number of elements in the RingBuffer. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>RingBuffer.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

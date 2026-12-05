@@ -1,0 +1,651 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: UE::MovieScene::IPropertyComponentHandler结构体 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="../../da/d75/namespaceUE.html">UE</a></li><li class="navelem"><b>MovieScene</b></li><li class="navelem"><a class="el" href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html">IPropertyComponentHandler</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d4/da9/structUE_1_1MovieScene_1_1IPropertyComponentHandler-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">UE::MovieScene::IPropertyComponentHandler结构体 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for a property type handler that is able to interact with properties in sequencer  
+ <a href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#details">更多...</a></p>
+
+<p><code>#include &lt;IMovieScenePropertyComponentHandler.h&gt;</code></p>
+
+<p>被 UE::MovieScene::TPropertyComponentHandlerImpl&lt; TIntegerSequence&lt; int, Indices... &gt;, PropertyType, OperationalType, CompositeTypes... &gt; 继承.</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ad253fafac634ef2e3cbef5094db99b90"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#ad253fafac634ef2e3cbef5094db99b90">DispatchCacheInitialValueTasks</a> (const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;Definition, FSystemTaskPrerequisites &amp;InPrerequisites, FSystemSubsequentTasks &amp;Subsequents, UMovieSceneEntitySystemLinker *Linker)=0</td></tr>
+<tr class="memdesc:ad253fafac634ef2e3cbef5094db99b90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch tasks that cache an initial unblended value for any entities that have the NeedsLink tag  <a href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#ad253fafac634ef2e3cbef5094db99b90">更多...</a><br /></td></tr>
+<tr class="separator:ad253fafac634ef2e3cbef5094db99b90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad123ddc264b07209bf6aa6891db0dbd"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#aad123ddc264b07209bf6aa6891db0dbd">DispatchCachePreAnimatedTasks</a> (const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;Definition, FSystemTaskPrerequisites &amp;InPrerequisites, FSystemSubsequentTasks &amp;Subsequents, UMovieSceneEntitySystemLinker *Linker)=0</td></tr>
+<tr class="memdesc:aad123ddc264b07209bf6aa6891db0dbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch tasks that cache a pre-animated value for any entities that have the CachePreAnimatedState tag  <a href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#aad123ddc264b07209bf6aa6891db0dbd">更多...</a><br /></td></tr>
+<tr class="separator:aad123ddc264b07209bf6aa6891db0dbd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf1328ce5e73cd9bbb941333053abb7c"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#aaf1328ce5e73cd9bbb941333053abb7c">DispatchRestorePreAnimatedStateTasks</a> (const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;Definition, FSystemTaskPrerequisites &amp;InPrerequisites, FSystemSubsequentTasks &amp;Subsequents, UMovieSceneEntitySystemLinker *Linker)=0</td></tr>
+<tr class="memdesc:aaf1328ce5e73cd9bbb941333053abb7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch tasks that restore a pre-animated value for any entities that have the NeedsUnlink tag  <a href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#aaf1328ce5e73cd9bbb941333053abb7c">更多...</a><br /></td></tr>
+<tr class="separator:aaf1328ce5e73cd9bbb941333053abb7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1b87bcd040dacf41d3083d0d077ff35"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#aa1b87bcd040dacf41d3083d0d077ff35">DispatchSetterTasks</a> (const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;Definition, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../d5/db0/structUE_1_1MovieScene_1_1FPropertyCompositeDefinition.html">FPropertyCompositeDefinition</a> &gt; Composites, const <a class="el" href="../../d0/d28/structUE_1_1MovieScene_1_1FPropertyStats.html">FPropertyStats</a> &amp;Stats, FSystemTaskPrerequisites &amp;InPrerequisites, FSystemSubsequentTasks &amp;Subsequents, UMovieSceneEntitySystemLinker *Linker)=0</td></tr>
+<tr class="memdesc:aa1b87bcd040dacf41d3083d0d077ff35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch tasks that apply any entity that matches this property type to their final values  <a href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#aa1b87bcd040dacf41d3083d0d077ff35">更多...</a><br /></td></tr>
+<tr class="separator:aa1b87bcd040dacf41d3083d0d077ff35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93ff8ea24c28931672d17b51173969be"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#a93ff8ea24c28931672d17b51173969be">RecomposeBlendChannel</a> (const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;Definition, const <a class="el" href="../../d5/db0/structUE_1_1MovieScene_1_1FPropertyCompositeDefinition.html">FPropertyCompositeDefinition</a> &amp;Composite, const FFloatDecompositionParams &amp;Params, <a class="el" href="../../d6/d5d/classUMovieSceneBlenderSystem.html">UMovieSceneBlenderSystem</a> *Blender, float InCurrentValue, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; float &gt; OutResults)=0</td></tr>
+<tr class="memdesc:a93ff8ea24c28931672d17b51173969be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run a recomposition using the specified params and values.  <a href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#a93ff8ea24c28931672d17b51173969be">更多...</a><br /></td></tr>
+<tr class="separator:a93ff8ea24c28931672d17b51173969be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a892d494a9c470d717615a74bf26bb709"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#a892d494a9c470d717615a74bf26bb709">RecomposeBlendFinal</a> (const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;Definition, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../d5/db0/structUE_1_1MovieScene_1_1FPropertyCompositeDefinition.html">FPropertyCompositeDefinition</a> &gt; Composites, const FFloatDecompositionParams &amp;Params, <a class="el" href="../../d6/d5d/classUMovieSceneBlenderSystem.html">UMovieSceneBlenderSystem</a> *Blender, <a class="el" href="../../d4/dd8/structUE_1_1MovieScene_1_1FConstPropertyComponentView.html">FConstPropertyComponentView</a> InCurrentValue, <a class="el" href="../../d7/d33/structUE_1_1MovieScene_1_1FPropertyComponentArrayView.html">FPropertyComponentArrayView</a> OutResult)=0</td></tr>
+<tr class="memdesc:a892d494a9c470d717615a74bf26bb709"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run a recomposition using the specified params and values.  <a href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#a892d494a9c470d717615a74bf26bb709">更多...</a><br /></td></tr>
+<tr class="separator:a892d494a9c470d717615a74bf26bb709"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a01d40500440fe21feb48e0b552894d08"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#a01d40500440fe21feb48e0b552894d08">RecomposeBlendOperational</a> (const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;Definition, <a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../d5/db0/structUE_1_1MovieScene_1_1FPropertyCompositeDefinition.html">FPropertyCompositeDefinition</a> &gt; Composites, const FFloatDecompositionParams &amp;Params, <a class="el" href="../../d6/d5d/classUMovieSceneBlenderSystem.html">UMovieSceneBlenderSystem</a> *Blender, <a class="el" href="../../d4/dd8/structUE_1_1MovieScene_1_1FConstPropertyComponentView.html">FConstPropertyComponentView</a> InCurrentValue, <a class="el" href="../../d7/d33/structUE_1_1MovieScene_1_1FPropertyComponentArrayView.html">FPropertyComponentArrayView</a> OutResult)=0</td></tr>
+<tr class="memdesc:a01d40500440fe21feb48e0b552894d08"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run a recomposition using the specified params and values.  <a href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#a01d40500440fe21feb48e0b552894d08">更多...</a><br /></td></tr>
+<tr class="separator:a01d40500440fe21feb48e0b552894d08"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9b0f3634288c58356549f39b6330c77"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#ac9b0f3634288c58356549f39b6330c77">SaveGlobalPreAnimatedState</a> (const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;Definition, UMovieSceneEntitySystemLinker *Linker)=0</td></tr>
+<tr class="memdesc:ac9b0f3634288c58356549f39b6330c77"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch tasks that apply any entity that matches this property type to their final values  <a href="../../d3/d9a/structUE_1_1MovieScene_1_1IPropertyComponentHandler.html#ac9b0f3634288c58356549f39b6330c77">更多...</a><br /></td></tr>
+<tr class="separator:ac9b0f3634288c58356549f39b6330c77"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for a property type handler that is able to interact with properties in sequencer </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="ad253fafac634ef2e3cbef5094db99b90" name="ad253fafac634ef2e3cbef5094db99b90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad253fafac634ef2e3cbef5094db99b90">&#9670;&#160;</a></span>DispatchCacheInitialValueTasks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UE::MovieScene::IPropertyComponentHandler::DispatchCacheInitialValueTasks </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;&#160;</td>
+          <td class="paramname"><em>Definition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FSystemTaskPrerequisites &amp;&#160;</td>
+          <td class="paramname"><em>InPrerequisites</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FSystemSubsequentTasks &amp;&#160;</td>
+          <td class="paramname"><em>Subsequents</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UMovieSceneEntitySystemLinker *&#160;</td>
+          <td class="paramname"><em>Linker</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Dispatch tasks that cache an initial unblended value for any entities that have the NeedsLink tag </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Definition</td><td>The property definition this handler was registered for </td></tr>
+    <tr><td class="paramname">InPrerequisites</td><td>Task prerequisites for any entity system tasks that are dispatched </td></tr>
+    <tr><td class="paramname">Subsequents</td><td>Subsequents to add any dispatched tasks to </td></tr>
+    <tr><td class="paramname">Linker</td><td>The linker that owns the entity manager to dispatch tasks for </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aad123ddc264b07209bf6aa6891db0dbd" name="aad123ddc264b07209bf6aa6891db0dbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad123ddc264b07209bf6aa6891db0dbd">&#9670;&#160;</a></span>DispatchCachePreAnimatedTasks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UE::MovieScene::IPropertyComponentHandler::DispatchCachePreAnimatedTasks </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;&#160;</td>
+          <td class="paramname"><em>Definition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FSystemTaskPrerequisites &amp;&#160;</td>
+          <td class="paramname"><em>InPrerequisites</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FSystemSubsequentTasks &amp;&#160;</td>
+          <td class="paramname"><em>Subsequents</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UMovieSceneEntitySystemLinker *&#160;</td>
+          <td class="paramname"><em>Linker</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Dispatch tasks that cache a pre-animated value for any entities that have the CachePreAnimatedState tag </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Definition</td><td>The property definition this handler was registered for </td></tr>
+    <tr><td class="paramname">InPrerequisites</td><td>Task prerequisites for any entity system tasks that are dispatched </td></tr>
+    <tr><td class="paramname">Subsequents</td><td>Subsequents to add any dispatched tasks to </td></tr>
+    <tr><td class="paramname">Linker</td><td>The linker that owns the entity manager to dispatch tasks for </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aaf1328ce5e73cd9bbb941333053abb7c" name="aaf1328ce5e73cd9bbb941333053abb7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf1328ce5e73cd9bbb941333053abb7c">&#9670;&#160;</a></span>DispatchRestorePreAnimatedStateTasks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UE::MovieScene::IPropertyComponentHandler::DispatchRestorePreAnimatedStateTasks </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;&#160;</td>
+          <td class="paramname"><em>Definition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FSystemTaskPrerequisites &amp;&#160;</td>
+          <td class="paramname"><em>InPrerequisites</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FSystemSubsequentTasks &amp;&#160;</td>
+          <td class="paramname"><em>Subsequents</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UMovieSceneEntitySystemLinker *&#160;</td>
+          <td class="paramname"><em>Linker</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Dispatch tasks that restore a pre-animated value for any entities that have the NeedsUnlink tag </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Definition</td><td>The property definition this handler was registered for </td></tr>
+    <tr><td class="paramname">InPrerequisites</td><td>Task prerequisites for any entity system tasks that are dispatched </td></tr>
+    <tr><td class="paramname">Subsequents</td><td>Subsequents to add any dispatched tasks to </td></tr>
+    <tr><td class="paramname">Linker</td><td>The linker that owns the entity manager to dispatch tasks for </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa1b87bcd040dacf41d3083d0d077ff35" name="aa1b87bcd040dacf41d3083d0d077ff35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1b87bcd040dacf41d3083d0d077ff35">&#9670;&#160;</a></span>DispatchSetterTasks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UE::MovieScene::IPropertyComponentHandler::DispatchSetterTasks </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;&#160;</td>
+          <td class="paramname"><em>Definition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../d5/db0/structUE_1_1MovieScene_1_1FPropertyCompositeDefinition.html">FPropertyCompositeDefinition</a> &gt;&#160;</td>
+          <td class="paramname"><em>Composites</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d28/structUE_1_1MovieScene_1_1FPropertyStats.html">FPropertyStats</a> &amp;&#160;</td>
+          <td class="paramname"><em>Stats</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FSystemTaskPrerequisites &amp;&#160;</td>
+          <td class="paramname"><em>InPrerequisites</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FSystemSubsequentTasks &amp;&#160;</td>
+          <td class="paramname"><em>Subsequents</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UMovieSceneEntitySystemLinker *&#160;</td>
+          <td class="paramname"><em>Linker</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Dispatch tasks that apply any entity that matches this property type to their final values </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Definition</td><td>The property definition this handler was registered for </td></tr>
+    <tr><td class="paramname">Composites</td><td>The composite channels that this property type comprises </td></tr>
+    <tr><td class="paramname">Stats</td><td>Stats pertaining to the entities that currently exist in the entity manager </td></tr>
+    <tr><td class="paramname">InPrerequisites</td><td>Task prerequisites for any entity system tasks that are dispatched </td></tr>
+    <tr><td class="paramname">Subsequents</td><td>Subsequents to add any dispatched tasks to </td></tr>
+    <tr><td class="paramname">Linker</td><td>The linker that owns the entity manager to dispatch tasks for </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a93ff8ea24c28931672d17b51173969be" name="a93ff8ea24c28931672d17b51173969be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93ff8ea24c28931672d17b51173969be">&#9670;&#160;</a></span>RecomposeBlendChannel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UE::MovieScene::IPropertyComponentHandler::RecomposeBlendChannel </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;&#160;</td>
+          <td class="paramname"><em>Definition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d5/db0/structUE_1_1MovieScene_1_1FPropertyCompositeDefinition.html">FPropertyCompositeDefinition</a> &amp;&#160;</td>
+          <td class="paramname"><em>Composite</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FFloatDecompositionParams &amp;&#160;</td>
+          <td class="paramname"><em>Params</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d6/d5d/classUMovieSceneBlenderSystem.html">UMovieSceneBlenderSystem</a> *&#160;</td>
+          <td class="paramname"><em>Blender</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>InCurrentValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; float &gt;&#160;</td>
+          <td class="paramname"><em>OutResults</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Run a recomposition using the specified params and values. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Definition</td><td>The property definition this handler was registered for </td></tr>
+    <tr><td class="paramname">Composite</td><td>The composite channel of the property type that we want to decompose </td></tr>
+    <tr><td class="paramname">Params</td><td>The decomposition parameters </td></tr>
+    <tr><td class="paramname">Blender</td><td>The blender system to recompose from </td></tr>
+    <tr><td class="paramname">InCurrentValue</td><td>The current value (of type OperationalType) to recompose using. For instance, if a property comprises 3 additive values (a:1, b:2, c:3), and we recompose 'a' with an InCurrentValue of 10, the result for 'a' would be 5. </td></tr>
+    <tr><td class="paramname">OutResults</td><td>The result to receieve recomposed values, one for every entitiy in Params.Query.Entities. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a892d494a9c470d717615a74bf26bb709" name="a892d494a9c470d717615a74bf26bb709"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a892d494a9c470d717615a74bf26bb709">&#9670;&#160;</a></span>RecomposeBlendFinal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UE::MovieScene::IPropertyComponentHandler::RecomposeBlendFinal </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;&#160;</td>
+          <td class="paramname"><em>Definition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../d5/db0/structUE_1_1MovieScene_1_1FPropertyCompositeDefinition.html">FPropertyCompositeDefinition</a> &gt;&#160;</td>
+          <td class="paramname"><em>Composites</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FFloatDecompositionParams &amp;&#160;</td>
+          <td class="paramname"><em>Params</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d6/d5d/classUMovieSceneBlenderSystem.html">UMovieSceneBlenderSystem</a> *&#160;</td>
+          <td class="paramname"><em>Blender</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/dd8/structUE_1_1MovieScene_1_1FConstPropertyComponentView.html">FConstPropertyComponentView</a>&#160;</td>
+          <td class="paramname"><em>InCurrentValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d7/d33/structUE_1_1MovieScene_1_1FPropertyComponentArrayView.html">FPropertyComponentArrayView</a>&#160;</td>
+          <td class="paramname"><em>OutResult</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Run a recomposition using the specified params and values. </p>
+<p >The current value and result views must be of type PropertyType</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Definition</td><td>The property definition this handler was registered for </td></tr>
+    <tr><td class="paramname">Composites</td><td>The composite channels that this property type comprises </td></tr>
+    <tr><td class="paramname">Params</td><td>The decomposition parameters </td></tr>
+    <tr><td class="paramname">Blender</td><td>The blender system to recompose from </td></tr>
+    <tr><td class="paramname">InCurrentValue</td><td>The current value (of type PropertyType) to recompose using. For instance, if a property comprises 3 additive values (a:1, b:2, c:3), and we recompose 'a' with an InCurrentValue of 10, the result for 'a' would be 5. </td></tr>
+    <tr><td class="paramname">OutResult</td><td>The result to receieve recomposed values, one for every entitiy in Params.Query.Entities. Must be of type PropertyType. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a01d40500440fe21feb48e0b552894d08" name="a01d40500440fe21feb48e0b552894d08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01d40500440fe21feb48e0b552894d08">&#9670;&#160;</a></span>RecomposeBlendOperational()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UE::MovieScene::IPropertyComponentHandler::RecomposeBlendOperational </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;&#160;</td>
+          <td class="paramname"><em>Definition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../db/d13/classTArrayView.html">TArrayView</a>&lt; const <a class="el" href="../../d5/db0/structUE_1_1MovieScene_1_1FPropertyCompositeDefinition.html">FPropertyCompositeDefinition</a> &gt;&#160;</td>
+          <td class="paramname"><em>Composites</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FFloatDecompositionParams &amp;&#160;</td>
+          <td class="paramname"><em>Params</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d6/d5d/classUMovieSceneBlenderSystem.html">UMovieSceneBlenderSystem</a> *&#160;</td>
+          <td class="paramname"><em>Blender</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/dd8/structUE_1_1MovieScene_1_1FConstPropertyComponentView.html">FConstPropertyComponentView</a>&#160;</td>
+          <td class="paramname"><em>InCurrentValue</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d7/d33/structUE_1_1MovieScene_1_1FPropertyComponentArrayView.html">FPropertyComponentArrayView</a>&#160;</td>
+          <td class="paramname"><em>OutResult</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Run a recomposition using the specified params and values. </p>
+<p >The current value and result views must be of type OperationalType</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Definition</td><td>The property definition this handler was registered for </td></tr>
+    <tr><td class="paramname">Composites</td><td>The composite channels that this property type comprises </td></tr>
+    <tr><td class="paramname">Params</td><td>The decomposition parameters </td></tr>
+    <tr><td class="paramname">Blender</td><td>The blender system to recompose from </td></tr>
+    <tr><td class="paramname">InCurrentValue</td><td>The current value (of type OperationalType) to recompose using. For instance, if a property comprises 3 additive values (a:1, b:2, c:3), and we recompose 'a' with an InCurrentValue of 10, the result for 'a' would be 5. </td></tr>
+    <tr><td class="paramname">OutResult</td><td>The result to receieve recomposed values, one for every entitiy in Params.Query.Entities. Must be of type OperationalType. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ac9b0f3634288c58356549f39b6330c77" name="ac9b0f3634288c58356549f39b6330c77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9b0f3634288c58356549f39b6330c77">&#9670;&#160;</a></span>SaveGlobalPreAnimatedState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UE::MovieScene::IPropertyComponentHandler::SaveGlobalPreAnimatedState </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/dbf/structUE_1_1MovieScene_1_1FPropertyDefinition.html">FPropertyDefinition</a> &amp;&#160;</td>
+          <td class="paramname"><em>Definition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UMovieSceneEntitySystemLinker *&#160;</td>
+          <td class="paramname"><em>Linker</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Dispatch tasks that apply any entity that matches this property type to their final values </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Definition</td><td>The property definition this handler was registered for </td></tr>
+    <tr><td class="paramname">Linker</td><td>The linker that owns the entity manager to dispatch tasks for </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该结构体的文档由以下文件生成:<ul>
+<li>IMovieScenePropertyComponentHandler.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

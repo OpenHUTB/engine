@@ -1,0 +1,1022 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FArchiveProxy类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="../../d2/ded/classFArchiveProxy-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FArchiveProxy类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Base class for archive proxies.  
+ <a href="../../d7/db8/classFArchiveProxy.html#details">更多...</a></p>
+
+<p><code>#include &lt;ArchiveProxy.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FArchiveProxy 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../d7/db8/classFArchiveProxy.png" usemap="#FArchiveProxy_map" alt=""/>
+  <map id="FArchiveProxy_map" name="FArchiveProxy_map">
+<area href="../../d0/df8/classFArchive.html" title="Base class for archives that can be used for loading, saving, and garbage collecting in a byte order ..." alt="FArchive" shape="rect" coords="248,0,486,24"/>
+<area href="../../dd/dfe/structFNameAsStringProxyArchive.html" title="Implements a proxy archive that serializes FNames as string data." alt="FNameAsStringProxyArchive" shape="rect" coords="0,112,238,136"/>
+<area href="../../d5/d2a/classFPropertyProxyArchive.html" title="Simple proxy archive for serializing references to FFields from Bytecode" alt="FPropertyProxyArchive" shape="rect" coords="248,112,486,136"/>
+<area href="../../db/d78/classFShaderSaveArchive.html" title="Archive used when saving shaders, which generates data used to detect serialization mismatches on loa..." alt="FShaderSaveArchive" shape="rect" coords="496,112,734,136"/>
+<area href="../../d7/dc9/structFObjectAndNameAsStringProxyArchive.html" title="Implements a proxy archive that serializes UObjects and FNames as string data." alt="FObjectAndNameAsStringProxyArchive" shape="rect" coords="0,168,238,192"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a5434b8abde60f95f712900289a9992fa"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#a5434b8abde60f95f712900289a9992fa">AttachBulkData</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Owner, <a class="el" href="../../dd/d1b/structFUntypedBulkData.html">FUntypedBulkData</a> *BulkData) override</td></tr>
+<tr class="memdesc:a5434b8abde60f95f712900289a9992fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attaches/ associates the passed in bulk data object with the linker.  <a href="../../d7/db8/classFArchiveProxy.html#a5434b8abde60f95f712900289a9992fa">更多...</a><br /></td></tr>
+<tr class="separator:a5434b8abde60f95f712900289a9992fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a6cabe0f1113fd20145c4b45840b82b"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#a3a6cabe0f1113fd20145c4b45840b82b">AttachExternalReadDependency</a> (<a class="el" href="../../dd/dde/classTFunction.html">FExternalReadCallback</a> &amp;ReadCallback) override</td></tr>
+<tr class="memdesc:a3a6cabe0f1113fd20145c4b45840b82b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds external read dependency  <a href="../../d7/db8/classFArchiveProxy.html#a3a6cabe0f1113fd20145c4b45840b82b">更多...</a><br /></td></tr>
+<tr class="separator:a3a6cabe0f1113fd20145c4b45840b82b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a970aa88911bcb428516f50b54159139d"><td class="memItemLeft" align="right" valign="top"><a id="a970aa88911bcb428516f50b54159139d" name="a970aa88911bcb428516f50b54159139d"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>Close</b> () override</td></tr>
+<tr class="memdesc:a970aa88911bcb428516f50b54159139d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempts to close and finalize any handles used for backing data storage, returns true if it succeeded. <br /></td></tr>
+<tr class="separator:a970aa88911bcb428516f50b54159139d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac56d7a66dc94f655a9435f2558a88e5f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#ac56d7a66dc94f655a9435f2558a88e5f">DetachBulkData</a> (<a class="el" href="../../dd/d1b/structFUntypedBulkData.html">FUntypedBulkData</a> *BulkData, bool bEnsureBulkDataIsLoaded) override</td></tr>
+<tr class="memdesc:ac56d7a66dc94f655a9435f2558a88e5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detaches the passed in bulk data object from the linker.  <a href="../../d7/db8/classFArchiveProxy.html#ac56d7a66dc94f655a9435f2558a88e5f">更多...</a><br /></td></tr>
+<tr class="separator:ac56d7a66dc94f655a9435f2558a88e5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61f22815523d470d6c3de83e43e864eb"><td class="memItemLeft" align="right" valign="top">CORE_API&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#a61f22815523d470d6c3de83e43e864eb">FArchiveProxy</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;InInnerArchive)</td></tr>
+<tr class="memdesc:a61f22815523d470d6c3de83e43e864eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates and initializes a new instance of the archive proxy.  <a href="../../d7/db8/classFArchiveProxy.html#a61f22815523d470d6c3de83e43e864eb">更多...</a><br /></td></tr>
+<tr class="separator:a61f22815523d470d6c3de83e43e864eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2cc7168fa2c14879f0a63b404f6cb713"><td class="memItemLeft" align="right" valign="top"><a id="a2cc7168fa2c14879f0a63b404f6cb713" name="a2cc7168fa2c14879f0a63b404f6cb713"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Flush</b> () override</td></tr>
+<tr class="memdesc:a2cc7168fa2c14879f0a63b404f6cb713"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempts to finish writing any buffered data to disk/permanent storage. <br /></td></tr>
+<tr class="separator:a2cc7168fa2c14879f0a63b404f6cb713"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac7c31c7d83d34b93e0e9359c8c692089"><td class="memItemLeft" align="right" valign="top"><a id="ac7c31c7d83d34b93e0e9359c8c692089" name="ac7c31c7d83d34b93e0e9359c8c692089"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>FlushCache</b> () override</td></tr>
+<tr class="memdesc:ac7c31c7d83d34b93e0e9359c8c692089"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flushes cache and frees internal data. <br /></td></tr>
+<tr class="separator:ac7c31c7d83d34b93e0e9359c8c692089"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a07168fcbe50a1d3888c702e9a6f42f78"><td class="memItemLeft" align="right" valign="top"><a id="a07168fcbe50a1d3888c702e9a6f42f78" name="a07168fcbe50a1d3888c702e9a6f42f78"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ForceBlueprintFinalization</b> () override</td></tr>
+<tr class="memdesc:a07168fcbe50a1d3888c702e9a6f42f78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inform the archive that a blueprint would like to force finalization, normally this is triggered by CDO load, but if there's no CDO we force finalization. <br /></td></tr>
+<tr class="separator:a07168fcbe50a1d3888c702e9a6f42f78"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad19d1c23264958e487eb8b6d7565b807"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#ad19d1c23264958e487eb8b6d7565b807">GetCacheableArchive</a> () override</td></tr>
+<tr class="memdesc:ad19d1c23264958e487eb8b6d7565b807"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a pointer to an archive that represents the same data that the current archive covers, but that can be cached and reused later In the case of standard archives, this function will just return a pointer to itself.  <a href="../../d7/db8/classFArchiveProxy.html#ad19d1c23264958e487eb8b6d7565b807">更多...</a><br /></td></tr>
+<tr class="separator:ad19d1c23264958e487eb8b6d7565b807"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ef28b1f4d509cab9f9261dab7aae135"><td class="memItemLeft" align="right" valign="top">virtual FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#a0ef28b1f4d509cab9f9261dab7aae135">IsProxyOf</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> *InOther) const</td></tr>
+<tr class="memdesc:a0ef28b1f4d509cab9f9261dab7aae135"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determine if the given archive is a valid "child" of this archive.  <a href="../../d7/db8/classFArchiveProxy.html#a0ef28b1f4d509cab9f9261dab7aae135">更多...</a><br /></td></tr>
+<tr class="separator:a0ef28b1f4d509cab9f9261dab7aae135"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae1188d6a2155ff419f47d5c10dd3ace4"><td class="memItemLeft" align="right" valign="top"><a id="ae1188d6a2155ff419f47d5c10dd3ace4" name="ae1188d6a2155ff419f47d5c10dd3ace4"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>MarkScriptSerializationEnd</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *Obj) override</td></tr>
+<tr class="memdesc:ae1188d6a2155ff419f47d5c10dd3ace4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an object stops serializing property data using script serialization. <br /></td></tr>
+<tr class="separator:ae1188d6a2155ff419f47d5c10dd3ace4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac156759871a598bef94b94a5eeb42954"><td class="memItemLeft" align="right" valign="top"><a id="ac156759871a598bef94b94a5eeb42954" name="ac156759871a598bef94b94a5eeb42954"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>MarkScriptSerializationStart</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *Obj) override</td></tr>
+<tr class="memdesc:ac156759871a598bef94b94a5eeb42954"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an object begins serializing property data using script serialization. <br /></td></tr>
+<tr class="separator:ac156759871a598bef94b94a5eeb42954"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac362aeeb55e245a3f19098931b9bcf51"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#ac362aeeb55e245a3f19098931b9bcf51">MarkSearchableName</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *TypeObject, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;ValueName) const override</td></tr>
+<tr class="memdesc:ac362aeeb55e245a3f19098931b9bcf51"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to register a reference to a specific name value, of type TypeObject (UEnum or <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> normally).  <a href="../../d7/db8/classFArchiveProxy.html#ac362aeeb55e245a3f19098931b9bcf51">更多...</a><br /></td></tr>
+<tr class="separator:ac362aeeb55e245a3f19098931b9bcf51"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a56af122f2847b232ed75407a9b55ea2d"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#a56af122f2847b232ed75407a9b55ea2d">operator&lt;&lt;</a> (<a class="el" href="../../d5/d7d/classFField.html">FField</a> *&amp;Value) override</td></tr>
+<tr class="memdesc:a56af122f2847b232ed75407a9b55ea2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes a Field value from or into this archive.  <a href="../../d7/db8/classFArchiveProxy.html#a56af122f2847b232ed75407a9b55ea2d">更多...</a><br /></td></tr>
+<tr class="separator:a56af122f2847b232ed75407a9b55ea2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a669dad4fb7e32b5c958a13d1ed013bc1"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#a669dad4fb7e32b5c958a13d1ed013bc1">operator&lt;&lt;</a> (<a class="el" href="../../d2/db5/structFLazyObjectPtr.html">FLazyObjectPtr</a> &amp;Value) override</td></tr>
+<tr class="memdesc:a669dad4fb7e32b5c958a13d1ed013bc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes a lazy object pointer value from or into this archive.  <a href="../../d7/db8/classFArchiveProxy.html#a669dad4fb7e32b5c958a13d1ed013bc1">更多...</a><br /></td></tr>
+<tr class="separator:a669dad4fb7e32b5c958a13d1ed013bc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52677de5171c0714ac71fa8ba04fc897"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#a52677de5171c0714ac71fa8ba04fc897">operator&lt;&lt;</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;Value) override</td></tr>
+<tr class="memdesc:a52677de5171c0714ac71fa8ba04fc897"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes an <a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> value from or into this archive.  <a href="../../d7/db8/classFArchiveProxy.html#a52677de5171c0714ac71fa8ba04fc897">更多...</a><br /></td></tr>
+<tr class="separator:a52677de5171c0714ac71fa8ba04fc897"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b8c49fc1d056b6351c27e8b25331e41"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#a3b8c49fc1d056b6351c27e8b25331e41">operator&lt;&lt;</a> (<a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;Value) override</td></tr>
+<tr class="memdesc:a3b8c49fc1d056b6351c27e8b25331e41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes soft object paths from or into this archive.  <a href="../../d7/db8/classFArchiveProxy.html#a3b8c49fc1d056b6351c27e8b25331e41">更多...</a><br /></td></tr>
+<tr class="separator:a3b8c49fc1d056b6351c27e8b25331e41"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac483ee4226fa3ab46aa0ced4a179e3dc"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#ac483ee4226fa3ab46aa0ced4a179e3dc">operator&lt;&lt;</a> (<a class="el" href="../../dd/db8/structFSoftObjectPtr.html">FSoftObjectPtr</a> &amp;Value) override</td></tr>
+<tr class="memdesc:ac483ee4226fa3ab46aa0ced4a179e3dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes asset pointer from or into this archive.  <a href="../../d7/db8/classFArchiveProxy.html#ac483ee4226fa3ab46aa0ced4a179e3dc">更多...</a><br /></td></tr>
+<tr class="separator:ac483ee4226fa3ab46aa0ced4a179e3dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a446396c6da2ed6e6905846f5c3bdef61"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#a446396c6da2ed6e6905846f5c3bdef61">operator&lt;&lt;</a> (FText &amp;Value) override</td></tr>
+<tr class="memdesc:a446396c6da2ed6e6905846f5c3bdef61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes an FText value from or into an archive.  <a href="../../d7/db8/classFArchiveProxy.html#a446396c6da2ed6e6905846f5c3bdef61">更多...</a><br /></td></tr>
+<tr class="separator:a446396c6da2ed6e6905846f5c3bdef61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a667afe86ab411009f1c0b2432dd6cedd"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#a667afe86ab411009f1c0b2432dd6cedd">operator&lt;&lt;</a> (<a class="el" href="../../d2/dbe/structFWeakObjectPtr.html">FWeakObjectPtr</a> &amp;Value) override</td></tr>
+<tr class="memdesc:a667afe86ab411009f1c0b2432dd6cedd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes <a class="el" href="../../d2/dbe/structFWeakObjectPtr.html" title="FWeakObjectPtr is a weak pointer to a UObject.">FWeakObjectPtr</a> value from or into this archive.  <a href="../../d7/db8/classFArchiveProxy.html#a667afe86ab411009f1c0b2432dd6cedd">更多...</a><br /></td></tr>
+<tr class="separator:a667afe86ab411009f1c0b2432dd6cedd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab65ee3e4e17517bc10c44f4391edc87c"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#ab65ee3e4e17517bc10c44f4391edc87c">operator&lt;&lt;</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *&amp;Value) override</td></tr>
+<tr class="memdesc:ab65ee3e4e17517bc10c44f4391edc87c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes an <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> value from or into this archive.  <a href="../../d7/db8/classFArchiveProxy.html#ab65ee3e4e17517bc10c44f4391edc87c">更多...</a><br /></td></tr>
+<tr class="separator:ab65ee3e4e17517bc10c44f4391edc87c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74a5f3538f67eaf6191c67c5e3618cdd"><td class="memItemLeft" align="right" valign="top"><a id="a74a5f3538f67eaf6191c67c5e3618cdd" name="a74a5f3538f67eaf6191c67c5e3618cdd"></a>
+virtual FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>PopSerializedProperty</b> (class FProperty *InProperty, const bool bIsEditorOnlyProperty)</td></tr>
+<tr class="memdesc:a74a5f3538f67eaf6191c67c5e3618cdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pops editor-only marker from the stack of currently serialized properties <br /></td></tr>
+<tr class="separator:a74a5f3538f67eaf6191c67c5e3618cdd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0315b4841d6728375135607989b3857"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#af0315b4841d6728375135607989b3857">Precache</a> (int64 PrecacheOffset, int64 PrecacheSize) override</td></tr>
+<tr class="memdesc:af0315b4841d6728375135607989b3857"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hint the archive that the region starting at passed in offset and spanning the passed in size is going to be read soon and should be precached.  <a href="../../d7/db8/classFArchiveProxy.html#af0315b4841d6728375135607989b3857">更多...</a><br /></td></tr>
+<tr class="separator:af0315b4841d6728375135607989b3857"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9fb84d258e1acce2310db0670d2f08aa"><td class="memItemLeft" align="right" valign="top"><a id="a9fb84d258e1acce2310db0670d2f08aa" name="a9fb84d258e1acce2310db0670d2f08aa"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Preload</b> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object) override</td></tr>
+<tr class="memdesc:a9fb84d258e1acce2310db0670d2f08aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells the archive to attempt to preload the specified object so data can be loaded out of it. <br /></td></tr>
+<tr class="separator:a9fb84d258e1acce2310db0670d2f08aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e1de42f6d92aee689a47ab5be25e04a"><td class="memItemLeft" align="right" valign="top"><a id="a7e1de42f6d92aee689a47ab5be25e04a" name="a7e1de42f6d92aee689a47ab5be25e04a"></a>
+virtual FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><b>PushSerializedProperty</b> (class FProperty *InProperty, const bool bIsEditorOnlyProperty)</td></tr>
+<tr class="memdesc:a7e1de42f6d92aee689a47ab5be25e04a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pushes editor-only marker to the stack of currently serialized properties <br /></td></tr>
+<tr class="separator:a7e1de42f6d92aee689a47ab5be25e04a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37f2dc4924c4687d6e6605e59be8a430"><td class="memItemLeft" align="right" valign="top"><a id="a37f2dc4924c4687d6e6605e59be8a430" name="a37f2dc4924c4687d6e6605e59be8a430"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Seek</b> (int64 InPos) override</td></tr>
+<tr class="memdesc:a37f2dc4924c4687d6e6605e59be8a430"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempts to set the current offset into backing data storage, this will do nothing if there is no storage. <br /></td></tr>
+<tr class="separator:a37f2dc4924c4687d6e6605e59be8a430"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae864007d6e5466a26d073aeb5ba1418"><td class="memItemLeft" align="right" valign="top"><a id="aae864007d6e5466a26d073aeb5ba1418" name="aae864007d6e5466a26d073aeb5ba1418"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SerializeIntPacked</b> (uint32 &amp;Value) override</td></tr>
+<tr class="memdesc:aae864007d6e5466a26d073aeb5ba1418"><td class="mdescLeft">&#160;</td><td class="mdescRight">Packs int value into bytes of 7 bits with 8th bit for 'more' <br /></td></tr>
+<tr class="separator:aae864007d6e5466a26d073aeb5ba1418"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a96d7dcf95f44bcf4735ed6f3b64a2f46"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/db8/classFArchiveProxy.html#a96d7dcf95f44bcf4735ed6f3b64a2f46">SetCompressionMap</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d6/d39/structFCompressedChunk.html">FCompressedChunk</a> &gt; *CompressedChunks, ECompressionFlags CompressionFlags) override</td></tr>
+<tr class="memdesc:a96d7dcf95f44bcf4735ed6f3b64a2f46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets mapping from offsets/ sizes that are going to be used for seeking and serialization to what is actually stored on disk.  <a href="../../d7/db8/classFArchiveProxy.html#a96d7dcf95f44bcf4735ed6f3b64a2f46">更多...</a><br /></td></tr>
+<tr class="separator:a96d7dcf95f44bcf4735ed6f3b64a2f46"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classFArchive"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classFArchive')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a></td></tr>
+<tr class="memitem:a4ce96dc9ce4c623ad54d1cf71bbeec7b inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a4ce96dc9ce4c623ad54d1cf71bbeec7b">AttachBulkData</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Owner, <a class="el" href="../../dd/d1b/structFUntypedBulkData.html">FUntypedBulkData</a> *BulkData)</td></tr>
+<tr class="memdesc:a4ce96dc9ce4c623ad54d1cf71bbeec7b inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attaches/ associates the passed in bulk data object with the linker.  <a href="../../d0/df8/classFArchive.html#a4ce96dc9ce4c623ad54d1cf71bbeec7b">更多...</a><br /></td></tr>
+<tr class="separator:a4ce96dc9ce4c623ad54d1cf71bbeec7b inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a40d98a559a2b4dd362913817b0e643 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a9a40d98a559a2b4dd362913817b0e643">AttachExternalReadDependency</a> (<a class="el" href="../../dd/dde/classTFunction.html">FExternalReadCallback</a> &amp;ReadCallback)</td></tr>
+<tr class="memdesc:a9a40d98a559a2b4dd362913817b0e643 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds external read dependency  <a href="../../d0/df8/classFArchive.html#a9a40d98a559a2b4dd362913817b0e643">更多...</a><br /></td></tr>
+<tr class="separator:a9a40d98a559a2b4dd362913817b0e643 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a69efa51a88210ef9037fc6d11ddf1acc inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="a69efa51a88210ef9037fc6d11ddf1acc" name="a69efa51a88210ef9037fc6d11ddf1acc"></a>
+FORCEINLINE <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>ByteOrderSerialize</b> (void *V, int32 Length)</td></tr>
+<tr class="memdesc:a69efa51a88210ef9037fc6d11ddf1acc inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serialize data of Length bytes, taking into account byte swapping if needed. <br /></td></tr>
+<tr class="separator:a69efa51a88210ef9037fc6d11ddf1acc inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a672310b655ffabd6f943f0288f727658 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a672310b655ffabd6f943f0288f727658">ByteSwap</a> (void *V, int32 Length)</td></tr>
+<tr class="memdesc:a672310b655ffabd6f943f0288f727658 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used to do byte swapping on small items.  <a href="../../d0/df8/classFArchive.html#a672310b655ffabd6f943f0288f727658">更多...</a><br /></td></tr>
+<tr class="separator:a672310b655ffabd6f943f0288f727658 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab079f5fc46927684a0b3178abe667928 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="ab079f5fc46927684a0b3178abe667928" name="ab079f5fc46927684a0b3178abe667928"></a>
+virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>Close</b> ()</td></tr>
+<tr class="memdesc:ab079f5fc46927684a0b3178abe667928 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempts to close and finalize any handles used for backing data storage, returns true if it succeeded. <br /></td></tr>
+<tr class="separator:ab079f5fc46927684a0b3178abe667928 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c9dcd466e6b242eda1b76328adbf9cd inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a4c9dcd466e6b242eda1b76328adbf9cd">DetachBulkData</a> (<a class="el" href="../../dd/d1b/structFUntypedBulkData.html">FUntypedBulkData</a> *BulkData, bool bEnsureBulkDataIsLoaded)</td></tr>
+<tr class="memdesc:a4c9dcd466e6b242eda1b76328adbf9cd inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detaches the passed in bulk data object from the linker.  <a href="../../d0/df8/classFArchive.html#a4c9dcd466e6b242eda1b76328adbf9cd">更多...</a><br /></td></tr>
+<tr class="separator:a4c9dcd466e6b242eda1b76328adbf9cd inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae212f3628639e59fd6098d61c9e06b93 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="ae212f3628639e59fd6098d61c9e06b93" name="ae212f3628639e59fd6098d61c9e06b93"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Flush</b> ()</td></tr>
+<tr class="memdesc:ae212f3628639e59fd6098d61c9e06b93 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempts to finish writing any buffered data to disk/permanent storage. <br /></td></tr>
+<tr class="separator:ae212f3628639e59fd6098d61c9e06b93 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a82554186be1d076db7d7c8f729015c59 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="a82554186be1d076db7d7c8f729015c59" name="a82554186be1d076db7d7c8f729015c59"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>FlushCache</b> ()</td></tr>
+<tr class="memdesc:a82554186be1d076db7d7c8f729015c59 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flushes cache and frees internal data. <br /></td></tr>
+<tr class="separator:a82554186be1d076db7d7c8f729015c59 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e3df11f7b8e05eb419305395e2a2792 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="a5e3df11f7b8e05eb419305395e2a2792" name="a5e3df11f7b8e05eb419305395e2a2792"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ForceBlueprintFinalization</b> ()</td></tr>
+<tr class="memdesc:a5e3df11f7b8e05eb419305395e2a2792 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inform the archive that a blueprint would like to force finalization, normally this is triggered by CDO load, but if there's no CDO we force finalization. <br /></td></tr>
+<tr class="separator:a5e3df11f7b8e05eb419305395e2a2792 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d611d38acc67d01c5cdac95b27f24d8 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="a4d611d38acc67d01c5cdac95b27f24d8" name="a4d611d38acc67d01c5cdac95b27f24d8"></a>
+FArchiveState &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetArchiveState</b> ()</td></tr>
+<tr class="memdesc:a4d611d38acc67d01c5cdac95b27f24d8 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the low level archive state for this archive. <br /></td></tr>
+<tr class="separator:a4d611d38acc67d01c5cdac95b27f24d8 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae8a6aafb6e85ada746a03083866468bb inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#ae8a6aafb6e85ada746a03083866468bb">GetCacheableArchive</a> ()</td></tr>
+<tr class="memdesc:ae8a6aafb6e85ada746a03083866468bb inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a pointer to an archive that represents the same data that the current archive covers, but that can be cached and reused later In the case of standard archives, this function will just return a pointer to itself.  <a href="../../d0/df8/classFArchive.html#ae8a6aafb6e85ada746a03083866468bb">更多...</a><br /></td></tr>
+<tr class="separator:ae8a6aafb6e85ada746a03083866468bb inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ba9d7efe30e5f683960eb5afb01d9e6 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a0ba9d7efe30e5f683960eb5afb01d9e6">IsProxyOf</a> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> *InOther) const</td></tr>
+<tr class="memdesc:a0ba9d7efe30e5f683960eb5afb01d9e6 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determine if the given archive is a valid "child" of this archive.  <a href="../../d0/df8/classFArchive.html#a0ba9d7efe30e5f683960eb5afb01d9e6">更多...</a><br /></td></tr>
+<tr class="separator:a0ba9d7efe30e5f683960eb5afb01d9e6 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b3e03868d1827119d9154991c0bf327 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="a3b3e03868d1827119d9154991c0bf327" name="a3b3e03868d1827119d9154991c0bf327"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>MarkScriptSerializationEnd</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *Obj)</td></tr>
+<tr class="memdesc:a3b3e03868d1827119d9154991c0bf327 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an object stops serializing property data using script serialization. <br /></td></tr>
+<tr class="separator:a3b3e03868d1827119d9154991c0bf327 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a663133c5d80e47bcef0250be1ce08c18 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="a663133c5d80e47bcef0250be1ce08c18" name="a663133c5d80e47bcef0250be1ce08c18"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>MarkScriptSerializationStart</b> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *Obj)</td></tr>
+<tr class="memdesc:a663133c5d80e47bcef0250be1ce08c18 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an object begins serializing property data using script serialization. <br /></td></tr>
+<tr class="separator:a663133c5d80e47bcef0250be1ce08c18 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa2432f567c492ef5c57913821275b16 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#aaa2432f567c492ef5c57913821275b16">MarkSearchableName</a> (const <a class="el" href="../../df/def/classUObject.html">UObject</a> *TypeObject, const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;ValueName) const</td></tr>
+<tr class="memdesc:aaa2432f567c492ef5c57913821275b16 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called to register a reference to a specific name value, of type TypeObject (UEnum or <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> normally).  <a href="../../d0/df8/classFArchive.html#aaa2432f567c492ef5c57913821275b16">更多...</a><br /></td></tr>
+<tr class="separator:aaa2432f567c492ef5c57913821275b16 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10b1351f9aed1de7cb7692c6f1173d64 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a10b1351f9aed1de7cb7692c6f1173d64">operator&lt;&lt;</a> (<a class="el" href="../../d5/d7d/classFField.html">FField</a> *&amp;Value)</td></tr>
+<tr class="memdesc:a10b1351f9aed1de7cb7692c6f1173d64 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes a Field value from or into this archive.  <a href="../../d0/df8/classFArchive.html#a10b1351f9aed1de7cb7692c6f1173d64">更多...</a><br /></td></tr>
+<tr class="separator:a10b1351f9aed1de7cb7692c6f1173d64 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acba64381023c7cc8cbfb548465e0944c inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#acba64381023c7cc8cbfb548465e0944c">operator&lt;&lt;</a> (<a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;Value)</td></tr>
+<tr class="memdesc:acba64381023c7cc8cbfb548465e0944c inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes an <a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> value from or into this archive.  <a href="../../d0/df8/classFArchive.html#acba64381023c7cc8cbfb548465e0944c">更多...</a><br /></td></tr>
+<tr class="separator:acba64381023c7cc8cbfb548465e0944c inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af002754d7d86465f8a95e4869c2d3436 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#af002754d7d86465f8a95e4869c2d3436">operator&lt;&lt;</a> (FText &amp;Value)</td></tr>
+<tr class="memdesc:af002754d7d86465f8a95e4869c2d3436 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes an FText value from or into an archive.  <a href="../../d0/df8/classFArchive.html#af002754d7d86465f8a95e4869c2d3436">更多...</a><br /></td></tr>
+<tr class="separator:af002754d7d86465f8a95e4869c2d3436 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0380ea3c60bf4def24d48d04508d5810 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a0380ea3c60bf4def24d48d04508d5810">operator&lt;&lt;</a> (struct <a class="el" href="../../d2/db5/structFLazyObjectPtr.html">FLazyObjectPtr</a> &amp;Value)</td></tr>
+<tr class="memdesc:a0380ea3c60bf4def24d48d04508d5810 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes a lazy object pointer value from or into this archive.  <a href="../../d0/df8/classFArchive.html#a0380ea3c60bf4def24d48d04508d5810">更多...</a><br /></td></tr>
+<tr class="separator:a0380ea3c60bf4def24d48d04508d5810 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1cf922c6f8662c76a36df9a9cdc800e9 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a1cf922c6f8662c76a36df9a9cdc800e9">operator&lt;&lt;</a> (struct <a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;Value)</td></tr>
+<tr class="memdesc:a1cf922c6f8662c76a36df9a9cdc800e9 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes soft object paths from or into this archive.  <a href="../../d0/df8/classFArchive.html#a1cf922c6f8662c76a36df9a9cdc800e9">更多...</a><br /></td></tr>
+<tr class="separator:a1cf922c6f8662c76a36df9a9cdc800e9 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aefbfbbab5c44a6ea40045ca4b10cddcc inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#aefbfbbab5c44a6ea40045ca4b10cddcc">operator&lt;&lt;</a> (struct <a class="el" href="../../dd/db8/structFSoftObjectPtr.html">FSoftObjectPtr</a> &amp;Value)</td></tr>
+<tr class="memdesc:aefbfbbab5c44a6ea40045ca4b10cddcc inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes asset pointer from or into this archive.  <a href="../../d0/df8/classFArchive.html#aefbfbbab5c44a6ea40045ca4b10cddcc">更多...</a><br /></td></tr>
+<tr class="separator:aefbfbbab5c44a6ea40045ca4b10cddcc inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74fec92a3916eff6cccfbd533932dc48 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a74fec92a3916eff6cccfbd533932dc48">operator&lt;&lt;</a> (struct <a class="el" href="../../d2/dbe/structFWeakObjectPtr.html">FWeakObjectPtr</a> &amp;Value)</td></tr>
+<tr class="memdesc:a74fec92a3916eff6cccfbd533932dc48 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes <a class="el" href="../../d2/dbe/structFWeakObjectPtr.html" title="FWeakObjectPtr is a weak pointer to a UObject.">FWeakObjectPtr</a> value from or into this archive.  <a href="../../d0/df8/classFArchive.html#a74fec92a3916eff6cccfbd533932dc48">更多...</a><br /></td></tr>
+<tr class="separator:a74fec92a3916eff6cccfbd533932dc48 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87c83d12dea3bc79cbf4383f415104be inherit pub_methods_classFArchive"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
+<tr class="memitem:a87c83d12dea3bc79cbf4383f415104be inherit pub_methods_classFArchive"><td class="memTemplItemLeft" align="right" valign="top">FORCEINLINE <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a87c83d12dea3bc79cbf4383f415104be">operator&lt;&lt;</a> (<a class="el" href="../../d7/d81/classTCheckedObjPtr.html">TCheckedObjPtr</a>&lt; T &gt; &amp;Value)</td></tr>
+<tr class="memdesc:a87c83d12dea3bc79cbf4383f415104be inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes a <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> wrapped in a <a class="el" href="../../d7/d81/classTCheckedObjPtr.html" title="TCheckedObjPtr">TCheckedObjPtr</a> container, using the above operator, and verifies the serialized object is derived from the correct base class, to prevent illegal casting.  <a href="../../d0/df8/classFArchive.html#a87c83d12dea3bc79cbf4383f415104be">更多...</a><br /></td></tr>
+<tr class="separator:a87c83d12dea3bc79cbf4383f415104be inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac0d94a620101653950033ef2ebb9bec3 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#ac0d94a620101653950033ef2ebb9bec3">operator&lt;&lt;</a> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *&amp;Value)</td></tr>
+<tr class="memdesc:ac0d94a620101653950033ef2ebb9bec3 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes an <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> value from or into this archive.  <a href="../../d0/df8/classFArchive.html#ac0d94a620101653950033ef2ebb9bec3">更多...</a><br /></td></tr>
+<tr class="separator:ac0d94a620101653950033ef2ebb9bec3 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d57fa7ad0d2fbd362fd345d5fc99789 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a6d57fa7ad0d2fbd362fd345d5fc99789">PopSerializedProperty</a> (class FProperty *InProperty, const bool bIsEditorOnlyProperty)</td></tr>
+<tr class="memdesc:a6d57fa7ad0d2fbd362fd345d5fc99789 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pop a property that was previously being serialized off the property stack  <a href="../../d0/df8/classFArchive.html#a6d57fa7ad0d2fbd362fd345d5fc99789">更多...</a><br /></td></tr>
+<tr class="separator:a6d57fa7ad0d2fbd362fd345d5fc99789 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a99c7b9301e20396cae4bf9665c045a37 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a99c7b9301e20396cae4bf9665c045a37">Precache</a> (int64 PrecacheOffset, int64 PrecacheSize)</td></tr>
+<tr class="memdesc:a99c7b9301e20396cae4bf9665c045a37 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hint the archive that the region starting at passed in offset and spanning the passed in size is going to be read soon and should be precached.  <a href="../../d0/df8/classFArchive.html#a99c7b9301e20396cae4bf9665c045a37">更多...</a><br /></td></tr>
+<tr class="separator:a99c7b9301e20396cae4bf9665c045a37 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adda09160852cd4ff8a91c8c70118afb3 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="adda09160852cd4ff8a91c8c70118afb3" name="adda09160852cd4ff8a91c8c70118afb3"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Preload</b> (<a class="el" href="../../df/def/classUObject.html">UObject</a> *Object)</td></tr>
+<tr class="memdesc:adda09160852cd4ff8a91c8c70118afb3 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells the archive to attempt to preload the specified object so data can be loaded out of it. <br /></td></tr>
+<tr class="separator:adda09160852cd4ff8a91c8c70118afb3 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a95d429caba7557837cc01a7cf50a3d3e inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="a95d429caba7557837cc01a7cf50a3d3e" name="a95d429caba7557837cc01a7cf50a3d3e"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>PushFileRegionType</b> (EFileRegionType Type)</td></tr>
+<tr class="memdesc:a95d429caba7557837cc01a7cf50a3d3e inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called whilst cooking to provide file region hints to the cooker. <br /></td></tr>
+<tr class="separator:a95d429caba7557837cc01a7cf50a3d3e inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a62f39a614c153aefa6efa8cb8be142de inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a62f39a614c153aefa6efa8cb8be142de">PushSerializedProperty</a> (class FProperty *InProperty, const bool bIsEditorOnlyProperty)</td></tr>
+<tr class="memdesc:a62f39a614c153aefa6efa8cb8be142de inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Push a property that is currently being serialized onto the property stack  <a href="../../d0/df8/classFArchive.html#a62f39a614c153aefa6efa8cb8be142de">更多...</a><br /></td></tr>
+<tr class="separator:a62f39a614c153aefa6efa8cb8be142de inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad7e4ccbf0d6a0a844fa3e5ee56d957e1 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="ad7e4ccbf0d6a0a844fa3e5ee56d957e1" name="ad7e4ccbf0d6a0a844fa3e5ee56d957e1"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Seek</b> (int64 InPos)</td></tr>
+<tr class="memdesc:ad7e4ccbf0d6a0a844fa3e5ee56d957e1 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempts to set the current offset into backing data storage, this will do nothing if there is no storage. <br /></td></tr>
+<tr class="separator:ad7e4ccbf0d6a0a844fa3e5ee56d957e1 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3375d89a88a8fbf9cd85164e4c22975e inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#a3375d89a88a8fbf9cd85164e4c22975e">SerializeCompressed</a> (void *V, int64 Length, <a class="el" href="../../d0/d53/classFName.html">FName</a> CompressionFormat, ECompressionFlags Flags=COMPRESS_NoFlags, bool bTreatBufferAsFileReader=false)</td></tr>
+<tr class="memdesc:a3375d89a88a8fbf9cd85164e4c22975e inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes and compresses/ uncompresses data.  <a href="../../d0/df8/classFArchive.html#a3375d89a88a8fbf9cd85164e4c22975e">更多...</a><br /></td></tr>
+<tr class="separator:a3375d89a88a8fbf9cd85164e4c22975e inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20792181d0f4ded1f114a8929508d0df inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="a20792181d0f4ded1f114a8929508d0df" name="a20792181d0f4ded1f114a8929508d0df"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>SerializeIntPacked</b> (uint32 &amp;Value)</td></tr>
+<tr class="memdesc:a20792181d0f4ded1f114a8929508d0df inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Packs int value into bytes of 7 bits with 8th bit for 'more' <br /></td></tr>
+<tr class="separator:a20792181d0f4ded1f114a8929508d0df inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aecc4313e8bb82c3ba3ef7fa3fa59af22 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#aecc4313e8bb82c3ba3ef7fa3fa59af22">SetCompressionMap</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; struct <a class="el" href="../../d6/d39/structFCompressedChunk.html">FCompressedChunk</a> &gt; *CompressedChunks, ECompressionFlags CompressionFlags)</td></tr>
+<tr class="memdesc:aecc4313e8bb82c3ba3ef7fa3fa59af22 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets mapping from offsets/ sizes that are going to be used for seeking and serialization to what is actually stored on disk.  <a href="../../d0/df8/classFArchive.html#aecc4313e8bb82c3ba3ef7fa3fa59af22">更多...</a><br /></td></tr>
+<tr class="separator:aecc4313e8bb82c3ba3ef7fa3fa59af22 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae1d5378bf7d190b43557996d7f686554 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="ae1d5378bf7d190b43557996d7f686554" name="ae1d5378bf7d190b43557996d7f686554"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StartSerializingDefaults</b> ()</td></tr>
+<tr class="memdesc:ae1d5378bf7d190b43557996d7f686554 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a flag indicating that this archive is currently serializing class/struct defaults. <br /></td></tr>
+<tr class="separator:ae1d5378bf7d190b43557996d7f686554 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0294534b32d4bdf62e245123f2e9522b inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top"><a id="a0294534b32d4bdf62e245123f2e9522b" name="a0294534b32d4bdf62e245123f2e9522b"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StopSerializingDefaults</b> ()</td></tr>
+<tr class="memdesc:a0294534b32d4bdf62e245123f2e9522b inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indicate that this archive is no longer serializing class/struct defaults. <br /></td></tr>
+<tr class="separator:a0294534b32d4bdf62e245123f2e9522b inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acb5c0efd97baa06348e7177bd12027f6 inherit pub_methods_classFArchive"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/df8/classFArchive.html#acb5c0efd97baa06348e7177bd12027f6">UsingCustomVersion</a> (const struct <a class="el" href="../../d8/d29/structFGuid.html">FGuid</a> &amp;Guid)</td></tr>
+<tr class="memdesc:acb5c0efd97baa06348e7177bd12027f6 inherit pub_methods_classFArchive"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers the custom version to the archive.  <a href="../../d0/df8/classFArchive.html#acb5c0efd97baa06348e7177bd12027f6">更多...</a><br /></td></tr>
+<tr class="separator:acb5c0efd97baa06348e7177bd12027f6 inherit pub_methods_classFArchive"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:a782d5cbf1c74f07266f2e1e0dea7262c"><td class="memItemLeft" align="right" valign="top"><a id="a782d5cbf1c74f07266f2e1e0dea7262c" name="a782d5cbf1c74f07266f2e1e0dea7262c"></a>
+<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>InnerArchive</b></td></tr>
+<tr class="memdesc:a782d5cbf1c74f07266f2e1e0dea7262c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Holds the archive that this archive is a proxy to. <br /></td></tr>
+<tr class="separator:a782d5cbf1c74f07266f2e1e0dea7262c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Base class for archive proxies. </p>
+<p >Archive proxies are archive types that modify the behavior of another archive type. </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a61f22815523d470d6c3de83e43e864eb" name="a61f22815523d470d6c3de83e43e864eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61f22815523d470d6c3de83e43e864eb">&#9670;&#160;</a></span>FArchiveProxy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">CORE_API FArchiveProxy::FArchiveProxy </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;&#160;</td>
+          <td class="paramname"><em>InInnerArchive</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates and initializes a new instance of the archive proxy. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InInnerArchive</td><td>The inner archive to proxy. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a5434b8abde60f95f712900289a9992fa" name="a5434b8abde60f95f712900289a9992fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5434b8abde60f95f712900289a9992fa">&#9670;&#160;</a></span>AttachBulkData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FArchiveProxy::AttachBulkData </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>Owner</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dd/d1b/structFUntypedBulkData.html">FUntypedBulkData</a> *&#160;</td>
+          <td class="paramname"><em>BulkData</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Attaches/ associates the passed in bulk data object with the linker. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Owner</td><td><a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> owning the bulk data </td></tr>
+    <tr><td class="paramname">BulkData</td><td>Bulk data object to associate </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#a4ce96dc9ce4c623ad54d1cf71bbeec7b">FArchive</a> .</p>
+
+</div>
+</div>
+<a id="a3a6cabe0f1113fd20145c4b45840b82b" name="a3a6cabe0f1113fd20145c4b45840b82b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a6cabe0f1113fd20145c4b45840b82b">&#9670;&#160;</a></span>AttachExternalReadDependency()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FArchiveProxy::AttachExternalReadDependency </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../dd/dde/classTFunction.html">FExternalReadCallback</a> &amp;&#160;</td>
+          <td class="paramname"><em>ReadCallback</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adds external read dependency </p>
+<dl class="section return"><dt>返回</dt><dd>true if dependency has been added, false if Archive does not support them </dd></dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#a9a40d98a559a2b4dd362913817b0e643">FArchive</a> .</p>
+
+</div>
+</div>
+<a id="ac56d7a66dc94f655a9435f2558a88e5f" name="ac56d7a66dc94f655a9435f2558a88e5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac56d7a66dc94f655a9435f2558a88e5f">&#9670;&#160;</a></span>DetachBulkData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FArchiveProxy::DetachBulkData </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../dd/d1b/structFUntypedBulkData.html">FUntypedBulkData</a> *&#160;</td>
+          <td class="paramname"><em>BulkData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bEnsureBulkDataIsLoaded</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Detaches the passed in bulk data object from the linker. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">BulkData</td><td>Bulk data object to detach </td></tr>
+    <tr><td class="paramname">bEnsureBulkDataIsLoaded</td><td>Whether to ensure that the bulk data is loaded before detaching </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#a4c9dcd466e6b242eda1b76328adbf9cd">FArchive</a> .</p>
+
+</div>
+</div>
+<a id="ad19d1c23264958e487eb8b6d7565b807" name="ad19d1c23264958e487eb8b6d7565b807"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad19d1c23264958e487eb8b6d7565b807">&#9670;&#160;</a></span>GetCacheableArchive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> * FArchiveProxy::GetCacheableArchive </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a pointer to an archive that represents the same data that the current archive covers, but that can be cached and reused later In the case of standard archives, this function will just return a pointer to itself. </p>
+<p >If the archive is actually a temporary proxy to another archive, and has a shorter lifecycle than the source archive, it should return either a pointer to the underlying archive, or if the data becomes inaccessible when the proxy object disappears (as is the case with text format archives) then nullptr </p>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#ae8a6aafb6e85ada746a03083866468bb">FArchive</a> .</p>
+
+</div>
+</div>
+<a id="a0ef28b1f4d509cab9f9261dab7aae135" name="a0ef28b1f4d509cab9f9261dab7aae135"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ef28b1f4d509cab9f9261dab7aae135">&#9670;&#160;</a></span>IsProxyOf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual FORCEINLINE bool FArchiveProxy::IsProxyOf </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> *&#160;</td>
+          <td class="paramname"><em>InOther</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Determine if the given archive is a valid "child" of this archive. </p>
+<p >In general, this means "is exactly the same" but this function allows a derived archive to support "child" or "internal" archives which are different objects that proxy the original one in some way.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">BulkData</td><td>Bulk data object to detach </td></tr>
+    <tr><td class="paramname">bEnsureBulkDataIsLoaded</td><td>Whether to ensure that the bulk data is loaded before detaching </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#a0ba9d7efe30e5f683960eb5afb01d9e6">FArchive</a> .</p>
+
+</div>
+</div>
+<a id="ac362aeeb55e245a3f19098931b9bcf51" name="ac362aeeb55e245a3f19098931b9bcf51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac362aeeb55e245a3f19098931b9bcf51">&#9670;&#160;</a></span>MarkSearchableName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FArchiveProxy::MarkSearchableName </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/def/classUObject.html">UObject</a> *&#160;</td>
+          <td class="paramname"><em>TypeObject</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>ValueName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called to register a reference to a specific name value, of type TypeObject (UEnum or <a class="el" href="../../dc/d19/classUStruct.html" title="Base class for all UObject types that contain fields.">UStruct</a> normally). </p>
+<p >Const so it can be called from PostSerialize </p>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#aaa2432f567c492ef5c57913821275b16">FArchive</a> .</p>
+
+</div>
+</div>
+<a id="a56af122f2847b232ed75407a9b55ea2d" name="a56af122f2847b232ed75407a9b55ea2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56af122f2847b232ed75407a9b55ea2d">&#9670;&#160;</a></span>operator&lt;&lt;() <span class="overload">[1/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp; FArchiveProxy::operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d7d/classFField.html">FField</a> *&amp;&#160;</td>
+          <td class="paramname"><em>Value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes a Field value from or into this archive. </p>
+<p >This operator can be implemented by sub-classes that wish to serialize <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> instances.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Value</td><td>The value to serialize. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>This instance. </dd></dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#a10b1351f9aed1de7cb7692c6f1173d64">FArchive</a> .</p>
+
+<p>被 <a class="el" href="../../d5/d2a/classFPropertyProxyArchive.html#aecec42e67b533bd7e77c4f72b109e7a2">FPropertyProxyArchive</a> 重载.</p>
+
+</div>
+</div>
+<a id="a669dad4fb7e32b5c958a13d1ed013bc1" name="a669dad4fb7e32b5c958a13d1ed013bc1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a669dad4fb7e32b5c958a13d1ed013bc1">&#9670;&#160;</a></span>operator&lt;&lt;() <span class="overload">[2/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp; FArchiveProxy::operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d2/db5/structFLazyObjectPtr.html">FLazyObjectPtr</a> &amp;&#160;</td>
+          <td class="paramname"><em>Value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes a lazy object pointer value from or into this archive. </p>
+<p >Most of the time, FLazyObjectPtrs are serialized as UObject*, but some archives need to override this.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Value</td><td>The value to serialize. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>This instance. </dd></dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#a0380ea3c60bf4def24d48d04508d5810">FArchive</a> .</p>
+
+</div>
+</div>
+<a id="a52677de5171c0714ac71fa8ba04fc897" name="a52677de5171c0714ac71fa8ba04fc897"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52677de5171c0714ac71fa8ba04fc897">&#9670;&#160;</a></span>operator&lt;&lt;() <span class="overload">[3/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp; FArchiveProxy::operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;&#160;</td>
+          <td class="paramname"><em>Value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes an <a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> value from or into this archive. </p>
+<p >This operator can be implemented by sub-classes that wish to serialize <a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> instances.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Value</td><td>The value to serialize. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>This instance. </dd></dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#acba64381023c7cc8cbfb548465e0944c">FArchive</a> .</p>
+
+<p>被 <a class="el" href="../../dd/dfe/structFNameAsStringProxyArchive.html#a13c9c455956b8dabbef8033c84e2400f">FNameAsStringProxyArchive</a> 重载.</p>
+
+</div>
+</div>
+<a id="a3b8c49fc1d056b6351c27e8b25331e41" name="a3b8c49fc1d056b6351c27e8b25331e41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b8c49fc1d056b6351c27e8b25331e41">&#9670;&#160;</a></span>operator&lt;&lt;() <span class="overload">[4/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp; FArchiveProxy::operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d47/structFSoftObjectPath.html">FSoftObjectPath</a> &amp;&#160;</td>
+          <td class="paramname"><em>Value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes soft object paths from or into this archive. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Value</td><td>Soft object path to serialize. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>This instance. </dd></dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#a1cf922c6f8662c76a36df9a9cdc800e9">FArchive</a> .</p>
+
+<p>被 <a class="el" href="../../d7/dc9/structFObjectAndNameAsStringProxyArchive.html#a57b8be63d67dc4a82cdfa0ac3d9c36d8">FObjectAndNameAsStringProxyArchive</a> 重载.</p>
+
+</div>
+</div>
+<a id="ac483ee4226fa3ab46aa0ced4a179e3dc" name="ac483ee4226fa3ab46aa0ced4a179e3dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac483ee4226fa3ab46aa0ced4a179e3dc">&#9670;&#160;</a></span>operator&lt;&lt;() <span class="overload">[5/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp; FArchiveProxy::operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../dd/db8/structFSoftObjectPtr.html">FSoftObjectPtr</a> &amp;&#160;</td>
+          <td class="paramname"><em>Value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes asset pointer from or into this archive. </p>
+<p >Most of the time, <a class="el" href="../../dd/db8/structFSoftObjectPtr.html" title="FSoftObjectPtr is a type of weak pointer to a UObject, that also keeps track of the path to the objec...">FSoftObjectPtr</a> are serialized as <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> *, but some archives need to override this.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Value</td><td>The asset pointer to serialize. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>This instance. </dd></dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#aefbfbbab5c44a6ea40045ca4b10cddcc">FArchive</a> .</p>
+
+<p>被 <a class="el" href="../../d7/dc9/structFObjectAndNameAsStringProxyArchive.html#a6b0f1dcf46a96e5126cf2f9bb49c9e9e">FObjectAndNameAsStringProxyArchive</a> 重载.</p>
+
+</div>
+</div>
+<a id="a446396c6da2ed6e6905846f5c3bdef61" name="a446396c6da2ed6e6905846f5c3bdef61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a446396c6da2ed6e6905846f5c3bdef61">&#9670;&#160;</a></span>operator&lt;&lt;() <span class="overload">[6/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp; FArchiveProxy::operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype">FText &amp;&#160;</td>
+          <td class="paramname"><em>Value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes an FText value from or into an archive. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Ar</td><td>The archive to serialize from or to. </td></tr>
+    <tr><td class="paramname">Value</td><td>The value to serialize. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#af002754d7d86465f8a95e4869c2d3436">FArchive</a> .</p>
+
+</div>
+</div>
+<a id="a667afe86ab411009f1c0b2432dd6cedd" name="a667afe86ab411009f1c0b2432dd6cedd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a667afe86ab411009f1c0b2432dd6cedd">&#9670;&#160;</a></span>operator&lt;&lt;() <span class="overload">[7/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp; FArchiveProxy::operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d2/dbe/structFWeakObjectPtr.html">FWeakObjectPtr</a> &amp;&#160;</td>
+          <td class="paramname"><em>Value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes <a class="el" href="../../d2/dbe/structFWeakObjectPtr.html" title="FWeakObjectPtr is a weak pointer to a UObject.">FWeakObjectPtr</a> value from or into this archive. </p>
+<p >This operator can be implemented by sub-classes that wish to serialize <a class="el" href="../../d2/dbe/structFWeakObjectPtr.html" title="FWeakObjectPtr is a weak pointer to a UObject.">FWeakObjectPtr</a> instances.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Value</td><td>The value to serialize. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>This instance. </dd></dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#a74fec92a3916eff6cccfbd533932dc48">FArchive</a> .</p>
+
+<p>被 <a class="el" href="../../d7/dc9/structFObjectAndNameAsStringProxyArchive.html#a3d83dae8e54ed706eafe506d315aba32">FObjectAndNameAsStringProxyArchive</a> 重载.</p>
+
+</div>
+</div>
+<a id="ab65ee3e4e17517bc10c44f4391edc87c" name="ab65ee3e4e17517bc10c44f4391edc87c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab65ee3e4e17517bc10c44f4391edc87c">&#9670;&#160;</a></span>operator&lt;&lt;() <span class="overload">[8/8]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp; FArchiveProxy::operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/def/classUObject.html">UObject</a> *&amp;&#160;</td>
+          <td class="paramname"><em>Value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Serializes an <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> value from or into this archive. </p>
+<p >This operator can be implemented by sub-classes that wish to serialize <a class="el" href="../../df/def/classUObject.html" title="The base class of all UE4 objects.">UObject</a> instances.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Value</td><td>The value to serialize. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>This instance. </dd></dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#ac0d94a620101653950033ef2ebb9bec3">FArchive</a> .</p>
+
+<p>被 <a class="el" href="../../d7/dc9/structFObjectAndNameAsStringProxyArchive.html#a0a082417f65b457b3d37d8452e3d3cba">FObjectAndNameAsStringProxyArchive</a> 重载.</p>
+
+</div>
+</div>
+<a id="af0315b4841d6728375135607989b3857" name="af0315b4841d6728375135607989b3857"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0315b4841d6728375135607989b3857">&#9670;&#160;</a></span>Precache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FArchiveProxy::Precache </td>
+          <td>(</td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>PrecacheOffset</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64&#160;</td>
+          <td class="paramname"><em>PrecacheSize</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Hint the archive that the region starting at passed in offset and spanning the passed in size is going to be read soon and should be precached. </p>
+<p >The function returns whether the precache operation has completed or not which is an important hint for code knowing that it deals with potential async I/O. The archive is free to either not implement this function or only partially precache so it is required that given sufficient time the function will return true. Archives not based on async I/O should always return true.</p>
+<p >This function will not change the current archive position.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PrecacheOffset</td><td>Offset at which to begin precaching. </td></tr>
+    <tr><td class="paramname">PrecacheSize</td><td>Number of bytes to precache </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>false if precache operation is still pending, true otherwise </dd></dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#a99c7b9301e20396cae4bf9665c045a37">FArchive</a> .</p>
+
+</div>
+</div>
+<a id="a96d7dcf95f44bcf4735ed6f3b64a2f46" name="a96d7dcf95f44bcf4735ed6f3b64a2f46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96d7dcf95f44bcf4735ed6f3b64a2f46">&#9670;&#160;</a></span>SetCompressionMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FArchiveProxy::SetCompressionMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d6/d39/structFCompressedChunk.html">FCompressedChunk</a> &gt; *&#160;</td>
+          <td class="paramname"><em>CompressedChunks</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ECompressionFlags&#160;</td>
+          <td class="paramname"><em>CompressionFlags</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets mapping from offsets/ sizes that are going to be used for seeking and serialization to what is actually stored on disk. </p>
+<p >If the archive supports dealing with compression in this way it is going to return true.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">CompressedChunks</td><td>Pointer to array containing information about [un]compressed chunks </td></tr>
+    <tr><td class="paramname">CompressionFlags</td><td>Flags determining compression format associated with mapping</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if archive supports translating offsets &amp; uncompressing on read, false otherwise </dd></dl>
+
+<p>重载 <a class="el" href="../../d0/df8/classFArchive.html#aecc4313e8bb82c3ba3ef7fa3fa59af22">FArchive</a> .</p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ArchiveProxy.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

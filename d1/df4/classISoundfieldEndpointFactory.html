@@ -1,0 +1,305 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: ISoundfieldEndpointFactory类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../d8/d2f/classISoundfieldEndpointFactory-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">ISoundfieldEndpointFactory类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>This factory is used to expose Soundfield Endpoint types to the editor.  
+ <a href="../../d1/df4/classISoundfieldEndpointFactory.html#details">更多...</a></p>
+
+<p><code>#include &lt;ISoundfieldEndpoint.h&gt;</code></p>
+
+<p>继承自 ISoundfieldFactory .</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a9b54ea0dc2f869f7c47eaa8e5bc77f66"><td class="memItemLeft" align="right" valign="top"><a id="a9b54ea0dc2f869f7c47eaa8e5bc77f66" name="a9b54ea0dc2f869f7c47eaa8e5bc77f66"></a>
+TUniquePtr&lt; ISoundfieldDecoderStream &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CreateDecoderStream</b> (const FAudioPluginInitializationParams &amp;InitInfo, const <a class="el" href="../../d3/db8/classISoundfieldEncodingSettingsProxy.html">ISoundfieldEncodingSettingsProxy</a> &amp;InitialSettings) override</td></tr>
+<tr class="memdesc:a9b54ea0dc2f869f7c47eaa8e5bc77f66"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function is not necessary to override, since audio sent to an endpoint does not need to be decoded to interleaved audio buffers. <br /></td></tr>
+<tr class="separator:a9b54ea0dc2f869f7c47eaa8e5bc77f66"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f5ba7eba20c0fae50dcb1f67a5d6e43"><td class="memItemLeft" align="right" valign="top">virtual TUniquePtr&lt; <a class="el" href="../../df/d68/classISoundfieldEndpoint.html">ISoundfieldEndpoint</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df4/classISoundfieldEndpointFactory.html#a2f5ba7eba20c0fae50dcb1f67a5d6e43">CreateNewEndpointInstance</a> (const FAudioPluginInitializationParams &amp;InitInfo, const <a class="el" href="../../d5/d24/classISoundfieldEndpointSettingsProxy.html">ISoundfieldEndpointSettingsProxy</a> &amp;InitialSettings)=0</td></tr>
+<tr class="memdesc:a2f5ba7eba20c0fae50dcb1f67a5d6e43"><td class="mdescLeft">&#160;</td><td class="mdescRight">REQUIRED OVERRIDES:  <a href="../../d1/df4/classISoundfieldEndpointFactory.html#a2f5ba7eba20c0fae50dcb1f67a5d6e43">更多...</a><br /></td></tr>
+<tr class="separator:a2f5ba7eba20c0fae50dcb1f67a5d6e43"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3947ba50e9b1b1fe1d8dde056689403e"><td class="memItemLeft" align="right" valign="top"><a id="a3947ba50e9b1b1fe1d8dde056689403e" name="a3947ba50e9b1b1fe1d8dde056689403e"></a>
+virtual <a class="el" href="../../d4/d77/classUClass.html">UClass</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetCustomEndpointSettingsClass</b> () const</td></tr>
+<tr class="memdesc:a3947ba50e9b1b1fe1d8dde056689403e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Should return the StaticClass of this factory's implementation of <a class="el" href="../../d2/d00/classUSoundfieldEndpointSettingsBase.html" title="This opaque class should be used for specifying settings for how audio should be send to an external ...">USoundfieldEndpointSettingsBase</a>. <br /></td></tr>
+<tr class="separator:a3947ba50e9b1b1fe1d8dde056689403e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65057a20f2570b353c92da84871bba63"><td class="memItemLeft" align="right" valign="top"><a id="a65057a20f2570b353c92da84871bba63" name="a65057a20f2570b353c92da84871bba63"></a>
+virtual <a class="el" href="../../d2/d00/classUSoundfieldEndpointSettingsBase.html">USoundfieldEndpointSettingsBase</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetDefaultEndpointSettings</b> ()=0</td></tr>
+<tr class="memdesc:a65057a20f2570b353c92da84871bba63"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the settings an endpoint should use if a soundfield endpoint submix did not have their settings specified. <br /></td></tr>
+<tr class="separator:a65057a20f2570b353c92da84871bba63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3db24343139bdf0b9b6f33a1d93e7166"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df4/classISoundfieldEndpointFactory.html#a3db24343139bdf0b9b6f33a1d93e7166">GetEndpointTypeName</a> ()=0</td></tr>
+<tr class="memdesc:a3db24343139bdf0b9b6f33a1d93e7166"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the name for the endpoint type that this factory produces.  <a href="../../d1/df4/classISoundfieldEndpointFactory.html#a3db24343139bdf0b9b6f33a1d93e7166">更多...</a><br /></td></tr>
+<tr class="separator:a3db24343139bdf0b9b6f33a1d93e7166"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1cb3e0c074df17c72ada92b4edd5c4df"><td class="memItemLeft" align="right" valign="top"><a id="a1cb3e0c074df17c72ada92b4edd5c4df" name="a1cb3e0c074df17c72ada92b4edd5c4df"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~ISoundfieldEndpointFactory</b> ()</td></tr>
+<tr class="memdesc:a1cb3e0c074df17c72ada92b4edd5c4df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor <br /></td></tr>
+<tr class="separator:a1cb3e0c074df17c72ada92b4edd5c4df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a069e7b197a001b9630db55955f315df5"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df4/classISoundfieldEndpointFactory.html#a069e7b197a001b9630db55955f315df5">DefaultSoundfieldEndpointName</a> ()</td></tr>
+<tr class="memdesc:a069e7b197a001b9630db55955f315df5"><td class="mdescLeft">&#160;</td><td class="mdescRight">This is the default name used when a user creates a soundfield endpoint submix.  <a href="../../d1/df4/classISoundfieldEndpointFactory.html#a069e7b197a001b9630db55955f315df5">更多...</a><br /></td></tr>
+<tr class="separator:a069e7b197a001b9630db55955f315df5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a800dbf0faa240ec6f7a69a5fdf9366e5"><td class="memItemLeft" align="right" valign="top"><a id="a800dbf0faa240ec6f7a69a5fdf9366e5" name="a800dbf0faa240ec6f7a69a5fdf9366e5"></a>
+static <a class="el" href="../../d1/df4/classISoundfieldEndpointFactory.html">ISoundfieldEndpointFactory</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>Get</b> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> &amp;InName)</td></tr>
+<tr class="memdesc:a800dbf0faa240ec6f7a69a5fdf9366e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a registered endpoint factory by name. <br /></td></tr>
+<tr class="separator:a800dbf0faa240ec6f7a69a5fdf9366e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcae35c2cbba2e6006b5bedb97ef52df"><td class="memItemLeft" align="right" valign="top"><a id="adcae35c2cbba2e6006b5bedb97ef52df" name="adcae35c2cbba2e6006b5bedb97ef52df"></a>
+static <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetModularFeatureName</b> ()</td></tr>
+<tr class="memdesc:adcae35c2cbba2e6006b5bedb97ef52df"><td class="mdescLeft">&#160;</td><td class="mdescRight">This is the <a class="el" href="../../d0/d53/classFName.html" title="Public name, available to the world.">FName</a> used to register Soundfield Endpoint factories with the modular feature system. <br /></td></tr>
+<tr class="separator:adcae35c2cbba2e6006b5bedb97ef52df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d251fa6c9fcbca871a02fe530fe5de5"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df4/classISoundfieldEndpointFactory.html#a3d251fa6c9fcbca871a02fe530fe5de5">RegisterEndpointType</a> (<a class="el" href="../../d1/df4/classISoundfieldEndpointFactory.html">ISoundfieldEndpointFactory</a> *InFactory)</td></tr>
+<tr class="memdesc:a3d251fa6c9fcbca871a02fe530fe5de5"><td class="mdescLeft">&#160;</td><td class="mdescRight">This needs to be called to make a soundfield format usable by the engine.  <a href="../../d1/df4/classISoundfieldEndpointFactory.html#a3d251fa6c9fcbca871a02fe530fe5de5">更多...</a><br /></td></tr>
+<tr class="separator:a3d251fa6c9fcbca871a02fe530fe5de5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a637ab162349d0e7a04c2cd58ba37aef8"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df4/classISoundfieldEndpointFactory.html#a637ab162349d0e7a04c2cd58ba37aef8">UnregisterEndpointType</a> (<a class="el" href="../../d1/df4/classISoundfieldEndpointFactory.html">ISoundfieldEndpointFactory</a> *InFactory)</td></tr>
+<tr class="memdesc:a637ab162349d0e7a04c2cd58ba37aef8"><td class="mdescLeft">&#160;</td><td class="mdescRight">This needs to be called it an implementation of ISoundfieldFactory is about to be destroyed.  <a href="../../d1/df4/classISoundfieldEndpointFactory.html#a637ab162349d0e7a04c2cd58ba37aef8">更多...</a><br /></td></tr>
+<tr class="separator:a637ab162349d0e7a04c2cd58ba37aef8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >This factory is used to expose Soundfield Endpoint types to the editor. </p>
+<p >Once a factory is constructed and RegisterEndpointType is called, it will be exposed as a type of endpoint That a submix in the submix graph could be constructed with. Also note that an implementation of ISoundfieldDecoder is not necessary for soundfield formats that are only used for soundfield endpoints. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a2f5ba7eba20c0fae50dcb1f67a5d6e43" name="a2f5ba7eba20c0fae50dcb1f67a5d6e43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f5ba7eba20c0fae50dcb1f67a5d6e43">&#9670;&#160;</a></span>CreateNewEndpointInstance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual TUniquePtr&lt; <a class="el" href="../../df/d68/classISoundfieldEndpoint.html">ISoundfieldEndpoint</a> &gt; ISoundfieldEndpointFactory::CreateNewEndpointInstance </td>
+          <td>(</td>
+          <td class="paramtype">const FAudioPluginInitializationParams &amp;&#160;</td>
+          <td class="paramname"><em>InitInfo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d5/d24/classISoundfieldEndpointSettingsProxy.html">ISoundfieldEndpointSettingsProxy</a> &amp;&#160;</td>
+          <td class="paramname"><em>InitialSettings</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>REQUIRED OVERRIDES: </p>
+<p >These overrides are required from ISoundfieldFactory: ISoundfieldFactory::CreateNewEncoderStream ISoundfieldFactory::CreateNewTranscoderStream ISoundfieldFactory::CreateNewMixerStream ISoundfieldFactory::CreateEmptyPacket ISoundfieldFactory::CanTranscodeFromSoundfieldFormat ISoundfieldFactory::GetCustomEncodingSettingsClass ISoundfieldFactory::GetDefaultEncodingSettings Called for every new endpoint submix created with this factory's endpoint type. </p>
+
+</div>
+</div>
+<a id="a069e7b197a001b9630db55955f315df5" name="a069e7b197a001b9630db55955f315df5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a069e7b197a001b9630db55955f315df5">&#9670;&#160;</a></span>DefaultSoundfieldEndpointName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d0/d53/classFName.html">FName</a> ISoundfieldEndpointFactory::DefaultSoundfieldEndpointName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>This is the default name used when a user creates a soundfield endpoint submix. </p>
+<p >Soundfied Endpoint submixes with this type will send their audio to the default output with no encoding. </p>
+
+</div>
+</div>
+<a id="a3db24343139bdf0b9b6f33a1d93e7166" name="a3db24343139bdf0b9b6f33a1d93e7166"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3db24343139bdf0b9b6f33a1d93e7166">&#9670;&#160;</a></span>GetEndpointTypeName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="../../d0/d53/classFName.html">FName</a> ISoundfieldEndpointFactory::GetEndpointTypeName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the name for the endpoint type that this factory produces. </p>
+<p ><br  />
+ </p>
+
+</div>
+</div>
+<a id="a3d251fa6c9fcbca871a02fe530fe5de5" name="a3d251fa6c9fcbca871a02fe530fe5de5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d251fa6c9fcbca871a02fe530fe5de5">&#9670;&#160;</a></span>RegisterEndpointType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void ISoundfieldEndpointFactory::RegisterEndpointType </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/df4/classISoundfieldEndpointFactory.html">ISoundfieldEndpointFactory</a> *&#160;</td>
+          <td class="paramname"><em>InFactory</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>This needs to be called to make a soundfield format usable by the engine. </p>
+<p >It can be called from a ISoundfieldFactory subclass' constructor </p>
+
+</div>
+</div>
+<a id="a637ab162349d0e7a04c2cd58ba37aef8" name="a637ab162349d0e7a04c2cd58ba37aef8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a637ab162349d0e7a04c2cd58ba37aef8">&#9670;&#160;</a></span>UnregisterEndpointType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void ISoundfieldEndpointFactory::UnregisterEndpointType </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/df4/classISoundfieldEndpointFactory.html">ISoundfieldEndpointFactory</a> *&#160;</td>
+          <td class="paramname"><em>InFactory</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>This needs to be called it an implementation of ISoundfieldFactory is about to be destroyed. </p>
+<p >It can be called from the destructor of an implementation of ISoundfieldFactory. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>ISoundfieldEndpoint.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

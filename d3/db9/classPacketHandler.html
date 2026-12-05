@@ -1,0 +1,1190 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: PacketHandler类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="../../d5/d23/classPacketHandler-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">PacketHandler类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>This class maintains an array of all <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> Components and forwards incoming and outgoing packets the each component  
+ <a href="../../d3/db9/classPacketHandler.html#details">更多...</a></p>
+
+<p><code>#include &lt;PacketHandler.h&gt;</code></p>
+
+<p>继承自 FVirtualDestructor .</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a77408412bee0a7dd3c7bb5fc4d3acb42"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d7e/classHandlerComponent.html">HandlerComponent</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a77408412bee0a7dd3c7bb5fc4d3acb42">AddHandler</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;ComponentStr, bool bDeferInitialize=false)</td></tr>
+<tr class="memdesc:a77408412bee0a7dd3c7bb5fc4d3acb42"><td class="mdescLeft">&#160;</td><td class="mdescRight">As above, but initializes from a string specifying the component module, and (optionally) additional options  <a href="../../d3/db9/classPacketHandler.html#a77408412bee0a7dd3c7bb5fc4d3acb42">更多...</a><br /></td></tr>
+<tr class="separator:a77408412bee0a7dd3c7bb5fc4d3acb42"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeaa332133e61d8ff5a0560cdd9589c6d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#aeaa332133e61d8ff5a0560cdd9589c6d">AddHandler</a> (<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d7e/classHandlerComponent.html">HandlerComponent</a> &gt; &amp;NewHandler, bool bDeferInitialize=false)</td></tr>
+<tr class="memdesc:aeaa332133e61d8ff5a0560cdd9589c6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a> to the pipeline, prior to initialization (none can be added after initialization)  <a href="../../d3/db9/classPacketHandler.html#aeaa332133e61d8ff5a0560cdd9589c6d">更多...</a><br /></td></tr>
+<tr class="separator:aeaa332133e61d8ff5a0560cdd9589c6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b3727ba771efabaa66e9d788ee6c72e"><td class="memItemLeft" align="right" valign="top"><a id="a8b3727ba771efabaa66e9d788ee6c72e" name="a8b3727ba771efabaa66e9d788ee6c72e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>BeginHandshaking</b> (FPacketHandlerHandshakeComplete InHandshakeDel=FPacketHandlerHandshakeComplete())</td></tr>
+<tr class="memdesc:a8b3727ba771efabaa66e9d788ee6c72e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triggered by the higher level netcode, to begin any required <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a> handshakes <br /></td></tr>
+<tr class="separator:a8b3727ba771efabaa66e9d788ee6c72e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a959a4fc0b391629b6730581c53d36ee3"><td class="memItemLeft" align="right" valign="top"><a id="a959a4fc0b391629b6730581c53d36ee3" name="a959a4fc0b391629b6730581c53d36ee3"></a>
+<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d4/de8/classFNetAnalyticsAggregator.html">FNetAnalyticsAggregator</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetAggregator</b> () const</td></tr>
+<tr class="memdesc:a959a4fc0b391629b6730581c53d36ee3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the analytics aggregator <br /></td></tr>
+<tr class="separator:a959a4fc0b391629b6730581c53d36ee3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49363dcbdc0504c991d7c67c461f694b"><td class="memItemLeft" align="right" valign="top"><a id="a49363dcbdc0504c991d7c67c461f694b" name="a49363dcbdc0504c991d7c67c461f694b"></a>
+<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d7e/classHandlerComponent.html">HandlerComponent</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetComponentByName</b> (<a class="el" href="../../d0/d53/classFName.html">FName</a> ComponentName) const</td></tr>
+<tr class="memdesc:a49363dcbdc0504c991d7c67c461f694b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a pointer to the first component in the HandlerComponents array with the specified name. <br /></td></tr>
+<tr class="separator:a49363dcbdc0504c991d7c67c461f694b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5cab1372d94366f1cf8b097e80061911"><td class="memItemLeft" align="right" valign="top"><a id="a5cab1372d94366f1cf8b097e80061911" name="a5cab1372d94366f1cf8b097e80061911"></a>
+<a class="el" href="../../d4/dbe/classFDDoSDetection.html">FDDoSDetection</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetDDoS</b> () const</td></tr>
+<tr class="memdesc:a5cab1372d94366f1cf8b097e80061911"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a pointer to the DDoS detection handler <br /></td></tr>
+<tr class="separator:a5cab1372d94366f1cf8b097e80061911"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a15bf137908db280b758858c4c07c1452"><td class="memItemLeft" align="right" valign="top"><a id="a15bf137908db280b758858c4c07c1452" name="a15bf137908db280b758858c4c07c1452"></a>
+<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../dc/d31/classFEncryptionComponent.html">FEncryptionComponent</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetEncryptionComponent</b> ()</td></tr>
+<tr class="memdesc:a15bf137908db280b758858c4c07c1452"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a pointer to the component set as the encryption handler, if any. <br /></td></tr>
+<tr class="separator:a15bf137908db280b758858c4c07c1452"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ddded0c8baa34c77372f0c632697b2a"><td class="memItemLeft" align="right" valign="top"><a id="a6ddded0c8baa34c77372f0c632697b2a" name="a6ddded0c8baa34c77372f0c632697b2a"></a>
+<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../da/d58/classIAnalyticsProvider.html">IAnalyticsProvider</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>GetProvider</b> () const</td></tr>
+<tr class="memdesc:a6ddded0c8baa34c77372f0c632697b2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the analytics provider <br /></td></tr>
+<tr class="separator:a6ddded0c8baa34c77372f0c632697b2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5fd1c718fbc4536a5ae0059d37bed9b7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d9d/structBufferedPacket.html">BufferedPacket</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a5fd1c718fbc4536a5ae0059d37bed9b7">GetQueuedConnectionlessPacket</a> ()</td></tr>
+<tr class="memdesc:a5fd1c718fbc4536a5ae0059d37bed9b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a packet from the buffered connectionless packet queue for sending  <a href="../../d3/db9/classPacketHandler.html#a5fd1c718fbc4536a5ae0059d37bed9b7">更多...</a><br /></td></tr>
+<tr class="separator:a5fd1c718fbc4536a5ae0059d37bed9b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e42a59fdfc20e1e9cb2ebfa2db0e027"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d9d/structBufferedPacket.html">BufferedPacket</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a0e42a59fdfc20e1e9cb2ebfa2db0e027">GetQueuedPacket</a> ()</td></tr>
+<tr class="memdesc:a0e42a59fdfc20e1e9cb2ebfa2db0e027"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a packet from the buffered packet queue for sending  <a href="../../d3/db9/classPacketHandler.html#a0e42a59fdfc20e1e9cb2ebfa2db0e027">更多...</a><br /></td></tr>
+<tr class="separator:a0e42a59fdfc20e1e9cb2ebfa2db0e027"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acd8d76326bc4b5c5d5b238fe3ffa496d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d9d/structBufferedPacket.html">BufferedPacket</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#acd8d76326bc4b5c5d5b238fe3ffa496d">GetQueuedRawPacket</a> ()</td></tr>
+<tr class="memdesc:acd8d76326bc4b5c5d5b238fe3ffa496d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a packet from the buffered packet queue for sending (as a raw packet)  <a href="../../d3/db9/classPacketHandler.html#acd8d76326bc4b5c5d5b238fe3ffa496d">更多...</a><br /></td></tr>
+<tr class="separator:acd8d76326bc4b5c5d5b238fe3ffa496d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af1a28d6c2f4fd8e07a7f340703f84e52"><td class="memItemLeft" align="right" valign="top"><a id="af1a28d6c2f4fd8e07a7f340703f84e52" name="af1a28d6c2f4fd8e07a7f340703f84e52"></a>
+FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetRawSend</b> ()</td></tr>
+<tr class="memdesc:af1a28d6c2f4fd8e07a7f340703f84e52"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not raw packet sends are enabled <br /></td></tr>
+<tr class="separator:af1a28d6c2f4fd8e07a7f340703f84e52"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af64db5eb313d780b4d370afd9b54fd0d"><td class="memItemLeft" align="right" valign="top">int32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#af64db5eb313d780b4d370afd9b54fd0d">GetTotalReservedPacketBits</a> ()</td></tr>
+<tr class="memdesc:af64db5eb313d780b4d370afd9b54fd0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the combined reserved packet/protocol bits from all handlers, for reserving space in the parent connections packets  <a href="../../d3/db9/classPacketHandler.html#af64db5eb313d780b4d370afd9b54fd0d">更多...</a><br /></td></tr>
+<tr class="separator:af64db5eb313d780b4d370afd9b54fd0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a459e4c74ba688cf85950b11e6d09c442"><td class="memItemLeft" align="right" valign="top"><a id="a459e4c74ba688cf85950b11e6d09c442" name="a459e4c74ba688cf85950b11e6d09c442"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>HandlerComponentInitialized</b> (<a class="el" href="../../df/d7e/classHandlerComponent.html">HandlerComponent</a> *InComponent)</td></tr>
+<tr class="memdesc:a459e4c74ba688cf85950b11e6d09c442"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triggered when a child <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a> has been initialized <br /></td></tr>
+<tr class="separator:a459e4c74ba688cf85950b11e6d09c442"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f9a83d69e71cd38a1018dc57c75e5e3"><td class="memItemLeft" align="right" valign="top">FORCEINLINE EIncomingResult&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a6f9a83d69e71cd38a1018dc57c75e5e3">Incoming</a> (<a class="el" href="../../d3/dbc/structFReceivedPacketView.html">FReceivedPacketView</a> &amp;PacketView)</td></tr>
+<tr class="memdesc:a6f9a83d69e71cd38a1018dc57c75e5e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Processes incoming packets at the <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> level, before any UNetConnection processing takes place on the packet.  <a href="../../d3/db9/classPacketHandler.html#a6f9a83d69e71cd38a1018dc57c75e5e3">更多...</a><br /></td></tr>
+<tr class="separator:a6f9a83d69e71cd38a1018dc57c75e5e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a995e6be878489cf636b56c59a6a480"><td class="memItemLeft" align="right" valign="top">FORCEINLINE EIncomingResult&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a7a995e6be878489cf636b56c59a6a480">IncomingConnectionless</a> (<a class="el" href="../../d3/dbc/structFReceivedPacketView.html">FReceivedPacketView</a> &amp;PacketView)</td></tr>
+<tr class="memdesc:a7a995e6be878489cf636b56c59a6a480"><td class="mdescLeft">&#160;</td><td class="mdescRight">Processes incoming packets without a UNetConnection, in the same manner as 'Incoming' above IMPORTANT: Net drivers triggering this, should call 'UNetDriver::FlushHandler' shortly afterwards, to minimize packet buffering NOTE: Connectionless packets are unreliable.  <a href="../../d3/db9/classPacketHandler.html#a7a995e6be878489cf636b56c59a6a480">更多...</a><br /></td></tr>
+<tr class="separator:a7a995e6be878489cf636b56c59a6a480"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a76e31cca61d50c3eb4cec4539d754e0d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a76e31cca61d50c3eb4cec4539d754e0d">IncomingHigh</a> (FBitReader &amp;Reader)</td></tr>
+<tr class="separator:a76e31cca61d50c3eb4cec4539d754e0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a361499870f031a6591d399db39553fac"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a361499870f031a6591d399db39553fac">Initialize</a> (<a class="el" href="../../d7/de4/namespaceHandler.html#a374014761b821d0aaeeb12ce6dd2429a">Handler::Mode</a> <a class="el" href="../../d3/db9/classPacketHandler.html#a728865559d18dc8b5a1ead3c158e58e0">Mode</a>, uint32 InMaxPacketBits, bool bConnectionlessOnly=false, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; class <a class="el" href="../../da/d58/classIAnalyticsProvider.html">IAnalyticsProvider</a> &gt; InProvider=nullptr, <a class="el" href="../../d4/dbe/classFDDoSDetection.html">FDDoSDetection</a> *InDDoS=nullptr, <a class="el" href="../../d0/d53/classFName.html">FName</a> InDriverProfile=NAME_None)</td></tr>
+<tr class="memdesc:a361499870f031a6591d399db39553fac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handles initialization of manager  <a href="../../d3/db9/classPacketHandler.html#a361499870f031a6591d399db39553fac">更多...</a><br /></td></tr>
+<tr class="separator:a361499870f031a6591d399db39553fac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa1299c4d981478e5dbc0226cfc4e49a"><td class="memItemLeft" align="right" valign="top"><a id="aaa1299c4d981478e5dbc0226cfc4e49a" name="aaa1299c4d981478e5dbc0226cfc4e49a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>InitializeComponents</b> ()</td></tr>
+<tr class="memdesc:aaa1299c4d981478e5dbc0226cfc4e49a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triggers initialization of HandlerComponents. <br /></td></tr>
+<tr class="separator:aaa1299c4d981478e5dbc0226cfc4e49a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0044295f30a971ca68f8431f32da982d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a0044295f30a971ca68f8431f32da982d">InitializeDelegates</a> (FPacketHandlerLowLevelSendTraits InLowLevelSendDel)</td></tr>
+<tr class="memdesc:a0044295f30a971ca68f8431f32da982d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Used for external initialization of delegates  <a href="../../d3/db9/classPacketHandler.html#a0044295f30a971ca68f8431f32da982d">更多...</a><br /></td></tr>
+<tr class="separator:a0044295f30a971ca68f8431f32da982d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a046ed15d13854207d9dcdfa7abd7d4c0"><td class="memItemLeft" align="right" valign="top"><a id="a046ed15d13854207d9dcdfa7abd7d4c0" name="a046ed15d13854207d9dcdfa7abd7d4c0"></a>
+FORCEINLINE bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsFullyInitialized</b> ()</td></tr>
+<tr class="memdesc:a046ed15d13854207d9dcdfa7abd7d4c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether or not the packet handler is fully initialized, post-handshake etc. <br /></td></tr>
+<tr class="separator:a046ed15d13854207d9dcdfa7abd7d4c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0270700b372d99f4c00e835083e93f6b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a0270700b372d99f4c00e835083e93f6b">NotifyAnalyticsProvider</a> (<a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../da/d58/classIAnalyticsProvider.html">IAnalyticsProvider</a> &gt; InProvider, <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d4/de8/classFNetAnalyticsAggregator.html">FNetAnalyticsAggregator</a> &gt; InAggregator)</td></tr>
+<tr class="memdesc:a0270700b372d99f4c00e835083e93f6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notification that the NetDriver analytics provider has been updated (NOT called on first initialization) NOTE: Can also mean disabled, e.g.  <a href="../../d3/db9/classPacketHandler.html#a0270700b372d99f4c00e835083e93f6b">更多...</a><br /></td></tr>
+<tr class="separator:a0270700b372d99f4c00e835083e93f6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1d60307b61e5a6964e3a0002b496dc6"><td class="memItemLeft" align="right" valign="top">FORCEINLINE const <a class="el" href="../../de/da0/structProcessedPacket.html">ProcessedPacket</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#ad1d60307b61e5a6964e3a0002b496dc6">Outgoing</a> (uint8 *Packet, int32 CountBits, <a class="el" href="../../d3/d46/structFOutPacketTraits.html">FOutPacketTraits</a> &amp;Traits)</td></tr>
+<tr class="memdesc:ad1d60307b61e5a6964e3a0002b496dc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Processes outgoing packets at the <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> level, after all UNetConnection processing.  <a href="../../d3/db9/classPacketHandler.html#ad1d60307b61e5a6964e3a0002b496dc6">更多...</a><br /></td></tr>
+<tr class="separator:ad1d60307b61e5a6964e3a0002b496dc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa964e397e1c8086db142fa31d28f3171"><td class="memItemLeft" align="right" valign="top">FORCEINLINE const <a class="el" href="../../de/da0/structProcessedPacket.html">ProcessedPacket</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#aa964e397e1c8086db142fa31d28f3171">OutgoingConnectionless</a> (const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; const <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &amp;Address, uint8 *Packet, int32 CountBits, <a class="el" href="../../d3/d46/structFOutPacketTraits.html">FOutPacketTraits</a> &amp;Traits)</td></tr>
+<tr class="memdesc:aa964e397e1c8086db142fa31d28f3171"><td class="mdescLeft">&#160;</td><td class="mdescRight">Processes outgoing packets without a UNetConnection, in the same manner as 'Outgoing' above NOTE: Connectionless packets are unreliable.  <a href="../../d3/db9/classPacketHandler.html#aa964e397e1c8086db142fa31d28f3171">更多...</a><br /></td></tr>
+<tr class="separator:aa964e397e1c8086db142fa31d28f3171"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a993d415da698bfe2d6e2d795bf11620e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a993d415da698bfe2d6e2d795bf11620e">OutgoingHigh</a> (FBitWriter &amp;Writer)</td></tr>
+<tr class="separator:a993d415da698bfe2d6e2d795bf11620e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0c87d7ac50dcd7882e70e2c086be069"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#af0c87d7ac50dcd7882e70e2c086be069">PacketHandler</a> (<a class="el" href="../../d4/dbe/classFDDoSDetection.html">FDDoSDetection</a> *InDDoS=nullptr)</td></tr>
+<tr class="memdesc:af0c87d7ac50dcd7882e70e2c086be069"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base constructor  <a href="../../d3/db9/classPacketHandler.html#af0c87d7ac50dcd7882e70e2c086be069">更多...</a><br /></td></tr>
+<tr class="separator:af0c87d7ac50dcd7882e70e2c086be069"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c1887b3066af8c81c3f854ca4e2787a"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a0c1887b3066af8c81c3f854ca4e2787a">QueueHandlerPacketForSending</a> (<a class="el" href="../../d7/d9d/structBufferedPacket.html">BufferedPacket</a> *PacketToQueue)</td></tr>
+<tr class="memdesc:a0c1887b3066af8c81c3f854ca4e2787a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Queue's a packet to be sent through 'SendHandlerPacket'  <a href="../../d3/db9/classPacketHandler.html#a0c1887b3066af8c81c3f854ca4e2787a">更多...</a><br /></td></tr>
+<tr class="separator:a0c1887b3066af8c81c3f854ca4e2787a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a4ac4571e8d034bb309d731793fa03e"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a0a4ac4571e8d034bb309d731793fa03e">QueuePacketForRawSending</a> (<a class="el" href="../../d7/d9d/structBufferedPacket.html">BufferedPacket</a> *PacketToQueue)</td></tr>
+<tr class="memdesc:a0a4ac4571e8d034bb309d731793fa03e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Queue's a packet to be sent when the handler is ticked (as a raw packet, since it's already been processed)  <a href="../../d3/db9/classPacketHandler.html#a0a4ac4571e8d034bb309d731793fa03e">更多...</a><br /></td></tr>
+<tr class="separator:a0a4ac4571e8d034bb309d731793fa03e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae591a23973733408a0cb271d57b57e7c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#ae591a23973733408a0cb271d57b57e7c">SendHandlerPacket</a> (<a class="el" href="../../df/d7e/classHandlerComponent.html">HandlerComponent</a> *InComponent, FBitWriter &amp;Writer, <a class="el" href="../../d3/d46/structFOutPacketTraits.html">FOutPacketTraits</a> &amp;Traits)</td></tr>
+<tr class="memdesc:ae591a23973733408a0cb271d57b57e7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Send a packet originating from a <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a> - will process through the HandlerComponents chain, starting after the triggering component.  <a href="../../d3/db9/classPacketHandler.html#ae591a23973733408a0cb271d57b57e7c">更多...</a><br /></td></tr>
+<tr class="separator:ae591a23973733408a0cb271d57b57e7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0dfdd90f741579f433877b5981e6f94a"><td class="memItemLeft" align="right" valign="top">FORCEINLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a0dfdd90f741579f433877b5981e6f94a">SetRawSend</a> (bool bInEnabled)</td></tr>
+<tr class="memdesc:a0dfdd90f741579f433877b5981e6f94a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets whether or not outgoing packets should bypass this handler - used when raw packet sends are necessary (such as for the stateless handshake)  <a href="../../d3/db9/classPacketHandler.html#a0dfdd90f741579f433877b5981e6f94a">更多...</a><br /></td></tr>
+<tr class="separator:a0dfdd90f741579f433877b5981e6f94a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a0cb2c79fd27d80974cf0330075bfb3d8"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a0cb2c79fd27d80974cf0330075bfb3d8">DoesAnyProfileHaveComponent</a> (const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InComponentName)</td></tr>
+<tr class="memdesc:a0cb2c79fd27d80974cf0330075bfb3d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Searches the <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> profile configurations to find if a component is listed.  <a href="../../d3/db9/classPacketHandler.html#a0cb2c79fd27d80974cf0330075bfb3d8">更多...</a><br /></td></tr>
+<tr class="separator:a0cb2c79fd27d80974cf0330075bfb3d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1738f859e27b863cec0be49c20910157"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a1738f859e27b863cec0be49c20910157">DoesProfileHaveComponent</a> (const <a class="el" href="../../d0/d53/classFName.html">FName</a> InNetDriverName, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;InComponentName)</td></tr>
+<tr class="memdesc:a1738f859e27b863cec0be49c20910157"><td class="mdescLeft">&#160;</td><td class="mdescRight">Searches the <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> profile configuration for the given netdriver to find if a component is listed.  <a href="../../d3/db9/classPacketHandler.html#a1738f859e27b863cec0be49c20910157">更多...</a><br /></td></tr>
+<tr class="separator:a1738f859e27b863cec0be49c20910157"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:a728865559d18dc8b5a1ead3c158e58e0"><td class="memItemLeft" align="right" valign="top"><a id="a728865559d18dc8b5a1ead3c158e58e0" name="a728865559d18dc8b5a1ead3c158e58e0"></a>
+<a class="el" href="../../d7/de4/namespaceHandler.html#a374014761b821d0aaeeb12ce6dd2429a">Handler::Mode</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Mode</b></td></tr>
+<tr class="memdesc:a728865559d18dc8b5a1ead3c158e58e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mode of the handler, Client or Server <br /></td></tr>
+<tr class="separator:a728865559d18dc8b5a1ead3c158e58e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a3f0c8a2be3782a32110975d087481744"><td class="memItemLeft" align="right" valign="top">EIncomingResult&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a3f0c8a2be3782a32110975d087481744">Incoming_Internal</a> (<a class="el" href="../../d3/dbc/structFReceivedPacketView.html">FReceivedPacketView</a> &amp;PacketView)</td></tr>
+<tr class="memdesc:a3f0c8a2be3782a32110975d087481744"><td class="mdescLeft">&#160;</td><td class="mdescRight">Internal handling for Incoming/IncomingConnectionless  <a href="../../d3/db9/classPacketHandler.html#a3f0c8a2be3782a32110975d087481744">更多...</a><br /></td></tr>
+<tr class="separator:a3f0c8a2be3782a32110975d087481744"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f1be3cba5287841038aa593e890eeb0"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../de/da0/structProcessedPacket.html">ProcessedPacket</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#a2f1be3cba5287841038aa593e890eeb0">Outgoing_Internal</a> (uint8 *Packet, int32 CountBits, <a class="el" href="../../d3/d46/structFOutPacketTraits.html">FOutPacketTraits</a> &amp;Traits, bool bConnectionless, const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;Address)</td></tr>
+<tr class="memdesc:a2f1be3cba5287841038aa593e890eeb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Internal handling for Outgoing/OutgoingConnectionless  <a href="../../d3/db9/classPacketHandler.html#a2f1be3cba5287841038aa593e890eeb0">更多...</a><br /></td></tr>
+<tr class="separator:a2f1be3cba5287841038aa593e890eeb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfb690d5a50f047d6779adf15535533e"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../de/da0/structProcessedPacket.html">ProcessedPacket</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/db9/classPacketHandler.html#acfb690d5a50f047d6779adf15535533e">Outgoing_Internal</a> (uint8 *Packet, int32 CountBits, <a class="el" href="../../d3/d46/structFOutPacketTraits.html">FOutPacketTraits</a> &amp;Traits, bool bConnectionless, const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; const <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &amp;Address)</td></tr>
+<tr class="memdesc:acfb690d5a50f047d6779adf15535533e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Internal handling for Outgoing/OutgoingConnectionless  <a href="../../d3/db9/classPacketHandler.html#acfb690d5a50f047d6779adf15535533e">更多...</a><br /></td></tr>
+<tr class="separator:acfb690d5a50f047d6779adf15535533e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >This class maintains an array of all <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> Components and forwards incoming and outgoing packets the each component </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="af0c87d7ac50dcd7882e70e2c086be069" name="af0c87d7ac50dcd7882e70e2c086be069"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0c87d7ac50dcd7882e70e2c086be069">&#9670;&#160;</a></span>PacketHandler()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">PacketHandler::PacketHandler </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/dbe/classFDDoSDetection.html">FDDoSDetection</a> *&#160;</td>
+          <td class="paramname"><em>InDDoS</em> = <code>nullptr</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Base constructor </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InDDoS</td><td>Reference to the owning net drivers DDoS detection handler </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a77408412bee0a7dd3c7bb5fc4d3acb42" name="a77408412bee0a7dd3c7bb5fc4d3acb42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77408412bee0a7dd3c7bb5fc4d3acb42">&#9670;&#160;</a></span>AddHandler() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d7e/classHandlerComponent.html">HandlerComponent</a> &gt; PacketHandler::AddHandler </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>ComponentStr</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bDeferInitialize</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>As above, but initializes from a string specifying the component module, and (optionally) additional options </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ComponentStr</td><td>The handler component to load </td></tr>
+    <tr><td class="paramname">bDeferInitialize</td><td>Whether or not to defer triggering Initialize (for batch-adds - code calling this, triggers it instead) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aeaa332133e61d8ff5a0560cdd9589c6d" name="aeaa332133e61d8ff5a0560cdd9589c6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeaa332133e61d8ff5a0560cdd9589c6d">&#9670;&#160;</a></span>AddHandler() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PacketHandler::AddHandler </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../df/d7e/classHandlerComponent.html">HandlerComponent</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>NewHandler</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bDeferInitialize</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds a <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a> to the pipeline, prior to initialization (none can be added after initialization) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NewHandler</td><td>The <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a> to add </td></tr>
+    <tr><td class="paramname">bDeferInitialize</td><td>Whether or not to defer triggering Initialize (for batch-adds - code calling this, triggers it instead) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0cb2c79fd27d80974cf0330075bfb3d8" name="a0cb2c79fd27d80974cf0330075bfb3d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0cb2c79fd27d80974cf0330075bfb3d8">&#9670;&#160;</a></span>DoesAnyProfileHaveComponent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool PacketHandler::DoesAnyProfileHaveComponent </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InComponentName</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Searches the <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> profile configurations to find if a component is listed. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InComponentName</td><td>The <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> Component to search for </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>if there is a profile that has the component included. </dd></dl>
+
+</div>
+</div>
+<a id="a1738f859e27b863cec0be49c20910157" name="a1738f859e27b863cec0be49c20910157"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1738f859e27b863cec0be49c20910157">&#9670;&#160;</a></span>DoesProfileHaveComponent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool PacketHandler::DoesProfileHaveComponent </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InNetDriverName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>InComponentName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Searches the <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> profile configuration for the given netdriver to find if a component is listed. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InNetDriverName</td><td>The name of the netdriver to search configuration for </td></tr>
+    <tr><td class="paramname">InComponentName</td><td>The component to search for </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>if the component is listed in the profile configuration. </dd></dl>
+
+</div>
+</div>
+<a id="a5fd1c718fbc4536a5ae0059d37bed9b7" name="a5fd1c718fbc4536a5ae0059d37bed9b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5fd1c718fbc4536a5ae0059d37bed9b7">&#9670;&#160;</a></span>GetQueuedConnectionlessPacket()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d9d/structBufferedPacket.html">BufferedPacket</a> * PacketHandler::GetQueuedConnectionlessPacket </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets a packet from the buffered connectionless packet queue for sending </p>
+<dl class="section return"><dt>返回</dt><dd>The packet to be sent, or nullptr if none are to be sent </dd></dl>
+
+</div>
+</div>
+<a id="a0e42a59fdfc20e1e9cb2ebfa2db0e027" name="a0e42a59fdfc20e1e9cb2ebfa2db0e027"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e42a59fdfc20e1e9cb2ebfa2db0e027">&#9670;&#160;</a></span>GetQueuedPacket()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d9d/structBufferedPacket.html">BufferedPacket</a> * PacketHandler::GetQueuedPacket </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets a packet from the buffered packet queue for sending </p>
+<dl class="section return"><dt>返回</dt><dd>The packet to be sent, or nullptr if none are to be sent </dd></dl>
+
+</div>
+</div>
+<a id="acd8d76326bc4b5c5d5b238fe3ffa496d" name="acd8d76326bc4b5c5d5b238fe3ffa496d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd8d76326bc4b5c5d5b238fe3ffa496d">&#9670;&#160;</a></span>GetQueuedRawPacket()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d9d/structBufferedPacket.html">BufferedPacket</a> * PacketHandler::GetQueuedRawPacket </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets a packet from the buffered packet queue for sending (as a raw packet) </p>
+<dl class="section return"><dt>返回</dt><dd>The packet to be sent, or nullptr if none are to be sent </dd></dl>
+
+</div>
+</div>
+<a id="af64db5eb313d780b4d370afd9b54fd0d" name="af64db5eb313d780b4d370afd9b54fd0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af64db5eb313d780b4d370afd9b54fd0d">&#9670;&#160;</a></span>GetTotalReservedPacketBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32 PacketHandler::GetTotalReservedPacketBits </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets the combined reserved packet/protocol bits from all handlers, for reserving space in the parent connections packets </p>
+<dl class="section return"><dt>返回</dt><dd>The combined reserved packet/protocol bits </dd></dl>
+
+</div>
+</div>
+<a id="a6f9a83d69e71cd38a1018dc57c75e5e3" name="a6f9a83d69e71cd38a1018dc57c75e5e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f9a83d69e71cd38a1018dc57c75e5e3">&#9670;&#160;</a></span>Incoming()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE EIncomingResult PacketHandler::Incoming </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d3/dbc/structFReceivedPacketView.html">FReceivedPacketView</a> &amp;&#160;</td>
+          <td class="paramname"><em>PacketView</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Processes incoming packets at the <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> level, before any UNetConnection processing takes place on the packet. </p>
+<p >Use this for more complex changes to packets, such as compression/encryption, but be aware that compatibility problems with other <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a>'s are more likely.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PacketView</td><td>View of the packet being processed - PacketView.Data should be used to return the result </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns Success/Failure </dd></dl>
+
+</div>
+</div>
+<a id="a3f0c8a2be3782a32110975d087481744" name="a3f0c8a2be3782a32110975d087481744"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f0c8a2be3782a32110975d087481744">&#9670;&#160;</a></span>Incoming_Internal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">EIncomingResult PacketHandler::Incoming_Internal </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d3/dbc/structFReceivedPacketView.html">FReceivedPacketView</a> &amp;&#160;</td>
+          <td class="paramname"><em>PacketView</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Internal handling for Incoming/IncomingConnectionless </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PacketView</td><td>View of the packet being processed - PacketView.Data should be used to return the result </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns Success/Failure </dd></dl>
+
+</div>
+</div>
+<a id="a7a995e6be878489cf636b56c59a6a480" name="a7a995e6be878489cf636b56c59a6a480"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a995e6be878489cf636b56c59a6a480">&#9670;&#160;</a></span>IncomingConnectionless()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE EIncomingResult PacketHandler::IncomingConnectionless </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d3/dbc/structFReceivedPacketView.html">FReceivedPacketView</a> &amp;&#160;</td>
+          <td class="paramname"><em>PacketView</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Processes incoming packets without a UNetConnection, in the same manner as 'Incoming' above IMPORTANT: Net drivers triggering this, should call 'UNetDriver::FlushHandler' shortly afterwards, to minimize packet buffering NOTE: Connectionless packets are unreliable. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PacketView</td><td>View of the packet being processed - PacketView.Data should be used to return the result </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns Success/Failure </dd></dl>
+
+</div>
+</div>
+<a id="a76e31cca61d50c3eb4cec4539d754e0d" name="a76e31cca61d50c3eb4cec4539d754e0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76e31cca61d50c3eb4cec4539d754e0d">&#9670;&#160;</a></span>IncomingHigh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PacketHandler::IncomingHigh </td>
+          <td>(</td>
+          <td class="paramtype">FBitReader &amp;&#160;</td>
+          <td class="paramname"><em>Reader</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="../../dd/da0/todo.html#_todo000112">待办事项:</a></b></dt><dd>#JohnB: Work in progress, don't use yet.</dd></dl>
+<p >Processes incoming packets at the UNetConnection level, after uncapping the packet into an FBitReader.</p>
+<p >Use this for simple data additions to packets, and for maximum compatibility with other <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a>'s.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Reader</td><td>The FBitReader for the incoming packet </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a361499870f031a6591d399db39553fac" name="a361499870f031a6591d399db39553fac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a361499870f031a6591d399db39553fac">&#9670;&#160;</a></span>Initialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PacketHandler::Initialize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/de4/namespaceHandler.html#a374014761b821d0aaeeb12ce6dd2429a">Handler::Mode</a>&#160;</td>
+          <td class="paramname"><em>Mode</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InMaxPacketBits</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bConnectionlessOnly</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; class <a class="el" href="../../da/d58/classIAnalyticsProvider.html">IAnalyticsProvider</a> &gt;&#160;</td>
+          <td class="paramname"><em>InProvider</em> = <code>nullptr</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d4/dbe/classFDDoSDetection.html">FDDoSDetection</a> *&#160;</td>
+          <td class="paramname"><em>InDDoS</em> = <code>nullptr</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d0/d53/classFName.html">FName</a>&#160;</td>
+          <td class="paramname"><em>InDriverProfile</em> = <code>NAME_None</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Handles initialization of manager </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Mode</td><td>The mode the manager should be initialized in </td></tr>
+    <tr><td class="paramname">InMaxPacketBits</td><td>The maximum supported packet size </td></tr>
+    <tr><td class="paramname">bConnectionlessOnly</td><td>Whether or not this is a connectionless-only manager (ignores .ini components) </td></tr>
+    <tr><td class="paramname">InProvider</td><td>The analytics provider </td></tr>
+    <tr><td class="paramname">InDDoS</td><td>Reference to the owning net drivers DDoS detection handler </td></tr>
+    <tr><td class="paramname">InDriverProfile</td><td>The <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> configuration profile to use </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0044295f30a971ca68f8431f32da982d" name="a0044295f30a971ca68f8431f32da982d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0044295f30a971ca68f8431f32da982d">&#9670;&#160;</a></span>InitializeDelegates()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PacketHandler::InitializeDelegates </td>
+          <td>(</td>
+          <td class="paramtype">FPacketHandlerLowLevelSendTraits&#160;</td>
+          <td class="paramname"><em>InLowLevelSendDel</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Used for external initialization of delegates </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InLowLevelSendDel</td><td>The delegate the <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> should use for triggering packet sends </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0270700b372d99f4c00e835083e93f6b" name="a0270700b372d99f4c00e835083e93f6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0270700b372d99f4c00e835083e93f6b">&#9670;&#160;</a></span>NotifyAnalyticsProvider()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PacketHandler::NotifyAnalyticsProvider </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../da/d58/classIAnalyticsProvider.html">IAnalyticsProvider</a> &gt;&#160;</td>
+          <td class="paramname"><em>InProvider</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; <a class="el" href="../../d4/de8/classFNetAnalyticsAggregator.html">FNetAnalyticsAggregator</a> &gt;&#160;</td>
+          <td class="paramname"><em>InAggregator</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Notification that the NetDriver analytics provider has been updated (NOT called on first initialization) NOTE: Can also mean disabled, e.g. </p>
+<p >during hotfix</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InProvider</td><td>The analytics provider </td></tr>
+    <tr><td class="paramname">InAggregator</td><td>The net analytics aggregator </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad1d60307b61e5a6964e3a0002b496dc6" name="ad1d60307b61e5a6964e3a0002b496dc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1d60307b61e5a6964e3a0002b496dc6">&#9670;&#160;</a></span>Outgoing()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE const <a class="el" href="../../de/da0/structProcessedPacket.html">ProcessedPacket</a> PacketHandler::Outgoing </td>
+          <td>(</td>
+          <td class="paramtype">uint8 *&#160;</td>
+          <td class="paramname"><em>Packet</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>CountBits</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d3/d46/structFOutPacketTraits.html">FOutPacketTraits</a> &amp;&#160;</td>
+          <td class="paramname"><em>Traits</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Processes outgoing packets at the <a class="el" href="../../d3/db9/classPacketHandler.html" title="This class maintains an array of all PacketHandler Components and forwards incoming and outgoing pack...">PacketHandler</a> level, after all UNetConnection processing. </p>
+<p >Use this for more complex changes to packets, such as compression/encryption, but be aware that compatibility problems with other <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a>'s are more likely.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Packet</td><td>The packet data to be processed </td></tr>
+    <tr><td class="paramname">CountBits</td><td>The size of the packet data in bits </td></tr>
+    <tr><td class="paramname">Traits</td><td>Traits for the packet, passed down from the NetConnection </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns the final packet </dd></dl>
+
+</div>
+</div>
+<a id="a2f1be3cba5287841038aa593e890eeb0" name="a2f1be3cba5287841038aa593e890eeb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f1be3cba5287841038aa593e890eeb0">&#9670;&#160;</a></span>Outgoing_Internal() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../de/da0/structProcessedPacket.html">ProcessedPacket</a> PacketHandler::Outgoing_Internal </td>
+          <td>(</td>
+          <td class="paramtype">uint8 *&#160;</td>
+          <td class="paramname"><em>Packet</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>CountBits</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d3/d46/structFOutPacketTraits.html">FOutPacketTraits</a> &amp;&#160;</td>
+          <td class="paramname"><em>Traits</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bConnectionless</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td>
+          <td class="paramname"><em>Address</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Internal handling for Outgoing/OutgoingConnectionless </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Packet</td><td>The packet data to be processed </td></tr>
+    <tr><td class="paramname">CountBits</td><td>The size of the packet data in bits </td></tr>
+    <tr><td class="paramname">Traits</td><td>Traits for the packet, passed down from the NetConnection, if applicable </td></tr>
+    <tr><td class="paramname">bConnectionless</td><td>Whether or not this should be sent as a connectionless packet </td></tr>
+    <tr><td class="paramname">Address</td><td>The address the packet is being sent to (format is abstract, determined by active net driver) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns the final packet </dd></dl>
+
+</div>
+</div>
+<a id="acfb690d5a50f047d6779adf15535533e" name="acfb690d5a50f047d6779adf15535533e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfb690d5a50f047d6779adf15535533e">&#9670;&#160;</a></span>Outgoing_Internal() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../de/da0/structProcessedPacket.html">ProcessedPacket</a> PacketHandler::Outgoing_Internal </td>
+          <td>(</td>
+          <td class="paramtype">uint8 *&#160;</td>
+          <td class="paramname"><em>Packet</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>CountBits</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d3/d46/structFOutPacketTraits.html">FOutPacketTraits</a> &amp;&#160;</td>
+          <td class="paramname"><em>Traits</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bConnectionless</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; const <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Address</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Internal handling for Outgoing/OutgoingConnectionless </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Packet</td><td>The packet data to be processed </td></tr>
+    <tr><td class="paramname">CountBits</td><td>The size of the packet data in bits </td></tr>
+    <tr><td class="paramname">Traits</td><td>Traits for the packet, passed down from the NetConnection, if applicable </td></tr>
+    <tr><td class="paramname">bConnectionless</td><td>Whether or not this should be sent as a connectionless packet </td></tr>
+    <tr><td class="paramname">Address</td><td>The address the packet is being sent to </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns the final packet </dd></dl>
+
+</div>
+</div>
+<a id="aa964e397e1c8086db142fa31d28f3171" name="aa964e397e1c8086db142fa31d28f3171"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa964e397e1c8086db142fa31d28f3171">&#9670;&#160;</a></span>OutgoingConnectionless()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE const <a class="el" href="../../de/da0/structProcessedPacket.html">ProcessedPacket</a> PacketHandler::OutgoingConnectionless </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/d2f/classTSharedPtr.html">TSharedPtr</a>&lt; const <a class="el" href="../../d1/d2a/classFInternetAddr.html">FInternetAddr</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>Address</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8 *&#160;</td>
+          <td class="paramname"><em>Packet</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32&#160;</td>
+          <td class="paramname"><em>CountBits</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d3/d46/structFOutPacketTraits.html">FOutPacketTraits</a> &amp;&#160;</td>
+          <td class="paramname"><em>Traits</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Processes outgoing packets without a UNetConnection, in the same manner as 'Outgoing' above NOTE: Connectionless packets are unreliable. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Address</td><td>The address the packet is being sent to </td></tr>
+    <tr><td class="paramname">Packet</td><td>The packet data to be processed </td></tr>
+    <tr><td class="paramname">CountBits</td><td>The size of the packet data in bits </td></tr>
+    <tr><td class="paramname">Traits</td><td>Traits for the packet, if applicable </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Returns the final packet </dd></dl>
+
+</div>
+</div>
+<a id="a993d415da698bfe2d6e2d795bf11620e" name="a993d415da698bfe2d6e2d795bf11620e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a993d415da698bfe2d6e2d795bf11620e">&#9670;&#160;</a></span>OutgoingHigh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PacketHandler::OutgoingHigh </td>
+          <td>(</td>
+          <td class="paramtype">FBitWriter &amp;&#160;</td>
+          <td class="paramname"><em>Writer</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="../../dd/da0/todo.html#_todo000113">待办事项:</a></b></dt><dd>#JohnB: Work in progress, don't use yet.</dd></dl>
+<p >Processes outgoing packets at the UNetConnection level, after game data is written, and just before the packet is capped.</p>
+<p >Use this for simple data additions to packets, and for maximum compatibility with other <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a>'s.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Writer</td><td>The FBitWriter for the outgoing packet </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0c1887b3066af8c81c3f854ca4e2787a" name="a0c1887b3066af8c81c3f854ca4e2787a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c1887b3066af8c81c3f854ca4e2787a">&#9670;&#160;</a></span>QueueHandlerPacketForSending()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void PacketHandler::QueueHandlerPacketForSending </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d9d/structBufferedPacket.html">BufferedPacket</a> *&#160;</td>
+          <td class="paramname"><em>PacketToQueue</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Queue's a packet to be sent through 'SendHandlerPacket' </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PacketToQueue</td><td>The packet to be queued </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0a4ac4571e8d034bb309d731793fa03e" name="a0a4ac4571e8d034bb309d731793fa03e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a4ac4571e8d034bb309d731793fa03e">&#9670;&#160;</a></span>QueuePacketForRawSending()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void PacketHandler::QueuePacketForRawSending </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d7/d9d/structBufferedPacket.html">BufferedPacket</a> *&#160;</td>
+          <td class="paramname"><em>PacketToQueue</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Queue's a packet to be sent when the handler is ticked (as a raw packet, since it's already been processed) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PacketToQueue</td><td>The packet to be queued </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ae591a23973733408a0cb271d57b57e7c" name="ae591a23973733408a0cb271d57b57e7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae591a23973733408a0cb271d57b57e7c">&#9670;&#160;</a></span>SendHandlerPacket()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PacketHandler::SendHandlerPacket </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../df/d7e/classHandlerComponent.html">HandlerComponent</a> *&#160;</td>
+          <td class="paramname"><em>InComponent</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FBitWriter &amp;&#160;</td>
+          <td class="paramname"><em>Writer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d3/d46/structFOutPacketTraits.html">FOutPacketTraits</a> &amp;&#160;</td>
+          <td class="paramname"><em>Traits</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Send a packet originating from a <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a> - will process through the HandlerComponents chain, starting after the triggering component. </p>
+<p >NOTE: Requires that InitializeDelegates is called, with a valid LowLevelSend delegate.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Component</td><td>The <a class="el" href="../../df/d7e/classHandlerComponent.html" title="This class appends or modifies incoming and outgoing packets on a connection">HandlerComponent</a> sending the packet </td></tr>
+    <tr><td class="paramname">Writer</td><td>The packet being sent </td></tr>
+    <tr><td class="paramname">Traits</td><td>The traits applied to the packet, if applicable </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0dfdd90f741579f433877b5981e6f94a" name="a0dfdd90f741579f433877b5981e6f94a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0dfdd90f741579f433877b5981e6f94a">&#9670;&#160;</a></span>SetRawSend()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FORCEINLINE void PacketHandler::SetRawSend </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bInEnabled</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets whether or not outgoing packets should bypass this handler - used when raw packet sends are necessary (such as for the stateless handshake) </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bInEnabled</td><td>Whether or not raw sends are enabled </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>PacketHandler.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

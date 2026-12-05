@@ -1,0 +1,278 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FCharacterList类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="../../d8/d0d/classFCharacterList-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FCharacterList类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Manages a potentially large list of non-shaped characters Uses a directly indexed by TCHAR array until space runs out and then maps the rest to conserve memory Every character indexed by TCHAR could potentially cost a lot of memory of a lot of empty entries are created because characters being used are far apart  
+ <a href="../../dc/dda/classFCharacterList.html#details">更多...</a></p>
+
+<p><code>#include &lt;FontCache.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a33d1fed7f90ac3e96d393755febada71"><td class="memItemLeft" align="right" valign="top">int16&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dda/classFCharacterList.html#a33d1fed7f90ac3e96d393755febada71">GetBaseline</a> () const</td></tr>
+<tr class="memdesc:a33d1fed7f90ac3e96d393755febada71"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the baseline for the font used by this character  <a href="../../dc/dda/classFCharacterList.html#a33d1fed7f90ac3e96d393755febada71">更多...</a><br /></td></tr>
+<tr class="separator:a33d1fed7f90ac3e96d393755febada71"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a206919e7591531ae88074060d6ae7436"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d9/d22/structFCharacterEntry.html">FCharacterEntry</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dda/classFCharacterList.html#a206919e7591531ae88074060d6ae7436">GetCharacter</a> (TCHAR Character, const EFontFallback MaxFontFallback)</td></tr>
+<tr class="memdesc:a206919e7591531ae88074060d6ae7436"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets data about how to render and measure a character Caching and atlasing it if needed  <a href="../../dc/dda/classFCharacterList.html#a206919e7591531ae88074060d6ae7436">更多...</a><br /></td></tr>
+<tr class="separator:a206919e7591531ae88074060d6ae7436"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1bcd6e5dec688dd9b2d780bc8ea46979"><td class="memItemLeft" align="right" valign="top">int8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dda/classFCharacterList.html#a1bcd6e5dec688dd9b2d780bc8ea46979">GetKerning</a> (const <a class="el" href="../../d9/d22/structFCharacterEntry.html">FCharacterEntry</a> &amp;FirstCharacterEntry, const <a class="el" href="../../d9/d22/structFCharacterEntry.html">FCharacterEntry</a> &amp;SecondCharacterEntry)</td></tr>
+<tr class="memdesc:a1bcd6e5dec688dd9b2d780bc8ea46979"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a kerning value for a pair of character entries  <a href="../../dc/dda/classFCharacterList.html#a1bcd6e5dec688dd9b2d780bc8ea46979">更多...</a><br /></td></tr>
+<tr class="separator:a1bcd6e5dec688dd9b2d780bc8ea46979"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a090d84d449800f09cb30e07db94297b9"><td class="memItemLeft" align="right" valign="top">int8&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dda/classFCharacterList.html#a090d84d449800f09cb30e07db94297b9">GetKerning</a> (TCHAR FirstChar, TCHAR SecondChar, const EFontFallback MaxFontFallback)</td></tr>
+<tr class="memdesc:a090d84d449800f09cb30e07db94297b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a kerning value for a pair of characters  <a href="../../dc/dda/classFCharacterList.html#a090d84d449800f09cb30e07db94297b9">更多...</a><br /></td></tr>
+<tr class="separator:a090d84d449800f09cb30e07db94297b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a984f0a62df58f169878ab27f0c7baba8"><td class="memItemLeft" align="right" valign="top">uint16&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dda/classFCharacterList.html#a984f0a62df58f169878ab27f0c7baba8">GetMaxHeight</a> () const</td></tr>
+<tr class="separator:a984f0a62df58f169878ab27f0c7baba8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Manages a potentially large list of non-shaped characters Uses a directly indexed by TCHAR array until space runs out and then maps the rest to conserve memory Every character indexed by TCHAR could potentially cost a lot of memory of a lot of empty entries are created because characters being used are far apart </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a33d1fed7f90ac3e96d393755febada71" name="a33d1fed7f90ac3e96d393755febada71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33d1fed7f90ac3e96d393755febada71">&#9670;&#160;</a></span>GetBaseline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int16 FCharacterList::GetBaseline </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns the baseline for the font used by this character </p>
+<dl class="section return"><dt>返回</dt><dd>The offset from the bottom of the max character height to the baseline. Be aware that the value will be negative. </dd></dl>
+
+</div>
+</div>
+<a id="a206919e7591531ae88074060d6ae7436" name="a206919e7591531ae88074060d6ae7436"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a206919e7591531ae88074060d6ae7436">&#9670;&#160;</a></span>GetCharacter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d9/d22/structFCharacterEntry.html">FCharacterEntry</a> FCharacterList::GetCharacter </td>
+          <td>(</td>
+          <td class="paramtype">TCHAR&#160;</td>
+          <td class="paramname"><em>Character</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const EFontFallback&#160;</td>
+          <td class="paramname"><em>MaxFontFallback</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets data about how to render and measure a character Caching and atlasing it if needed </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Character</td><td>The character to get </td></tr>
+    <tr><td class="paramname">MaxFontFallback</td><td>The maximum fallback level that can be used when resolving glyphs </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Data about the character </dd></dl>
+
+</div>
+</div>
+<a id="a1bcd6e5dec688dd9b2d780bc8ea46979" name="a1bcd6e5dec688dd9b2d780bc8ea46979"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1bcd6e5dec688dd9b2d780bc8ea46979">&#9670;&#160;</a></span>GetKerning() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int8 FCharacterList::GetKerning </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/d22/structFCharacterEntry.html">FCharacterEntry</a> &amp;&#160;</td>
+          <td class="paramname"><em>FirstCharacterEntry</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d9/d22/structFCharacterEntry.html">FCharacterEntry</a> &amp;&#160;</td>
+          <td class="paramname"><em>SecondCharacterEntry</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets a kerning value for a pair of character entries </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FirstCharacterEntry</td><td>The first character entry in the pair </td></tr>
+    <tr><td class="paramname">SecondCharacterEntry</td><td>The second character entry in the pair </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The kerning value </dd></dl>
+
+</div>
+</div>
+<a id="a090d84d449800f09cb30e07db94297b9" name="a090d84d449800f09cb30e07db94297b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a090d84d449800f09cb30e07db94297b9">&#9670;&#160;</a></span>GetKerning() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int8 FCharacterList::GetKerning </td>
+          <td>(</td>
+          <td class="paramtype">TCHAR&#160;</td>
+          <td class="paramname"><em>FirstChar</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TCHAR&#160;</td>
+          <td class="paramname"><em>SecondChar</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const EFontFallback&#160;</td>
+          <td class="paramname"><em>MaxFontFallback</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gets a kerning value for a pair of characters </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FirstChar</td><td>The first character in the pair </td></tr>
+    <tr><td class="paramname">SecondChar</td><td>The second character in the pair </td></tr>
+    <tr><td class="paramname">MaxFontFallback</td><td>The maximum fallback level that can be used when resolving glyphs </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The kerning value </dd></dl>
+
+</div>
+</div>
+<a id="a984f0a62df58f169878ab27f0c7baba8" name="a984f0a62df58f169878ab27f0c7baba8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a984f0a62df58f169878ab27f0c7baba8">&#9670;&#160;</a></span>GetMaxHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint16 FCharacterList::GetMaxHeight </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>The global max height for any character in this font </dd></dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>FontCache.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

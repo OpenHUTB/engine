@@ -1,0 +1,323 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FQueuedThreadPool类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-static-attribs">静态 Public 属性</a> &#124;
+<a href="../../d9/da4/classFQueuedThreadPool-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FQueuedThreadPool类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for queued thread pools.  
+ <a href="../../dc/d70/classFQueuedThreadPool.html#details">更多...</a></p>
+
+<p><code>#include &lt;QueuedThreadPool.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a55a827d4f67945eba71e3251469801ad"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d70/classFQueuedThreadPool.html#a55a827d4f67945eba71e3251469801ad">AddQueuedWork</a> (<a class="el" href="../../d1/d4b/classIQueuedWork.html">IQueuedWork</a> *InQueuedWork)=0</td></tr>
+<tr class="memdesc:a55a827d4f67945eba71e3251469801ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks to see if there is a thread available to perform the task.  <a href="../../dc/d70/classFQueuedThreadPool.html#a55a827d4f67945eba71e3251469801ad">更多...</a><br /></td></tr>
+<tr class="separator:a55a827d4f67945eba71e3251469801ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a015a01d89d2c19f761456e5bfb184a98"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d70/classFQueuedThreadPool.html#a015a01d89d2c19f761456e5bfb184a98">Create</a> (uint32 InNumQueuedThreads, uint32 StackSize=(32 *1024), EThreadPriority ThreadPriority=TPri_Normal, const TCHAR *Name=TEXT(&quot;UnknownThreadPool&quot;))=0</td></tr>
+<tr class="memdesc:a015a01d89d2c19f761456e5bfb184a98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates the thread pool with the specified number of threads  <a href="../../dc/d70/classFQueuedThreadPool.html#a015a01d89d2c19f761456e5bfb184a98">更多...</a><br /></td></tr>
+<tr class="separator:a015a01d89d2c19f761456e5bfb184a98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1706faa4362c10482f34b7bdd57ed9f"><td class="memItemLeft" align="right" valign="top"><a id="ad1706faa4362c10482f34b7bdd57ed9f" name="ad1706faa4362c10482f34b7bdd57ed9f"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>Destroy</b> ()=0</td></tr>
+<tr class="memdesc:ad1706faa4362c10482f34b7bdd57ed9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells the pool to clean up all background threads <br /></td></tr>
+<tr class="separator:ad1706faa4362c10482f34b7bdd57ed9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a747ae241759a0b1f8925bdcf146845c3"><td class="memItemLeft" align="right" valign="top"><a id="a747ae241759a0b1f8925bdcf146845c3" name="a747ae241759a0b1f8925bdcf146845c3"></a>
+virtual int32&#160;</td><td class="memItemRight" valign="bottom"><b>GetNumThreads</b> () const =0</td></tr>
+<tr class="memdesc:a747ae241759a0b1f8925bdcf146845c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of queued threads <br /></td></tr>
+<tr class="separator:a747ae241759a0b1f8925bdcf146845c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a0793cf1b17a8b1b295c2155256529d"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d70/classFQueuedThreadPool.html#a7a0793cf1b17a8b1b295c2155256529d">RetractQueuedWork</a> (<a class="el" href="../../d1/d4b/classIQueuedWork.html">IQueuedWork</a> *InQueuedWork)=0</td></tr>
+<tr class="memdesc:a7a0793cf1b17a8b1b295c2155256529d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempts to retract a previously queued task.  <a href="../../dc/d70/classFQueuedThreadPool.html#a7a0793cf1b17a8b1b295c2155256529d">更多...</a><br /></td></tr>
+<tr class="separator:a7a0793cf1b17a8b1b295c2155256529d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a2b17b157c8bac60fd804ec54579e3a2b"><td class="memItemLeft" align="right" valign="top">static CORE_API <a class="el" href="../../dc/d70/classFQueuedThreadPool.html">FQueuedThreadPool</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d70/classFQueuedThreadPool.html#a2b17b157c8bac60fd804ec54579e3a2b">Allocate</a> ()</td></tr>
+<tr class="memdesc:a2b17b157c8bac60fd804ec54579e3a2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocates a thread pool  <a href="../../dc/d70/classFQueuedThreadPool.html#a2b17b157c8bac60fd804ec54579e3a2b">更多...</a><br /></td></tr>
+<tr class="separator:a2b17b157c8bac60fd804ec54579e3a2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静态 Public 属性</h2></td></tr>
+<tr class="memitem:a56dad423b4ad368e960461f2fc0a1196"><td class="memItemLeft" align="right" valign="top">static CORE_API uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d70/classFQueuedThreadPool.html#a56dad423b4ad368e960461f2fc0a1196">OverrideStackSize</a></td></tr>
+<tr class="memdesc:a56dad423b4ad368e960461f2fc0a1196"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stack size for threads created for the thread pool.  <a href="../../dc/d70/classFQueuedThreadPool.html#a56dad423b4ad368e960461f2fc0a1196">更多...</a><br /></td></tr>
+<tr class="separator:a56dad423b4ad368e960461f2fc0a1196"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for queued thread pools. </p>
+<p >This interface is used by all queued thread pools. It used as a callback by FQueuedThreads and is used to queue asynchronous work for callers. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a55a827d4f67945eba71e3251469801ad" name="a55a827d4f67945eba71e3251469801ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55a827d4f67945eba71e3251469801ad">&#9670;&#160;</a></span>AddQueuedWork()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FQueuedThreadPool::AddQueuedWork </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/d4b/classIQueuedWork.html">IQueuedWork</a> *&#160;</td>
+          <td class="paramname"><em>InQueuedWork</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks to see if there is a thread available to perform the task. </p>
+<p >If not, it queues the work for later. Otherwise it is immediately dispatched.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InQueuedWork</td><td>The work that needs to be done asynchronously </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../dc/d70/classFQueuedThreadPool.html#a7a0793cf1b17a8b1b295c2155256529d" title="Attempts to retract a previously queued task.">RetractQueuedWork</a> </dd></dl>
+
+</div>
+</div>
+<a id="a2b17b157c8bac60fd804ec54579e3a2b" name="a2b17b157c8bac60fd804ec54579e3a2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b17b157c8bac60fd804ec54579e3a2b">&#9670;&#160;</a></span>Allocate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static CORE_API <a class="el" href="../../dc/d70/classFQueuedThreadPool.html">FQueuedThreadPool</a> * FQueuedThreadPool::Allocate </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Allocates a thread pool </p>
+<dl class="section return"><dt>返回</dt><dd>A new thread pool. </dd></dl>
+
+</div>
+</div>
+<a id="a015a01d89d2c19f761456e5bfb184a98" name="a015a01d89d2c19f761456e5bfb184a98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a015a01d89d2c19f761456e5bfb184a98">&#9670;&#160;</a></span>Create()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FQueuedThreadPool::Create </td>
+          <td>(</td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InNumQueuedThreads</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>StackSize</em> = <code>(32&#160;*1024)</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EThreadPriority&#160;</td>
+          <td class="paramname"><em>ThreadPriority</em> = <code>TPri_Normal</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>Name</em> = <code>TEXT(&quot;UnknownThreadPool&quot;)</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates the thread pool with the specified number of threads </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InNumQueuedThreads</td><td>Specifies the number of threads to use in the pool </td></tr>
+    <tr><td class="paramname">StackSize</td><td>The size of stack the threads in the pool need (32K default) </td></tr>
+    <tr><td class="paramname">ThreadPriority</td><td>priority of new pool thread </td></tr>
+    <tr><td class="paramname">Name</td><td>optional name for the pool to be used for instrumentation </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Whether the pool creation was successful or not </dd></dl>
+
+</div>
+</div>
+<a id="a7a0793cf1b17a8b1b295c2155256529d" name="a7a0793cf1b17a8b1b295c2155256529d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a0793cf1b17a8b1b295c2155256529d">&#9670;&#160;</a></span>RetractQueuedWork()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FQueuedThreadPool::RetractQueuedWork </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/d4b/classIQueuedWork.html">IQueuedWork</a> *&#160;</td>
+          <td class="paramname"><em>InQueuedWork</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Attempts to retract a previously queued task. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InQueuedWork</td><td>The work to try to retract </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true if the work was retracted </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../dc/d70/classFQueuedThreadPool.html#a55a827d4f67945eba71e3251469801ad" title="Checks to see if there is a thread available to perform the task.">AddQueuedWork</a> </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a56dad423b4ad368e960461f2fc0a1196" name="a56dad423b4ad368e960461f2fc0a1196"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56dad423b4ad368e960461f2fc0a1196">&#9670;&#160;</a></span>OverrideStackSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">CORE_API uint32 FQueuedThreadPool::OverrideStackSize</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Stack size for threads created for the thread pool. </p>
+<p >Can be overridden by other projects. If 0 means to use the value passed in the Create method. </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>QueuedThreadPool.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

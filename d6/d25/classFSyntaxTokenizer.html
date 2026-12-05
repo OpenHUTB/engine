@@ -1,0 +1,195 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FSyntaxTokenizer类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">类</a> &#124;
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="../../db/d2e/classFSyntaxTokenizer-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FSyntaxTokenizer类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Tokenize the text based upon the given rule set  
+ <a href="../../d6/d25/classFSyntaxTokenizer.html#details">更多...</a></p>
+
+<p><code>#include &lt;SyntaxTokenizer.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d4b/structFSyntaxTokenizer_1_1FRule.html">FRule</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rule used to match syntax token types  <a href="../../d0/d4b/structFSyntaxTokenizer_1_1FRule.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d24/structFSyntaxTokenizer_1_1FToken.html">FToken</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A token referencing a range in the original text  <a href="../../df/d24/structFSyntaxTokenizer_1_1FToken.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d75/structFSyntaxTokenizer_1_1FTokenizedLine.html">FTokenizedLine</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A line containing a series of tokens  <a href="../../da/d75/structFSyntaxTokenizer_1_1FTokenizedLine.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:ad15c927d27c6155fdadc4826bcfa123b"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d25/classFSyntaxTokenizer.html#ad15c927d27c6155fdadc4826bcfa123b">ETokenType</a> : uint8 { <a class="el" href="../../d6/d25/classFSyntaxTokenizer.html#ad15c927d27c6155fdadc4826bcfa123ba92e9d6227d5534e7afc27a11179c808e">Syntax</a>
+, <a class="el" href="../../d6/d25/classFSyntaxTokenizer.html#ad15c927d27c6155fdadc4826bcfa123bad7da1b76e5799f53a399b7a96ba67437">Literal</a>
+ }</td></tr>
+<tr class="memdesc:ad15c927d27c6155fdadc4826bcfa123b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Denotes the type of token  <a href="../../d6/d25/classFSyntaxTokenizer.html#ad15c927d27c6155fdadc4826bcfa123b">更多...</a><br /></td></tr>
+<tr class="separator:ad15c927d27c6155fdadc4826bcfa123b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:ac643f75d9099a86460f02bbb9149786f"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d6/d25/classFSyntaxTokenizer.html">FSyntaxTokenizer</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d25/classFSyntaxTokenizer.html#ac643f75d9099a86460f02bbb9149786f">Create</a> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d0/d4b/structFSyntaxTokenizer_1_1FRule.html">FRule</a> &gt; InRules)</td></tr>
+<tr class="memdesc:ac643f75d9099a86460f02bbb9149786f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a new tokenizer which will use the given rules to match syntax tokens  <a href="../../d6/d25/classFSyntaxTokenizer.html#ac643f75d9099a86460f02bbb9149786f">更多...</a><br /></td></tr>
+<tr class="separator:ac643f75d9099a86460f02bbb9149786f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Tokenize the text based upon the given rule set </p>
+</div><h2 class="groupheader">成员枚举类型说明</h2>
+<a id="ad15c927d27c6155fdadc4826bcfa123b" name="ad15c927d27c6155fdadc4826bcfa123b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad15c927d27c6155fdadc4826bcfa123b">&#9670;&#160;</a></span>ETokenType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="../../d6/d25/classFSyntaxTokenizer.html#ad15c927d27c6155fdadc4826bcfa123b">FSyntaxTokenizer::ETokenType</a> : uint8</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Denotes the type of token </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="ad15c927d27c6155fdadc4826bcfa123ba92e9d6227d5534e7afc27a11179c808e" name="ad15c927d27c6155fdadc4826bcfa123ba92e9d6227d5534e7afc27a11179c808e"></a>Syntax&#160;</td><td class="fielddoc"><p >Syntax token matching the tokenizing rules provided </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad15c927d27c6155fdadc4826bcfa123bad7da1b76e5799f53a399b7a96ba67437" name="ad15c927d27c6155fdadc4826bcfa123bad7da1b76e5799f53a399b7a96ba67437"></a>Literal&#160;</td><td class="fielddoc"><p >String token containing some literal text </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="ac643f75d9099a86460f02bbb9149786f" name="ac643f75d9099a86460f02bbb9149786f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac643f75d9099a86460f02bbb9149786f">&#9670;&#160;</a></span>Create()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../de/df2/classTSharedRef.html">TSharedRef</a>&lt; <a class="el" href="../../d6/d25/classFSyntaxTokenizer.html">FSyntaxTokenizer</a> &gt; FSyntaxTokenizer::Create </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d0/d4b/structFSyntaxTokenizer_1_1FRule.html">FRule</a> &gt;&#160;</td>
+          <td class="paramname"><em>InRules</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a new tokenizer which will use the given rules to match syntax tokens </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InRules</td><td>Rules to control the tokenizer, processed in-order so the most greedy matches must come first </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>SyntaxTokenizer.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

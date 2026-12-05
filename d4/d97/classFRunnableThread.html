@@ -1,0 +1,558 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FRunnableThread类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pro-types">Protected 类型</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#pro-static-methods">静态 Protected 成员函数</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../da/d50/classFRunnableThread-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FRunnableThread类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interface for runnable threads.  
+ <a href="../../d4/d97/classFRunnableThread.html#details">更多...</a></p>
+
+<p><code>#include &lt;RunnableThread.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ae62ba34cef205c3adef9ca8f0d937153"><td class="memItemLeft" align="right" valign="top"><a id="ae62ba34cef205c3adef9ca8f0d937153" name="ae62ba34cef205c3adef9ca8f0d937153"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>FRunnableThread</b> ()</td></tr>
+<tr class="memdesc:ae62ba34cef205c3adef9ca8f0d937153"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor. <br /></td></tr>
+<tr class="separator:ae62ba34cef205c3adef9ca8f0d937153"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a70feea0992f70ad5a9b68aa1f332f104"><td class="memItemLeft" align="right" valign="top">const uint32&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d97/classFRunnableThread.html#a70feea0992f70ad5a9b68aa1f332f104">GetThreadID</a> () const</td></tr>
+<tr class="memdesc:a70feea0992f70ad5a9b68aa1f332f104"><td class="mdescLeft">&#160;</td><td class="mdescRight">Thread ID for this thread  <a href="../../d4/d97/classFRunnableThread.html#a70feea0992f70ad5a9b68aa1f332f104">更多...</a><br /></td></tr>
+<tr class="separator:a70feea0992f70ad5a9b68aa1f332f104"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee419f52ea4624db5c9cb452aac178e6"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d97/classFRunnableThread.html#aee419f52ea4624db5c9cb452aac178e6">GetThreadName</a> () const</td></tr>
+<tr class="memdesc:aee419f52ea4624db5c9cb452aac178e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves the given name of the thread  <a href="../../d4/d97/classFRunnableThread.html#aee419f52ea4624db5c9cb452aac178e6">更多...</a><br /></td></tr>
+<tr class="separator:aee419f52ea4624db5c9cb452aac178e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4840d376cd64f2abc40199cc05c75436"><td class="memItemLeft" align="right" valign="top"><a id="a4840d376cd64f2abc40199cc05c75436" name="a4840d376cd64f2abc40199cc05c75436"></a>
+EThreadPriority&#160;</td><td class="memItemRight" valign="bottom"><b>GetThreadPriority</b> () const</td></tr>
+<tr class="memdesc:a4840d376cd64f2abc40199cc05c75436"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the runnable's thread priority <br /></td></tr>
+<tr class="separator:a4840d376cd64f2abc40199cc05c75436"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab01406407bed873464d6a759ec5f8a15"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d97/classFRunnableThread.html#ab01406407bed873464d6a759ec5f8a15">Kill</a> (bool bShouldWait=true)=0</td></tr>
+<tr class="memdesc:ab01406407bed873464d6a759ec5f8a15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells the thread to exit.  <a href="../../d4/d97/classFRunnableThread.html#ab01406407bed873464d6a759ec5f8a15">更多...</a><br /></td></tr>
+<tr class="separator:ab01406407bed873464d6a759ec5f8a15"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a76dc6f0541588a02e3d16aaffa1dff3f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d97/classFRunnableThread.html#a76dc6f0541588a02e3d16aaffa1dff3f">SetThreadPriority</a> (EThreadPriority NewPriority)=0</td></tr>
+<tr class="memdesc:a76dc6f0541588a02e3d16aaffa1dff3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Changes the thread priority of the currently running thread  <a href="../../d4/d97/classFRunnableThread.html#a76dc6f0541588a02e3d16aaffa1dff3f">更多...</a><br /></td></tr>
+<tr class="separator:a76dc6f0541588a02e3d16aaffa1dff3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a90743168b561a38b2ca31d3d071a8570"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d97/classFRunnableThread.html#a90743168b561a38b2ca31d3d071a8570">Suspend</a> (bool bShouldPause=true)=0</td></tr>
+<tr class="memdesc:a90743168b561a38b2ca31d3d071a8570"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells the thread to either pause execution or resume depending on the passed in value.  <a href="../../d4/d97/classFRunnableThread.html#a90743168b561a38b2ca31d3d071a8570">更多...</a><br /></td></tr>
+<tr class="separator:a90743168b561a38b2ca31d3d071a8570"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c6bb61e18ce34d8bdb9ad7b3f34e24f"><td class="memItemLeft" align="right" valign="top"><a id="a1c6bb61e18ce34d8bdb9ad7b3f34e24f" name="a1c6bb61e18ce34d8bdb9ad7b3f34e24f"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>WaitForCompletion</b> ()=0</td></tr>
+<tr class="memdesc:a1c6bb61e18ce34d8bdb9ad7b3f34e24f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Halts the caller until this thread is has completed its work. <br /></td></tr>
+<tr class="separator:a1c6bb61e18ce34d8bdb9ad7b3f34e24f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6a8252f4fd8dbb77253743a783908d1"><td class="memItemLeft" align="right" valign="top"><a id="aa6a8252f4fd8dbb77253743a783908d1" name="aa6a8252f4fd8dbb77253743a783908d1"></a>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~FRunnableThread</b> ()</td></tr>
+<tr class="memdesc:aa6a8252f4fd8dbb77253743a783908d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual destructor <br /></td></tr>
+<tr class="separator:aa6a8252f4fd8dbb77253743a783908d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a3f3eb84d5e98e2d8584cdaeefd389f39"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d97/classFRunnableThread.html#a3f3eb84d5e98e2d8584cdaeefd389f39">Create</a> (class <a class="el" href="../../dc/d9f/classFRunnable.html">FRunnable</a> *InRunnable, const TCHAR *<a class="el" href="../../d4/d97/classFRunnableThread.html#a841b85d7f21145c944b81884e10ec208">ThreadName</a>, uint32 InStackSize=0, EThreadPriority InThreadPri=TPri_Normal, uint64 InThreadAffinityMask=FPlatformAffinity::GetNoAffinityMask(), EThreadCreateFlags InCreateFlags=EThreadCreateFlags::None)</td></tr>
+<tr class="memdesc:a3f3eb84d5e98e2d8584cdaeefd389f39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Factory method to create a thread with the specified stack size and thread priority.  <a href="../../d4/d97/classFRunnableThread.html#a3f3eb84d5e98e2d8584cdaeefd389f39">更多...</a><br /></td></tr>
+<tr class="separator:a3f3eb84d5e98e2d8584cdaeefd389f39"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1837960e9c909664b5297e9d5868c0bb"><td class="memItemLeft" align="right" valign="top"><a id="a1837960e9c909664b5297e9d5868c0bb" name="a1837960e9c909664b5297e9d5868c0bb"></a>
+static uint32&#160;</td><td class="memItemRight" valign="bottom"><b>GetTlsSlot</b> ()</td></tr>
+<tr class="memdesc:a1837960e9c909664b5297e9d5868c0bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a new Tls slot for storing the runnable thread pointer. <br /></td></tr>
+<tr class="separator:a1837960e9c909664b5297e9d5868c0bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-types" name="pro-types"></a>
+Protected 类型</h2></td></tr>
+<tr class="memitem:ac7b547628ace17cf985652cf0e639308"><td class="memItemLeft" align="right" valign="top"><a id="ac7b547628ace17cf985652cf0e639308" name="ac7b547628ace17cf985652cf0e639308"></a>enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d97/classFRunnableThread.html#ac7b547628ace17cf985652cf0e639308">ThreadType</a> </td></tr>
+<tr class="memdesc:ac7b547628ace17cf985652cf0e639308"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of unique thread types we can create <br /></td></tr>
+<tr class="separator:ac7b547628ace17cf985652cf0e639308"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a730a82a5614aa7975bf7fffc43ad0817"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d97/classFRunnableThread.html#a730a82a5614aa7975bf7fffc43ad0817">CreateInternal</a> (<a class="el" href="../../dc/d9f/classFRunnable.html">FRunnable</a> *InRunnable, const TCHAR *InThreadName, uint32 InStackSize=0, EThreadPriority InThreadPri=TPri_Normal, uint64 InThreadAffinityMask=0, EThreadCreateFlags InCreateFlags=EThreadCreateFlags::None)=0</td></tr>
+<tr class="memdesc:a730a82a5614aa7975bf7fffc43ad0817"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates the thread with the specified stack size and thread priority.  <a href="../../d4/d97/classFRunnableThread.html#a730a82a5614aa7975bf7fffc43ad0817">更多...</a><br /></td></tr>
+<tr class="separator:a730a82a5614aa7975bf7fffc43ad0817"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abdc224e61460690ced46bb1304ea9ad9"><td class="memItemLeft" align="right" valign="top"><a id="abdc224e61460690ced46bb1304ea9ad9" name="abdc224e61460690ced46bb1304ea9ad9"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>FreeTls</b> ()</td></tr>
+<tr class="memdesc:abdc224e61460690ced46bb1304ea9ad9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes all <a class="el" href="../../d7/d2a/classFTlsAutoCleanup.html" title="Base class for objects in TLS that support auto-cleanup.">FTlsAutoCleanup</a> objects created for this thread. <br /></td></tr>
+<tr class="separator:abdc224e61460690ced46bb1304ea9ad9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4089035234ddb6f04a3307ced3cba5cf"><td class="memItemLeft" align="right" valign="top"><a id="a4089035234ddb6f04a3307ced3cba5cf" name="a4089035234ddb6f04a3307ced3cba5cf"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetTls</b> ()</td></tr>
+<tr class="memdesc:a4089035234ddb6f04a3307ced3cba5cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores this instance in the runnable thread TLS slot. <br /></td></tr>
+<tr class="separator:a4089035234ddb6f04a3307ced3cba5cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-static-methods" name="pro-static-methods"></a>
+静态 Protected 成员函数</h2></td></tr>
+<tr class="memitem:a91bffcc6d76d8f1ff73a4216fc41d346"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d97/classFRunnableThread.html#a91bffcc6d76d8f1ff73a4216fc41d346">GetRunnableThread</a> ()</td></tr>
+<tr class="separator:a91bffcc6d76d8f1ff73a4216fc41d346"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:a91dfaac9f3d8815d15ee806721a8fee5"><td class="memItemLeft" align="right" valign="top"><a id="a91dfaac9f3d8815d15ee806721a8fee5" name="a91dfaac9f3d8815d15ee806721a8fee5"></a>
+<a class="el" href="../../dc/d9f/classFRunnable.html">FRunnable</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>Runnable</b></td></tr>
+<tr class="memdesc:a91dfaac9f3d8815d15ee806721a8fee5"><td class="mdescLeft">&#160;</td><td class="mdescRight">The runnable object to execute on this thread. <br /></td></tr>
+<tr class="separator:a91dfaac9f3d8815d15ee806721a8fee5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aafdb091ff67ece96480eb792a76bd306"><td class="memItemLeft" align="right" valign="top"><a id="aafdb091ff67ece96480eb792a76bd306" name="aafdb091ff67ece96480eb792a76bd306"></a>
+uint64&#160;</td><td class="memItemRight" valign="bottom"><b>ThreadAffinityMask</b></td></tr>
+<tr class="memdesc:aafdb091ff67ece96480eb792a76bd306"><td class="mdescLeft">&#160;</td><td class="mdescRight">The Affinity to run the thread with. <br /></td></tr>
+<tr class="separator:aafdb091ff67ece96480eb792a76bd306"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ada52f7f823be3c2e7d14536124138bc3"><td class="memItemLeft" align="right" valign="top"><a id="ada52f7f823be3c2e7d14536124138bc3" name="ada52f7f823be3c2e7d14536124138bc3"></a>
+uint32&#160;</td><td class="memItemRight" valign="bottom"><b>ThreadID</b></td></tr>
+<tr class="memdesc:ada52f7f823be3c2e7d14536124138bc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">ID set during thread creation. <br /></td></tr>
+<tr class="separator:ada52f7f823be3c2e7d14536124138bc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a534f82a73d5464b6a9b8fe183a8d1654"><td class="memItemLeft" align="right" valign="top"><a id="a534f82a73d5464b6a9b8fe183a8d1654" name="a534f82a73d5464b6a9b8fe183a8d1654"></a>
+<a class="el" href="../../d8/d86/classFEvent.html">FEvent</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>ThreadInitSyncEvent</b></td></tr>
+<tr class="memdesc:a534f82a73d5464b6a9b8fe183a8d1654"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sync event to make sure that Init() has been completed before allowing the main thread to continue. <br /></td></tr>
+<tr class="separator:a534f82a73d5464b6a9b8fe183a8d1654"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a841b85d7f21145c944b81884e10ec208"><td class="memItemLeft" align="right" valign="top"><a id="a841b85d7f21145c944b81884e10ec208" name="a841b85d7f21145c944b81884e10ec208"></a>
+<a class="el" href="../../df/dc0/classFString.html">FString</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ThreadName</b></td></tr>
+<tr class="memdesc:a841b85d7f21145c944b81884e10ec208"><td class="mdescLeft">&#160;</td><td class="mdescRight">Holds the name of the thread. <br /></td></tr>
+<tr class="separator:a841b85d7f21145c944b81884e10ec208"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a44ad130cff4401c7944dcf1885924a40"><td class="memItemLeft" align="right" valign="top"><a id="a44ad130cff4401c7944dcf1885924a40" name="a44ad130cff4401c7944dcf1885924a40"></a>
+EThreadPriority&#160;</td><td class="memItemRight" valign="bottom"><b>ThreadPriority</b></td></tr>
+<tr class="memdesc:a44ad130cff4401c7944dcf1885924a40"><td class="mdescLeft">&#160;</td><td class="mdescRight">The priority to run the thread at. <br /></td></tr>
+<tr class="separator:a44ad130cff4401c7944dcf1885924a40"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad84e0d82b5c91e08500f602d60682ddc"><td class="memItemLeft" align="right" valign="top"><a id="ad84e0d82b5c91e08500f602d60682ddc" name="ad84e0d82b5c91e08500f602d60682ddc"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../d7/d2a/classFTlsAutoCleanup.html">FTlsAutoCleanup</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>TlsInstances</b></td></tr>
+<tr class="memdesc:ad84e0d82b5c91e08500f602d60682ddc"><td class="mdescLeft">&#160;</td><td class="mdescRight">An array of <a class="el" href="../../d7/d2a/classFTlsAutoCleanup.html" title="Base class for objects in TLS that support auto-cleanup.">FTlsAutoCleanup</a> based instances that needs to be deleted before the thread will die. <br /></td></tr>
+<tr class="separator:ad84e0d82b5c91e08500f602d60682ddc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:acf86e71012511e3e5efa4831d589e12b"><td class="memItemLeft" align="right" valign="top"><a id="acf86e71012511e3e5efa4831d589e12b" name="acf86e71012511e3e5efa4831d589e12b"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>FForkProcessHelper</b></td></tr>
+<tr class="separator:acf86e71012511e3e5efa4831d589e12b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b2746db1880555bf877888ac80ffdd3"><td class="memItemLeft" align="right" valign="top"><a id="a2b2746db1880555bf877888ac80ffdd3" name="a2b2746db1880555bf877888ac80ffdd3"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>FThreadManager</b></td></tr>
+<tr class="separator:a2b2746db1880555bf877888ac80ffdd3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abcc279cffa7f7000ea5ede1191a56a6a"><td class="memItemLeft" align="right" valign="top"><a id="abcc279cffa7f7000ea5ede1191a56a6a" name="abcc279cffa7f7000ea5ede1191a56a6a"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>FThreadSingletonInitializer</b></td></tr>
+<tr class="separator:abcc279cffa7f7000ea5ede1191a56a6a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af871049ccfe2773973f4abadbb7f7920"><td class="memItemLeft" align="right" valign="top"><a id="af871049ccfe2773973f4abadbb7f7920" name="af871049ccfe2773973f4abadbb7f7920"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>FTlsAutoCleanup</b></td></tr>
+<tr class="separator:af871049ccfe2773973f4abadbb7f7920"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >Interface for runnable threads. </p>
+<p >This interface specifies the methods used to manage a thread's life cycle. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="a3f3eb84d5e98e2d8584cdaeefd389f39" name="a3f3eb84d5e98e2d8584cdaeefd389f39"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f3eb84d5e98e2d8584cdaeefd389f39">&#9670;&#160;</a></span>Create()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> * FRunnableThread::Create </td>
+          <td>(</td>
+          <td class="paramtype">class <a class="el" href="../../dc/d9f/classFRunnable.html">FRunnable</a> *&#160;</td>
+          <td class="paramname"><em>InRunnable</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>ThreadName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InStackSize</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EThreadPriority&#160;</td>
+          <td class="paramname"><em>InThreadPri</em> = <code>TPri_Normal</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64&#160;</td>
+          <td class="paramname"><em>InThreadAffinityMask</em> = <code>FPlatformAffinity::GetNoAffinityMask()</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EThreadCreateFlags&#160;</td>
+          <td class="paramname"><em>InCreateFlags</em> = <code>EThreadCreateFlags::None</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Factory method to create a thread with the specified stack size and thread priority. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InRunnable</td><td>The runnable object to execute </td></tr>
+    <tr><td class="paramname">ThreadName</td><td>Name of the thread </td></tr>
+    <tr><td class="paramname">InStackSize</td><td>The size of the stack to create. 0 means use the current thread's stack size </td></tr>
+    <tr><td class="paramname">InThreadPri</td><td>Tells the thread whether it needs to adjust its priority or not. Defaults to normal priority </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>The newly created thread or nullptr if it failed </dd></dl>
+
+</div>
+</div>
+<a id="a730a82a5614aa7975bf7fffc43ad0817" name="a730a82a5614aa7975bf7fffc43ad0817"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a730a82a5614aa7975bf7fffc43ad0817">&#9670;&#160;</a></span>CreateInternal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FRunnableThread::CreateInternal </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../dc/d9f/classFRunnable.html">FRunnable</a> *&#160;</td>
+          <td class="paramname"><em>InRunnable</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const TCHAR *&#160;</td>
+          <td class="paramname"><em>InThreadName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32&#160;</td>
+          <td class="paramname"><em>InStackSize</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EThreadPriority&#160;</td>
+          <td class="paramname"><em>InThreadPri</em> = <code>TPri_Normal</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64&#160;</td>
+          <td class="paramname"><em>InThreadAffinityMask</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EThreadCreateFlags&#160;</td>
+          <td class="paramname"><em>InCreateFlags</em> = <code>EThreadCreateFlags::None</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates the thread with the specified stack size and thread priority. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">InRunnable</td><td>The runnable object to execute </td></tr>
+    <tr><td class="paramname">ThreadName</td><td>Name of the thread </td></tr>
+    <tr><td class="paramname">InStackSize</td><td>The size of the stack to create. 0 means use the current thread's stack size </td></tr>
+    <tr><td class="paramname">InThreadPri</td><td>Tells the thread whether it needs to adjust its priority or not. Defaults to normal priority </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the thread and all of its initialization was successful, false otherwise </dd></dl>
+
+</div>
+</div>
+<a id="a91bffcc6d76d8f1ff73a4216fc41d346" name="a91bffcc6d76d8f1ff73a4216fc41d346"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91bffcc6d76d8f1ff73a4216fc41d346">&#9670;&#160;</a></span>GetRunnableThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d4/d97/classFRunnableThread.html">FRunnableThread</a> * FRunnableThread::GetRunnableThread </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>返回</dt><dd>a runnable thread that is executing this runnable, if return value is nullptr, it means the running thread can be game thread or a thread created outside the runnable interface </dd></dl>
+
+</div>
+</div>
+<a id="a70feea0992f70ad5a9b68aa1f332f104" name="a70feea0992f70ad5a9b68aa1f332f104"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70feea0992f70ad5a9b68aa1f332f104">&#9670;&#160;</a></span>GetThreadID()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint32 FRunnableThread::GetThreadID </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Thread ID for this thread </p>
+<dl class="section return"><dt>返回</dt><dd>ID that was set by CreateThread </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d4/d97/classFRunnableThread.html#aee419f52ea4624db5c9cb452aac178e6" title="Retrieves the given name of the thread">GetThreadName</a> </dd></dl>
+
+</div>
+</div>
+<a id="aee419f52ea4624db5c9cb452aac178e6" name="aee419f52ea4624db5c9cb452aac178e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee419f52ea4624db5c9cb452aac178e6">&#9670;&#160;</a></span>GetThreadName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../df/dc0/classFString.html">FString</a> &amp; FRunnableThread::GetThreadName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Retrieves the given name of the thread </p>
+<dl class="section return"><dt>返回</dt><dd>Name that was set by CreateThread </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="../../d4/d97/classFRunnableThread.html#a70feea0992f70ad5a9b68aa1f332f104" title="Thread ID for this thread">GetThreadID</a> </dd></dl>
+
+</div>
+</div>
+<a id="ab01406407bed873464d6a759ec5f8a15" name="ab01406407bed873464d6a759ec5f8a15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab01406407bed873464d6a759ec5f8a15">&#9670;&#160;</a></span>Kill()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool FRunnableThread::Kill </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bShouldWait</em> = <code>true</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tells the thread to exit. </p>
+<p >If the caller needs to know when the thread has exited, it should use the bShouldWait value. It's highly recommended not to kill the thread without waiting for it. Having a thread forcibly destroyed can cause leaks and deadlocks.</p>
+<p >The kill method is calling Stop() on the runnable to kill the thread gracefully.</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bShouldWait</td><td>If true, the call will wait infinitely for the thread to exit. <br  />
+ </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>Always true </dd></dl>
+
+</div>
+</div>
+<a id="a76dc6f0541588a02e3d16aaffa1dff3f" name="a76dc6f0541588a02e3d16aaffa1dff3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76dc6f0541588a02e3d16aaffa1dff3f">&#9670;&#160;</a></span>SetThreadPriority()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FRunnableThread::SetThreadPriority </td>
+          <td>(</td>
+          <td class="paramtype">EThreadPriority&#160;</td>
+          <td class="paramname"><em>NewPriority</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Changes the thread priority of the currently running thread </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">NewPriority</td><td>The thread priority to change to </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a90743168b561a38b2ca31d3d071a8570" name="a90743168b561a38b2ca31d3d071a8570"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a90743168b561a38b2ca31d3d071a8570">&#9670;&#160;</a></span>Suspend()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void FRunnableThread::Suspend </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bShouldPause</em> = <code>true</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tells the thread to either pause execution or resume depending on the passed in value. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bShouldPause</td><td>Whether to pause the thread (true) or resume (false) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>RunnableThread.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

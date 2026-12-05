@@ -1,0 +1,500 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>engine: FMaterialShaderMap类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(document).ready(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">engine
+   </div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="../../search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#friends">友元</a> &#124;
+<a href="../../d7/db2/classFMaterialShaderMap-members.html">所有成员列表</a>  </div>
+  <div class="headertitle"><div class="title">FMaterialShaderMap类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>The set of material shaders for a single material.  
+ <a href="../../dd/d35/classFMaterialShaderMap.html#details">更多...</a></p>
+
+<p><code>#include &lt;MaterialShared.h&gt;</code></p>
+<div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
+  <img id="dynsection-0-trigger" src="../../closed.png" alt="+"/> 类 FMaterialShaderMap 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="../../dd/d35/classFMaterialShaderMap.png" usemap="#FMaterialShaderMap_map" alt=""/>
+  <map id="FMaterialShaderMap_map" name="FMaterialShaderMap_map">
+<area href="../../d4/de9/classFDeferredCleanupInterface.html" title="The base class of objects that need to defer deletion until the render command queue has been flushed..." alt="FDeferredCleanupInterface" shape="rect" coords="0,0,168,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:af2eb88f399e790f45ea95086bd284c29"><td class="memItemLeft" align="right" valign="top"><a id="af2eb88f399e790f45ea95086bd284c29" name="af2eb88f399e790f45ea95086bd284c29"></a>
+<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint8 &gt; *&#160;</td><td class="memItemRight" valign="bottom"><b>BackupShadersToMemory</b> ()</td></tr>
+<tr class="memdesc:af2eb88f399e790f45ea95086bd284c29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Backs up any FShaders in this shader map to memory through serialization and clears <a class="el" href="../../dd/df9/classFShader.html" title="A compiled shader and its parameter bindings.">FShader</a> references. <br /></td></tr>
+<tr class="separator:af2eb88f399e790f45ea95086bd284c29"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4bca005d80005989c8b7160c4a0c1da"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d35/classFMaterialShaderMap.html#af4bca005d80005989c8b7160c4a0c1da">Compile</a> (<a class="el" href="../../db/d78/classFMaterial.html">FMaterial</a> *Material, const <a class="el" href="../../dc/de4/classFMaterialShaderMapId.html">FMaterialShaderMapId</a> &amp;ShaderMapId, <a class="el" href="../../da/da2/classTRefCountPtr.html">TRefCountPtr</a>&lt; <a class="el" href="../../d7/d54/structFShaderCompilerEnvironment.html">FShaderCompilerEnvironment</a> &gt; MaterialEnvironment, const <a class="el" href="../../d1/d34/classFMaterialCompilationOutput.html">FMaterialCompilationOutput</a> &amp;InMaterialCompilationOutput, EShaderPlatform Platform, bool bSynchronousCompile)</td></tr>
+<tr class="memdesc:af4bca005d80005989c8b7160c4a0c1da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compiles the shaders for a material and caches them in this shader map.  <a href="../../dd/d35/classFMaterialShaderMap.html#af4bca005d80005989c8b7160c4a0c1da">更多...</a><br /></td></tr>
+<tr class="separator:af4bca005d80005989c8b7160c4a0c1da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa767cf88d97fb92eba9b83d90b715006"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d35/classFMaterialShaderMap.html#aa767cf88d97fb92eba9b83d90b715006">FlushShadersByShaderPipelineType</a> (const FShaderPipelineType *ShaderPipelineType)</td></tr>
+<tr class="memdesc:aa767cf88d97fb92eba9b83d90b715006"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all entries in the cache with exceptions based on a shader pipeline type  <a href="../../dd/d35/classFMaterialShaderMap.html#aa767cf88d97fb92eba9b83d90b715006">更多...</a><br /></td></tr>
+<tr class="separator:aa767cf88d97fb92eba9b83d90b715006"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7cbb5ad4defb859b25da12248cfc556d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d35/classFMaterialShaderMap.html#a7cbb5ad4defb859b25da12248cfc556d">FlushShadersByShaderType</a> (const <a class="el" href="../../dc/d73/classFShaderType.html">FShaderType</a> *ShaderType)</td></tr>
+<tr class="memdesc:a7cbb5ad4defb859b25da12248cfc556d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all entries in the cache with exceptions based on a shader type  <a href="../../dd/d35/classFMaterialShaderMap.html#a7cbb5ad4defb859b25da12248cfc556d">更多...</a><br /></td></tr>
+<tr class="separator:a7cbb5ad4defb859b25da12248cfc556d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee5cc0651f67f4a4411f14f1521a507a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d35/classFMaterialShaderMap.html#aee5cc0651f67f4a4411f14f1521a507a">FlushShadersByVertexFactoryType</a> (const <a class="el" href="../../d5/de1/classFVertexFactoryType.html">FVertexFactoryType</a> *VertexFactoryType)</td></tr>
+<tr class="memdesc:aee5cc0651f67f4a4411f14f1521a507a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all entries in the cache with exceptions based on a vertex factory type  <a href="../../dd/d35/classFMaterialShaderMap.html#aee5cc0651f67f4a4411f14f1521a507a">更多...</a><br /></td></tr>
+<tr class="separator:aee5cc0651f67f4a4411f14f1521a507a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20e809624a287c1cc9352e9e89653072"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d35/classFMaterialShaderMap.html#a20e809624a287c1cc9352e9e89653072">GetShaderList</a> (<a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; FHashedName, TShaderRef&lt; <a class="el" href="../../dd/df9/classFShader.html">FShader</a> &gt; &gt; &amp;OutShaders) const</td></tr>
+<tr class="memdesc:a20e809624a287c1cc9352e9e89653072"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds a list of the shaders in a shader map.  <a href="../../dd/d35/classFMaterialShaderMap.html#a20e809624a287c1cc9352e9e89653072">更多...</a><br /></td></tr>
+<tr class="separator:a20e809624a287c1cc9352e9e89653072"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a904a57e1c08003ff103151f5d724deb9"><td class="memItemLeft" align="right" valign="top"><a id="a904a57e1c08003ff103151f5d724deb9" name="a904a57e1c08003ff103151f5d724deb9"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>GetShaderList</b> (<a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../da/dbe/classFShaderId.html">FShaderId</a>, TShaderRef&lt; <a class="el" href="../../dd/df9/classFShader.html">FShader</a> &gt; &gt; &amp;OutShaders) const</td></tr>
+<tr class="memdesc:a904a57e1c08003ff103151f5d724deb9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds a list of the shaders in a shader map. <br /></td></tr>
+<tr class="separator:a904a57e1c08003ff103151f5d724deb9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40a2206f103053f8a470137c86732d7d"><td class="memItemLeft" align="right" valign="top"><a id="a40a2206f103053f8a470137c86732d7d" name="a40a2206f103053f8a470137c86732d7d"></a>
+ENGINE_API uint32&#160;</td><td class="memItemRight" valign="bottom"><b>GetShaderNum</b> () const</td></tr>
+<tr class="memdesc:a40a2206f103053f8a470137c86732d7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of Shaders in Shadermap <br /></td></tr>
+<tr class="separator:a40a2206f103053f8a470137c86732d7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af5bec46822358667f16bf166e38ff83b"><td class="memItemLeft" align="right" valign="top"><a id="af5bec46822358667f16bf166e38ff83b" name="af5bec46822358667f16bf166e38ff83b"></a>
+ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>GetShaderPipelineList</b> (<a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; FShaderPipelineRef &gt; &amp;OutShaderPipelines) const</td></tr>
+<tr class="memdesc:af5bec46822358667f16bf166e38ff83b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds a list of the shader pipelines in a shader map. <br /></td></tr>
+<tr class="separator:af5bec46822358667f16bf166e38ff83b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a99b7b0f0e7a1288ce374a5527d86f608"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d35/classFMaterialShaderMap.html#a99b7b0f0e7a1288ce374a5527d86f608">IsComplete</a> (const <a class="el" href="../../db/d78/classFMaterial.html">FMaterial</a> *Material, bool bSilent)</td></tr>
+<tr class="memdesc:a99b7b0f0e7a1288ce374a5527d86f608"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the material shader map is missing any shader types necessary for the given material.  <a href="../../dd/d35/classFMaterialShaderMap.html#a99b7b0f0e7a1288ce374a5527d86f608">更多...</a><br /></td></tr>
+<tr class="separator:a99b7b0f0e7a1288ce374a5527d86f608"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67c1c56447217b2b153c5c225043bd70"><td class="memItemLeft" align="right" valign="top"><a id="a67c1c56447217b2b153c5c225043bd70" name="a67c1c56447217b2b153c5c225043bd70"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Register</b> (EShaderPlatform InShaderPlatform)</td></tr>
+<tr class="memdesc:a67c1c56447217b2b153c5c225043bd70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers a material shader map in the global map so it can be used by materials. <br /></td></tr>
+<tr class="separator:a67c1c56447217b2b153c5c225043bd70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af129cddbdb6e13348a2cb3c053dd3f58"><td class="memItemLeft" align="right" valign="top"><a id="af129cddbdb6e13348a2cb3c053dd3f58" name="af129cddbdb6e13348a2cb3c053dd3f58"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>RestoreShadersFromMemory</b> (const <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; uint8 &gt; &amp;ShaderData)</td></tr>
+<tr class="memdesc:af129cddbdb6e13348a2cb3c053dd3f58"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recreates FShaders from the passed in memory, handling shader key changes. <br /></td></tr>
+<tr class="separator:af129cddbdb6e13348a2cb3c053dd3f58"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30497c7870ad4e5a7da21f7dbe1d18ba"><td class="memItemLeft" align="right" valign="top"><a id="a30497c7870ad4e5a7da21f7dbe1d18ba" name="a30497c7870ad4e5a7da21f7dbe1d18ba"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>Serialize</b> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar, bool bInlineShaderResources=true, bool bLoadedByCookedMaterial=false, bool bInlineShaderCode=false)</td></tr>
+<tr class="memdesc:a30497c7870ad4e5a7da21f7dbe1d18ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes the shader map. <br /></td></tr>
+<tr class="separator:a30497c7870ad4e5a7da21f7dbe1d18ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93abe354c0366407901506b530a74a00"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d35/classFMaterialShaderMap.html#a93abe354c0366407901506b530a74a00">TryToAddToExistingCompilationTask</a> (<a class="el" href="../../db/d78/classFMaterial.html">FMaterial</a> *Material)</td></tr>
+<tr class="memdesc:a93abe354c0366407901506b530a74a00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks to see if the shader map is already being compiled for another material, and if so adds the specified material to the list to be applied to once the compile finishes.  <a href="../../dd/d35/classFMaterialShaderMap.html#a93abe354c0366407901506b530a74a00">更多...</a><br /></td></tr>
+<tr class="separator:a93abe354c0366407901506b530a74a00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:a4108b2bbaa1998dfd1fb79c1283e70ea"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/da2/classTRefCountPtr.html">TRefCountPtr</a>&lt; <a class="el" href="../../dd/d35/classFMaterialShaderMap.html">FMaterialShaderMap</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d35/classFMaterialShaderMap.html#a4108b2bbaa1998dfd1fb79c1283e70ea">FindId</a> (const <a class="el" href="../../dc/de4/classFMaterialShaderMapId.html">FMaterialShaderMapId</a> &amp;ShaderMapId, EShaderPlatform Platform)</td></tr>
+<tr class="memdesc:a4108b2bbaa1998dfd1fb79c1283e70ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the shader map for a material.  <a href="../../dd/d35/classFMaterialShaderMap.html#a4108b2bbaa1998dfd1fb79c1283e70ea">更多...</a><br /></td></tr>
+<tr class="separator:a4108b2bbaa1998dfd1fb79c1283e70ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae816c4b593d6a8d18e921fef8c34410a"><td class="memItemLeft" align="right" valign="top"><a id="ae816c4b593d6a8d18e921fef8c34410a" name="ae816c4b593d6a8d18e921fef8c34410a"></a>
+static const <a class="el" href="../../dd/d35/classFMaterialShaderMap.html">FMaterialShaderMap</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetShaderMapBeingCompiled</b> (const <a class="el" href="../../db/d78/classFMaterial.html">FMaterial</a> *Material)</td></tr>
+<tr class="memdesc:ae816c4b593d6a8d18e921fef8c34410a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds a shader map currently being compiled that was enqueued for the given material. <br /></td></tr>
+<tr class="separator:ae816c4b593d6a8d18e921fef8c34410a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a441743e51cbd52861eafbb06492a7cef"><td class="memItemLeft" align="right" valign="top"><a id="a441743e51cbd52861eafbb06492a7cef" name="a441743e51cbd52861eafbb06492a7cef"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>RemovePendingMaterial</b> (<a class="el" href="../../db/d78/classFMaterial.html">FMaterial</a> *Material)</td></tr>
+<tr class="memdesc:a441743e51cbd52861eafbb06492a7cef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a material from ShaderMapsBeingCompiled. <br /></td></tr>
+<tr class="separator:a441743e51cbd52861eafbb06492a7cef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb2e8d3ebc4d02a395174e2297ba756b"><td class="memItemLeft" align="right" valign="top"><a id="aeb2e8d3ebc4d02a395174e2297ba756b" name="aeb2e8d3ebc4d02a395174e2297ba756b"></a>
+static ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><b>SaveForRemoteRecompile</b> (<a class="el" href="../../d0/df8/classFArchive.html">FArchive</a> &amp;Ar, const <a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; <a class="el" href="../../df/dc0/classFString.html">FString</a>, <a class="el" href="../../d4/d52/classTArray.html">TArray</a>&lt; <a class="el" href="../../da/da2/classTRefCountPtr.html">TRefCountPtr</a>&lt; <a class="el" href="../../dd/d35/classFMaterialShaderMap.html">FMaterialShaderMap</a> &gt; &gt; &gt; &amp;CompiledShaderMaps)</td></tr>
+<tr class="memdesc:aeb2e8d3ebc4d02a395174e2297ba756b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes a shader map to an archive (used with recompiling shaders for a remote console) <br /></td></tr>
+<tr class="separator:aeb2e8d3ebc4d02a395174e2297ba756b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:a789a1b01d1fa7e3bcc0b7e9ee13f8bd2"><td class="memItemLeft" align="right" valign="top">ENGINE_API void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d35/classFMaterialShaderMap.html#a789a1b01d1fa7e3bcc0b7e9ee13f8bd2">DumpMaterialStats</a> (EShaderPlatform Platform)</td></tr>
+<tr class="memdesc:a789a1b01d1fa7e3bcc0b7e9ee13f8bd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dump material stats for a given platform.  <a href="../../dd/d35/classFMaterialShaderMap.html#a789a1b01d1fa7e3bcc0b7e9ee13f8bd2">更多...</a><br /></td></tr>
+<tr class="separator:a789a1b01d1fa7e3bcc0b7e9ee13f8bd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afce88a556e5ac7c2492a260875ba55de"><td class="memItemLeft" align="right" valign="top"><a id="afce88a556e5ac7c2492a260875ba55de" name="afce88a556e5ac7c2492a260875ba55de"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>FShaderCompilingManager</b></td></tr>
+<tr class="separator:afce88a556e5ac7c2492a260875ba55de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p >The set of material shaders for a single material. </p>
+</div><h2 class="groupheader">成员函数说明</h2>
+<a id="af4bca005d80005989c8b7160c4a0c1da" name="af4bca005d80005989c8b7160c4a0c1da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4bca005d80005989c8b7160c4a0c1da">&#9670;&#160;</a></span>Compile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FMaterialShaderMap::Compile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d78/classFMaterial.html">FMaterial</a> *&#160;</td>
+          <td class="paramname"><em>Material</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../dc/de4/classFMaterialShaderMapId.html">FMaterialShaderMapId</a> &amp;&#160;</td>
+          <td class="paramname"><em>ShaderMapId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/da2/classTRefCountPtr.html">TRefCountPtr</a>&lt; <a class="el" href="../../d7/d54/structFShaderCompilerEnvironment.html">FShaderCompilerEnvironment</a> &gt;&#160;</td>
+          <td class="paramname"><em>MaterialEnvironment</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d1/d34/classFMaterialCompilationOutput.html">FMaterialCompilationOutput</a> &amp;&#160;</td>
+          <td class="paramname"><em>InMaterialCompilationOutput</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EShaderPlatform&#160;</td>
+          <td class="paramname"><em>Platform</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bSynchronousCompile</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Compiles the shaders for a material and caches them in this shader map. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Material</td><td>- The material to compile shaders for. </td></tr>
+    <tr><td class="paramname">ShaderMapId</td><td>- the set of static parameters to compile for </td></tr>
+    <tr><td class="paramname">Platform</td><td>- The platform to compile to </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4108b2bbaa1998dfd1fb79c1283e70ea" name="a4108b2bbaa1998dfd1fb79c1283e70ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4108b2bbaa1998dfd1fb79c1283e70ea">&#9670;&#160;</a></span>FindId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../da/da2/classTRefCountPtr.html">TRefCountPtr</a>&lt; <a class="el" href="../../dd/d35/classFMaterialShaderMap.html">FMaterialShaderMap</a> &gt; FMaterialShaderMap::FindId </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dc/de4/classFMaterialShaderMapId.html">FMaterialShaderMapId</a> &amp;&#160;</td>
+          <td class="paramname"><em>ShaderMapId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EShaderPlatform&#160;</td>
+          <td class="paramname"><em>Platform</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds the shader map for a material. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ShaderMapId</td><td>- The static parameter set and other properties identifying the shader map </td></tr>
+    <tr><td class="paramname">Platform</td><td>- The platform to lookup for </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>NULL if no cached shader map was found. </dd></dl>
+
+</div>
+</div>
+<a id="aa767cf88d97fb92eba9b83d90b715006" name="aa767cf88d97fb92eba9b83d90b715006"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa767cf88d97fb92eba9b83d90b715006">&#9670;&#160;</a></span>FlushShadersByShaderPipelineType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FMaterialShaderMap::FlushShadersByShaderPipelineType </td>
+          <td>(</td>
+          <td class="paramtype">const FShaderPipelineType *&#160;</td>
+          <td class="paramname"><em>ShaderPipelineType</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes all entries in the cache with exceptions based on a shader pipeline type </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ShaderPipelineType</td><td>- The shader pipeline type to flush </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7cbb5ad4defb859b25da12248cfc556d" name="a7cbb5ad4defb859b25da12248cfc556d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cbb5ad4defb859b25da12248cfc556d">&#9670;&#160;</a></span>FlushShadersByShaderType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FMaterialShaderMap::FlushShadersByShaderType </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dc/d73/classFShaderType.html">FShaderType</a> *&#160;</td>
+          <td class="paramname"><em>ShaderType</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes all entries in the cache with exceptions based on a shader type </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ShaderType</td><td>- The shader type to flush </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aee5cc0651f67f4a4411f14f1521a507a" name="aee5cc0651f67f4a4411f14f1521a507a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee5cc0651f67f4a4411f14f1521a507a">&#9670;&#160;</a></span>FlushShadersByVertexFactoryType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FMaterialShaderMap::FlushShadersByVertexFactoryType </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d5/de1/classFVertexFactoryType.html">FVertexFactoryType</a> *&#160;</td>
+          <td class="paramname"><em>VertexFactoryType</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes all entries in the cache with exceptions based on a vertex factory type </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ShaderType</td><td>- The shader type to flush </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a20e809624a287c1cc9352e9e89653072" name="a20e809624a287c1cc9352e9e89653072"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20e809624a287c1cc9352e9e89653072">&#9670;&#160;</a></span>GetShaderList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API void FMaterialShaderMap::GetShaderList </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/da9/classTMap.html">TMap</a>&lt; FHashedName, TShaderRef&lt; <a class="el" href="../../dd/df9/classFShader.html">FShader</a> &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>OutShaders</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Builds a list of the shaders in a shader map. </p>
+<p >Key is FShaderType::TypeName </p>
+
+</div>
+</div>
+<a id="a99b7b0f0e7a1288ce374a5527d86f608" name="a99b7b0f0e7a1288ce374a5527d86f608"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99b7b0f0e7a1288ce374a5527d86f608">&#9670;&#160;</a></span>IsComplete()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FMaterialShaderMap::IsComplete </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../db/d78/classFMaterial.html">FMaterial</a> *&#160;</td>
+          <td class="paramname"><em>Material</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bSilent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks whether the material shader map is missing any shader types necessary for the given material. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Material</td><td>- The material which is checked. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the shader map has all of the shader types necessary. </dd></dl>
+
+</div>
+</div>
+<a id="a93abe354c0366407901506b530a74a00" name="a93abe354c0366407901506b530a74a00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93abe354c0366407901506b530a74a00">&#9670;&#160;</a></span>TryToAddToExistingCompilationTask()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FMaterialShaderMap::TryToAddToExistingCompilationTask </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d78/classFMaterial.html">FMaterial</a> *&#160;</td>
+          <td class="paramname"><em>Material</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks to see if the shader map is already being compiled for another material, and if so adds the specified material to the list to be applied to once the compile finishes. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Material</td><td>- The material we also wish to apply the compiled shader map to. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>True if the shader map was being compiled and we added Material to the list to be applied. </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">友元及相关函数文档</h2>
+<a id="a789a1b01d1fa7e3bcc0b7e9ee13f8bd2" name="a789a1b01d1fa7e3bcc0b7e9ee13f8bd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a789a1b01d1fa7e3bcc0b7e9ee13f8bd2">&#9670;&#160;</a></span>DumpMaterialStats</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ENGINE_API void DumpMaterialStats </td>
+          <td>(</td>
+          <td class="paramtype">EShaderPlatform&#160;</td>
+          <td class="paramname"><em>Platform</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Dump material stats for a given platform. </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">Platform</td><td>Platform to dump stats for. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>MaterialShared.h</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5
+</small></address>
+</body>
+</html>

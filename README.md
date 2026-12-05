@@ -70,12 +70,17 @@ Epic 的 UE 5.7/5.8 版本在 PS5 上以 720p-1080p 的低动态内部分辨率�
 
 ### 文档
 
+引擎 `Engine/Source/Runtime` 的 C++ API 文档由工作流 [`.github/workflows/doxygen.yml`](.github/workflows/doxygen.yml) 自动生成，发布在 [openhutb.github.io/engine](https://openhutb.github.io/engine/) 。文档只包含公开 API（不扫描各模块的 `Private` 目录）中带注释的类和成员，生成选项见 [`Doxyfile`](Doxyfile)。
+
+本地生成：
+
 1. [下载](https://www.doxygen.nl/download.html)并安装doxygen；
 2. 打开终端，进入引擎项目主目录，执行：
 ```shell
 cd engine
 doxygen
 ```
+生成的网页位于 `Doxygen/html`（已加入 `.gitignore`），打开其中的 `index.html` 即可浏览。
 
 
 ### 问题

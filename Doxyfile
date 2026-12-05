@@ -19,11 +19,15 @@ JAVADOC_AUTOBRIEF = YES
 # 设置缓存大小
 LOOKUP_CACHE_SIZE = 3
 
-# 提取所有类和文件
-EXTRACT_ALL = YES
+# 只提取带注释的类和成员：提取全部时，仅公开 API 的 HTML 就超过 1.5 GB，超出 GitHub Pages 1 GB 的站点上限
+EXTRACT_ALL = NO
 
-# 提取私有成员
-EXTRACT_PRIVATE = YES
+# 不列出没有注释的成员和类
+HIDE_UNDOC_MEMBERS = YES
+HIDE_UNDOC_CLASSES = YES
+
+# 不提取私有成员，只生成公开 API
+EXTRACT_PRIVATE = NO
 
 # 提取静态成员
 EXTRACT_STATIC = YES
@@ -40,8 +44,8 @@ WARN_IF_UNDOCUMENTED = NO
 # 警告信息输出到日志文件
 WARN_LOGFILE = Doxygen/warnings.log
 
-# 指定要扫描的文件路径
-INPUT = Engine\Source\Runtime
+# 指定要扫描的文件路径（用正斜杠：文档工作流在 Linux 上运行 doxygen，不识别反斜杠路径）
+INPUT = Engine/Source/Runtime
 
 # 指定要扫描的文件类型
 FILE_PATTERNS = *.cpp *.h *.hpp *.cc
@@ -49,20 +53,26 @@ FILE_PATTERNS = *.cpp *.h *.hpp *.cc
 # 排除特定文件
 EXCLUDE = 
 
+# 排除各模块的 Private 目录（实现代码和内部头文件），只生成公开 API
+EXCLUDE_PATTERNS = */Source/Runtime/*/Private/*
+
 # 递归扫描目录
 RECURSIVE = YES
 
-# 包含源代码浏览视图
-SOURCE_BROWSER = YES
+# 不生成源代码浏览页（整个 Runtime 的源码页超过 1 GB）
+SOURCE_BROWSER = NO
+
+# 不生成头文件源码页（该选项默认开启，关闭 SOURCE_BROWSER 后仍会生成）
+VERBATIM_HEADERS = NO
 
 # 保留源代码中的注释
 STRIP_CODE_COMMENTS = NO
 
-# 显示函数的被引用关系
-REFERENCED_BY_RELATION = YES
+# 不显示函数的被引用关系：Private 目录中的实现代码已排除，列出的关系不完整
+REFERENCED_BY_RELATION = NO
 
-# 显示函数的引用关系
-REFERENCES_RELATION = YES
+# 不显示函数的引用关系（原因同上）
+REFERENCES_RELATION = NO
 
 # 不生成字母排序的索引
 ALPHABETICAL_INDEX = NO
@@ -88,6 +98,28 @@ MACRO_EXPANSION = YES
 # 仅展开预定义的宏
 EXPAND_ONLY_PREDEF = YES
 
+# 把 UE 反射宏、弃用宏和 PURE_VIRTUAL 定义为空，否则被修饰的函数/变量会显示成
+# UFUNCTION、UPROPERTY 等宏名，PURE_VIRTUAL 还会把相邻的函数合并成一个成员
+PREDEFINED = "UCLASS(...)=" \
+             "USTRUCT(...)=" \
+             "UENUM(...)=" \
+             "UINTERFACE(...)=" \
+             "UFUNCTION(...)=" \
+             "UPROPERTY(...)=" \
+             "UPARAM(...)=" \
+             "UMETA(...)=" \
+             "UDELEGATE(...)=" \
+             "GENERATED_BODY(...)=" \
+             "GENERATED_BODY_LEGACY(...)=" \
+             "GENERATED_UCLASS_BODY(...)=" \
+             "GENERATED_USTRUCT_BODY(...)=" \
+             "GENERATED_UINTERFACE_BODY(...)=" \
+             "GENERATED_IINTERFACE_BODY(...)=" \
+             "UE_DEPRECATED(...)=" \
+             "UE_DEPRECATED_FORGAME(...)=" \
+             "DEPRECATED(...)=" \
+             "PURE_VIRTUAL(...)="
+
 # 包含文件的搜索路径
 
 # 仅包含指定类型的文件
@@ -96,17 +128,18 @@ INCLUDE_FILE_PATTERNS = *.h *.hpp
 # 不隐藏未记录的关系
 HIDE_UNDOC_RELATIONS = NO
 
-# 启用dot工具生成图表
-HAVE_DOT = YES
+# 不使用 dot 工具：类继承图由 doxygen 内置的生成器生成，不需要安装 Graphviz。
+# 使用 dot 时生成图的时间是生成 HTML 的数倍
+HAVE_DOT = NO
 
 # 生成类模板关系图
 TEMPLATE_RELATIONS = YES
 
-# 生成函数调用图
-CALL_GRAPH = YES
+# 不生成函数调用图（需要 dot；原配置下整个 Runtime 有约 11 万张调用图和调用者图）
+CALL_GRAPH = NO
 
-# 生成函数调用者图
-CALLER_GRAPH = YES
+# 不生成函数调用者图
+CALLER_GRAPH = NO
 
 # 图像格式为SVG
 DOT_IMAGE_FORMAT = svg
